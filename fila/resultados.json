@@ -1,11 +1,4 @@
 {
- "435539a7-214d-8125-8a51-e1d4928a902e": {
-  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-200111/organizador-giratorio-360.m4a",
-  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-200111/organizador-giratorio-360.mp4",
-  "etapa": "Revisão Felipe",
-  "motivo": "Aviso: sem foto do produto (preencher 'Imagem do produto')",
-  "refazer": 1
- },
  "435539a7-214d-8119-8f80-e05cba880590": {
   "etapa": "Reprovado",
   "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
@@ -48,16 +41,6 @@
   "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-4-esponjas-de-maquiagem.m4a",
   "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-4-esponjas-de-maquiagem.mp4"
  },
- "435539a7-214d-8152-bf90-df1756f7c534": {
-  "etapa": "Revisão Felipe",
-  "fotos": 5,
-  "nota": 8.5,
-  "gancho_tipo": "resultado",
-  "obs": "Pouca variação de ângulo nos primeiros segundos do vídeo.; Faltou um close detalhado na armação e no acabamento das lentes. | Gancho sugerido: Veja como esse óculos redondo transforma qualquer look básico.",
-  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/oculos-de-sol-redondo-retro-uv400.m4a",
-  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/oculos-de-sol-redondo-retro-uv400.mp4",
-  "refazer": 1
- },
  "435539a7-214d-8167-82a3-ede7d6720b93": {
   "etapa": "Reprovado",
   "fotos": 5,
@@ -67,34 +50,6 @@
   "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
   "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/toalha-turbante-de-microfibra-pra-cabelo.m4a",
   "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/toalha-turbante-de-microfibra-pra-cabelo.mp4"
- },
- "435539a7-214d-8188-8035-fa361980bdec": {
-  "etapa": "Revisão Felipe",
-  "fotos": 4,
-  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.m4a",
-  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.mp4",
-  "refazer": 1
- },
- "435539a7-214d-812d-98a4-d486e66eb154": {
-  "etapa": "Revisão Felipe",
-  "fotos": 4,
-  "nota": 7.3,
-  "gancho_tipo": "contraintuitivo",
-  "obs": "Faltou mostrar os brincos sendo usados na orelha para entender o caimento.; O produto ocupa pouco espaço da tela, deixando muito espaço vazio ao redor.; Os primeiros segundos usam praticamente a mesma imagem parada sem dinamismo. | Gancho sugerido: Para de gastar caro comprando um brinco de cada vez.",
-  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-5-brincos-de-argola-com-flor-dourados.m4a",
-  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-5-brincos-de-argola-com-flor-dourados.mp4",
-  "refazer": 1
- },
- "435539a7-214d-8139-97c2-f23f0023198c": {
-  "etapa": "Revisão Felipe",
-  "fotos": 4,
-  "nota": 7.5,
-  "gancho_tipo": "resultado",
-  "obs": "A foto de catálogo com medidas em inglês polui a demonstração.; A narração fala em anéis empilhados, mas a imagem mostra um em cada dedo.; Faltou mostrar o aro sendo ajustado na prática como sugeria o roteiro. | Gancho sugerido: Dois anéis desse jeito e sua mão já muda.",
-  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.m4a",
-  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.mp4",
-  "refazer": 1
  },
  "435539a7-214d-813a-88c0-d5e4302ba7b7": {
   "etapa": "Reprovado",
