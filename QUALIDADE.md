@@ -17,7 +17,7 @@ Cada vídeo leva nota de 0 a 10. Abaixo de 7, ou com qualquer item ELIMINATÓRIO
 - Gancho (0 a 3): curto (até 10 palavras), fala do problema ou do resultado, cria vontade de ver o resto. Um dos 4 tipos: problema direto, resultado primeiro, preço surpresa, contraintuitivo.
 - Produto e demonstração (0 a 3): produto ocupa boa parte da tela o vídeo todo; várias fotos ou ângulos trocando a cada 2 a 3 segundos; dá pra entender pra que serve sem som.
 - Benefício (0 a 2): um benefício concreto e verdadeiro, dito de um jeito simples, do dia a dia.
-- Fechamento (0 a 1): chamada clara pro link na bio no final.
+- Fechamento (0 a 1): chamada clara pro link na bio e pedido pra seguir a página no final.
 - Texto na tela (0 a 1): 3 a 5 linhas curtas, a primeira resume o gancho e tem a palavra-chave do produto (ex.: "organizador", "touca de cetim").
 
 ## Linguagem da conta
@@ -27,4 +27,10 @@ Português brasileiro do dia a dia, simples, como quem fala com um amigo. "Você
 Quando o Felipe reprovar ou elogiar um vídeo, escreva aqui embaixo o motivo em uma linha. A Qualidade passa a cobrar isso.
 
 ### Aprendizados
-- (vazio por enquanto)
+- 13/12 Felipe: vídeo tremido é inaceitável. Imagem tem que ficar firme; só vale movimento rápido de entrada ou transição.
+- 13/12 Felipe: tem que ter música de fundo, efeito sonoro no gancho e ritmo dinâmico (troca de imagem a cada 2 a 3 segundos). Vídeo parado ou sem trilha perde ponto.
+- 13/12 Felipe: o final precisa pedir pra seguir a página porque tem mais achado assim. Sem isso, desconte.
+- 13/12 Felipe: gancho fraco ou genérico ("Sua cozinha vive bagunçada?") perde ponto. Gancho bom é específico do produto, cria curiosidade ou mostra o resultado na hora.
+- 13/12 Qualidade: foto de catálogo com medidas escritas por cima polui a imagem; desconte quando for a foto principal.
+- 13/12 Qualidade: "nota 5 na página", "mais vendido" e números de venda só valem se vieram do Garimpeiro com fonte; senão é prova social inventada (eliminatório).
+- 13/12 Qualidade: foto que mostra outro produto, outra cor ou outro material do que o título diz é eliminatório.

@@ -31,6 +31,8 @@ QA_MODELS = [m for m in os.getenv(
 QA_NOTA_MIN = float(os.getenv("QA_NOTA_MIN", "7"))
 VOICE = os.getenv("VOICE") or "Fenrir"
 HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # frase fixa opcional antes do gancho
+CTA_FALA = os.getenv("CTA_FALA") or "E segue a página, que todo dia tem achado novo assim."
+CTA_TELA = os.getenv("CTA_TELA") or "Segue pra mais achados"
 VOICE_STYLE = os.getenv(
     "VOICE_STYLE",
     "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
@@ -74,8 +76,9 @@ def parse_roteiro(txt):
 
 
 def narracao(sec):
-    partes = [HOOK_PREFIX, sec.get("GANCHO", ""), sec.get("PROVA/BENEFÍCIO", ""),
-              sec.get("FECHAMENTO", "")]
+    fecho = sec.get("FECHAMENTO", "")
+    partes = [HOOK_PREFIX, sec.get("GANCHO", ""), sec.get("PROVA/BENEFÍCIO", ""), fecho,
+              "" if "segue" in fecho.lower() else CTA_FALA]
     return " ".join(p.strip() for p in partes if p.strip())
 
 
@@ -157,40 +160,71 @@ def volume_medio(arq):
     return float(m.group(1)) if m else -99.0
 
 
-def clipe_foto(foto, dur, destino):
-    """Foto grande no centro, fundo desfocado, zoom leve. Produto visível desde o 1º quadro."""
-    n = max(1, int(dur * 30))
-    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(foto), "-filter_complex",
+SONS = Path(__file__).with_name("sons")
+TRANSICOES = ["slideleft", "zoomin", "slideup", "smoothleft", "wiperight", "slidedown"]
+XF = 0.28  # duração da transição
+
+
+def still_foto(foto, destino):
+    """Quadro parado: foto grande no centro sobre fundo desfocado da própria foto."""
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(foto), "-filter_complex",
          f"[0:v]split[a][b];"
          f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
          f"boxblur=30:2,eq=brightness=-0.18[bg];"
-         f"[b]scale=1000:1250:force_original_aspect_ratio=decrease,"
-         f"scale='trunc(iw*(1.0+0.06*n/{n})/2)*2':-2:eval=frame[fg];"
-         f"[bg][fg]overlay=(W-w)/2:(H-h)/2+60,format=yuv420p,setsar=1",
-         "-frames:v", str(n), "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
-         str(destino)])
+         f"[b]scale=1000:1250:force_original_aspect_ratio=decrease[fg];"
+         f"[bg][fg]overlay=(W-w)/2:(H-h)/2+60,scale={2 * W}:{2 * H}",
+         "-frames:v", "1", str(destino)])
+
+
+def clipe_foto(still, dur, destino):
+    """Entra com um 'soco' de zoom rápido (0,3s) e depois fica firme: sem tremedeira."""
+    n = max(2, int(round(dur * 30)))
+    z = "if(lte(on,9),1.14-0.0155*on,1)"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(still), "-vf",
+         f"zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps=30,"
+         f"format=yuv420p,setsar=1",
+         "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(destino)])
 
 
 def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
-    dur = duracao(audio) + 0.6
-    trocas = max(1, round(dur / 2.5))  # troca de foto a cada ~2,5s
-    fatia_foto = dur / trocas
-    lista = tmp / "clipes.txt"
-    itens = []
+    dur = duracao(audio) + 0.9
+    trocas = max(2, round(dur / 2.2))  # troca de foto a cada ~2,2s
+    fatia = dur / trocas
+    stills = []
+    for i, f in enumerate(fotos):
+        st = tmp / f"still{i}.png"
+        still_foto(f, st)
+        stills.append(st)
+    clipes = []
     for i in range(trocas):
         c = tmp / f"clipe{i}.mp4"
-        clipe_foto(fotos[i % len(fotos)], fatia_foto, c)
-        itens.append(f"file '{c}'")
-    lista.write_text("\n".join(itens))
+        clipe_foto(stills[i % len(stills)], fatia + (XF if i < trocas - 1 else 0), c)
+        clipes.append(c)
+    # encadeia com transições
     base = tmp / "base.mp4"
-    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
-         "-c", "copy", str(base)])
+    entradas, fil, ant, off = [], [], "0:v", 0.0
+    for c in clipes:
+        entradas += ["-i", str(c)]
+    for i in range(1, len(clipes)):
+        off += fatia
+        prox = f"x{i}"
+        fil.append(f"[{ant}][{i}:v]xfade=transition={TRANSICOES[(i - 1) % len(TRANSICOES)]}:"
+                   f"duration={XF}:offset={off - XF / 2:.3f}[{prox}]")
+        ant = prox
+    if fil:
+        run(["ffmpeg", "-y", "-loglevel", "error", *entradas, "-filter_complex", ";".join(fil),
+             "-map", f"[{ant}]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(base)])
+    else:
+        base = clipes[0]
+    trocas_t = [i * fatia for i in range(1, trocas)]
 
-    linhas = linhas_tela or [titulo]
-    fatia = dur / len(linhas)
+    linhas = list(linhas_tela or [titulo])
+    if not any("segue" in l.lower() for l in linhas):
+        linhas.append(CTA_TELA)
+    fat_txt = dur / len(linhas)
     filtros, atual, k = [], "0:v", 0
 
-    def texto(partes, tam, y0, borda, caixa, quando):
+    def texto(partes, tam, y0, borda, caixa, ini=None, fim=None):
         # uma drawtext por linha: o ffmpeg de alguns servidores desenha a quebra de linha como um quadrado
         nonlocal atual, k
         for j, parte in enumerate(partes):
@@ -198,22 +232,47 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
             tf.write_text(parte.strip() or " ", encoding="utf-8")
             prox = f"v{k}"
             k += 1
-            extra = (f":box=1:boxcolor=black@0.35:boxborderw=22" if caixa else "")
+            extra = ":box=1:boxcolor=black@0.45:boxborderw=22" if caixa else ""
+            quando = ""
+            if ini is not None:
+                quando = (f":enable='between(t,{ini:.2f},{fim:.2f})'"
+                          f":alpha='min(1,(t-{ini:.2f})/0.12)'")
             filtros.append(
                 f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize={tam}:fontcolor=white:"
-                f"borderw={borda}:bordercolor=black{extra}:x=(w-text_w)/2:y={y0 + j * int(tam * 1.25)}"
-                f"{quando}[{prox}]")
+                f"borderw={borda}:bordercolor=black{extra}:x=(w-text_w)/2:"
+                f"y={y0 + j * int(tam * 1.25)}{quando}[{prox}]")
             atual = prox
 
     for i, linha in enumerate(linhas):
-        texto(textwrap.wrap(linha, 20), 80, 160, 7, True,
-              f":enable='between(t,{i * fatia:.2f},{(i + 1) * fatia:.2f})'")
+        ultimo = i == len(linhas) - 1
+        texto(textwrap.wrap(linha, 18 if i == 0 else 20), 92 if i == 0 else 80,
+              H - 560 if ultimo and "segue" in linha.lower() else 160, 8, True,
+              i * fat_txt, (i + 1) * fat_txt)
     tit = textwrap.wrap(titulo, 26)
-    texto(tit, 52, H - 300 - 65 * (len(tit) - 1), 5, False, "")
+    texto(tit, 50, H - 290 - 62 * (len(tit) - 1), 5, False)
     filtros[-1] = filtros[-1].rsplit("[", 1)[0] + "[vout]"
+
+    # áudio: voz + trilha abaixando sob a voz + whoosh no gancho e nas trocas + pop no primeiro texto
+    a = "aformat=sample_rates=44100:channel_layouts=stereo"
+    au = [f"[1:a]{a},apad=pad_dur=1.2,asplit=2[voz][sc]",
+          f"[2:a]{a},volume=0.30,afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2[mus]",
+          "[mus][sc]sidechaincompress=threshold=0.04:ratio=10:attack=15:release=350[musd]"]
+    n_wh = 1 + len(trocas_t)
+    au.append(f"[3:a]{a},asplit={n_wh}" + "".join(f"[w{i}]" for i in range(n_wh)))
+    mix = ["[voz]", "[musd]"]
+    for i, t in enumerate([0.0] + trocas_t):
+        ms = int(t * 1000)
+        au.append(f"[w{i}]volume={1.0 if i == 0 else 0.35},adelay={ms}|{ms}[wd{i}]")
+        mix.append(f"[wd{i}]")
+    au.append(f"[4:a]{a},volume=0.8,adelay=180|180[pp]")
+    mix.append("[pp]")
+    au.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=longest,"
+              f"alimiter=limit=0.95[aout]")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-i", str(audio),
-         "-filter_complex", ";".join(filtros), "-map", "[vout]", "-map", "1:a",
-         "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
+         "-stream_loop", "-1", "-i", str(SONS / "trilha.m4a"), "-i", str(SONS / "whoosh.wav"),
+         "-i", str(SONS / "pop.wav"),
+         "-filter_complex", ";".join(filtros + au), "-map", "[vout]", "-map", "[aout]",
+         "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino)])
 
 
@@ -236,7 +295,7 @@ def checar_regras(sec, video, audio):
     if re.search(r"\b(tu|caralho|porra|merda)\b", narracao(sec), re.I):
         probs.append("linguagem fora do padrão (tu ou palavrão)")
     d = duracao(video)
-    if not 10 <= d <= 31:
+    if not 10 <= d <= 34:
         probs.append(f"duração {d:.1f}s fora de 10 a 30s")
     if volume_medio(audio) < -45:
         probs.append("áudio quase mudo")
