@@ -12,6 +12,7 @@ import argparse
 import base64
 import datetime as dt
 import json
+import shutil
 import os
 import re
 import subprocess
@@ -120,6 +121,54 @@ def tts(texto, destino_wav):
         log(f"  voz ok ({model})")
         return
     raise RuntimeError(erro or "nenhum modelo de TTS configurado")
+
+
+def _f0(path):
+    import numpy as np
+    import wave
+    w = wave.open(str(path))
+    sr = w.getframerate()
+    y = np.frombuffer(w.readframes(10 ** 9), dtype=np.int16).astype(float) / 32768
+    n, hop, out = int(sr * 0.04), int(sr * 0.01), []
+    lo, hi = int(sr / 300), int(sr / 70)
+    for i in range(0, len(y) - n, hop):
+        s = y[i:i + n] - y[i:i + n].mean()
+        if np.sqrt((s ** 2).mean()) < 0.02:
+            continue
+        ac = np.correlate(s, s, "full")[n - 1:]
+        ac = ac / (ac[0] + 1e-9)
+        k = lo + int(np.argmax(ac[lo:hi]))
+        if ac[k] > 0.5:
+            out.append(sr / k)
+    return np.array(out)
+
+
+VOZ_ALVO_HZ = float(os.getenv("VOZ_ALVO_HZ", "180"))  # timbre da voz boa (brincos)
+VOZ_TOMADAS = int(os.getenv("VOZ_TOMADAS", "3"))
+
+
+def tts_melhor(texto, destino_wav):
+    """Gera varias tomadas e fica com a que tem o timbre mais perto da voz aprovada e mais estavel."""
+    import numpy as np
+    tomadas = []
+    for i in range(VOZ_TOMADAS):
+        d = destino_wav.with_name(f"{destino_wav.stem}_t{i}.wav")
+        try:
+            tts(texto, d)
+            f = _f0(d)
+            if len(f) < 50:
+                continue
+            st = 12 * np.log2(f / np.median(f))
+            salto = float((np.abs(np.diff(st)) > 3).mean())
+            custo = abs(np.log2(np.median(f) / VOZ_ALVO_HZ)) * 12 + salto * 20
+            log(f"  tomada {i}: {np.median(f):.0f} Hz, saltos {salto:.2f}, custo {custo:.2f}")
+            tomadas.append((custo, d))
+        except Exception as e:
+            log("  tomada falhou:", str(e)[:200])
+    if not tomadas:
+        return tts(texto, destino_wav)
+    tomadas.sort(key=lambda x: x[0])
+    shutil.copy(tomadas[0][1], destino_wav)
 
 
 # ---------------- Fotos ----------------
