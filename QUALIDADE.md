@@ -35,3 +35,6 @@ Quando o Felipe reprovar ou elogiar um vídeo, escreva aqui embaixo o motivo em 
 - 13/12 Qualidade: foto de catálogo com medidas escritas por cima polui a imagem; desconte quando for a foto principal.
 - 13/12 Qualidade: "nota 5 na página", "mais vendido" e números de venda só valem se vieram do Garimpeiro com fonte; senão é prova social inventada (eliminatório).
 - 13/12 Qualidade: foto que mostra outro produto, outra cor ou outro material do que o título diz é eliminatório.
+- Voz (feedback 13/12): tem que ter o MESMO tom do começo ao fim, só leve ênfase em palavra-chave. Oscilação de grave/agudo irrita; reprovar se a voz variar muito.
+- Efeitos sonoros: só UM, no gancho, e é o único que pode ser alto. Trilha baixa, sem efeito nas trocas de foto. Edição limpa, sem excesso.
+- Preço: nunca falar nem escrever preço no vídeo (o valor muda e pode divergir do anúncio). Se aparecer preço na fala ou na tela, é eliminatório.

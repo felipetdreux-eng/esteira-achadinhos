@@ -39,15 +39,23 @@ def trilha(bpm=112, compassos=16, seed=1):
             add(np.sign(np.sin(2*np.pi*f(m)*tp)) * env(npk, 0.002, 0.08) * 0.08, t0 + beat/2)
     return out / np.max(np.abs(out)) * 0.8
 def whoosh():
-    n = int(SR * 0.45); t = np.arange(n) / SR; rng = np.random.default_rng(7)
-    noise = rng.standard_normal(n)
-    # varredura de filtro passa-banda simples (média móvel variável)
-    out = np.zeros(n); y = 0
-    for i in range(n):
-        a = 0.02 + 0.5 * (i / n) ** 2
-        y += a * (noise[i] - y); out[i] = y
-    out = out * np.sin(np.pi * np.minimum(t / 0.45, 1)) ** 2
-    return out / np.max(np.abs(out)) * 0.7
+    """Swoosh classico de TikTok: ruido filtrado subindo e fechando em um impacto grave curto."""
+    n = int(SR * 0.55); t = np.arange(n) / SR; rng = np.random.default_rng(11)
+    spec = np.fft.rfft(rng.standard_normal(n)); fr = np.fft.rfftfreq(n, 1 / SR)
+    centro = 300 * (14 ** np.clip(t / 0.38, 0, 1))  # 300 Hz -> ~4 kHz
+    out = np.zeros(n); passo = 2048
+    for i in range(0, n - passo, passo // 2):  # banda movel por janela (STFT simples)
+        c = centro[i + passo // 2]
+        w = np.hanning(passo); seg = rng.standard_normal(passo) * w
+        S = np.fft.rfft(seg); f = np.fft.rfftfreq(passo, 1 / SR)
+        S *= np.exp(-0.5 * ((np.log2(np.maximum(f, 1) / c)) / 0.55) ** 2)
+        out[i:i + passo] += np.fft.irfft(S)
+    sw = np.sin(np.pi * np.clip(t / 0.4, 0, 1)) ** 1.5 * (t < 0.4)
+    out = out / np.max(np.abs(out)) * sw
+    th = np.maximum(t - 0.30, 0); tom = np.sin(2 * np.pi * (48 + 60 * np.exp(-th * 25)) * th)
+    hit = tom * (t >= 0.30) * np.exp(-th / 0.09) * 0.9
+    x = out * 0.75 + hit
+    return x / np.max(np.abs(x)) * 0.85
 def pop():
     n = int(SR * 0.18); t = np.arange(n) / SR
     s = np.sin(2*np.pi*(900 + 1400*np.exp(-t*40))*t) * env(n, 0.001, 0.05)

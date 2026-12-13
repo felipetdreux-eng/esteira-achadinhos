@@ -35,9 +35,11 @@ CTA_FALA = os.getenv("CTA_FALA") or "E segue a página, que todo dia tem achado 
 CTA_TELA = os.getenv("CTA_TELA") or "Segue pra mais achados"
 VOICE_STYLE = os.getenv(
     "VOICE_STYLE",
-    "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
-    "animado e confiante, ritmo rápido de vídeo de achadinhos, sem soar robótico "
-    "e sem sotaque estrangeiro. Texto: ")
+    "Leia em português do Brasil, sotaque carioca natural, voz de homem jovem. "
+    "Mantenha o MESMO tom, a MESMA energia e o mesmo timbre do começo ao fim, de forma "
+    "estável e constante, sem oscilar entre grave e agudo. Ritmo ágil e conversado, "
+    "como quem fala com um amigo. Só dê uma leve ênfase em uma ou outra palavra-chave; "
+    "sem exagero, sem gritar, sem teatro. Texto: ")
 FONT = os.getenv("FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 OUT = Path(os.getenv("OUT_DIR", "saida"))
 REGUA = Path(__file__).with_name("QUALIDADE.md")
@@ -71,13 +73,24 @@ def parse_roteiro(txt):
     for i in range(1, len(partes) - 1, 2):
         sec[partes[i]] = partes[i + 1].strip()
     tela = [re.sub(r"^[-•*]\s*", "", l).strip() for l in sec.get("TEXTO NA TELA", "").splitlines()]
-    sec["_tela"] = [l for l in tela if l][:5]
+    sec["_tela"] = [l for l in tela if l and not PRECO_RE.fullmatch(l)
+                    and not re.search(r"R\$|reais|\d+ ?conto", l, re.I)][:5]
     return sec
+
+
+PRECO_RE = re.compile(r"[^.!?]*(R\$|reais|\bpor (apenas |só )?\d|menos de \d|\d+ ?(reais|conto)|barat|preço|preco)[^.!?]*[.!?]?",
+                      re.I)
+
+
+def sem_preco(txt):
+    """Tira da fala qualquer frase com preço: o valor muda e pode divergir da página."""
+    return re.sub(r"\s+", " ", PRECO_RE.sub("", txt)).strip()
 
 
 def narracao(sec):
     fecho = sec.get("FECHAMENTO", "")
-    partes = [HOOK_PREFIX, sec.get("GANCHO", ""), sec.get("PROVA/BENEFÍCIO", ""), fecho,
+    partes = [HOOK_PREFIX, sec.get("GANCHO", ""),
+              sem_preco(sec.get("PROVA/BENEFÍCIO", "")), sem_preco(fecho),
               "" if "segue" in fecho.lower() else CTA_FALA]
     return " ".join(p.strip() for p in partes if p.strip())
 
@@ -88,7 +101,7 @@ def tts(texto, destino_wav):
     erro = None
     for model in TTS_MODELS:
         body = {"contents": [{"parts": [{"text": VOICE_STYLE + texto}]}],
-                "generationConfig": {"responseModalities": ["AUDIO"],
+                "generationConfig": {"responseModalities": ["AUDIO"], "temperature": 0.3,
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
         r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, json=body,
@@ -263,22 +276,14 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
     # áudio: voz + trilha abaixando sob a voz + whoosh no gancho e nas trocas + pop no primeiro texto
     a = "aformat=sample_rates=44100:channel_layouts=stereo"
     au = [f"[1:a]{a},apad=pad_dur=1.2,asplit=2[voz][sc]",
-          f"[2:a]{a},volume=0.30,afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2[mus]",
+          f"[2:a]{a},volume=0.16,afade=t=out:st={max(0, dur - 1.2):.2f}:d=1.2[mus]",
           "[mus][sc]sidechaincompress=threshold=0.04:ratio=10:attack=15:release=350[musd]"]
-    n_wh = 1 + len(trocas_t)
-    au.append(f"[3:a]{a},asplit={n_wh}" + "".join(f"[w{i}]" for i in range(n_wh)))
-    mix = ["[voz]", "[musd]"]
-    for i, t in enumerate([0.0] + trocas_t):
-        ms = int(t * 1000)
-        au.append(f"[w{i}]volume={1.0 if i == 0 else 0.35},adelay={ms}|{ms}[wd{i}]")
-        mix.append(f"[wd{i}]")
-    au.append(f"[4:a]{a},volume=0.8,adelay=180|180[pp]")
-    mix.append("[pp]")
+    au.append(f"[3:a]{a},volume=1.0,adelay=0|0[wd0]")
+    mix = ["[voz]", "[musd]", "[wd0]"]
     au.append("".join(mix) + f"amix=inputs={len(mix)}:normalize=0:duration=longest,"
               f"alimiter=limit=0.95[aout]")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-i", str(audio),
          "-stream_loop", "-1", "-i", str(SONS / "trilha.m4a"), "-i", str(SONS / "whoosh.wav"),
-         "-i", str(SONS / "pop.wav"),
          "-filter_complex", ";".join(filtros + au), "-map", "[vout]", "-map", "[aout]",
          "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino)])
