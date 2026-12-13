@@ -3,42 +3,62 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Achadinhos | Achados que resolvem a vida</title>
+<title>Achadinhos | Achados da Shein que resolvem a vida</title>
 <meta name="description" content="Os achadinhos dos vídeos, todos num lugar só. Busque, filtre e vá direto pro produto.">
+<meta name="theme-color" content="#ff4073">
+<meta property="og:title" content="Achadinhos | Achados da Shein">
+<meta property="og:description" content="Os achadinhos dos vídeos, todos num lugar só.">
+<meta property="og:image" content="logo.png">
+<meta property="og:type" content="website">
 <link rel="icon" href="logo.png">
 <style>
 *{box-sizing:border-box;margin:0}
-:root{--rosa:#ff4073;--laranja:#ff9f26;--tinta:#1d1a24;--cinza:#6b6675;--fundo:#fff7f4}
+:root{--rosa:#ff4073;--laranja:#ff9f26;--tinta:#1d1a24;--cinza:#6b6675;--fundo:#fff7f4;--card:#fff;--borda:#f0e4e4;--foto:#f1ebee}
+@media(prefers-color-scheme:dark){:root{--tinta:#f6f2f4;--cinza:#a79fae;--fundo:#16131b;--card:#221e2b;--borda:#322c3d;--foto:#2b2535}}
+html{scroll-behavior:smooth}
 body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--tinta);-webkit-font-smoothing:antialiased}
-header{background:linear-gradient(135deg,var(--rosa),var(--laranja));color:#fff;padding:28px 16px 64px;text-align:center}
-header img{width:84px;height:84px;border-radius:50%;border:3px solid #fff;box-shadow:0 6px 20px #0003}
-header h1{font-size:26px;margin-top:10px;letter-spacing:-.5px}
+header{background:linear-gradient(135deg,var(--rosa),var(--laranja));color:#fff;padding:26px 16px 70px;text-align:center}
+header img{width:88px;height:88px;border-radius:50%;border:3px solid #fff;box-shadow:0 6px 20px #0003}
+header h1{font-size:28px;margin-top:10px;letter-spacing:-.6px}
 header p{opacity:.95;margin-top:4px;font-size:15px}
-main{max-width:1040px;margin:-40px auto 0;padding:0 14px 40px}
-.busca{background:#fff;border-radius:16px;box-shadow:0 8px 24px #0002;padding:6px 14px;display:flex;align-items:center;gap:8px}
-.busca input{flex:1;border:0;outline:0;font-size:17px;padding:12px 0;background:none;color:var(--tinta)}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 4px;scrollbar-width:none}
+.ig{display:inline-flex;align-items:center;gap:6px;margin-top:14px;background:#ffffff26;border:1px solid #ffffff66;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:99px;backdrop-filter:blur(4px)}
+main{max-width:1080px;margin:-44px auto 0;padding:0 14px 30px}
+.topo{position:sticky;top:0;z-index:5;padding:8px 0 4px;margin:0 -14px;padding-left:14px;padding-right:14px;background:linear-gradient(var(--fundo) 75%,transparent)}
+.busca{background:var(--card);border-radius:16px;box-shadow:0 8px 24px #0002;padding:4px 14px;display:flex;align-items:center;gap:8px}
+.busca input{flex:1;border:0;outline:0;font-size:17px;padding:13px 0;background:none;color:var(--tinta);min-width:0}
+.busca button{border:0;background:none;font-size:18px;color:var(--cinza);cursor:pointer;display:none}
+.busca.cheio button{display:block}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:12px 2px 6px;scrollbar-width:none}
 .chips::-webkit-scrollbar{display:none}
-.chip{border:0;background:#fff;color:var(--tinta);padding:9px 16px;border-radius:99px;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;box-shadow:0 2px 8px #0001}
-.chip.on{background:var(--tinta);color:#fff}
-h2{font-size:19px;margin:26px 2px 12px;display:flex;align-items:center;gap:8px}
+.chip{border:0;background:var(--card);color:var(--tinta);padding:9px 16px;border-radius:99px;font-size:14px;font-weight:600;white-space:nowrap;cursor:pointer;box-shadow:0 2px 8px #0001}
+.chip.on{background:linear-gradient(135deg,var(--rosa),var(--laranja));color:#fff}
+.linha{display:flex;align-items:center;justify-content:space-between;margin:22px 2px 12px;gap:10px}
+h2{font-size:19px}
+.conta{font-size:13px;color:var(--cinza)}
+select{border:0;background:var(--card);color:var(--tinta);font-size:13px;font-weight:600;padding:8px 10px;border-radius:10px;box-shadow:0 2px 8px #0001}
 .semana{display:flex;gap:12px;overflow-x:auto;padding:2px 2px 12px;scroll-snap-type:x mandatory;scrollbar-width:none}
 .semana::-webkit-scrollbar{display:none}
-.semana .card{min-width:200px;max-width:200px;scroll-snap-align:start}
+.semana .card{min-width:190px;max-width:190px;scroll-snap-align:start}
 .grade{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:700px){.grade{grid-template-columns:repeat(4,1fr)}}
-.card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 10px #0001;display:flex;flex-direction:column;position:relative}
-.card .foto{aspect-ratio:1;background:#f1ebee}
+@media(min-width:700px){.grade{grid-template-columns:repeat(4,1fr);gap:16px}.semana .card{min-width:220px;max-width:220px}}
+.card{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 10px #0001;display:flex;flex-direction:column;position:relative;transition:transform .15s}
+@media(hover:hover){.card:hover{transform:translateY(-3px)}}
+.card .foto{aspect-ratio:1;background:var(--foto)}
 .card img{width:100%;height:100%;object-fit:cover;display:block}
-.card .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card .nome{font-size:14px;font-weight:600;line-height:1.3;flex:1}
+.card .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:7px;flex:1}
+.card .nome{font-size:14px;font-weight:600;line-height:1.3;flex:1;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cat{font-size:11px;color:var(--cinza);text-transform:uppercase;letter-spacing:.5px;font-weight:700}
-.btn{display:block;text-align:center;text-decoration:none;color:#fff;font-weight:700;font-size:14px;padding:10px;border-radius:10px;background:linear-gradient(135deg,var(--rosa),var(--laranja))}
+.btn{display:block;text-align:center;text-decoration:none;color:#fff;font-weight:700;font-size:14px;padding:11px;border-radius:10px;background:linear-gradient(135deg,var(--rosa),var(--laranja))}
 .btn:active{transform:scale(.97)}
-.selo{position:absolute;top:8px;left:8px;background:var(--tinta);color:#fff;font-size:11px;font-weight:700;padding:4px 8px;border-radius:99px}
-.vazio{text-align:center;color:var(--cinza);padding:40px 0}
-footer{max-width:1040px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:var(--cinza);text-align:center;line-height:1.5}
+.selo{position:absolute;top:8px;left:8px;background:var(--tinta);color:var(--fundo);font-size:11px;font-weight:800;padding:4px 8px;border-radius:99px}
+.fav{position:absolute;top:6px;right:6px;border:0;background:#0000004d;color:#fff;width:34px;height:34px;border-radius:50%;font-size:17px;cursor:pointer;display:grid;place-items:center;backdrop-filter:blur(4px)}
+.fav.on{background:var(--rosa)}
+.mais{display:block;margin:22px auto 0;border:0;background:var(--card);color:var(--tinta);font-weight:700;font-size:15px;padding:13px 28px;border-radius:99px;box-shadow:0 2px 10px #0002;cursor:pointer}
+.vazio{text-align:center;color:var(--cinza);padding:44px 0;line-height:1.6}
+footer{max-width:1080px;margin:0 auto;padding:10px 16px 44px;font-size:12px;color:var(--cinza);text-align:center;line-height:1.6}
 .oculto{display:none!important}
+.sk{background:linear-gradient(90deg,var(--foto),var(--borda),var(--foto));background-size:200% 100%;animation:sk 1.2s infinite;border-radius:16px;aspect-ratio:3/4}
+@keyframes sk{to{background-position:-200% 0}}
 </style>
 </head>
 <body>
@@ -46,31 +66,48 @@ footer{max-width:1040px;margin:0 auto;padding:0 16px 40px;font-size:12px;color:v
   <img src="logo.png" alt="Achadinhos">
   <h1>achadinhos</h1>
   <p>Os achados dos vídeos, num lugar só</p>
+  <a class="ig" href="https://www.instagram.com/achadinhos.diariosshein/" target="_blank" rel="noopener">📸 Segue no Instagram</a>
 </header>
 <main>
-  <div class="busca"><span>🔎</span><input id="q" type="search" placeholder="Buscar produto (ex.: brinco, organizador)" autocomplete="off"></div>
-  <div class="chips" id="chips"></div>
-  <section id="sec-semana">
-    <h2>🔥 Achadinhos da semana</h2>
+  <div class="topo">
+    <div class="busca" id="bx"><span>🔎</span><input id="q" type="search" placeholder="Buscar (ex.: brinco, organizador)" autocomplete="off" enterkeyhint="search"><button id="x" aria-label="Limpar">✕</button></div>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <section id="sec-semana" class="oculto">
+    <div class="linha"><h2>🔥 Achadinhos da semana</h2></div>
     <div class="semana" id="semana"></div>
   </section>
-  <h2 id="tit-todos">Todos os achadinhos</h2>
-  <div class="grade" id="grade"></div>
-  <p class="vazio oculto" id="vazio">Nada encontrado. Tenta outra palavra 🙂</p>
+
+  <div class="linha" id="barra">
+    <div><h2 id="tit">Todos os achadinhos</h2><div class="conta" id="conta"></div></div>
+    <select id="ord" aria-label="Ordenar">
+      <option value="novos">Mais novos</option>
+      <option value="az">A → Z</option>
+    </select>
+  </div>
+  <div class="grade" id="grade"><div class="sk"></div><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
+  <button class="mais oculto" id="mais">Ver mais</button>
+  <p class="vazio oculto" id="vazio">Não achei nada 🙂<br>Tenta outra palavra ou limpa o filtro.</p>
 </main>
 <footer>
-  Os links levam pra loja parceira. Se você comprar por eles, eu ganho uma pequena comissão, sem custo extra pra você.
+  Os links levam pra loja parceira. Se você comprar por eles, eu ganho uma pequena comissão, sem custo extra pra você.<br>
   Preço e estoque são os da loja na hora da compra.
 </footer>
 <script>
-const SEMANA_DIAS = 7;
-let produtos = [], cat = "Todos";
+const POR_PAGINA = 24, SEMANA_DIAS = 7;
+let produtos = [], cat = "Todos", mostrando = POR_PAGINA, favs = new Set();
 const $ = id => document.getElementById(id);
 const norm = s => (s||"").normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+try { favs = new Set(JSON.parse(localStorage.getItem("favs") || "[]")); } catch(e){}
+const salvarFavs = () => { try { localStorage.setItem("favs", JSON.stringify([...favs])); } catch(e){} };
+
+const idade = p => (Date.now() - new Date(p.data + "T00:00:00").getTime()) / 864e5;
 
 function card(p, selo){
   const a = document.createElement("div"); a.className = "card";
   const img = document.createElement("img"); img.src = p.imagem; img.alt = p.titulo; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+  img.onerror = () => a.remove();
   const f = document.createElement("div"); f.className = "foto"; f.appendChild(img);
   const i = document.createElement("div"); i.className = "info";
   const c = document.createElement("div"); c.className = "cat"; c.textContent = p.categoria;
@@ -78,40 +115,55 @@ function card(p, selo){
   const b = document.createElement("a"); b.className = "btn"; b.textContent = "Quero esse 🛍️";
   b.href = p.link; b.target = "_blank"; b.rel = "sponsored noopener noreferrer";
   i.append(c, n, b);
-  a.append(f, i);
+  const h = document.createElement("button"); h.className = "fav" + (favs.has(p.id) ? " on" : ""); h.textContent = favs.has(p.id) ? "♥" : "♡";
+  h.setAttribute("aria-label", "Salvar");
+  h.onclick = () => { favs.has(p.id) ? favs.delete(p.id) : favs.add(p.id); salvarFavs(); h.classList.toggle("on"); h.textContent = favs.has(p.id) ? "♥" : "♡"; if (cat === "♥ Salvos") desenhar(); };
+  a.append(f, i, h);
   if (selo){ const s = document.createElement("div"); s.className = "selo"; s.textContent = selo; a.appendChild(s); }
   return a;
 }
 
-function recente(p){
-  const d = new Date(p.data + "T00:00:00");
-  return (Date.now() - d.getTime()) / 864e5 <= SEMANA_DIAS;
+function filtrar(){
+  const q = norm($("q").value.trim());
+  let lista = produtos.filter(p =>
+    (cat === "Todos" || (cat === "♥ Salvos" ? favs.has(p.id) : p.categoria === cat)) &&
+    (!q || norm(p.titulo + " " + p.categoria).includes(q)));
+  lista.sort($("ord").value === "az" ? (a, b) => a.titulo.localeCompare(b.titulo, "pt-BR") : (a, b) => b.data.localeCompare(a.data));
+  return lista;
 }
 
 function desenhar(){
-  const q = norm($("q").value.trim());
-  const filtrados = produtos.filter(p => (cat === "Todos" || p.categoria === cat) && (!q || norm(p.titulo + " " + p.categoria).includes(q)));
-  const grade = $("grade"); grade.replaceChildren(...filtrados.map(p => card(p, recente(p) ? "NOVO" : "")));
-  $("vazio").classList.toggle("oculto", filtrados.length > 0);
+  const lista = filtrar();
+  const q = $("q").value.trim();
+  $("bx").classList.toggle("cheio", q.length > 0);
+  $("grade").replaceChildren(...lista.slice(0, mostrando).map(p => card(p, idade(p) <= SEMANA_DIAS ? "NOVO" : "")));
+  $("mais").classList.toggle("oculto", lista.length <= mostrando);
+  $("vazio").classList.toggle("oculto", lista.length > 0);
+  $("barra").classList.toggle("oculto", lista.length === 0);
+  $("conta").textContent = lista.length + (lista.length === 1 ? " achadinho" : " achadinhos");
+  $("tit").textContent = cat === "Todos" ? (q ? "Resultado da busca" : "Todos os achadinhos") : cat;
   const sem = produtos.filter(p => p.semana);
   const mostraSemana = !q && cat === "Todos" && sem.length > 0;
   $("sec-semana").classList.toggle("oculto", !mostraSemana);
   if (mostraSemana) $("semana").replaceChildren(...sem.map(p => card(p, "🔥 Semana")));
-  $("tit-todos").classList.toggle("oculto", filtrados.length === 0);
 }
 
 function chips(){
   const cats = ["Todos", ...new Set(produtos.map(p => p.categoria))];
+  if (favs.size) cats.push("♥ Salvos");
   $("chips").replaceChildren(...cats.map(c => {
     const b = document.createElement("button"); b.className = "chip" + (c === cat ? " on" : ""); b.textContent = c;
-    b.onclick = () => { cat = c; chips(); desenhar(); };
+    b.onclick = () => { cat = c; mostrando = POR_PAGINA; chips(); desenhar(); };
     return b;
   }));
 }
 
 fetch("produtos.json", {cache:"no-store"}).then(r => r.json()).then(d => { produtos = d; chips(); desenhar(); })
-  .catch(() => { $("vazio").classList.remove("oculto"); });
-$("q").addEventListener("input", desenhar);
+  .catch(() => { $("grade").replaceChildren(); $("vazio").classList.remove("oculto"); });
+$("q").addEventListener("input", () => { mostrando = POR_PAGINA; desenhar(); });
+$("x").onclick = () => { $("q").value = ""; mostrando = POR_PAGINA; desenhar(); $("q").focus(); };
+$("ord").onchange = () => { mostrando = POR_PAGINA; desenhar(); };
+$("mais").onclick = () => { mostrando += POR_PAGINA; desenhar(); };
 </script>
 </body>
 </html>
