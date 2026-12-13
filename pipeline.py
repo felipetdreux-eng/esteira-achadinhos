@@ -1,13 +1,12 @@
-"""Esteira de achadinhos: agentes Voz + Editor + checagem de Qualidade, na nuvem.
+"""Esteira de achadinhos: agentes Voz, Editor e Qualidade, na nuvem (GitHub Actions).
 
-Pega no Notion as linhas com Etapa = "Gerando voz", gera a narração com o
-Gemini TTS, monta um vídeo vertical 1080x1920 com ffmpeg, publica áudio e
-vídeo numa Release do GitHub e devolve os links pro Notion, mandando a linha
-pra "Revisão Felipe".
+Modo fila (padrão no workflow): lê fila/pedidos.json, gera voz (Gemini TTS) e vídeo
+(ffmpeg), passa pela Qualidade (regras + revisão do Gemini com a régua QUALIDADE.md),
+publica numa Release e escreve fila/resultados.json pra Ponte levar ao Notion.
 
 Uso:
-  python pipeline.py               # roda de verdade (precisa dos Secrets)
-  python pipeline.py --teste-local # sem Notion e sem Gemini, só testa o vídeo
+  python pipeline.py --fila
+  python pipeline.py --teste-local --imagem a.jpg --imagem b.jpg   # sem chaves
 """
 import argparse
 import base64
@@ -24,64 +23,38 @@ from pathlib import Path
 
 import requests
 
-NOTION_VERSION = "2025-09-03"
-DATA_SOURCE_ID = os.getenv("DATA_SOURCE_ID", "434539a7-214d-81f5-89c6-000bb8f0c890")
 MAX_VIDEOS = int(os.getenv("MAX_VIDEOS", "6"))
 TTS_MODELS = [m for m in os.getenv(
     "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m]
-VOICE = os.getenv("VOICE", "Fenrir")  # vozes prontas do Gemini: Fenrir, Puck, Orus, Charon...
+QA_MODELS = [m for m in os.getenv(
+    "QA_MODELS", "gemini-2.5-flash,gemini-flash-latest,gemini-2.5-flash-lite").split(",") if m]
+QA_NOTA_MIN = float(os.getenv("QA_NOTA_MIN", "7"))
+VOICE = os.getenv("VOICE") or "Fenrir"
 HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # frase fixa opcional antes do gancho
 VOICE_STYLE = os.getenv(
     "VOICE_STYLE",
     "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
-    "animado e confiante, ritmo rápido de vídeo de achadinhos no TikTok, sem soar robótico "
+    "animado e confiante, ritmo rápido de vídeo de achadinhos, sem soar robótico "
     "e sem sotaque estrangeiro. Texto: ")
 FONT = os.getenv("FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 OUT = Path(os.getenv("OUT_DIR", "saida"))
+REGUA = Path(__file__).with_name("QUALIDADE.md")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 W, H = 1080, 1920
+GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
 
 def log(*a):
     print(*a, flush=True)
 
 
-# ---------------- Notion ----------------
-def notion_headers():
-    return {"Authorization": f"Bearer {os.environ['NOTION_TOKEN']}",
-            "Notion-Version": NOTION_VERSION, "Content-Type": "application/json"}
+def run(cmd):
+    subprocess.run(cmd, check=True)
 
 
-def notion_rows(etapa="Gerando voz"):
-    r = requests.post(f"https://api.notion.com/v1/data_sources/{DATA_SOURCE_ID}/query",
-                      headers=notion_headers(), timeout=60,
-                      json={"filter": {"property": "Etapa", "status": {"equals": etapa}},
-                            "page_size": MAX_VIDEOS})
-    r.raise_for_status()
-    return r.json()["results"][:MAX_VIDEOS]
-
-
-def prop_text(page, name):
-    p = page["properties"].get(name) or {}
-    t = p.get("type")
-    if t in ("title", "rich_text"):
-        return "".join(x.get("plain_text", "") for x in p.get(t) or [])
-    if t == "url":
-        return p.get("url") or ""
-    if t == "select":
-        return (p.get("select") or {}).get("name", "")
-    return ""
-
-
-def notion_update(page_id, props):
-    r = requests.patch(f"https://api.notion.com/v1/pages/{page_id}", headers=notion_headers(),
-                       json={"properties": props}, timeout=60)
-    r.raise_for_status()
-
-
-def rich(text):
-    return {"rich_text": [{"text": {"content": text[:1900]}}]}
+class Reprovar(Exception):
+    """Problema que reprova o vídeo sem gastar voz."""
 
 
 # ---------------- Roteiro ----------------
@@ -91,12 +64,12 @@ SECOES = ["GANCHO", "DEMONSTRAÇÃO", "PROVA/BENEFÍCIO", "FECHAMENTO", "TEXTO N
 
 def parse_roteiro(txt):
     pat = "(" + "|".join(re.escape(s) for s in SECOES) + r")\s*:"
-    partes = re.split(pat, txt)
+    partes = re.split(pat, txt or "")
     sec = {}
     for i in range(1, len(partes) - 1, 2):
         sec[partes[i]] = partes[i + 1].strip()
     tela = [re.sub(r"^[-•*]\s*", "", l).strip() for l in sec.get("TEXTO NA TELA", "").splitlines()]
-    sec["_tela"] = [l for l in tela if l]
+    sec["_tela"] = [l for l in tela if l][:5]
     return sec
 
 
@@ -109,66 +82,68 @@ def narracao(sec):
 # ---------------- Voz (Gemini TTS) ----------------
 def tts(texto, destino_wav):
     key = os.environ["GEMINI_API_KEY"]
-    ultimo_erro = None
+    erro = None
     for model in TTS_MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         body = {"contents": [{"parts": [{"text": VOICE_STYLE + texto}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
-        r = requests.post(url, headers={"x-goog-api-key": key}, json=body, timeout=180)
+        r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, json=body,
+                          timeout=180)
         if r.status_code != 200:
-            ultimo_erro = f"{model}: HTTP {r.status_code} {r.text[:300]}"
-            log("  TTS falhou,", ultimo_erro)
+            erro = f"{model}: HTTP {r.status_code} {r.text[:300]}"
+            log("  TTS falhou,", erro)
             continue
         part = r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]
-        pcm = base64.b64decode(part["data"])
-        rate = 24000
         m = re.search(r"rate=(\d+)", part.get("mimeType", ""))
-        if m:
-            rate = int(m.group(1))
         with tempfile.NamedTemporaryFile(suffix=".pcm", delete=False) as f:
-            f.write(pcm)
-        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(rate), "-ac", "1",
-             "-i", f.name, str(destino_wav)])
+            f.write(base64.b64decode(part["data"]))
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar",
+             m.group(1) if m else "24000", "-ac", "1", "-i", f.name, str(destino_wav)])
         os.unlink(f.name)
         log(f"  voz ok ({model})")
         return
-    raise RuntimeError(ultimo_erro or "nenhum modelo de TTS configurado")
+    raise RuntimeError(erro or "nenhum modelo de TTS configurado")
 
 
-# ---------------- Imagem ----------------
-def baixar_imagem(page, destino):
-    urls = [prop_text(page, "Imagem do produto")]
-    link = prop_text(page, "Link do produto")
-    if link:
+# ---------------- Fotos ----------------
+def baixar(url, destino):
+    if url.startswith("//"):
+        url = "https:" + url
+    try:
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
+        if r.ok and r.headers.get("content-type", "").startswith("image") and len(r.content) > 5000:
+            destino.write_bytes(r.content)
+            jpg = destino.with_suffix(".jpg")  # normaliza (webp/png quebram o resto)
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(destino), "-frames:v", "1",
+                 "-vf", "scale='min(1600,iw)':-2", str(jpg)])
+            return jpg
+    except (requests.RequestException, subprocess.CalledProcessError) as e:
+        log("  foto falhou:", url[:80], e)
+    return None
+
+
+def fotos_do_pedido(p, tmp):
+    urls = [p.get("imagem") or ""] + re.split(r"\s+", p.get("imagens_extras") or "")
+    urls = [u for u in urls if u.startswith(("http", "//"))]
+    if not urls and p.get("link_produto"):
         try:
-            html = requests.get(link, headers={"User-Agent": UA}, timeout=30).text
-            m = re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html)
-            if m:
-                urls.append(m.group(1))
-        except requests.RequestException as e:
-            log("  sem og:image:", e)
-    for u in urls:
-        if not u:
-            continue
-        if u.startswith("//"):
-            u = "https:" + u
-        try:
-            r = requests.get(u, headers={"User-Agent": UA}, timeout=30)
-            if r.ok and r.headers.get("content-type", "").startswith("image"):
-                destino.write_bytes(r.content)
-                return True
+            html = requests.get(p["link_produto"], headers={"User-Agent": UA}, timeout=30).text
+            urls = re.findall(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
+                              html)[:1]
         except requests.RequestException:
             pass
-    return False
+    fotos = []
+    for i, u in enumerate(dict.fromkeys(urls)):
+        f = baixar(u, tmp / f"foto{i}.img")
+        if f:
+            fotos.append(f)
+        if len(fotos) == 5:
+            break
+    return fotos
 
 
 # ---------------- Editor (ffmpeg) ----------------
-def run(cmd):
-    subprocess.run(cmd, check=True)
-
-
 def duracao(arq):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                           "-of", "csv=p=0", str(arq)], capture_output=True, text=True, check=True)
@@ -182,65 +157,126 @@ def volume_medio(arq):
     return float(m.group(1)) if m else -99.0
 
 
-def montar_video(titulo, linhas_tela, audio, imagem, destino, tmp):
+def clipe_foto(foto, dur, destino):
+    """Foto grande no centro, fundo desfocado, zoom leve. Produto visível desde o 1º quadro."""
+    n = max(1, int(dur * 30))
+    run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(foto), "-filter_complex",
+         f"[0:v]split[a][b];"
+         f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+         f"boxblur=30:2,eq=brightness=-0.18[bg];"
+         f"[b]scale=1000:1250:force_original_aspect_ratio=decrease,"
+         f"scale='trunc(iw*(1.0+0.06*n/{n})/2)*2':-2:eval=frame[fg];"
+         f"[bg][fg]overlay=(W-w)/2:(H-h)/2+60,format=yuv420p,setsar=1",
+         "-frames:v", str(n), "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         str(destino)])
+
+
+def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
     dur = duracao(audio) + 0.6
+    trocas = max(1, round(dur / 2.5))  # troca de foto a cada ~2,5s
+    fatia_foto = dur / trocas
+    lista = tmp / "clipes.txt"
+    itens = []
+    for i in range(trocas):
+        c = tmp / f"clipe{i}.mp4"
+        clipe_foto(fotos[i % len(fotos)], fatia_foto, c)
+        itens.append(f"file '{c}'")
+    lista.write_text("\n".join(itens))
+    base = tmp / "base.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+         "-c", "copy", str(base)])
+
     linhas = linhas_tela or [titulo]
     fatia = dur / len(linhas)
-    filtros, entradas = [], []
-    if imagem:
-        entradas += ["-loop", "1", "-i", str(imagem)]
-        filtros.append(
-            f"[0:v]split[a][b];"
-            f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
-            f"boxblur=25:2,eq=brightness=-0.15[bg];"
-            f"[b]scale=980:1100:force_original_aspect_ratio=decrease,"
-            f"scale='trunc(iw*(1+0.04*t/{dur:.2f})/2)*2':-2:eval=frame[fg];"
-            f"[bg][fg]overlay=(W-w)/2:(H-h)/2+80:shortest=1,format=yuv420p[v0]")
-    else:
-        entradas += ["-f", "lavfi", "-i", f"color=c=0x1d1d1f:s={W}x{H}:d={dur:.2f}"]
-        filtros.append("[0:v]format=yuv420p[v0]")
-    entradas += ["-i", str(audio)]
-
-    atual = "v0"
+    filtros, atual = [], "0:v"
     for i, linha in enumerate(linhas):
         tf = tmp / f"tela_{i}.txt"
         tf.write_text("\n".join(textwrap.wrap(linha, 20)) or " ", encoding="utf-8")
-        ini, fim = i * fatia, (i + 1) * fatia
-        prox = f"v{i + 1}"
+        prox = f"v{i}"
         filtros.append(
-            f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize=78:fontcolor=white:"
-            f"line_spacing=12:borderw=6:bordercolor=black:box=1:boxcolor=black@0.35:boxborderw=24:"
-            f"x=(w-text_w)/2:y=230:enable='between(t,{ini:.2f},{fim:.2f})'[{prox}]")
+            f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize=80:fontcolor=white:"
+            f"line_spacing=12:borderw=7:bordercolor=black:box=1:boxcolor=black@0.35:boxborderw=26:"
+            f"x=(w-text_w)/2:y=170:enable='between(t,{i * fatia:.2f},{(i + 1) * fatia:.2f})'[{prox}]")
         atual = prox
     tf = tmp / "titulo.txt"
     tf.write_text("\n".join(textwrap.wrap(titulo, 26)), encoding="utf-8")
-    filtros.append(
-        f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize=54:fontcolor=white:"
-        f"borderw=5:bordercolor=black:x=(w-text_w)/2:y=h-360[vout]")
-
-    run(["ffmpeg", "-y", "-loglevel", "error", *entradas,
-         "-filter_complex", ";".join(filtros), "-map", "[vout]", "-map", f"{1}:a",
-         "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "23",
+    filtros.append(f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize=52:fontcolor=white:"
+                   f"borderw=5:bordercolor=black:x=(w-text_w)/2:y=h-330[vout]")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-i", str(audio),
+         "-filter_complex", ";".join(filtros), "-map", "[vout]", "-map", "1:a",
+         "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino)])
 
 
-def slug(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()[:50] or "video"
+def quadro(video, t, destino):
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v",
+         "1", "-vf", "scale=540:-2", str(destino)])
+    return destino
 
 
-# ---------------- Qualidade (checagem automática) ----------------
-def checar(video, audio):
-    problemas = []
+# ---------------- Qualidade ----------------
+def checar_regras(sec, video, audio):
+    probs = []
+    gancho = sec.get("GANCHO", "")
+    if not gancho:
+        probs.append("roteiro sem GANCHO")
+    elif len(gancho.split()) > 12:
+        probs.append(f"gancho longo ({len(gancho.split())} palavras, máximo 10)")
+    if re.search(r"\b(oi gente|e aí|olha o que eu achei)\b", gancho, re.I):
+        probs.append("gancho com saudação")
+    if re.search(r"\b(tu|caralho|porra|merda)\b", narracao(sec), re.I):
+        probs.append("linguagem fora do padrão (tu ou palavrão)")
     d = duracao(video)
-    if not 8 <= d <= 40:
-        problemas.append(f"duração {d:.1f}s fora de 8 a 40s")
+    if not 10 <= d <= 31:
+        probs.append(f"duração {d:.1f}s fora de 10 a 30s")
     if volume_medio(audio) < -45:
-        problemas.append("áudio quase mudo")
-    return problemas
+        probs.append("áudio quase mudo")
+    if not sec.get("FECHAMENTO"):
+        probs.append("sem fechamento/CTA")
+    return probs
 
 
-# ---------------- GitHub Release ----------------
+def revisar_ia(titulo, sec, texto, frames):
+    """Agente de Qualidade: o Gemini lê a régua e olha quadros do vídeo."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    roteiro = {k: v for k, v in sec.items() if not k.startswith("_")}
+    pedido = (
+        "Você é o agente de Qualidade de uma conta de vídeos de achadinhos. Siga a régua abaixo "
+        "à risca e seja exigente: na dúvida, desconte. As imagens são quadros do vídeo: o "
+        "primeiro em 0,3s, o segundo em 1,5s e o último perto da metade.\n\n"
+        f"RÉGUA:\n{REGUA.read_text(encoding='utf-8')}\n\n"
+        f"PRODUTO: {titulo}\nNARRAÇÃO FALADA: {texto}\nTEXTO NA TELA: {sec.get('_tela')}\n"
+        f"ROTEIRO: {json.dumps(roteiro, ensure_ascii=False)}\n\n"
+        "Responda só com JSON neste formato: {\"nota\": número de 0 a 10, "
+        "\"produto_visivel_no_inicio\": true ou false, \"eliminatorios\": [itens violados, vazia "
+        "se nenhum], \"problemas\": [até 3 frases curtas], \"gancho_tipo\": \"problema|resultado|"
+        "preço|contraintuitivo|outro\", \"gancho_melhor\": \"sugestão de gancho de até 10 "
+        "palavras, português do dia a dia, com você\"}")
+    partes = [{"text": pedido}] + [
+        {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}
+        for f in frames]
+    for model in QA_MODELS:
+        r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, timeout=120,
+                          json={"contents": [{"parts": partes}],
+                                "generationConfig": {"responseMimeType": "application/json",
+                                                     "temperature": 0.2}})
+        if r.status_code != 200:
+            log(f"  QA {model} falhou: HTTP {r.status_code} {r.text[:200]}")
+            continue
+        try:
+            res = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+            if isinstance(res, list):
+                res = res[0]
+            res["modelo"] = model
+            return res
+        except (KeyError, ValueError, IndexError) as e:
+            log(f"  QA {model} resposta ruim: {e}")
+    return None
+
+
+# ---------------- Publicação ----------------
 def publicar(arquivos):
     if os.getenv("FAKE_PUBLISH"):
         return lambda nome: f"https://exemplo/{nome}"
@@ -251,46 +287,61 @@ def publicar(arquivos):
     return lambda nome: f"https://github.com/{repo}/releases/download/{tag}/{nome}"
 
 
-# ---------------- Principal ----------------
-def processar(page, tmp, teste=False):
-    titulo = prop_text(page, "Vídeo") if not teste else page["titulo"]
-    roteiro = prop_text(page, "Roteiro") if not teste else page["roteiro"]
-    sec = parse_roteiro(roteiro)
+def slug(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-zA-Z0-9]+", "-", s).strip("-").lower()[:50] or "video"
+
+
+# ---------------- Um pedido ----------------
+def processar(p, tmp, fake_tts=False):
+    fake_tts = fake_tts or bool(os.getenv("FAKE_TTS"))
+    titulo = p.get("titulo") or "Produto"
+    sec = parse_roteiro(p.get("roteiro", ""))
     texto = narracao(sec)
     if not texto:
-        raise RuntimeError("roteiro sem GANCHO/FECHAMENTO pra narrar")
+        raise Reprovar("roteiro sem GANCHO/PROVA/FECHAMENTO pra narrar")
+    fotos = [Path(f) for f in p.get("_fotos_locais", [])] or fotos_do_pedido(p, tmp)
+    if not fotos:
+        raise Reprovar("sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')")
+
     base = slug(titulo)
-    audio, video = OUT / f"{base}.m4a", OUT / f"{base}.mp4"
-    wav = tmp / f"{base}.wav"
-    if teste or os.getenv("FAKE_TTS"):
+    wav, audio, video = tmp / f"{base}.wav", OUT / f"{base}.m4a", OUT / f"{base}.mp4"
+    if fake_tts:
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
     else:
         tts(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
          str(audio)])
-    img = tmp / f"{base}.img"
-    tem_img = (page.get("imagem_local") and Path(page["imagem_local"])) if teste else (
-        img if baixar_imagem(page, img) else None)
-    montar_video(titulo, sec["_tela"], wav, tem_img, video, tmp)
-    return titulo, audio, video, checar(video, wav), bool(tem_img)
+    montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
+
+    probs = checar_regras(sec, video, wav)
+    d = duracao(video)
+    frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, 1.5, d / 2))]
+    ia = None if fake_tts else revisar_ia(titulo, sec, texto, frames)
+    r = {"etapa": "Revisão Felipe", "fotos": len(fotos)}
+    if ia:
+        r["nota"] = ia.get("nota")
+        r["gancho_tipo"] = ia.get("gancho_tipo")
+        if ia.get("produto_visivel_no_inicio") is False:
+            probs.append("IA: produto não aparece claro no começo")
+        probs += [f"IA eliminatório: {e}" for e in ia.get("eliminatorios") or []]
+        if (ia.get("nota") or 0) < QA_NOTA_MIN:
+            probs.append(f"IA: nota {ia.get('nota')} abaixo de {QA_NOTA_MIN:g}")
+        obs = "; ".join(ia.get("problemas") or [])
+        if ia.get("gancho_melhor"):
+            obs += f" | Gancho sugerido: {ia['gancho_melhor']}"
+        r["obs"] = obs.strip(" |;")
+    else:
+        r["obs"] = "Revisão por IA indisponível nesta rodada (só regras automáticas)."
+    if probs:
+        r["etapa"] = "Reprovado"
+        r["motivo"] = "Qualidade: " + "; ".join(probs)
+    log(f"  qualidade: {r['etapa']} nota={r.get('nota')} {r.get('motivo', '')} {r['obs']}")
+    return audio, video, r
 
 
-class Pedido(dict):
-    """Linha vinda da fila (fila/pedidos.json) no formato que o resto do código espera."""
-
-    def __init__(self, p):
-        props = {
-            "Vídeo": {"type": "title", "title": [{"plain_text": p.get("titulo", "")}]},
-            "Roteiro": {"type": "rich_text", "rich_text": [{"plain_text": p.get("roteiro", "")}]},
-            "Link do produto": {"type": "url", "url": p.get("link_produto") or ""},
-            "Imagem do produto": {"type": "url", "url": p.get("imagem") or ""},
-        }
-        super().__init__(id=p["id"], properties=props)
-
-
-def rodar_fila(tmp):
-    """Modo sem token do Notion: lê fila/pedidos.json e escreve fila/resultados.json."""
+def rodar_fila():
     fila = Path("fila")
     pedidos = json.loads((fila / "pedidos.json").read_text(encoding="utf-8"))
     res_arq = fila / "resultados.json"
@@ -298,85 +349,48 @@ def rodar_fila(tmp):
     novos = [p for p in pedidos if p["id"] not in resultados][:MAX_VIDEOS]
     log(f"{len(novos)} pedido(s) novo(s) na fila")
     feitos = []
-    for p in novos:
-        log(f"- {p.get('titulo')}")
-        try:
-            feitos.append((p, *processar(Pedido(p), tmp)))
-        except Exception as e:
-            log("  ERRO:", e)
-            resultados[p["id"]] = {"etapa": "Reprovado", "motivo": f"Esteira: {e}"}
-    if feitos:
-        link = publicar([x for f in feitos for x in (f[2], f[3])])
-        for p, titulo, audio, video, problemas, tem_img in feitos:
-            r = {"audio": link(audio.name), "video": link(video.name),
-                 "etapa": "Reprovado" if problemas else "Revisão Felipe"}
-            if problemas:
-                r["motivo"] = "Qualidade: " + "; ".join(problemas)
-            elif not tem_img:
-                r["motivo"] = "Aviso: sem foto do produto (preencher 'Imagem do produto')"
-            resultados[p["id"]] = r
+    with tempfile.TemporaryDirectory() as t:
+        for p in novos:
+            log(f"- {p.get('titulo')}")
+            tmp = Path(t) / p["id"]
+            tmp.mkdir()
+            try:
+                feitos.append((p, *processar(p, tmp)))
+            except Reprovar as e:
+                resultados[p["id"]] = {"etapa": "Reprovado", "motivo": f"Qualidade: {e}"}
+                log("  REPROVADO:", e)
+            except Exception as e:
+                resultados[p["id"]] = {"etapa": "Reprovado",
+                                       "motivo": f"Erro na esteira: {e}"[:1500]}
+                log("  ERRO:", e)
+        if feitos:
+            link = publicar([x for f in feitos for x in (f[1], f[2])])
+            for p, audio, video, r in feitos:
+                r["audio"], r["video"] = link(audio.name), link(video.name)
+                resultados[p["id"]] = r
     res_arq.write_text(json.dumps(resultados, ensure_ascii=False, indent=2), encoding="utf-8")
     log(json.dumps({"feitos": len(feitos), "total_resultados": len(resultados)}))
 
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--fila", action="store_true")
     ap.add_argument("--teste-local", action="store_true")
-    ap.add_argument("--fila", action="store_true", help="usa fila/pedidos.json em vez do Notion")
-    ap.add_argument("--imagem", help="imagem pro teste local")
+    ap.add_argument("--imagem", action="append", default=[])
     a = ap.parse_args()
     OUT.mkdir(exist_ok=True)
     if a.fila:
+        rodar_fila()
+    elif a.teste_local:
+        p = {"titulo": "Organizador giratório 360°", "_fotos_locais": a.imagem,
+             "roteiro": "GANCHO: Sua pia vive bagunçada?\nDEMONSTRAÇÃO: x\n"
+                        "PROVA/BENEFÍCIO: Gira 360 graus e você pega tudo sem tirar nada do lugar.\n"
+                        "FECHAMENTO: O link tá na bio.\nTEXTO NA TELA:\n- Pia bagunçada?\n"
+                        "- Gira 360 graus\n- 2 camadas\n- Link na bio\nSUGESTÃO DE CENAS: x"}
         with tempfile.TemporaryDirectory() as t:
-            rodar_fila(Path(t))
-        return
-
-    with tempfile.TemporaryDirectory() as t:
-        tmp = Path(t)
-        if a.teste_local:
-            page = {"titulo": "Organizador giratório 360°", "imagem_local": a.imagem,
-                    "roteiro": "GANCHO: Minha pia vivia bagunçada, até eu achar isso.\n"
-                               "DEMONSTRAÇÃO: cena 1.\nPROVA/BENEFÍCIO: Gira 360 graus.\n"
-                               "FECHAMENTO: Link na bio.\nTEXTO NA TELA:\n- Bagunça de armário?\n"
-                               "- Gira 360 graus\n- 2 camadas\n- Link na bio\nSUGESTÃO DE CENAS: x"}
-            print(processar(page, tmp, teste=True))
-            return
-
-        linhas = notion_rows()
-        log(f"{len(linhas)} linha(s) em 'Gerando voz'")
-        feitos, erros = [], 0
-        for page in linhas:
-            nome = prop_text(page, "Vídeo")
-            log(f"- {nome}")
-            try:
-                feitos.append((page, *processar(page, tmp)))
-            except Exception as e:  # uma linha ruim não derruba as outras
-                erros += 1
-                log("  ERRO:", e)
-                notion_update(page["id"], {"Motivo da reprovação": rich(f"Esteira: {e}")})
-        if not feitos:
-            log("Nada gerado.")
-            sys.exit(1 if erros else 0)
-
-        arquivos = [x for f in feitos for x in (f[2], f[3])]
-        link = publicar(arquivos)
-        for page, titulo, audio, video, problemas, tem_img in feitos:
-            obs = []
-            if not tem_img:
-                obs.append("sem foto do produto (preencher 'Imagem do produto')")
-            props = {"Link do áudio": {"url": link(audio.name)},
-                     "Link do vídeo": {"url": link(video.name)},
-                     "Agente atual": {"select": {"name": "Qualidade"}}}
-            if problemas:
-                props["Etapa"] = {"status": {"name": "Reprovado"}}
-                props["Motivo da reprovação"] = rich("Qualidade: " + "; ".join(problemas))
-            else:
-                props["Etapa"] = {"status": {"name": "Revisão Felipe"}}
-                if obs:
-                    props["Motivo da reprovação"] = rich("Aviso: " + "; ".join(obs))
-            notion_update(page["id"], props)
-            log(f"  {titulo}: {'REPROVADO ' + str(problemas) if problemas else 'pra revisão'}")
-        log(json.dumps({"feitos": len(feitos), "erros": erros}))
+            print(processar(p, Path(t), fake_tts=True)[2])
+    else:
+        sys.exit("use --fila ou --teste-local")
 
 
 if __name__ == "__main__":
