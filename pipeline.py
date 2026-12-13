@@ -30,7 +30,7 @@ MAX_VIDEOS = int(os.getenv("MAX_VIDEOS", "6"))
 TTS_MODELS = [m for m in os.getenv(
     "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m]
 VOICE = os.getenv("VOICE", "Fenrir")  # vozes prontas do Gemini: Fenrir, Puck, Orus, Charon...
-HOOK_PREFIX = os.getenv("HOOK_PREFIX") or "Caralho, olha o que eu achei!"
+HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # frase fixa opcional antes do gancho
 VOICE_STYLE = os.getenv(
     "VOICE_STYLE",
     "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
