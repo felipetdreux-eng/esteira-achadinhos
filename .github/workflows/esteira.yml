@@ -1,8 +1,10 @@
 name: Esteira (voz + video)
 
+# Roda quando o agente Ponte manda pedidos novos (fila/pedidos.json), ou na mão.
 on:
-  schedule:
-    - cron: "23 13 * * *"   # 10:23 no horário de Brasília, depois do Roteirista (08:41)
+  push:
+    branches: [main]
+    paths: ["fila/pedidos.json"]
   workflow_dispatch:
     inputs:
       max_videos:
@@ -10,7 +12,7 @@ on:
         default: "6"
 
 permissions:
-  contents: write   # pra criar a Release com os vídeos
+  contents: write   # criar a Release e salvar fila/resultados.json
 
 concurrency:
   group: esteira
@@ -30,10 +32,16 @@ jobs:
       - run: pip install -q requests
       - name: Rodar esteira
         env:
-          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           MAX_VIDEOS: ${{ github.event.inputs.max_videos || '6' }}
           HOOK_PREFIX: ${{ vars.HOOK_PREFIX }}
           VOICE: ${{ vars.VOICE || 'Fenrir' }}
-        run: python pipeline.py
+        run: python pipeline.py --fila
+      - name: Salvar resultados
+        if: always()
+        run: |
+          git config user.name "esteira-bot"
+          git config user.email "esteira-bot@users.noreply.github.com"
+          git add fila/resultados.json
+          git diff --cached --quiet || (git commit -m "Resultados da esteira" && git pull --rebase -q && git push)

@@ -242,6 +242,8 @@ def checar(video, audio):
 
 # ---------------- GitHub Release ----------------
 def publicar(arquivos):
+    if os.getenv("FAKE_PUBLISH"):
+        return lambda nome: f"https://exemplo/{nome}"
     repo = os.environ["GITHUB_REPOSITORY"]
     tag = "videos-" + dt.datetime.utcnow().strftime("%Y%m%d-%H%M%S")
     run(["gh", "release", "create", tag, "--repo", repo, "--title", tag,
@@ -260,7 +262,7 @@ def processar(page, tmp, teste=False):
     base = slug(titulo)
     audio, video = OUT / f"{base}.m4a", OUT / f"{base}.mp4"
     wav = tmp / f"{base}.wav"
-    if teste:
+    if teste or os.getenv("FAKE_TTS"):
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
     else:
@@ -274,12 +276,60 @@ def processar(page, tmp, teste=False):
     return titulo, audio, video, checar(video, wav), bool(tem_img)
 
 
+class Pedido(dict):
+    """Linha vinda da fila (fila/pedidos.json) no formato que o resto do código espera."""
+
+    def __init__(self, p):
+        props = {
+            "Vídeo": {"type": "title", "title": [{"plain_text": p.get("titulo", "")}]},
+            "Roteiro": {"type": "rich_text", "rich_text": [{"plain_text": p.get("roteiro", "")}]},
+            "Link do produto": {"type": "url", "url": p.get("link_produto") or ""},
+            "Imagem do produto": {"type": "url", "url": p.get("imagem") or ""},
+        }
+        super().__init__(id=p["id"], properties=props)
+
+
+def rodar_fila(tmp):
+    """Modo sem token do Notion: lê fila/pedidos.json e escreve fila/resultados.json."""
+    fila = Path("fila")
+    pedidos = json.loads((fila / "pedidos.json").read_text(encoding="utf-8"))
+    res_arq = fila / "resultados.json"
+    resultados = json.loads(res_arq.read_text(encoding="utf-8")) if res_arq.exists() else {}
+    novos = [p for p in pedidos if p["id"] not in resultados][:MAX_VIDEOS]
+    log(f"{len(novos)} pedido(s) novo(s) na fila")
+    feitos = []
+    for p in novos:
+        log(f"- {p.get('titulo')}")
+        try:
+            feitos.append((p, *processar(Pedido(p), tmp)))
+        except Exception as e:
+            log("  ERRO:", e)
+            resultados[p["id"]] = {"etapa": "Reprovado", "motivo": f"Esteira: {e}"}
+    if feitos:
+        link = publicar([x for f in feitos for x in (f[2], f[3])])
+        for p, titulo, audio, video, problemas, tem_img in feitos:
+            r = {"audio": link(audio.name), "video": link(video.name),
+                 "etapa": "Reprovado" if problemas else "Revisão Felipe"}
+            if problemas:
+                r["motivo"] = "Qualidade: " + "; ".join(problemas)
+            elif not tem_img:
+                r["motivo"] = "Aviso: sem foto do produto (preencher 'Imagem do produto')"
+            resultados[p["id"]] = r
+    res_arq.write_text(json.dumps(resultados, ensure_ascii=False, indent=2), encoding="utf-8")
+    log(json.dumps({"feitos": len(feitos), "total_resultados": len(resultados)}))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--teste-local", action="store_true")
+    ap.add_argument("--fila", action="store_true", help="usa fila/pedidos.json em vez do Notion")
     ap.add_argument("--imagem", help="imagem pro teste local")
     a = ap.parse_args()
     OUT.mkdir(exist_ok=True)
+    if a.fila:
+        with tempfile.TemporaryDirectory() as t:
+            rodar_fila(Path(t))
+        return
 
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
