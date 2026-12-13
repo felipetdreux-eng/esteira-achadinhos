@@ -97,7 +97,8 @@ def narracao(sec):
 
 # ---------------- Chaves do Gemini (varias contas = varias cotas) ----------------
 def _chaves():
-    bruto = ",".join(filter(None, [os.getenv("GEMINI_API_KEYS", ""), os.getenv("GEMINI_API_KEY", "")]))
+    nomes = ["GEMINI_API_KEYS", "GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2, 11)]
+    bruto = ",".join(filter(None, [os.getenv(n, "") for n in nomes]))
     vistas, out = set(), []
     for k in re.split(r"[,\s;]+", bruto):
         if k and k not in vistas:

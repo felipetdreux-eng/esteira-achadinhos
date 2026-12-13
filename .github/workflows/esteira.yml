@@ -32,6 +32,15 @@ jobs:
           MAX_VIDEOS: ${{ github.event.inputs.max_videos || '18' }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: |
           python3 - <<'PY'
           import json, os, pathlib, re
@@ -39,7 +48,7 @@ jobs:
           arq = pathlib.Path("fila/resultados.json")
           res = json.loads(arq.read_text()) if arq.exists() else {}
           pend = min(len([p for p in ped if p["id"] not in res]), int(os.environ["MAX_VIDEOS"]))
-          chaves = {k for k in re.split(r"[,\s;]+", os.environ.get("GEMINI_API_KEYS", "") + "," + os.environ.get("GEMINI_API_KEY", "")) if k}
+          chaves = {k for k in re.split(r"[,\s;]+", ",".join(os.environ.get(n, "") for n in ["GEMINI_API_KEYS", "GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2, 11)])) if k}
           n = max(1, min(pend, 5 * max(1, len(chaves)), 30))  # 5 trabalhadores por chave
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"n={n}\npartes={json.dumps(list(range(n)))}\n")
@@ -66,6 +75,15 @@ jobs:
       - name: Rodar trabalhador
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GH_TOKEN: ${{ github.token }}
           MAX_VIDEOS: ${{ github.event.inputs.max_videos || '18' }}
