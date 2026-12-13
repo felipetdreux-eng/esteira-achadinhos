@@ -27,7 +27,7 @@ import requests
 
 MAX_VIDEOS = int(os.getenv("MAX_VIDEOS", "18"))
 TTS_MODELS = [m for m in os.getenv(
-    "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m]
+    "TTS_MODELS", "gemini-2.5-flash-preview-tts,gemini-3.1-flash-tts-preview").split(",") if m]
 QA_MODELS = [m for m in os.getenv(
     "QA_MODELS", "gemini-flash-latest,gemini-2.5-flash,gemini-2.5-flash-lite").split(",") if m]
 QA_NOTA_MIN = float(os.getenv("QA_NOTA_MIN", "7"))
