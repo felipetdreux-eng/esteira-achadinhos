@@ -18,6 +18,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import time
 import textwrap
 import unicodedata
 from pathlib import Path
@@ -141,30 +142,48 @@ def _f0(path):
     return np.array(out)
 
 
-VOZ_ALVO_HZ = float(os.getenv("VOZ_ALVO_HZ", "180"))  # timbre da voz boa (brincos)
-VOZ_TOMADAS = int(os.getenv("VOZ_TOMADAS", "3"))
+VOZ_TOMADAS = int(os.getenv("VOZ_TOMADAS", "4"))
+VOZ_REF = Path(__file__).with_name("sons") / "voz_ref.wav"  # voz aprovada pelo Felipe (brincos); as novas tentam soar igual
+
+
+def _perfil(path):
+    """Timbre: altura mediana (f0) + espectro medio por faixas."""
+    import numpy as np
+    import wave
+    w = wave.open(str(path))
+    sr = w.getframerate()
+    y = np.frombuffer(w.readframes(10 ** 9), dtype=np.int16).astype(float) / 32768
+    seg = np.array([y[i:i + 2048] * np.hanning(2048) for i in range(0, len(y) - 2048, 1024)
+                    if np.sqrt((y[i:i + 2048] ** 2).mean()) > 0.02])
+    esp = np.abs(np.fft.rfft(seg, axis=1)).mean(0)
+    f = np.fft.rfftfreq(2048, 1 / sr)
+    bordas = np.geomspace(100, 7000, 17)
+    faixas = np.log([esp[(f >= bordas[i]) & (f < bordas[i + 1])].mean() + 1e-6 for i in range(16)])
+    return np.median(_f0(path)), faixas - faixas.mean()
 
 
 def tts_melhor(texto, destino_wav):
-    """Gera varias tomadas e fica com a que tem o timbre mais perto da voz aprovada e mais estavel."""
+    """Gera varias tomadas e fica com a que mais se parece com a voz aprovada (brincos)."""
     import numpy as np
+    try:
+        ref_f0, ref_esp = _perfil(VOZ_REF)
+    except Exception as e:
+        log("  sem referencia de voz:", e)
+        return tts(texto, destino_wav)
     tomadas = []
     for i in range(VOZ_TOMADAS):
         d = destino_wav.with_name(f"{destino_wav.stem}_t{i}.wav")
         try:
             tts(texto, d)
-            f = _f0(d)
-            if len(f) < 50:
-                continue
-            st = 12 * np.log2(f / np.median(f))
-            salto = float((np.abs(np.diff(st)) > 3).mean())
-            custo = abs(np.log2(np.median(f) / VOZ_ALVO_HZ)) * 12 + salto * 20
-            log(f"  tomada {i}: {np.median(f):.0f} Hz, saltos {salto:.2f}, custo {custo:.2f}")
+            f0, esp = _perfil(d)
+            custo = abs(12 * np.log2(f0 / ref_f0)) + float(np.sqrt(((esp - ref_esp) ** 2).mean())) * 4
+            log(f"  tomada {i}: {f0:.0f} Hz (ref {ref_f0:.0f}), custo {custo:.2f}")
             tomadas.append((custo, d))
         except Exception as e:
-            log("  tomada falhou:", str(e)[:200])
+            log("  tomada falhou:", str(e)[:150])
+            time.sleep(8)
     if not tomadas:
-        return tts(texto, destino_wav)
+        raise RuntimeError("nenhuma tomada de voz funcionou")
     tomadas.sort(key=lambda x: x[0])
     shutil.copy(tomadas[0][1], destino_wav)
 
@@ -438,7 +457,7 @@ def processar(p, tmp, fake_tts=False):
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
     else:
-        tts(texto, wav)
+        tts_melhor(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
          str(audio)])
     montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
