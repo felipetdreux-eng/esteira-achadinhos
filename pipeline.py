@@ -440,7 +440,7 @@ def processar(p, tmp, fake_tts=False):
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
     else:
-        tts(texto, wav)
+        tts_melhor(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
          str(audio)])
     montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
