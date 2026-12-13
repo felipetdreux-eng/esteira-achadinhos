@@ -1,0 +1,10 @@
+name: Sonda Shein
+on:
+  push:
+    paths: ["sonda/**"]
+jobs:
+  sonda:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests && python sonda/sonda.py
