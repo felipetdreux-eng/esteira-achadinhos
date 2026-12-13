@@ -95,21 +95,47 @@ def narracao(sec):
     return " ".join(p.strip() for p in partes if p.strip())
 
 
+# ---------------- Chaves do Gemini (varias contas = varias cotas) ----------------
+def _chaves():
+    bruto = ",".join(filter(None, [os.getenv("GEMINI_API_KEYS", ""), os.getenv("GEMINI_API_KEY", "")]))
+    vistas, out = set(), []
+    for k in re.split(r"[,\s;]+", bruto):
+        if k and k not in vistas:
+            vistas.add(k)
+            out.append(k)
+    return out
+
+
+_contador = [0]
+
+
+def gemini_post(url, **kw):
+    """Faz o POST girando entre as chaves; se uma bater no limite (429), tenta a próxima."""
+    chaves = _chaves()
+    if not chaves:
+        raise RuntimeError("nenhuma chave do Gemini configurada")
+    inicio = (SHARD + _contador[0]) % len(chaves)
+    _contador[0] += 1
+    r = None
+    for volta in range(3):
+        for i in range(len(chaves)):
+            k = chaves[(inicio + i) % len(chaves)]
+            r = requests.post(url, headers={"x-goog-api-key": k}, **kw)
+            if r.status_code != 429:
+                return r
+        time.sleep(12 * (volta + 1))
+    return r
+
+
 # ---------------- Voz (Gemini TTS) ----------------
 def tts(texto, destino_wav):
-    key = os.environ["GEMINI_API_KEY"]
     erro = None
     for model in TTS_MODELS:
         body = {"contents": [{"parts": [{"text": VOICE_STYLE + texto}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
-        for tentativa in range(4):  # muitos trabalhadores juntos podem bater no limite (429)
-            r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, json=body,
-                              timeout=180)
-            if r.status_code != 429:
-                break
-            time.sleep(12 * (tentativa + 1))
+        r = gemini_post(GEMINI.format(model), json=body, timeout=180)
         if r.status_code != 200:
             erro = f"{model}: HTTP {r.status_code} {r.text[:300]}"
             log("  TTS falhou,", erro)
@@ -389,8 +415,7 @@ def checar_regras(sec, video, audio):
 
 def revisar_ia(titulo, sec, texto, frames):
     """Agente de Qualidade: o Gemini lê a régua e olha quadros do vídeo."""
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
+    if not _chaves():
         return None
     roteiro = {k: v for k, v in sec.items() if not k.startswith("_")}
     pedido = (
@@ -409,8 +434,8 @@ def revisar_ia(titulo, sec, texto, frames):
         {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}
         for f in frames]
     for model in QA_MODELS:
-        r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, timeout=120,
-                          json={"contents": [{"parts": partes}],
+        r = gemini_post(GEMINI.format(model), timeout=120,
+                        json={"contents": [{"parts": partes}],
                                 "generationConfig": {"responseMimeType": "application/json",
                                                      "temperature": 0.2}})
         if r.status_code != 200:

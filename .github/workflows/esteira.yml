@@ -63,6 +63,7 @@ jobs:
       - name: Rodar trabalhador
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GH_TOKEN: ${{ github.token }}
           MAX_VIDEOS: ${{ github.event.inputs.max_videos || '18' }}
           HOOK_PREFIX: ${{ vars.HOOK_PREFIX }}
