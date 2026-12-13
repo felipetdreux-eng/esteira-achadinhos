@@ -17,16 +17,6 @@
     "etapa": "Reprovado",
     "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
   },
-  "435539a7-214d-816e-932d-e9dac1c70265": {
-    "etapa": "Reprovado",
-    "fotos": 3,
-    "nota": 3,
-    "gancho_tipo": "resultado",
-    "obs": "Texto na tela com caractere quebrado em várias palavras.; Vídeo travado na mesma foto estática de catálogo com medidas técnicas.; Não tem demonstração prática de uso dos potes no armário. | Gancho sugerido: Organize todos os seus temperos em segundos com isso.",
-    "motivo": "Qualidade: IA eliminatório: Texto da tela com caractere quebrado/ilegível (símbolo de erro de fonte); IA: nota 3 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/kit-6-porta-temperos-acrilico.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/kit-6-porta-temperos-acrilico.mp4"
-  },
   "435539a7-214d-8199-8d0f-d2e1ee1554f7": {
     "etapa": "Reprovado",
     "fotos": 4,
