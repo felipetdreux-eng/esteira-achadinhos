@@ -4,5 +4,37 @@
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-200111/organizador-giratorio-360.mp4",
     "etapa": "Revisão Felipe",
     "motivo": "Aviso: sem foto do produto (preencher 'Imagem do produto')"
+  },
+  "435539a7-214d-8119-8f80-e05cba880590": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "435539a7-214d-8163-add4-f6e60e829a3e": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "435539a7-214d-81b6-a844-e016ad109a09": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "435539a7-214d-816e-932d-e9dac1c70265": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 3,
+    "gancho_tipo": "resultado",
+    "obs": "Texto na tela com caractere quebrado em várias palavras.; Vídeo travado na mesma foto estática de catálogo com medidas técnicas.; Não tem demonstração prática de uso dos potes no armário. | Gancho sugerido: Organize todos os seus temperos em segundos com isso.",
+    "motivo": "Qualidade: IA eliminatório: Texto da tela com caractere quebrado/ilegível (símbolo de erro de fonte); IA: nota 3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/kit-6-porta-temperos-acrilico.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/kit-6-porta-temperos-acrilico.mp4"
+  },
+  "435539a7-214d-8199-8d0f-d2e1ee1554f7": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 0,
+    "gancho_tipo": "problema",
+    "obs": "O vídeo mostra presilhas comuns de plástico/acrílico, sem nenhum laço de organza rosa.; O texto na tela contém caracteres corrompidos (quadradinhos após '3' e 'laço').; A tela indica 'Garra de metal' enquanto mostra garras retangulares de plástico fosco. | Gancho sugerido: Cansada de brigar com o cabelo solto no calor?",
+    "motivo": "Qualidade: IA: produto não aparece claro no começo; IA eliminatório: O produto não aparece claro e grande na tela desde o primeiro segundo (o produto do anúncio não aparece em nenhum momento); IA eliminatório: Texto da tela com caracteres quebrados/ilegíveis e diferente do produto mostrado; IA: nota 0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/garra-de-cabelo-laco-organza-rosa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/garra-de-cabelo-laco-organza-rosa.mp4"
   }
 }
