@@ -27,7 +27,7 @@ MAX_VIDEOS = int(os.getenv("MAX_VIDEOS", "6"))
 TTS_MODELS = [m for m in os.getenv(
     "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m]
 QA_MODELS = [m for m in os.getenv(
-    "QA_MODELS", "gemini-2.5-flash,gemini-flash-latest,gemini-2.5-flash-lite").split(",") if m]
+    "QA_MODELS", "gemini-flash-latest,gemini-2.5-flash,gemini-2.5-flash-lite").split(",") if m]
 QA_NOTA_MIN = float(os.getenv("QA_NOTA_MIN", "7"))
 VOICE = os.getenv("VOICE") or "Fenrir"
 HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # frase fixa opcional antes do gancho
@@ -188,20 +188,29 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
 
     linhas = linhas_tela or [titulo]
     fatia = dur / len(linhas)
-    filtros, atual = [], "0:v"
+    filtros, atual, k = [], "0:v", 0
+
+    def texto(partes, tam, y0, borda, caixa, quando):
+        # uma drawtext por linha: o ffmpeg de alguns servidores desenha a quebra de linha como um quadrado
+        nonlocal atual, k
+        for j, parte in enumerate(partes):
+            tf = tmp / f"txt_{k}.txt"
+            tf.write_text(parte.strip() or " ", encoding="utf-8")
+            prox = f"v{k}"
+            k += 1
+            extra = (f":box=1:boxcolor=black@0.35:boxborderw=22" if caixa else "")
+            filtros.append(
+                f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize={tam}:fontcolor=white:"
+                f"borderw={borda}:bordercolor=black{extra}:x=(w-text_w)/2:y={y0 + j * int(tam * 1.25)}"
+                f"{quando}[{prox}]")
+            atual = prox
+
     for i, linha in enumerate(linhas):
-        tf = tmp / f"tela_{i}.txt"
-        tf.write_text("\n".join(textwrap.wrap(linha, 20)) or " ", encoding="utf-8")
-        prox = f"v{i}"
-        filtros.append(
-            f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize=80:fontcolor=white:"
-            f"line_spacing=12:borderw=7:bordercolor=black:box=1:boxcolor=black@0.35:boxborderw=26:"
-            f"x=(w-text_w)/2:y=170:enable='between(t,{i * fatia:.2f},{(i + 1) * fatia:.2f})'[{prox}]")
-        atual = prox
-    tf = tmp / "titulo.txt"
-    tf.write_text("\n".join(textwrap.wrap(titulo, 26)), encoding="utf-8")
-    filtros.append(f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize=52:fontcolor=white:"
-                   f"borderw=5:bordercolor=black:x=(w-text_w)/2:y=h-330[vout]")
+        texto(textwrap.wrap(linha, 20), 80, 160, 7, True,
+              f":enable='between(t,{i * fatia:.2f},{(i + 1) * fatia:.2f})'")
+    tit = textwrap.wrap(titulo, 26)
+    texto(tit, 52, H - 300 - 65 * (len(tit) - 1), 5, False, "")
+    filtros[-1] = filtros[-1].rsplit("[", 1)[0] + "[vout]"
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-i", str(audio),
          "-filter_complex", ";".join(filtros), "-map", "[vout]", "-map", "1:a",
          "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "22",
@@ -385,7 +394,7 @@ def main():
         p = {"titulo": "Organizador giratório 360°", "_fotos_locais": a.imagem,
              "roteiro": "GANCHO: Sua pia vive bagunçada?\nDEMONSTRAÇÃO: x\n"
                         "PROVA/BENEFÍCIO: Gira 360 graus e você pega tudo sem tirar nada do lugar.\n"
-                        "FECHAMENTO: O link tá na bio.\nTEXTO NA TELA:\n- Pia bagunçada?\n"
+                        "FECHAMENTO: O link tá na bio.\nTEXTO NA TELA:\n- Temperos organizados em segundos\n"
                         "- Gira 360 graus\n- 2 camadas\n- Link na bio\nSUGESTÃO DE CENAS: x"}
         with tempfile.TemporaryDirectory() as t:
             print(processar(p, Path(t), fake_tts=True)[2])
