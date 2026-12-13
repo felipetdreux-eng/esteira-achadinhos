@@ -245,7 +245,7 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
             extra = ":box=1:boxcolor=black@0.45:boxborderw=22" if caixa else ""
             quando = ""
             if ini is not None:
-                quando = (f":enable='between(t,{ini:.2f},{fim:.2f})'"
+                quando = (f":enable='gte(t,{ini:.2f})*lt(t,{fim:.2f})'"
                           f":alpha='0.6+0.4*min(1,(t-{ini:.2f})/0.1)'")
             filtros.append(
                 f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize={tam}:fontcolor=white:"
