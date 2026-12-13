@@ -36,11 +36,9 @@ CTA_FALA = os.getenv("CTA_FALA") or "E segue a página, que todo dia tem achado 
 CTA_TELA = os.getenv("CTA_TELA") or "Segue pra mais achados"
 VOICE_STYLE = os.getenv(
     "VOICE_STYLE",
-    "Leia em português do Brasil, sotaque carioca natural, voz de homem jovem. "
-    "Mantenha o MESMO tom, a MESMA energia e o mesmo timbre do começo ao fim, de forma "
-    "estável e constante, sem oscilar entre grave e agudo. Ritmo ágil e conversado, "
-    "como quem fala com um amigo. Só dê uma leve ênfase em uma ou outra palavra-chave; "
-    "sem exagero, sem gritar, sem teatro. Texto: ")
+    "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
+    "animado e confiante, ritmo rápido de vídeo de achadinhos, sem soar robótico "
+    "e sem sotaque estrangeiro. Texto: ")
 FONT = os.getenv("FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 OUT = Path(os.getenv("OUT_DIR", "saida"))
 REGUA = Path(__file__).with_name("QUALIDADE.md")
@@ -102,7 +100,7 @@ def tts(texto, destino_wav):
     erro = None
     for model in TTS_MODELS:
         body = {"contents": [{"parts": [{"text": VOICE_STYLE + texto}]}],
-                "generationConfig": {"responseModalities": ["AUDIO"], "temperature": 0.3,
+                "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
         r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, json=body,
@@ -440,7 +438,7 @@ def processar(p, tmp, fake_tts=False):
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
     else:
-        tts_melhor(texto, wav)
+        tts(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
          str(audio)])
     montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
