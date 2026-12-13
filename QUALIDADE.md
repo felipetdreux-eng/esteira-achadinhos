@@ -6,7 +6,7 @@ Cada vídeo leva nota de 0 a 10. Abaixo de 7, ou com qualquer item ELIMINATÓRIO
 ## Eliminatórios (qualquer um reprova na hora)
 1. O produto não aparece claro e grande na tela desde o primeiro segundo. Fundo vazio, só texto ou produto pequeno/cortado no começo = reprovado.
 2. Sem foto real do produto.
-3. Gancho com saudação ("oi gente", "e aí", "olha o que eu achei") ou que não diz em até 3 segundos o problema que resolve ou o resultado que entrega.
+3. Gancho com saudação ("oi gente", "e aí", "olha o que eu achei") ou genérico, que não fala deste produto. Vale gancho de resultado, de dor real ou de curiosidade concreta sobre o produto (ex.: "O truque pra prender o cabelo em 3 segundos").
 4. Promessa falsa, exagero de saúde ou estética, cura, "resultado garantido", ou prova social inventada (número de vendas, estrelas, depoimento que não veio do Garimpeiro).
 5. Palavrão, "tu", gíria forçada ou cara de texto de IA ("incrível", "revolucionário", "alavancar", "jornada").
 6. Narração fora de 10 a 30 segundos, áudio mudo, cortado ou com voz estrangeira.
@@ -27,6 +27,7 @@ Português brasileiro do dia a dia, simples, como quem fala com um amigo. "Você
 Quando o Felipe reprovar ou elogiar um vídeo, escreva aqui embaixo o motivo em uma linha. A Qualidade passa a cobrar isso.
 
 ### Aprendizados
+- 13/12 Qualidade: foto de catálogo com texto em inglês, medidas ou promessa ("anti-queda", "crescimento") não pode ser a primeira imagem; se for a única foto, reprove e peça foto melhor.
 - 13/12 Felipe: vídeo tremido é inaceitável. Imagem tem que ficar firme; só vale movimento rápido de entrada ou transição.
 - 13/12 Felipe: tem que ter música de fundo, efeito sonoro no gancho e ritmo dinâmico (troca de imagem a cada 2 a 3 segundos). Vídeo parado ou sem trilha perde ponto.
 - 13/12 Felipe: o final precisa pedir pra seguir a página porque tem mais achado assim. Sem isso, desconte.

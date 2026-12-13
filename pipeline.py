@@ -171,8 +171,8 @@ def still_foto(foto, destino):
          f"[0:v]split[a][b];"
          f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
          f"boxblur=30:2,eq=brightness=-0.18[bg];"
-         f"[b]scale=1000:1250:force_original_aspect_ratio=decrease[fg];"
-         f"[bg][fg]overlay=(W-w)/2:(H-h)/2+60,scale={2 * W}:{2 * H}",
+         f"[b]scale={W}:1500:force_original_aspect_ratio=decrease[fg];"
+         f"[bg][fg]overlay=(W-w)/2:(H-h)/2+40,scale={2 * W}:{2 * H}",
          "-frames:v", "1", str(destino)])
 
 
@@ -195,6 +195,16 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
         st = tmp / f"still{i}.png"
         still_foto(f, st)
         stills.append(st)
+    if len(stills) < 3:  # poucas fotos: cria closes (cima, meio, baixo) pra o vídeo não ficar parado
+        base_st = stills[0]
+        for j, (yy, nome) in enumerate(((0.18, "cima"), (0.5, "meio"), (0.78, "baixo"))):
+            if len(stills) >= 4:
+                break
+            c = tmp / f"close{j}.png"
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base_st), "-vf",
+                 f"crop=iw/1.45:ih/1.45:(iw-iw/1.45)/2:(ih-ih/1.45)*{yy},scale={2 * W}:{2 * H}",
+                 "-frames:v", "1", str(c)])
+            stills.append(c)
     clipes = []
     for i in range(trocas):
         c = tmp / f"clipe{i}.mp4"
@@ -236,7 +246,7 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
             quando = ""
             if ini is not None:
                 quando = (f":enable='between(t,{ini:.2f},{fim:.2f})'"
-                          f":alpha='min(1,(t-{ini:.2f})/0.12)'")
+                          f":alpha='0.6+0.4*min(1,(t-{ini:.2f})/0.1)'")
             filtros.append(
                 f"[{atual}]drawtext=fontfile={FONT}:textfile={tf}:fontsize={tam}:fontcolor=white:"
                 f"borderw={borda}:bordercolor=black{extra}:x=(w-text_w)/2:"
@@ -246,10 +256,8 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
     for i, linha in enumerate(linhas):
         ultimo = i == len(linhas) - 1
         texto(textwrap.wrap(linha, 18 if i == 0 else 20), 92 if i == 0 else 80,
-              H - 560 if ultimo and "segue" in linha.lower() else 160, 8, True,
+              H - 420 if ultimo and "segue" in linha.lower() else 150, 8, True,
               i * fat_txt, (i + 1) * fat_txt)
-    tit = textwrap.wrap(titulo, 26)
-    texto(tit, 50, H - 290 - 62 * (len(tit) - 1), 5, False)
     filtros[-1] = filtros[-1].rsplit("[", 1)[0] + "[vout]"
 
     # áudio: voz + trilha abaixando sob a voz + whoosh no gancho e nas trocas + pop no primeiro texto
