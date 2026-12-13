@@ -104,8 +104,12 @@ def tts(texto, destino_wav):
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
-        r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, json=body,
-                          timeout=180)
+        for tentativa in range(4):  # muitos trabalhadores juntos podem bater no limite (429)
+            r = requests.post(GEMINI.format(model), headers={"x-goog-api-key": key}, json=body,
+                              timeout=180)
+            if r.status_code != 429:
+                break
+            time.sleep(12 * (tentativa + 1))
         if r.status_code != 200:
             erro = f"{model}: HTTP {r.status_code} {r.text[:300]}"
             log("  TTS falhou,", erro)
@@ -142,7 +146,7 @@ def _f0(path):
     return np.array(out)
 
 
-VOZ_TOMADAS = int(os.getenv("VOZ_TOMADAS", "4"))
+VOZ_TOMADAS = int(os.getenv("VOZ_TOMADAS", "3"))
 VOZ_REF = Path(__file__).with_name("sons") / "voz_ref.wav"  # voz aprovada pelo Felipe (brincos); as novas tentam soar igual
 
 

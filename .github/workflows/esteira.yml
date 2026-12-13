@@ -19,14 +19,39 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  planejar:
+    # conta os vídeos na fila e chama 1 trabalhador por vídeo (até 10 em paralelo)
+    runs-on: ubuntu-latest
+    outputs:
+      partes: ${{ steps.p.outputs.partes }}
+      n: ${{ steps.p.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        env:
+          MAX_VIDEOS: ${{ github.event.inputs.max_videos || '18' }}
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib
+          ped = json.loads(pathlib.Path("fila/pedidos.json").read_text())
+          arq = pathlib.Path("fila/resultados.json")
+          res = json.loads(arq.read_text()) if arq.exists() else {}
+          pend = min(len([p for p in ped if p["id"] not in res]), int(os.environ["MAX_VIDEOS"]))
+          n = max(1, min(pend, 10))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"n={n}\npartes={json.dumps(list(range(n)))}\n")
+          print("pendentes", pend, "trabalhadores", n)
+          PY
+
   trabalhar:
-    # 3 trabalhadores em paralelo: cada um faz voz + edição + qualidade dos seus vídeos
+    needs: planejar
+    # cada trabalhador faz voz + edição + qualidade dos seus vídeos
     runs-on: ubuntu-latest
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        parte: [0, 1, 2]
+        parte: ${{ fromJson(needs.planejar.outputs.partes) }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,7 +68,7 @@ jobs:
           HOOK_PREFIX: ${{ vars.HOOK_PREFIX }}
           VOICE: ${{ vars.VOICE || 'Fenrir' }}
           SHARD: ${{ matrix.parte }}
-          NSHARDS: "3"
+          NSHARDS: ${{ needs.planejar.outputs.n }}
         run: python pipeline.py --fila
       - uses: actions/upload-artifact@v4
         if: always()

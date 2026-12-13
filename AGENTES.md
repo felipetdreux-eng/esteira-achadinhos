@@ -5,7 +5,7 @@ Esteira única de vídeos "achadinhos" (Shein) do Felipe. Existem 6 agentes igua
 
 1. GARIMPAR (achar produtos)  2. ROTEIRIZAR (escrever o roteiro)  3. PONTE (levar/trazer do GitHub)
 
-Voz, edição e Qualidade rodam sozinhas no GitHub Actions (3 trabalhadores em paralelo) quando a Ponte faz push.
+Voz, edição e Qualidade rodam sozinhas no GitHub Actions (até 10 trabalhadores em paralelo) quando a Ponte faz push.
 
 ## Notion
 Banco "Esteira de Vídeos", data source collection://434539a7-214d-81f5-89c6-000bb8f0c890 (ferramentas do Notion via ToolSearch).
