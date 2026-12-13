@@ -424,11 +424,16 @@ def revisar_ia(titulo, sec, texto, frames):
 
 
 # ---------------- Publicação ----------------
+SHARD = int(os.getenv("SHARD", "0"))
+NSHARDS = int(os.getenv("NSHARDS", "1"))  # 3 = tres trabalhadores em paralelo (voz+editor+qualidade)
+
+
 def publicar(arquivos):
     if os.getenv("FAKE_PUBLISH"):
         return lambda nome: f"https://exemplo/{nome}"
     repo = os.environ["GITHUB_REPOSITORY"]
-    tag = "videos-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
+    tag = "videos-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S") + (
+        f"-t{SHARD}" if NSHARDS > 1 else "")
     run(["gh", "release", "create", tag, "--repo", repo, "--title", tag,
          "--notes", "Vídeos gerados pela esteira.", *map(str, arquivos)])
     return lambda nome: f"https://github.com/{repo}/releases/download/{tag}/{nome}"
@@ -494,7 +499,10 @@ def rodar_fila():
     res_arq = fila / "resultados.json"
     resultados = json.loads(res_arq.read_text(encoding="utf-8")) if res_arq.exists() else {}
     novos = [p for p in pedidos if p["id"] not in resultados][:MAX_VIDEOS]
-    log(f"{len(novos)} pedido(s) novo(s) na fila")
+    if NSHARDS > 1:
+        novos = novos[SHARD::NSHARDS]
+        resultados = {}  # cada trabalhador devolve só os seus; o job final junta tudo
+    log(f"trabalhador {SHARD + 1}/{NSHARDS}: {len(novos)} pedido(s)")
     feitos = []
     with tempfile.TemporaryDirectory() as t:
         for p in novos:
@@ -515,6 +523,8 @@ def rodar_fila():
             for p, audio, video, r in feitos:
                 r["audio"], r["video"] = link(audio.name), link(video.name)
                 resultados[p["id"]] = r
+    if NSHARDS > 1:
+        res_arq = fila / f"parte-{SHARD}.json"
     res_arq.write_text(json.dumps(resultados, ensure_ascii=False, indent=2), encoding="utf-8")
     log(json.dumps({"feitos": len(feitos), "total_resultados": len(resultados)}))
 

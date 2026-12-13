@@ -19,9 +19,14 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  rodar:
+  trabalhar:
+    # 3 trabalhadores em paralelo: cada um faz voz + edição + qualidade dos seus vídeos
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,17 +35,44 @@ jobs:
       - name: Instalar ffmpeg e fonte
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
       - run: pip install -q requests numpy
-      - name: Rodar esteira
+      - name: Rodar trabalhador
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           MAX_VIDEOS: ${{ github.event.inputs.max_videos || '12' }}
           HOOK_PREFIX: ${{ vars.HOOK_PREFIX }}
           VOICE: ${{ vars.VOICE || 'Fenrir' }}
+          SHARD: ${{ matrix.parte }}
+          NSHARDS: "3"
         run: python pipeline.py --fila
-      - name: Salvar resultados
+      - uses: actions/upload-artifact@v4
         if: always()
+        with:
+          name: parte-${{ matrix.parte }}
+          path: fila/parte-${{ matrix.parte }}.json
+          if-no-files-found: ignore
+
+  juntar:
+    needs: trabalhar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: partes
+          pattern: parte-*
+          merge-multiple: true
+      - name: Juntar resultados
         run: |
+          python3 - <<'PY'
+          import json, glob, pathlib
+          arq = pathlib.Path("fila/resultados.json")
+          res = json.loads(arq.read_text()) if arq.exists() else {}
+          for f in sorted(glob.glob("partes/*.json")):
+              res.update(json.loads(pathlib.Path(f).read_text()))
+          arq.write_text(json.dumps(res, ensure_ascii=False, indent=2))
+          PY
           git config user.name "esteira-bot"
           git config user.email "esteira-bot@users.noreply.github.com"
           git add fila/resultados.json
