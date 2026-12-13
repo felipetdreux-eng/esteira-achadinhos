@@ -36,5 +36,104 @@
     "motivo": "Qualidade: IA eliminatório: 4. Prova social inventada ('nota 5 na página' sem fonte comprovada); IA: nota 4.5 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-204332/kit-6-porta-temperos-acrilico.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-204332/kit-6-porta-temperos-acrilico.mp4"
+  },
+  "435539a7-214d-812c-8399-c442ff457e80": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "A imagem mostra dezenas de itens e puffs, diferente do kit de 4 esponjas anunciado.; O gancho fala do tamanho que a esponja fica ao molhar, mas o vídeo não demonstra isso visualmente.; Uso exclusivo de fotos estáticas de catálogo, sem demonstração prática de aplicação na pele. | Gancho sugerido: Essa esponja dobra de tamanho quando você molha ela!",
+    "motivo": "Qualidade: IA eliminatório: Foto mostra outro produto do que o título diz (mostra kit gigante com mais de 10 itens/puffs em vez do kit com 4 esponjas); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-4-esponjas-de-maquiagem.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-4-esponjas-de-maquiagem.mp4"
+  },
+  "435539a7-214d-8152-bf90-df1756f7c534": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6.5,
+    "gancho_tipo": "resultado",
+    "obs": "O texto 'Tamanho único' no topo do terceiro quadro está com contraste quase nulo e ilegível.; Pouca variedade de imagens e ângulos, deixando o vídeo praticamente estático.; Não mostra o antes e depois do rosto para sustentar a promessa do gancho. | Gancho sugerido: Veja como esse óculos retrô transforma qualquer look básico seu.",
+    "motivo": "Qualidade: IA eliminatório: Texto da tela ilegível; IA: nota 6.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/oculos-de-sol-redondo-retro-uv400.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/oculos-de-sol-redondo-retro-uv400.mp4"
+  },
+  "435539a7-214d-8167-82a3-ede7d6720b93": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5.5,
+    "gancho_tipo": "problema",
+    "obs": "Imagem 3 sobrepõe catálogo com textos em inglês que indicam algodão em vez de microfibra.; Falta demonstração real de uso (enrolar e prender), ficando apenas em fotos estáticas de catálogo.; Texto na tela duplicou o nome do produto em cima e embaixo em vez de destacar os benefícios. | Gancho sugerido: Cansou da toalha pesada caindo da sua cabeça?",
+    "motivo": "Qualidade: IA eliminatório: Material na imagem diverge do anunciado: imagem de catálogo indica 'Durable Cotton' para produto vendido como microfibra; IA: nota 5.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/toalha-turbante-de-microfibra-pra-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/toalha-turbante-de-microfibra-pra-cabelo.mp4"
+  },
+  "435539a7-214d-8188-8035-fa361980bdec": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 7.5,
+    "gancho_tipo": "preço",
+    "obs": "Uso de fotos estáticas de catálogo em vez de demonstração real em vídeo.; O benefício do aço inox poderia ser mais claro citando que não escurece.; Legenda fixa repetitiva no rodapé polui a visualização do produto. | Gancho sugerido: Você garante colar e pulseira lindos por vinte e seis!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.mp4"
+  },
+  "435539a7-214d-812d-98a4-d486e66eb154": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6.5,
+    "gancho_tipo": "contraintuitivo",
+    "obs": "O vídeo não preenche o formato vertical, deixando grandes barras vazias.; Não há demonstração na orelha, mostrando apenas fotos estáticas do produto.; Texto na tela repetitivo, exibindo o nome do brinco duas vezes ao mesmo tempo. | Gancho sugerido: Você ainda gasta caro comprando brinco de um em um?",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-5-brincos-de-argola-com-flor-dourados.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-5-brincos-de-argola-com-flor-dourados.mp4"
+  },
+  "435539a7-214d-8139-97c2-f23f0023198c": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6.0,
+    "gancho_tipo": "resultado",
+    "obs": "Vídeo quase estático usando a mesma foto de catálogo sem demonstração prática.; Apresenta imagem com medidas técnicas em inglês poluindo a tela.; Texto 'Kit com 2' com péssimo contraste, ficando quase invisível. | Gancho sugerido: Veja como sua mão muda com esses anéis juntos",
+    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.mp4"
+  },
+  "435539a7-214d-813a-88c0-d5e4302ba7b7": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5.5,
+    "gancho_tipo": "problema",
+    "obs": "A foto usada contém alegações de combate à queda e crescimento capilar.; Falta demonstração prática do produto em uso no banho fazendo espuma.; Texto poluído e repetitivo com o nome do produto no topo e no rodapé. | Gancho sugerido: Você ainda lava a cabeça arranhando com a unha?",
+    "motivo": "Qualidade: IA eliminatório: Promessa exagerada de saúde/estética na imagem (combate à queda e crescimento); IA: nota 5.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/escova-massageadora-de-couro-cabeludo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/escova-massageadora-de-couro-cabeludo.mp4"
+  },
+  "435539a7-214d-8147-a0b8-c97cf50ea5ab": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5.5,
+    "gancho_tipo": "contraintuitivo",
+    "obs": "O gancho foca em curiosidade e não entrega o resultado ou problema nos primeiros 3 segundos.; O texto 'Tamanho grande' no terceiro quadro está apagado e praticamente ilegível.; Faltou demonstração prática de uso, usando apenas colagens estáticas de catálogo. | Gancho sugerido: Desinche e acorde seu rosto rapidinho com esse rolo.",
+    "motivo": "Qualidade: IA eliminatório: Gancho não diz em até 3 segundos o problema que resolve ou o resultado que entrega; IA: nota 5.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/rolo-de-gelo-facial-grande.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/rolo-de-gelo-facial-grande.mp4"
+  },
+  "435539a7-214d-8149-94f0-cf41a3a1f5b5": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 4,
+    "gancho_tipo": "preço",
+    "obs": "Uso exclusivo de imagens de catálogo em vez de demonstração ou fotos reais.; Troca da cor do produto entre as cenas (mostra preto e depois rosa).; Texto 'R$9,97' no topo da terceira cena está quase invisível e ilegível. | Gancho sugerido: Como ter cachos perfeitos sem usar calor gastando pouco",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto (usadas apenas imagens recortadas de catálogo); IA eliminatório: Mudança de cor do produto durante o vídeo (preto nas primeiras cenas e rosa na metade); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-modelador-de-cachos-sem-calor-de-cetim.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/kit-modelador-de-cachos-sem-calor-de-cetim.mp4"
+  },
+  "435539a7-214d-8157-9686-f1d6ef19cbe7": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6.0,
+    "gancho_tipo": "contraintuitivo",
+    "obs": "Falta demonstração real dos itens entrando na bolsa, ficando apenas em fotos estáticas.; Uso de imagem de catálogo com medidas numéricas poluindo a tela.; Texto inferior longo e redundante repetindo o nome do produto. | Gancho sugerido: Chega de bolsa pesada: leve só o que você precisa.",
+    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/mini-bolsa-transversal-matelasse-porta-celular.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-210604/mini-bolsa-transversal-matelasse-porta-celular.mp4"
   }
 }
