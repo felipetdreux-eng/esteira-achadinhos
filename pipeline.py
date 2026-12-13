@@ -176,7 +176,7 @@ def tts_melhor(texto, destino_wav):
         try:
             tts(texto, d)
             f0, esp = _perfil(d)
-            custo = abs(12 * np.log2(f0 / ref_f0)) + float(np.sqrt(((esp - ref_esp) ** 2).mean())) * 4
+            custo = 0.5 * abs(12 * np.log2(f0 / ref_f0)) + float(np.sqrt(((esp - ref_esp) ** 2).mean())) * 4
             log(f"  tomada {i}: {f0:.0f} Hz (ref {ref_f0:.0f}), custo {custo:.2f}")
             tomadas.append((custo, d))
         except Exception as e:
