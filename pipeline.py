@@ -30,7 +30,7 @@ MAX_VIDEOS = int(os.getenv("MAX_VIDEOS", "6"))
 TTS_MODELS = [m for m in os.getenv(
     "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-2.5-flash-preview-tts").split(",") if m]
 VOICE = os.getenv("VOICE", "Fenrir")  # vozes prontas do Gemini: Fenrir, Puck, Orus, Charon...
-HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # ex.: "Caralho, olha o que eu achei!"
+HOOK_PREFIX = os.getenv("HOOK_PREFIX") or "Caralho, olha o que eu achei!"
 VOICE_STYLE = os.getenv(
     "VOICE_STYLE",
     "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
@@ -245,7 +245,7 @@ def publicar(arquivos):
     if os.getenv("FAKE_PUBLISH"):
         return lambda nome: f"https://exemplo/{nome}"
     repo = os.environ["GITHUB_REPOSITORY"]
-    tag = "videos-" + dt.datetime.utcnow().strftime("%Y%m%d-%H%M%S")
+    tag = "videos-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%d-%H%M%S")
     run(["gh", "release", "create", tag, "--repo", repo, "--title", tag,
          "--notes", "Vídeos gerados pela esteira.", *map(str, arquivos)])
     return lambda nome: f"https://github.com/{repo}/releases/download/{tag}/{nome}"
