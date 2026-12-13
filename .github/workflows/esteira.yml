@@ -30,17 +30,20 @@ jobs:
       - id: p
         env:
           MAX_VIDEOS: ${{ github.event.inputs.max_videos || '18' }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python3 - <<'PY'
-          import json, os, pathlib
+          import json, os, pathlib, re
           ped = json.loads(pathlib.Path("fila/pedidos.json").read_text())
           arq = pathlib.Path("fila/resultados.json")
           res = json.loads(arq.read_text()) if arq.exists() else {}
           pend = min(len([p for p in ped if p["id"] not in res]), int(os.environ["MAX_VIDEOS"]))
-          n = max(1, min(pend, 10))
+          chaves = {k for k in re.split(r"[,\s;]+", os.environ.get("GEMINI_API_KEYS", "") + "," + os.environ.get("GEMINI_API_KEY", "")) if k}
+          n = max(1, min(pend, 5 * max(1, len(chaves)), 30))  # 5 trabalhadores por chave
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"n={n}\npartes={json.dumps(list(range(n)))}\n")
-          print("pendentes", pend, "trabalhadores", n)
+          print("pendentes", pend, "chaves", len(chaves), "trabalhadores", n)
           PY
 
   trabalhar:
