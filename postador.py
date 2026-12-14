@@ -1,0 +1,307 @@
+#!/usr/bin/env python3
+"""Postador: publica no Instagram os Reels aprovados.
+
+DESLIGADO por padrão: config/postagem.json tem "postar": false.
+Mesmo ligado, só posta se TODAS as travas passarem (veja avaliar()).
+Rodar: python postador.py            (posta de verdade se estiver ligado)
+       python postador.py --seco     (mostra o que postaria, sem postar)
+       python postador.py --status   (resumo: hoje, treino da Qualidade)
+"""
+import argparse
+import base64
+import datetime as dt
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+import requests
+
+from pipeline import PRECO_RE, parse_roteiro, sem_preco
+
+RAIZ = Path(__file__).parent
+FILA = Path(os.getenv("FILA_DIR", RAIZ / "fila"))
+CFG_ARQ = Path(os.getenv("CONFIG_POSTAGEM", RAIZ / "config" / "postagem.json"))
+BRT = dt.timezone(dt.timedelta(hours=-3))
+API = os.getenv("IG_API_VERSION", "v25.0")
+GRAPH = "https://graph.instagram.com"
+VIDEO_RE = re.compile(r"^https://github\.com/([\w.-]+/[\w.-]+)/releases/download/([^/]+)/([^/]+\.mp4)$")
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def ler(arq, padrao):
+    arq = Path(arq)
+    try:
+        return json.loads(arq.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return padrao
+
+
+def gravar(arq, obj):
+    Path(arq).write_text(json.dumps(obj, ensure_ascii=False, indent=2), encoding="utf-8")
+
+
+def agora():
+    f = os.getenv("FAKE_NOW")
+    if not f:
+        return dt.datetime.now(BRT)
+    d = dt.datetime.fromisoformat(f)
+    return d.replace(tzinfo=BRT) if d.tzinfo is None else d.astimezone(BRT)
+
+
+class ErroPost(Exception):
+    pass
+
+
+def esconder(txt):
+    """Tira tokens de qualquer mensagem de erro antes de ela ir pro log."""
+    for nome in ("IG_TOKEN", "PAGES_TOKEN"):
+        v = os.getenv(nome)
+        if v:
+            txt = txt.replace(v, "***")
+    return txt
+
+
+# ---------------- Treino da Qualidade ----------------
+def treino(decisoes, cfg):
+    """Quantas vezes o Felipe concordou com a Qualidade (só vídeos que a Qualidade passou)."""
+    n = len(decisoes)
+    ok = sum(1 for d in decisoes.values() if d.get("felipe") == "Aprovado")
+    taxa = ok / n if n else 0.0
+    liberado = n >= cfg.get("treino_min_videos", 20) and taxa >= cfg.get("treino_min_concordancia", 0.9)
+    return {"n": n, "aprovados": ok, "taxa": round(taxa, 3), "liberado": liberado}
+
+
+# ---------------- Legenda ----------------
+def legenda(titulo, roteiro, cfg):
+    sec = parse_roteiro(roteiro)
+    gancho = sem_preco(sec.get("GANCHO", "")).strip()
+    site = cfg.get("site", "").replace("https://", "").rstrip("/")
+    partes = [gancho, titulo.strip(),
+              f"Link de afiliado na bio ({site})." if site else "Link de afiliado na bio.",
+              "Segue a página: todo dia tem achado novo.",
+              " ".join(cfg.get("hashtags", []))]
+    return "\n\n".join(p for p in partes if p)[:2000]
+
+
+# ---------------- Travas ----------------
+def limites(cfg, postados, agora_):
+    """Janela de horário, teto por dia e intervalo entre posts."""
+    p = []
+    if not cfg.get("janela_inicio", 0) <= agora_.hour < cfg.get("janela_fim", 24):
+        p.append(f"fora da janela de postagem ({cfg.get('janela_inicio')}h às {cfg.get('janela_fim')}h)")
+    datas = sorted(dt.datetime.fromisoformat(v["em"]).astimezone(BRT) for v in postados.values() if v.get("em"))
+    hoje = [d for d in datas if d.date() == agora_.date()]
+    if len(hoje) >= cfg.get("max_por_dia", 3):
+        p.append(f"já postou {len(hoje)} hoje (teto {cfg.get('max_por_dia', 3)})")
+    if datas and (agora_ - datas[-1]).total_seconds() < cfg.get("intervalo_min_horas", 3) * 3600:
+        p.append("último post foi há pouco (intervalo mínimo)")
+    return p
+
+
+def avaliar(item, cfg, ctx):
+    """Lista de motivos pra NÃO postar este item. Vazia = pode postar."""
+    p = []
+    id_ = item.get("id", "")
+    ped, res = ctx["pedidos"].get(id_), ctx["resultados"].get(id_)
+    if not ped:
+        return ["id não está em fila/pedidos.json"]
+    if not res:
+        return ["sem resultado da Qualidade em fila/resultados.json"]
+    if ctx["erros"].get(id_, {}).get("n", 0) >= cfg.get("tentativas_max", 2):
+        p.append("já falhou ao postar; ver fila/postagem_erros.json")
+    origem = item.get("origem")
+    if origem == "auto":
+        if not cfg.get("auto_aprovar"):
+            p.append("aprovação automática desligada (auto_aprovar=false)")
+        if not ctx["treino"]["liberado"]:
+            t = ctx["treino"]
+            p.append(f"Qualidade ainda não treinada ({t['n']} vídeos, concordância {t['taxa']:.0%})")
+    elif origem != "felipe":
+        p.append(f"origem da aprovação desconhecida: {origem!r}")
+    nota = res.get("nota")
+    if res.get("etapa") != "Revisão Felipe":
+        p.append("a Qualidade não aprovou este vídeo")
+    if not isinstance(nota, (int, float)) or "indisponível" in (res.get("obs") or "").lower():
+        p.append("revisão por IA não rodou de verdade")
+    elif nota < cfg.get("nota_minima", 8):
+        p.append(f"nota {nota} abaixo de {cfg.get('nota_minima', 8)}")
+    if not VIDEO_RE.match(res.get("video") or ""):
+        p.append("link do vídeo inválido (não é uma Release do GitHub)")
+    cap = legenda(ped.get("titulo", ""), ped.get("roteiro", ""), cfg)
+    if PRECO_RE.search(cap) or PRECO_RE.search(ped.get("roteiro", "")):
+        p.append("preço ou 'barato' no texto (proibido)")
+    if not parse_roteiro(ped.get("roteiro", "")).get("GANCHO"):
+        p.append("roteiro sem gancho")
+    return p
+
+
+# ---------------- Instagram ----------------
+def ig(metodo, caminho, **kw):
+    try:
+        r = requests.request(metodo, f"{GRAPH}/{API}/{caminho}", timeout=90,
+                             headers={"Authorization": f"Bearer {os.environ['IG_TOKEN']}"}, **kw)
+    except requests.RequestException as e:
+        raise ErroPost(esconder(f"rede: {e}")) from None
+    try:
+        j = r.json()
+    except ValueError:
+        j = {}
+    if r.status_code >= 400 or "error" in j:
+        raise ErroPost(esconder(f"HTTP {r.status_code}: {json.dumps(j.get('error', j), ensure_ascii=False)[:400]}"))
+    return j
+
+
+def git(args, cwd, token=None):
+    cmd = ["git"]
+    if token:
+        b = base64.b64encode(f"x-access-token:{token}".encode()).decode()
+        cmd += ["-c", f"http.extraheader=Authorization: basic {b}"]
+    r = subprocess.run(cmd + args, cwd=cwd, capture_output=True, text=True)
+    if r.returncode:
+        raise ErroPost(esconder(f"git {args[0]}: {r.stderr.strip()[:300]}"))
+
+
+def trocar_midia(repo, token, arquivo=None):
+    """Põe UM vídeo (ou nada) na pasta pública. Histórico recomeça do zero a cada vez."""
+    with tempfile.TemporaryDirectory() as t:
+        d = Path(t)
+        git(["init", "-q", "-b", "main"], d)
+        git(["config", "user.name", "esteira-bot"], d)
+        git(["config", "user.email", "esteira-bot@users.noreply.github.com"], d)
+        if arquivo:
+            shutil.copy(arquivo, d / Path(arquivo).name)
+        (d / "README.md").write_text("Pasta temporária de vídeos. Apagada após cada post.\n")
+        git(["add", "-A"], d)
+        git(["commit", "-q", "-m", "midia"], d)
+        git(["remote", "add", "origin", f"https://github.com/{repo}.git"], d)
+        git(["push", "-q", "--force", "origin", "main"], d, token)
+
+
+def esperar_url(url, tentativas=40):
+    for _ in range(tentativas):
+        try:
+            r = requests.head(url, timeout=20, allow_redirects=False)
+            if r.status_code == 200 and "video" in r.headers.get("content-type", ""):
+                return
+        except requests.RequestException:
+            pass
+        time.sleep(6)
+    raise ErroPost("o vídeo não ficou público a tempo (Pages demorou ou não está ligado)")
+
+
+def publicar_no_instagram(item, ped, res, cfg):
+    """Devolve (media_id, permalink). Só roda depois de todas as travas."""
+    cap = legenda(ped["titulo"], ped["roteiro"], cfg)
+    if os.getenv("FAKE_IG"):
+        return "fake-" + item["id"][:8], "https://instagram.com/reel/fake/"
+    repo_video, tag, nome = VIDEO_RE.match(res["video"]).groups()
+    midia = os.environ["MIDIA_REPO"]
+    token_midia = os.environ["PAGES_TOKEN"]
+    dono, nome_repo = midia.split("/")
+    ig_id = os.environ["IG_USER_ID"]
+    with tempfile.TemporaryDirectory() as t:
+        subprocess.run(["gh", "release", "download", tag, "--repo", repo_video, "--pattern", nome,
+                        "--dir", t], check=True)
+        try:
+            trocar_midia(midia, token_midia, Path(t) / nome)
+            url = f"https://{dono}.github.io/{nome_repo}/{nome}"
+            esperar_url(url)
+            c = ig("POST", f"{ig_id}/media", data={"media_type": "REELS", "video_url": url,
+                                                   "caption": cap, "share_to_feed": "true"})["id"]
+            for _ in range(60):
+                st = ig("GET", c, params={"fields": "status_code,status"})
+                if st.get("status_code") == "FINISHED":
+                    break
+                if st.get("status_code") in ("ERROR", "EXPIRED"):
+                    raise ErroPost(f"Instagram recusou o vídeo: {st.get('status')}")
+                time.sleep(10)
+            else:
+                raise ErroPost("Instagram demorou demais pra processar o vídeo")
+            media = ig("POST", f"{ig_id}/media_publish", data={"creation_id": c})["id"]
+        finally:
+            try:
+                trocar_midia(midia, token_midia)
+            except ErroPost as e:
+                log("aviso: não consegui limpar a pasta de vídeos:", e)
+    try:
+        link = ig("GET", media, params={"fields": "permalink"}).get("permalink", "")
+    except ErroPost:
+        link = ""
+    return media, link
+
+
+# ---------------- Rodada ----------------
+def rodar(seco=False):
+    cfg = ler(CFG_ARQ, {})
+    if not cfg.get("postar") and not seco:
+        log("Postador DESLIGADO (config/postagem.json: postar=false). Nada a fazer.")
+        return {"acao": "desligado"}
+    pedidos = {p["id"]: p for p in ler(FILA / "pedidos.json", [])}
+    ctx = {"pedidos": pedidos, "resultados": ler(FILA / "resultados.json", {}),
+           "erros": ler(FILA / "postagem_erros.json", {}),
+           "treino": treino(ler(FILA / "decisoes.json", {}), cfg)}
+    postados = ler(FILA / "postados.json", {})
+    fila = [a for a in ler(FILA / "aprovados.json", []) if a.get("id") not in postados]
+    if not fila:
+        log("Nenhum vídeo aprovado esperando.")
+        return {"acao": "vazio"}
+    barreiras = limites(cfg, postados, agora())
+    if barreiras:
+        log("Sem post agora:", "; ".join(barreiras))
+        return {"acao": "limite", "motivos": barreiras}
+    for item in fila:
+        probs = avaliar(item, cfg, ctx)
+        titulo = pedidos.get(item["id"], {}).get("titulo", item["id"])
+        if probs:
+            log(f"- pulei '{titulo}': " + "; ".join(probs))
+            continue
+        if seco:
+            log(f"SECO: postaria '{titulo}'.\nLegenda:\n{legenda(titulo, pedidos[item['id']]['roteiro'], cfg)}")
+            return {"acao": "seco", "id": item["id"]}
+        log(f"Postando '{titulo}'...")
+        try:
+            media, link = publicar_no_instagram(item, pedidos[item["id"]], ctx["resultados"][item["id"]], cfg)
+        except Exception as e:  # noqa: BLE001 - qualquer falha vira registro + exit 1
+            msg = esconder(str(e))[:500]
+            erros = ctx["erros"]
+            erros[item["id"]] = {"n": erros.get(item["id"], {}).get("n", 0) + 1, "ultimo": msg,
+                                 "em": agora().isoformat()}
+            gravar(FILA / "postagem_erros.json", erros)
+            log("FALHOU:", msg)
+            return {"acao": "erro", "id": item["id"]}
+        postados[item["id"]] = {"media_id": media, "permalink": link, "titulo": titulo,
+                                "em": agora().isoformat()}
+        gravar(FILA / "postados.json", postados)
+        log(f"POSTADO: {titulo} {link}")
+        return {"acao": "postou", "id": item["id"]}
+    log("Nenhum item passou nas travas.")
+    return {"acao": "nenhum"}
+
+
+def status():
+    cfg = ler(CFG_ARQ, {})
+    postados = ler(FILA / "postados.json", {})
+    hoje = [v for v in postados.values() if dt.datetime.fromisoformat(v["em"]).astimezone(BRT).date() == agora().date()]
+    log(f"postar={cfg.get('postar')} auto_aprovar={cfg.get('auto_aprovar')} postados_total={len(postados)} hoje={len(hoje)}")
+    t = treino(ler(FILA / "decisoes.json", {}), cfg)
+    log(f"treino: {t['n']} vídeos julgados, Felipe concordou em {t['taxa']:.0%} (liberado={t['liberado']})")
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--seco", action="store_true")
+    ap.add_argument("--status", action="store_true")
+    a = ap.parse_args()
+    if a.status:
+        status()
+    else:
+        sys.exit(1 if rodar(seco=a.seco).get("acao") == "erro" else 0)

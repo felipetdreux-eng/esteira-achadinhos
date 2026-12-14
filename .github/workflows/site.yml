@@ -1,0 +1,41 @@
+name: Site (vitrine)
+
+# A Ponte grava fila/site.json (produtos com link de afiliado). Este job copia pro site público.
+on:
+  push:
+    branches: [main]
+    paths: ["fila/site.json"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Checar token
+        id: t
+        env:
+          T: ${{ secrets.PAGES_TOKEN }}
+        run: |
+          if [ -z "$T" ]; then echo "::warning::Segredo PAGES_TOKEN não existe: o site não foi atualizado."; echo "ok=nao" >> "$GITHUB_OUTPUT"; else echo "ok=sim" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.t.outputs.ok == 'sim'
+        uses: actions/checkout@v4
+        with:
+          repository: achadinhosdiarios/achadinhosdiarios.github.io
+          token: ${{ secrets.PAGES_TOKEN }}
+          path: site_repo
+      - if: steps.t.outputs.ok == 'sim'
+        run: |
+          python3 sync_site.py fila/site.json site_repo/produtos.json
+          cd site_repo
+          git config user.name "esteira-bot"
+          git config user.email "esteira-bot@users.noreply.github.com"
+          git add produtos.json
+          git diff --cached --quiet || (git commit -m "Vitrine: atualiza produtos" && git push)

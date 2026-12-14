@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Atualiza o produtos.json do site com os produtos que têm link de afiliado.
+
+Uso: python sync_site.py fila/site.json caminho/do/produtos.json
+Só entra produto com link https da Shein e foto da Shein; o resto é ignorado.
+Se nenhum produto passar, o arquivo do site não é tocado."""
+import datetime as dt
+import json
+import sys
+from pathlib import Path
+from urllib.parse import urlparse
+
+CAT = {"Casa e cozinha": "Casa", "Casa e cama": "Casa",
+       "Beleza e cabelo": "Beleza e moda", "Moda e acessórios": "Beleza e moda"}
+MAX_SEMANA = 12
+
+
+def host_ok(url, sufixo):
+    p = urlparse(url or "")
+    return p.scheme == "https" and (p.hostname or "").endswith(sufixo)
+
+
+def categoria(r):
+    if r.get("nicho") in CAT:
+        return CAT[r["nicho"]]
+    return "Casa" if str(r.get("esteira", "")).startswith("A") else "Beleza e moda"
+
+
+def montar(rows, atual, hoje):
+    antigos = {p["id"]: p for p in atual}
+    novos = []
+    for r in rows:
+        if not (r.get("id") and r.get("titulo") and host_ok(r.get("afiliado"), "shein.com")
+                and host_ok(r.get("imagem"), "ltwebstatic.com")):
+            continue
+        data = antigos.get(r["id"], {}).get("data") or r.get("data") or hoje.isoformat()
+        novos.append({"id": r["id"], "titulo": r["titulo"].strip()[:80], "categoria": categoria(r),
+                      "imagem": r["imagem"], "link": r["afiliado"], "data": data})
+    novos.sort(key=lambda p: p["data"], reverse=True)
+    corte = (hoje - dt.timedelta(days=7)).isoformat()
+    for i, p in enumerate(novos):
+        p["semana"] = p["data"] >= corte and i < MAX_SEMANA
+    return novos
+
+
+def main(rows_arq, site_arq):
+    rows = json.loads(Path(rows_arq).read_text(encoding="utf-8"))
+    site = Path(site_arq)
+    atual = json.loads(site.read_text(encoding="utf-8")) if site.exists() else []
+    novos = montar(rows, atual, dt.date.today())
+    if not novos:
+        print("Nenhum produto com link de afiliado válido: site não mexido.")
+        return 0
+    if novos == atual:
+        print("Site já está igual.")
+        return 0
+    site.write_text(json.dumps(novos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"Site atualizado: {len(novos)} produto(s) (antes {len(atual)}).")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(*sys.argv[1:3]))

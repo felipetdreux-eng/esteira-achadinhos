@@ -1,0 +1,123 @@
+import json, os, sys, tempfile, unittest
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+ROT = ("GANCHO: Cabe seis temperos onde cabia dois.\nDEMONSTRAÇÃO: x\nPROVA/BENEFÍCIO: Gira e organiza.\n"
+       "FECHAMENTO: O link tá na bio.\nTEXTO NA TELA:\n- Temperos\n- Link na bio\nSUGESTÃO DE CENAS: x")
+VID = "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-1/kit.mp4"
+
+
+class T(unittest.TestCase):
+    def setUp(self):
+        self.d = Path(tempfile.mkdtemp())
+        os.environ.update(FILA_DIR=str(self.d), CONFIG_POSTAGEM=str(self.d / "cfg.json"),
+                          FAKE_IG="1", FAKE_NOW="2026-12-14T10:00:00-03:00")
+        import postador
+        self.p = postador
+        postador.FILA = self.d
+        postador.CFG_ARQ = self.d / "cfg.json"
+        self.cfg = json.loads((Path(__file__).resolve().parent.parent / "config/postagem.json").read_text())
+        self.cfg["postar"] = True
+        self.res = {"etapa": "Revisão Felipe", "nota": 8.5, "obs": "ok", "video": VID}
+        self.ped = {"id": "a", "titulo": "Kit porta temperos", "roteiro": ROT}
+        self.apr = [{"id": "a", "origem": "felipe"}]
+        self.salvar()
+
+    def salvar(self):
+        (self.d / "cfg.json").write_text(json.dumps(self.cfg))
+        for nome, v in {"pedidos": [self.ped], "resultados": {"a": self.res}, "aprovados": self.apr}.items():
+            (self.d / f"{nome}.json").write_text(json.dumps(v))
+
+    def rodar(self):
+        self.salvar()
+        return self.p.rodar()["acao"]
+
+    def test_desligado(self):
+        self.cfg["postar"] = False
+        self.assertEqual(self.rodar(), "desligado")
+        self.assertFalse((self.d / "postados.json").exists())
+
+    def test_posta_e_respeita_intervalo(self):
+        self.assertEqual(self.rodar(), "postou")
+        self.assertIn("a", json.loads((self.d / "postados.json").read_text()))
+        self.apr.append({"id": "b", "origem": "felipe"})
+        self.assertEqual(self.rodar(), "limite")  # mesmo dia, menos de 3h depois
+
+    def test_fora_da_janela(self):
+        os.environ["FAKE_NOW"] = "2026-12-14T23:00:00-03:00"
+        self.assertEqual(self.rodar(), "limite")
+
+    def test_teto_diario(self):
+        self.cfg["max_por_dia"] = 1
+        (self.d / "postados.json").write_text(json.dumps({"x": {"em": "2026-12-14T07:00:00-03:00"}}))
+        os.environ["FAKE_NOW"] = "2026-12-14T15:00:00-03:00"
+        self.assertEqual(self.rodar(), "limite")
+
+    def test_intervalo(self):
+        (self.d / "postados.json").write_text(json.dumps({"x": {"em": "2026-12-14T09:30:00-03:00"}}))
+        self.assertEqual(self.rodar(), "limite")
+
+    def test_nota_baixa(self):
+        self.res["nota"] = 7.0
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_sem_revisao_ia(self):
+        self.res["obs"] = "Revisão por IA indisponível nesta rodada (só regras automáticas)."
+        self.res.pop("nota")
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_auto_sem_treino(self):
+        self.apr[0]["origem"] = "auto"
+        self.cfg["auto_aprovar"] = True
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_auto_com_treino(self):
+        self.apr[0]["origem"] = "auto"
+        self.cfg["auto_aprovar"] = True
+        (self.d / "decisoes.json").write_text(json.dumps({str(i): {"felipe": "Aprovado"} for i in range(20)}))
+        self.assertEqual(self.rodar(), "postou")
+
+    def test_auto_treino_ruim(self):
+        self.apr[0]["origem"] = "auto"
+        self.cfg["auto_aprovar"] = True
+        dec = {str(i): {"felipe": "Aprovado" if i < 16 else "Reprovado"} for i in range(20)}
+        (self.d / "decisoes.json").write_text(json.dumps(dec))
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_preco(self):
+        self.ped["roteiro"] = ROT.replace("Gira e organiza.", "Custa menos de 30 reais.")
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_video_de_outro_site(self):
+        self.res["video"] = "https://evil.example/x.mp4"
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_ja_postado(self):
+        (self.d / "postados.json").write_text(json.dumps({"a": {"em": "2026-12-10T10:00:00-03:00"}}))
+        self.assertEqual(self.rodar(), "vazio")
+
+    def test_legenda_sem_preco(self):
+        cap = self.p.legenda("Kit", ROT, self.cfg)
+        self.assertIn("Link de afiliado", cap)
+        self.assertNotRegex(cap, r"R\$|reais")
+
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+class Site(unittest.TestCase):
+    def test_sync(self):
+        import datetime as dt, sync_site
+        rows = [
+            {"id": "1", "titulo": "Kit temperos", "nicho": "Casa e cozinha", "esteira": "A · Casa",
+             "imagem": "https://img.ltwebstatic.com/a.avif", "afiliado": "https://onelink.shein.com/64/abc?x=1"},
+            {"id": "2", "titulo": "Golpe", "imagem": "https://img.ltwebstatic.com/b.avif",
+             "afiliado": "https://evil.example/shein.com"},
+            {"id": "3", "titulo": "Sem foto boa", "imagem": "http://x/y.jpg", "afiliado": "https://onelink.shein.com/64/z"},
+        ]
+        novos = sync_site.montar(rows, [], dt.date(2026, 12, 14))
+        self.assertEqual([p["id"] for p in novos], ["1"])
+        self.assertEqual(novos[0]["categoria"], "Casa")
+        self.assertTrue(novos[0]["semana"])
+        self.assertEqual(novos[0]["data"], "2026-12-14")

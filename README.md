@@ -23,3 +23,6 @@ Settings > Secrets and variables > Actions:
 Rodar na hora: aba Actions > Esteira > Run workflow.
 
 Teste sem chaves: `python pipeline.py --teste-local --imagem foto.jpg`
+
+## Postador e vitrine
+Veja POSTADOR.md (Instagram, desligado) e `sync_site.py` (copia produtos com link de afiliado pro site, via workflow Site, precisa do segredo `PAGES_TOKEN`).
