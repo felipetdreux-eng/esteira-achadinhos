@@ -1,0 +1,12 @@
+{
+  "436539a7-214d-8171-a402-d543ea5a9f19": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6.0,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto sendo usado no cabelo, limitando a nota de demonstração.; A primeira linha do texto na tela não contém a palavra-chave do produto.; Falta dinamismo visual, mantendo a mesma foto estática no início. | Gancho sugerido: Mude seu penteado em três segundos com essas presilhas",
+    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.mp4"
+  }
+}
