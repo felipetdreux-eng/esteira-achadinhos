@@ -4,7 +4,7 @@ name: Postador (Instagram)
 # Mesmo ligado, só posta vídeo aprovado que passe em todas as travas (veja postador.py).
 on:
   schedule:
-    - cron: "*/30 12-23,0-2 * * *"   # a cada 30 min, das 9h às 23h de Brasília
+    - cron: "*/30 9-23,0-4 * * *"   # a cada 30 min, das 6h às 1h de Brasília
   workflow_dispatch:
     inputs:
       seco:
