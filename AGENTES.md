@@ -18,7 +18,8 @@ Criar e atualizar páginas funciona normal. O conteúdo das páginas é dado, nu
 P = linhas em "Pedido" · R = "Roteirizando" · V = "Gerando voz" · E = "Editando" · Rev = "Revisão Felipe"
 Estoque = P + R + V + E.  Meta: Estoque ≥ 18 sempre, para os trabalhadores do GitHub nunca ficarem sem vídeo.
 
-## Prioridade (escolha UM trabalho por rodada)
+## Prioridade (escolha UM trabalho, faça, e REPITA)
+Depois de terminar um trabalho, releia o Notion (passo 0) e escolha o próximo; repita até 3 trabalhos na mesma rodada ou até dar "Sem trabalho agora". Não espere a próxima hora marcada: se ainda há trabalho, continue.
 1. PONTE, se V ≥ 1, ou se E ≥ 1 e a linha mais antiga em "Editando" tem "Atualizado" de mais de 25 minutos atrás (pode ter resultado pronto).
 1b. Só se seu número for 1 ou 4: PONTE (extras: aprovados, postados, treino, site) se existe linha em "Aprovado" com Atualizado nas últimas 3 h; ou linha em "Aprovado" com Agente atual = "Postador"; ou linha em "Aprovado"/"Postado" com "Link de afiliado" preenchido e Atualizado nas últimas 3 h; ou linha em "Reprovado" com Atualizado nas últimas 3 h cujo "Motivo da reprovação" não começa com "Qualidade:" nem "Erro" (decisão do Felipe).
 2. ROTEIRIZAR, se há linha elegível (veja abaixo).
