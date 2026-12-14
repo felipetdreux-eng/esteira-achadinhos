@@ -30,6 +30,7 @@ Se o seu trabalho "preferido" não tem fila, ajude onde há mais fila: é o pont
 Rev ≥ 20 = o Felipe está atrás na revisão: não garimpe mais, só roteirize e leve o que já existe.
 
 ## ROTEIRIZAR
+NOVO (14/12): o roteiro e a legenda agora são escritos pelo Gemini no GitHub (workflow "Roteirista (Gemini)"), sem gastar Claude. O garimpeiro só manda o produto pra fila/produtos.json (veja GARIMPAR). Você SÓ roteiriza à mão (regras abaixo) se uma linha está em "Pedido" há mais de 25 min E o id dela não está em fila/roteiros.json nem em fila/pedidos.json (o Gemini falhou ou o produto não foi mandado). Se o id está em fila/roteiros.json, NÃO escreva: faça o PREENCHER da PONTE.
 Linhas com Etapa = "Pedido", Agente atual = "Roteirista", exceto as marcadas "SEM FOTO" em "Por que vale" (não roteirize e não conte no Estoque P). Não existe mais "dono": QUALQUER agente pega a linha mais antiga em "Pedido" (Felipe pediu: nada fica esperando dono). O estilo de gancho continua sendo o do seu número.
 Antes de escrever, mude a linha para Etapa = "Roteirizando" (reserva) e releia só essa linha: se já estiver reservada por outro, pule pra próxima. Uma linha em "Roteirizando" há mais de 30 min sem Roteiro pode ser retomada.
 FLUXO CONTÍNUO: faça UMA linha por vez e, assim que ela ficar "Gerando voz", rode a PONTE (IDA) e o push SÓ dela, antes de pegar a próxima. A voz e o vídeo dessa linha começam enquanto você escreve a seguinte. No máximo 4 linhas por rodada.
@@ -70,8 +71,10 @@ FOTO (regra afrouxada pelo Felipe em 14/12): o garimpo não pode parar por causa
 Crie a página: Vídeo = nome curto; Etapa = "Pedido"; Agente atual = "Roteirista"; Esteira = "A · Casa" (casa) ou "B · Beleza e moda" (beleza e moda); Nicho; Plataforma = "Shein";
 Link do produto (URL real; sem link confiável, NÃO crie); Imagem do produto; Imagens extras (de 5 a 7 do mesmo produto, uma por linha; mínimo 3); Preço só se visível; Comissão = "a confirmar no painel Shein"; Por que vale (1 frase concreta).
 Nunca invente link, foto, preço, nota, vendas ou comissão.
+MANDAR PRO ROTEIRISTA (novo): depois de criar as linhas (só as COM foto, sem "SEM FOTO"), acrescente cada uma em fila/produtos.json (lista; crie com [] se não existir): {"id": <id da página no Notion com hífens>, "titulo": <Vídeo>, "esteira": <Esteira>, "link_produto": ..., "imagem": ..., "imagens_extras": ..., "por_que_vale": ...}. Commit só desse arquivo ("Garimpo: N produto(s)") e push na main: isso chama o Roteirista (Gemini) sozinho, que escreve roteiro e legenda e dispara voz e vídeo. Lista com mais de 200 itens: corte os mais antigos. Se o push for recusado: git pull --rebase e tente de novo uma vez.
 
 ## PONTE
+PREENCHER (novo): leia fila/roteiros.json (chave = id da página; valor: roteiro, legenda). Para cada id cuja linha ainda está em "Pedido" ou "Roteirizando" no Notion: Roteiro = roteiro, Legenda = legenda, Etapa = "Editando", Agente atual = "Editor". (O Gemini já colocou esse produto em fila/pedidos.json, então NÃO acrescente de novo nem faça a IDA pra ele.) É rápido: faça no máximo 12 por rodada.
 GitHub: repositório felipetdreux-eng/esteira-achadinhos (add_repo com access "push"; git clone --depth 1 https://github.com/felipetdreux-eng/esteira-achadinhos, timeout longo).
 VOLTA: leia fila/resultados.json (chave = id da página; valor: etapa, audio, video, nota, motivo, obs, gancho_tipo). Para cada id cuja página está em "Editando":
   Etapa = etapa ("Revisão Felipe" ou "Reprovado"); Agente atual = "Qualidade"; Link do áudio = audio; Link do vídeo = video; Nota de qualidade = nota; Motivo da reprovação = motivo e obs juntos com " || ".
