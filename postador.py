@@ -138,9 +138,7 @@ def avaliar(item, cfg, ctx):
     if origem == "auto":
         if not cfg.get("auto_aprovar"):
             p.append("aprovação automática desligada (auto_aprovar=false)")
-        if not ctx["treino"]["liberado"]:
-            t = ctx["treino"]
-            p.append(f"Qualidade ainda não treinada ({t['n']} vídeos, concordância {t['taxa']:.0%})")
+        # trava de treino removida por decisão do Felipe (14/12): o revisor aprova sozinho com auto_aprovar
     elif origem != "felipe":
         p.append(f"origem da aprovação desconhecida: {origem!r}")
     nota = res.get("nota")

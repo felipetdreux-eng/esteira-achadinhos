@@ -84,9 +84,10 @@ class T(unittest.TestCase):
         self.assertEqual(self.rodar(), "postou")
 
     def test_auto_sem_treino(self):
+        # sem trava de treino (decisão do Felipe, 14/12): auto_aprovar ligado já posta
         self.apr[0]["origem"] = "auto"
         self.cfg["auto_aprovar"] = True
-        self.assertEqual(self.rodar(), "nenhum")
+        self.assertEqual(self.rodar(), "postou")
 
     def test_auto_com_treino(self):
         self.apr[0]["origem"] = "auto"
@@ -99,7 +100,7 @@ class T(unittest.TestCase):
         self.cfg["auto_aprovar"] = True
         dec = {str(i): {"felipe": "Aprovado" if i < 16 else "Reprovado"} for i in range(20)}
         (self.d / "decisoes.json").write_text(json.dumps(dec))
-        self.assertEqual(self.rodar(), "nenhum")
+        self.assertEqual(self.rodar(), "postou")
 
     def test_preco(self):
         self.ped["roteiro"] = ROT.replace("Gira e organiza.", "Custa menos de 30 reais.")
