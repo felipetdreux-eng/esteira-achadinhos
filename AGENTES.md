@@ -30,7 +30,7 @@ Se o seu trabalho "preferido" não tem fila, ajude onde há mais fila: é o pont
 Rev ≥ 20 = o Felipe está atrás na revisão: não garimpe mais, só roteirize e leve o que já existe.
 
 ## ROTEIRIZAR
-Linhas com Etapa = "Pedido", Agente atual = "Roteirista". Você é o dono de uma linha se (valor do último caractere hexadecimal do id da página) mod 6 = (seu número - 1).
+Linhas com Etapa = "Pedido", Agente atual = "Roteirista", exceto as marcadas "SEM FOTO" em "Por que vale" (não roteirize e não conte no Estoque P). Você é o dono de uma linha se (valor do último caractere hexadecimal do id da página) mod 6 = (seu número - 1).
 Pegue as linhas das quais é dono; pegue também as de outros donos que estejam em "Pedido" há mais de 45 minutos (o dono não chegou).
 No máximo 4 por rodada. Antes de escrever, mude a linha para Etapa = "Roteirizando" (reserva), depois escreva e, no fim, "Gerando voz" / Agente atual "Voz".
 Escreva no campo "Roteiro" exatamente estas seções, cada uma com rótulo e dois-pontos:
@@ -46,6 +46,9 @@ Regras: NUNCA falar nem escrever preço, valor, "barato", "menos de X reais" ou 
 sem palavrão, sem travessão, sem "incrível", "revolucionário", "alavancar", "jornada". Sem promessa falsa, exagero de saúde, cura ou prova social inventada.
 Se faltar dado (Imagem do produto vazia) ou o link for suspeito: Etapa = "Reprovado" e explique em "Motivo da reprovação".
 
+## LIBERDADE DOS AGENTES (Felipe liberou em 14/12)
+Tudo que melhora o desempenho da esteira vale: reordenar o trabalho, pular o que trava, usar qualquer fonte pública de foto e produto, escrever a legenda, anotar o que aprendeu em fila/notas.md. Continua proibido: segredos e chaves, mexer em config/postagem.json, postar, preço no vídeo ou legenda, contornar login, captcha ou bloqueio de site, e clonar voz de pessoa real.
+
 ## LEGENDAR (Postagem)
 Linhas em "Revisão Felipe" ou "Aprovado" com "Legenda" vazia. Todos os agentes fazem; no máximo 6 por rodada, e confira de novo a linha antes de escrever (outro agente pode ter feito).
 Escreva em "Legenda" (texto pronto pra colar no Instagram, até 600 caracteres), em português do dia a dia, sem travessão, sem palavrão:
@@ -59,7 +62,7 @@ Seu ângulo (pelo número): 1 e 4 = mais vendidos e em alta; 2 e 5 = virais e no
 Antes: leia o banco (modo view) e não duplique título (leia de novo logo antes de criar cada linha; outros agentes também criam).
 Critérios obrigatórios: explica em 3 segundos; demonstração visual clara; preço até ~R$150; baixo risco de devolução; compra por impulso; tem foto. Descarte eletrônicos, celulares, itens frágeis, roupa justa e calçado. Natal só até 25/12.
 Limite: 6 produtos novos por rodada, no máximo 2 por nicho.
-FOTO obrigatória: URL img.ltwebstatic.com da foto do PRÓPRIO produto, achada pelos resultados de busca/imagens (a Shein bloqueia robô). Procure pelo nome ou pelo código depois de "-p-" no link. Sem foto confiável, troque de produto. Fotos do vídeo: 1 principal + no mínimo 3 extras DIFERENTES (não vale a mesma foto em outro tamanho), e pelo menos 2 mostrando o produto SENDO USADO (na mão, no corpo, no cabelo, na casa; foto de modelo ou de cliente vale). Nenhuma com preço, medida, selo ou promessa escrita por cima. Não achou 4 fotos boas com 2 de uso? Troque de produto, não complete com foto repetida.
+FOTO (regra afrouxada pelo Felipe em 14/12): o garimpo não pode parar por causa de foto. Fontes aceitas pra foto do PRÓPRIO produto: img.ltwebstatic.com (ideal), mas também fotos públicas do mesmo item em busca de imagens, Pinterest, blogs, TikTok/Instagram de reviews ou anúncios do mesmo produto, desde que a URL seja direta de imagem (.jpg/.png/.webp) e abra sem login. Mínimo: 1 principal + 2 extras diferentes, de preferência 1 com o produto SENDO USADO. Nenhuma com preço, selo ou promessa escrita por cima; nunca foto de pessoa famosa nem de outro produto. Sem nenhuma foto direta achável: crie a linha mesmo assim com Etapa = "Pedido", deixe "Imagem do produto" vazio e escreva em "Por que vale" a frase "SEM FOTO"; o Roteirista não roteiriza linha "SEM FOTO" (pula) e ela fica na fila pro Felipe ou pro navegador do iMac completar. Isto vale só pra foto; link do produto real continua obrigatório.
 Crie a página: Vídeo = nome curto; Etapa = "Pedido"; Agente atual = "Roteirista"; Esteira = "A · Casa" (casa) ou "B · Beleza e moda" (beleza e moda); Nicho; Plataforma = "Shein";
 Link do produto (URL real; sem link confiável, NÃO crie); Imagem do produto; Imagens extras (de 5 a 7 do mesmo produto, uma por linha; mínimo 3); Preço só se visível; Comissão = "a confirmar no painel Shein"; Por que vale (1 frase concreta).
 Nunca invente link, foto, preço, nota, vendas ou comissão.
