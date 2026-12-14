@@ -1,0 +1,12 @@
+{
+  "436539a7-214d-8157-98f3-ccc161223967": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 5.0,
+    "gancho_tipo": "resultado",
+    "obs": "As tags de quebra de linha (<br />) vazaram no texto na tela e cortaram o conteúdo.; Pouca variação visual: o quadro quase não muda entre o início e a metade do vídeo.; Não mostrou a dor do armário cheio nem o cobertor sendo guardado conforme o roteiro. | Gancho sugerido: O jeito certo de você guardar cobertor sem lotar o armário",
+    "motivo": "Qualidade: IA eliminatório: Texto da tela cortado e com tags HTML aparentes (item 7); IA: nota 5.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
+  }
+}
