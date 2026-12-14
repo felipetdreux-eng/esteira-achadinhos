@@ -11,7 +11,7 @@ class T(unittest.TestCase):
     def setUp(self):
         self.d = Path(tempfile.mkdtemp())
         os.environ.update(FILA_DIR=str(self.d), CONFIG_POSTAGEM=str(self.d / "cfg.json"),
-                          FAKE_IG="1", FAKE_NOW="2026-12-14T10:00:00-03:00")
+                          FAKE_IG="1", FAKE_NOW="2026-12-14T09:10:00-03:00")
         import postador
         self.p = postador
         postador.FILA = self.d
@@ -42,6 +42,23 @@ class T(unittest.TestCase):
         self.assertIn("a", json.loads((self.d / "postados.json").read_text()))
         self.apr.append({"id": "b", "origem": "felipe"})
         self.assertEqual(self.rodar(), "limite")  # mesmo dia, menos de 3h depois
+
+    def test_entre_horarios(self):
+        os.environ["FAKE_NOW"] = "2026-12-14T10:00:00-03:00"
+        self.assertEqual(self.rodar(), "limite")
+
+    def test_cada_horario_um_post(self):
+        self.assertEqual(self.rodar(), "postou")
+        self.apr.append({"id": "b", "origem": "felipe"})
+        self.assertEqual(self.rodar(), "limite")
+        os.environ["FAKE_NOW"] = "2026-12-14T12:05:00-03:00"
+        (self.d / "pedidos.json").write_text(json.dumps([self.ped, dict(self.ped, id="b")]))
+        (self.d / "resultados.json").write_text(json.dumps({"a": self.res, "b": self.res}))
+        self.assertEqual(self.p.rodar()["acao"], "postou")
+
+    def test_legenda_dos_agentes(self):
+        self.assertEqual(self.p.legenda("Kit", ROT, self.cfg, "Minha legenda #achadinhos"), "Minha legenda #achadinhos")
+        self.assertNotIn("R$", self.p.legenda("Kit", ROT, self.cfg, "Só R$29,90 hoje"))
 
     def test_fora_da_janela(self):
         os.environ["FAKE_NOW"] = "2026-12-14T23:00:00-03:00"

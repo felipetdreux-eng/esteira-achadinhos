@@ -2,9 +2,6 @@
   "postar": false,
   "auto_aprovar": false,
   "max_por_dia": 5,
-  "intervalo_min_horas": 2,
-  "janela_inicio": 9,
-  "janela_fim": 21,
   "nota_minima": 8,
   "treino_min_videos": 20,
   "treino_min_concordancia": 0.9,
@@ -16,5 +13,13 @@
     "#sheinbrasil",
     "#achadinhosshein",
     "#publi"
-  ]
+  ],
+  "horarios": [
+    "09:00",
+    "12:00",
+    "15:00",
+    "18:00",
+    "20:00"
+  ],
+  "tolerancia_min": 45
 }

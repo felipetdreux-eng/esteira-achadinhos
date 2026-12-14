@@ -23,6 +23,7 @@ Depois de terminar um trabalho, releia o Notion (passo 0) e escolha o próximo; 
 1. PONTE, se V ≥ 1, ou se E ≥ 1 e a linha mais antiga em "Editando" tem "Atualizado" de mais de 25 minutos atrás (pode ter resultado pronto).
 1b. Só se seu número for 1 ou 4: PONTE (extras: aprovados, postados, treino, site) se existe linha em "Aprovado" com Atualizado nas últimas 3 h; ou linha em "Aprovado" com Agente atual = "Postador"; ou linha em "Aprovado"/"Postado" com "Link de afiliado" preenchido e Atualizado nas últimas 3 h; ou linha em "Reprovado" com Atualizado nas últimas 3 h cujo "Motivo da reprovação" não começa com "Qualidade:" nem "Erro" (decisão do Felipe).
 2. ROTEIRIZAR, se há linha elegível (veja abaixo).
+2b. LEGENDAR (etapa de Postagem), se há linha em "Revisão Felipe" ou "Aprovado" com "Legenda" vazia (veja abaixo). É rápido e barato: faça junto com o trabalho que escolher.
 3. GARIMPAR, se Estoque < 18 e Rev < 20.
 4. Nada a fazer: responda "Sem trabalho agora (P=.., V=.., E=.., Rev=..)" e pare. Não gaste ferramenta à toa.
 Se o seu trabalho "preferido" não tem fila, ajude onde há mais fila: é o ponto da regra acima.
@@ -44,6 +45,13 @@ SUGESTÃO DE CENAS: quais fotos usar; prefira produto em uso, sem medidas escrit
 Regras: NUNCA falar nem escrever preço, valor, "barato", "menos de X reais" ou desconto (fala e tela). Português do dia a dia, "você" nunca "tu",
 sem palavrão, sem travessão, sem "incrível", "revolucionário", "alavancar", "jornada". Sem promessa falsa, exagero de saúde, cura ou prova social inventada.
 Se faltar dado (Imagem do produto vazia) ou o link for suspeito: Etapa = "Reprovado" e explique em "Motivo da reprovação".
+
+## LEGENDAR (Postagem)
+Linhas em "Revisão Felipe" ou "Aprovado" com "Legenda" vazia. Todos os agentes fazem; no máximo 6 por rodada, e confira de novo a linha antes de escrever (outro agente pode ter feito).
+Escreva em "Legenda" (texto pronto pra colar no Instagram, até 600 caracteres), em português do dia a dia, sem travessão, sem palavrão:
+1) Primeira linha = o GANCHO do roteiro (é a linha que sobrevive ao "... mais"); 2) uma frase com o benefício concreto (use detalhe verdadeiro do roteiro); 3) "Link de afiliado na bio." e "Segue a página: todo dia tem achado novo."; 4) 5 a 8 hashtags: #achadinhos #shein #sheinbrasil + 2 a 4 do nicho do produto (ex.: #cabelo #cozinha #organizacao #acessorios) + #publi.
+Proibido: preço, valor, "barato", "em promoção", desconto, cupom, promessa falsa, saúde/cura, "incrível", "revolucionário". Não invente dados.
+Os horários de postagem são fixos (config/postagem.json, "horarios", hora de Brasília): 9h, 12h, 15h, 18h e 20h, 1 vídeo por horário, até 5 por dia. Quem posta é o Postador no GitHub; nenhum agente posta.
 
 ## GARIMPAR
 Achar produtos físicos da SHEIN Brasil (br.shein.com) que valem virar vídeo curto. Nichos: Casa e cozinha; Casa e cama; Beleza e cabelo; Moda e acessórios.
@@ -73,7 +81,7 @@ Só mexa nos arquivos citados nesta seção (fila/pedidos.json, fila/resultados.
 Leia config/postagem.json (só leitura). Nesta rodada, em um único commit "Ponte: extras":
 A) POSTADOS: fila/postados.json (id -> media_id, permalink). Para cada id cuja linha está em "Aprovado": Etapa = "Postado", Agente atual = "Postador", "Link do post" = permalink (se houver).
 B) APROVADOS (porta do Postador). fila/aprovados.json é uma lista de {"id", "origem"}; nunca apague itens (só corte além de 200, os mais antigos).
-   - Linha em "Aprovado" e id ainda ausente da lista: acrescente {"id", "origem": "felipe"} (o Felipe aprovou).
+   - Linha em "Aprovado" e id ainda ausente da lista: acrescente {"id", "origem": "felipe", "legenda": <Legenda da linha, se houver>} (o Felipe aprovou). Se o item já está na lista sem "legenda" e a linha agora tem Legenda, atualize o item com ela.
    - Se "postar" é true no config: nas linhas em "Aprovado" que ainda não estão "Postado", Agente atual = "Postador". Se "postar" é false, NÃO mude o Agente atual (senão a Ponte fica acordando à toa).
    - Se "auto_aprovar" é true no config: linhas em "Revisão Felipe" com Nota de qualidade >= nota_minima do config e com fila/resultados.json[id].etapa = "Revisão Felipe" e obs sem a palavra "indisponível": Etapa = "Aprovado", Agente atual = "Postador", e acrescente {"id", "origem": "auto"}. Se "auto_aprovar" é false: nunca aprove sozinho.
 C) TREINO (decisões do Felipe). fila/decisoes.json: id -> {"felipe": "Aprovado" ou "Reprovado", "nota": Nota de qualidade, "motivo": Motivo da reprovação se houver}.

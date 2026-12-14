@@ -81,7 +81,10 @@ def treino(decisoes, cfg):
 
 
 # ---------------- Legenda ----------------
-def legenda(titulo, roteiro, cfg):
+def legenda(titulo, roteiro, cfg, pronta=""):
+    pronta = (pronta or "").strip()
+    if pronta and not PRECO_RE.search(pronta) and len(pronta) <= 2000:
+        return pronta
     sec = parse_roteiro(roteiro)
     gancho = sem_preco(sec.get("GANCHO", "")).strip()
     site = cfg.get("site", "").replace("https://", "").rstrip("/")
@@ -94,16 +97,29 @@ def legenda(titulo, roteiro, cfg):
 
 # ---------------- Travas ----------------
 def limites(cfg, postados, agora_):
-    """Janela de horário, teto por dia e intervalo entre posts."""
+    """Horários de postagem, teto por dia e um post por horário."""
     p = []
-    if not cfg.get("janela_inicio", 0) <= agora_.hour < cfg.get("janela_fim", 24):
-        p.append(f"fora da janela de postagem ({cfg.get('janela_inicio')}h às {cfg.get('janela_fim')}h)")
     datas = sorted(dt.datetime.fromisoformat(v["em"]).astimezone(BRT) for v in postados.values() if v.get("em"))
     hoje = [d for d in datas if d.date() == agora_.date()]
-    if len(hoje) >= cfg.get("max_por_dia", 3):
-        p.append(f"já postou {len(hoje)} hoje (teto {cfg.get('max_por_dia', 3)})")
-    if datas and (agora_ - datas[-1]).total_seconds() < cfg.get("intervalo_min_horas", 3) * 3600:
-        p.append("último post foi há pouco (intervalo mínimo)")
+    if len(hoje) >= cfg.get("max_por_dia", 5):
+        p.append(f"já postou {len(hoje)} hoje (teto {cfg.get('max_por_dia', 5)})")
+    horarios = cfg.get("horarios")
+    if horarios:
+        tol = dt.timedelta(minutes=cfg.get("tolerancia_min", 45))
+        slot = None
+        for h in horarios:
+            ini = agora_.replace(hour=int(h[:2]), minute=int(h[3:5]), second=0, microsecond=0)
+            if ini <= agora_ < ini + tol:
+                slot = ini
+        if slot is None:
+            p.append("fora dos horários de postagem (" + ", ".join(horarios) + ")")
+        elif any(slot <= d < slot + tol for d in hoje):
+            p.append("já postou neste horário")
+    else:
+        if not cfg.get("janela_inicio", 0) <= agora_.hour < cfg.get("janela_fim", 24):
+            p.append(f"fora da janela de postagem ({cfg.get('janela_inicio')}h às {cfg.get('janela_fim')}h)")
+        if datas and (agora_ - datas[-1]).total_seconds() < cfg.get("intervalo_min_horas", 3) * 3600:
+            p.append("último post foi há pouco (intervalo mínimo)")
     return p
 
 
@@ -136,7 +152,7 @@ def avaliar(item, cfg, ctx):
         p.append(f"nota {nota} abaixo de {cfg.get('nota_minima', 8)}")
     if not VIDEO_RE.match(res.get("video") or ""):
         p.append("link do vídeo inválido (não é uma Release do GitHub)")
-    cap = legenda(ped.get("titulo", ""), ped.get("roteiro", ""), cfg)
+    cap = legenda(ped.get("titulo", ""), ped.get("roteiro", ""), cfg, item.get("legenda", ""))
     if PRECO_RE.search(cap) or PRECO_RE.search(ped.get("roteiro", "")):
         p.append("preço ou 'barato' no texto (proibido)")
     if not parse_roteiro(ped.get("roteiro", "")).get("GANCHO"):
@@ -212,7 +228,7 @@ def postar_via_make(hook, url, cap, item):
 
 def publicar_no_instagram(item, ped, res, cfg):
     """Devolve (media_id, permalink). Só roda depois de todas as travas."""
-    cap = legenda(ped["titulo"], ped["roteiro"], cfg)
+    cap = legenda(ped["titulo"], ped["roteiro"], cfg, item.get("legenda", ""))
     if os.getenv("FAKE_IG"):
         return "fake-" + item["id"][:8], "https://instagram.com/reel/fake/"
     repo_video, tag, nome = VIDEO_RE.match(res["video"]).groups()
@@ -280,7 +296,7 @@ def rodar(seco=False):
             log(f"- pulei '{titulo}': " + "; ".join(probs))
             continue
         if seco:
-            log(f"SECO: postaria '{titulo}'.\nLegenda:\n{legenda(titulo, pedidos[item['id']]['roteiro'], cfg)}")
+            log(f"SECO: postaria '{titulo}'.\nLegenda:\n{legenda(titulo, pedidos[item['id']]['roteiro'], cfg, item.get('legenda', ''))}")
             return {"acao": "seco", "id": item["id"]}
         log(f"Postando '{titulo}'...")
         try:
