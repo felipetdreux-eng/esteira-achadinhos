@@ -14,7 +14,7 @@ Cada vídeo leva nota de 0 a 10. Abaixo de 7, ou com qualquer item ELIMINATÓRIO
 8. Mais de um produto ou mais de uma promessa no mesmo vídeo.
 
 ## O que dá nota (somando até 10)
-- Gancho (0 a 3): curto (até 10 palavras), fala do problema ou do resultado, cria vontade de ver o resto. Um dos 4 tipos: problema direto, resultado primeiro, preço surpresa, contraintuitivo.
+- Gancho (0 a 3): curto (até 10 palavras), fala do problema ou do resultado, cria vontade de ver o resto. Um dos 4 tipos: problema direto, resultado primeiro, curiosidade concreta, contraintuitivo (nunca com preço).
 - Produto e demonstração (0 a 3): produto ocupa boa parte da tela o vídeo todo; várias fotos ou ângulos trocando a cada 2 a 3 segundos; dá pra entender pra que serve sem som.
 - Benefício (0 a 2): um benefício concreto e verdadeiro, dito de um jeito simples, do dia a dia.
 - Fechamento (0 a 1): chamada clara pro link na bio e pedido pra seguir a página no final.

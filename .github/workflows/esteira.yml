@@ -92,12 +92,22 @@ jobs:
           SHARD: ${{ matrix.parte }}
           NSHARDS: ${{ needs.planejar.outputs.n }}
         run: python pipeline.py --fila
-      - uses: actions/upload-artifact@v4
+      - name: Guardar resultado desta parte (sem artefato, a cota do GitHub estourou)
         if: always()
-        with:
-          name: parte-${{ matrix.parte }}
-          path: fila/parte-${{ matrix.parte }}.json
-          if-no-files-found: ignore
+        run: |
+          f=fila/parte-${{ matrix.parte }}.json
+          [ -f "$f" ] || exit 0
+          mkdir -p fila/partes
+          mv "$f" fila/partes/
+          git config user.name "esteira-bot"
+          git config user.email "esteira-bot@users.noreply.github.com"
+          git add fila/partes
+          for i in 1 2 3 4 5 6 7 8; do
+            git commit -qm "Parte ${{ matrix.parte }}" 2>/dev/null || true
+            git pull --rebase -q && git push -q && exit 0
+            sleep $((RANDOM % 6 + 2))
+          done
+          exit 1
 
   juntar:
     needs: trabalhar
@@ -105,22 +115,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          path: partes
-          pattern: parte-*
-          merge-multiple: true
+      - run: git pull -q --rebase
       - name: Juntar resultados
         run: |
           python3 - <<'PY'
           import json, glob, pathlib
           arq = pathlib.Path("fila/resultados.json")
           res = json.loads(arq.read_text()) if arq.exists() else {}
-          for f in sorted(glob.glob("partes/*.json")):
+          for f in sorted(glob.glob("fila/partes/*.json")):
               res.update(json.loads(pathlib.Path(f).read_text()))
           arq.write_text(json.dumps(res, ensure_ascii=False, indent=2))
           PY
           git config user.name "esteira-bot"
           git config user.email "esteira-bot@users.noreply.github.com"
+          git rm -q -r --cached fila/partes 2>/dev/null || true
+          rm -rf fila/partes
           git add fila/resultados.json
           git diff --cached --quiet || (git commit -m "Resultados da esteira" && git pull --rebase -q && git push)
