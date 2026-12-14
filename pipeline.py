@@ -236,6 +236,39 @@ def baixar(url, destino):
     return None
 
 
+MAX_FOTOS = 8   # fotos distintas por vídeo
+MIN_LADO = 400  # lado menor mínimo (px); menor que isso fica borrado em 1080x1920
+
+
+def hash_foto(path):
+    """(lado menor, hash 8x8 da foto) ou None se o Pillow não estiver instalado."""
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            lado = min(im.size)
+            g = im.convert("L").resize((8, 8))
+        px = list(g.getdata())
+        med = sum(px) / 64
+        return lado, sum(1 << i for i, v in enumerate(px) if v > med)
+    except Exception:
+        return None
+
+
+def parecidas(a, b, limite=6):
+    """Duas fotos com no máximo `limite` bits de diferença no hash são a mesma foto."""
+    return bin(a ^ b).count("1") <= limite
+
+
+def plano_trocas(dur, n_visuais, ideal_s=2.2, max_s=3.4):
+    """(trocas, fatia): uma cena nova a cada ~2,2 s, sem repetir foto enquanto houver foto nova.
+    Faltou foto: cada cena dura mais (até 3,4 s) em vez de repetir; só repete se passar disso."""
+    ideal = max(2, round(dur / ideal_s))
+    trocas = max(2, min(ideal, n_visuais))
+    if dur / trocas > max_s:
+        trocas = -(-int(dur * 1000) // int(max_s * 1000))
+    return trocas, dur / trocas
+
+
 def fotos_do_pedido(p, tmp):
     urls = [p.get("imagem") or ""] + re.split(r"\s+", p.get("imagens_extras") or "")
     urls = [u for u in urls if u.startswith(("http", "//"))]
@@ -246,12 +279,19 @@ def fotos_do_pedido(p, tmp):
                               html)[:1]
         except requests.RequestException:
             pass
-    fotos = []
+    fotos, hashes = [], []
     for i, u in enumerate(dict.fromkeys(urls)):
         f = baixar(u, tmp / f"foto{i}.img")
-        if f:
-            fotos.append(f)
-        if len(fotos) == 5:
+        if not f:
+            continue
+        h = hash_foto(f)
+        if h is not None and (h[0] < MIN_LADO or any(parecidas(h[1], x) for x in hashes)):
+            log("  foto descartada (pequena ou repetida):", u[:70])
+            continue
+        if h is not None:
+            hashes.append(h[1])
+        fotos.append(f)
+        if len(fotos) == MAX_FOTOS:
             break
     return fotos
 
@@ -298,23 +338,24 @@ def clipe_foto(still, dur, destino):
 
 def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
     dur = duracao(audio) + 0.9
-    trocas = max(2, round(dur / 2.2))  # troca de foto a cada ~2,2s
-    fatia = dur / trocas
     stills = []
     for i, f in enumerate(fotos):
         st = tmp / f"still{i}.png"
         still_foto(f, st)
         stills.append(st)
-    if len(stills) < 3:  # poucas fotos: cria closes (cima, meio, baixo) pra o vídeo não ficar parado
-        base_st = stills[0]
-        for j, (yy, nome) in enumerate(((0.18, "cima"), (0.5, "meio"), (0.78, "baixo"))):
-            if len(stills) >= 4:
-                break
+    ideal = max(2, round(dur / 2.2))
+    if len(stills) < min(ideal, 6):  # poucas fotos: closes firmes (cima, meio, baixo), depois das fotos reais
+        reais, j = list(stills), 0
+        posicoes = ((0.18, "cima"), (0.5, "meio"), (0.78, "baixo"))
+        while len(stills) < min(ideal, 6) and j < 3 * len(reais):
+            yy, _ = posicoes[j // len(reais)]
             c = tmp / f"close{j}.png"
-            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base_st), "-vf",
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(reais[j % len(reais)]), "-vf",
                  f"crop=iw/1.45:ih/1.45:(iw-iw/1.45)/2:(ih-ih/1.45)*{yy},scale={2 * W}:{2 * H}",
                  "-frames:v", "1", str(c)])
             stills.append(c)
+            j += 1
+    trocas, fatia = plano_trocas(dur, len(stills))
     clipes = []
     for i in range(trocas):
         c = tmp / f"clipe{i}.mp4"

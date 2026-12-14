@@ -71,7 +71,7 @@ jobs:
           python-version: "3.12"
       - name: Instalar ffmpeg e fonte
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-      - run: pip install -q requests numpy
+      - run: pip install -q requests numpy pillow
       - name: Rodar trabalhador
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

@@ -50,9 +50,9 @@ Seu ângulo (pelo número): 1 e 4 = mais vendidos e em alta; 2 e 5 = virais e no
 Antes: leia o banco (modo view) e não duplique título (leia de novo logo antes de criar cada linha; outros agentes também criam).
 Critérios obrigatórios: explica em 3 segundos; demonstração visual clara; preço até ~R$150; baixo risco de devolução; compra por impulso; tem foto. Descarte eletrônicos, celulares, itens frágeis, roupa justa e calçado. Natal só até 25/12.
 Limite: 6 produtos novos por rodada, no máximo 2 por nicho.
-FOTO obrigatória: URL img.ltwebstatic.com da foto do PRÓPRIO produto, achada pelos resultados de busca/imagens (a Shein bloqueia robô). Procure pelo nome ou pelo código depois de "-p-" no link. Sem foto confiável, troque de produto. Prefira foto com produto em uso, sem texto/medidas/promessa por cima.
+FOTO obrigatória: URL img.ltwebstatic.com da foto do PRÓPRIO produto, achada pelos resultados de busca/imagens (a Shein bloqueia robô). Procure pelo nome ou pelo código depois de "-p-" no link. Sem foto confiável, troque de produto. Fotos do vídeo: 1 principal + no mínimo 3 extras DIFERENTES (não vale a mesma foto em outro tamanho), e pelo menos 2 mostrando o produto SENDO USADO (na mão, no corpo, no cabelo, na casa; foto de modelo ou de cliente vale). Nenhuma com preço, medida, selo ou promessa escrita por cima. Não achou 4 fotos boas com 2 de uso? Troque de produto, não complete com foto repetida.
 Crie a página: Vídeo = nome curto; Etapa = "Pedido"; Agente atual = "Roteirista"; Esteira = "A · Casa" (casa) ou "B · Beleza e moda" (beleza e moda); Nicho; Plataforma = "Shein";
-Link do produto (URL real; sem link confiável, NÃO crie); Imagem do produto; Imagens extras (até 4 do mesmo produto, uma por linha); Preço só se visível; Comissão = "a confirmar no painel Shein"; Por que vale (1 frase concreta).
+Link do produto (URL real; sem link confiável, NÃO crie); Imagem do produto; Imagens extras (de 5 a 7 do mesmo produto, uma por linha; mínimo 3); Preço só se visível; Comissão = "a confirmar no painel Shein"; Por que vale (1 frase concreta).
 Nunca invente link, foto, preço, nota, vendas ou comissão.
 
 ## PONTE

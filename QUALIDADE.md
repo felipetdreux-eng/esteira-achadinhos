@@ -38,3 +38,4 @@ Quando o Felipe reprovar ou elogiar um vídeo, escreva aqui embaixo o motivo em 
 - Voz: usar o estilo e a geração original (sem temperatura, uma tomada); as tentativas de "tom estável" e de 3 tomadas pioraram (Felipe 13/12).
 - Efeitos sonoros: só UM, no gancho, e é o único que pode ser alto. Trilha baixa, sem efeito nas trocas de foto. Edição limpa, sem excesso.
 - Preço: nunca falar nem escrever preço no vídeo (o valor muda e pode divergir do anúncio). Se aparecer preço na fala ou na tela, é eliminatório.
+- 13/12 Felipe: quer mais fotos por vídeo e o produto sendo usado. Menos de 4 fotos diferentes, ou nenhuma mostrando uso, limita "Produto e demonstração" a 1 de 3. Mesma foto reaparecendo na sequência desconta. Preço escrito dentro da foto conta como preço na tela (eliminatório).
