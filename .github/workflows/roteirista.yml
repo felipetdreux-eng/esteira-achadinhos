@@ -53,3 +53,7 @@ jobs:
           git push
           # push feito pelo próprio workflow não dispara outro: chama a esteira na mão
           gh workflow run esteira.yml
+      - name: Preencher roteiro e legenda no Notion (precisa do segredo NOTION_TOKEN)
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: python notion_sync.py || true

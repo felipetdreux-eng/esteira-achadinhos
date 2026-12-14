@@ -132,3 +132,10 @@ jobs:
           rm -rf fila/partes
           git add fila/resultados.json
           git diff --cached --quiet || (git commit -m "Resultados da esteira" && git pull --rebase -q && git push)
+      - name: Passar resultados pro Notion (precisa do segredo NOTION_TOKEN)
+        if: always()
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          pip install -q requests
+          python notion_sync.py || true
