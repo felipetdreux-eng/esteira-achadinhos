@@ -62,6 +62,7 @@ VOLTA: leia fila/resultados.json (chave = id da página; valor: etapa, audio, vi
 IDA: linhas com Etapa = "Gerando voz" (no máximo 18). Em fila/pedidos.json (lista), para cada id ainda ausente acrescente:
   {"id": <id com hífens>, "titulo": <Vídeo>, "esteira": <Esteira>, "roteiro": <Roteiro completo>, "link_produto": <Link do produto>, "imagem": <Imagem do produto ou "">, "imagens_extras": <Imagens extras ou "">}
   e mude a linha para Etapa = "Editando", Agente atual = "Editor".
+RECUPERAR (resultado perdido): linha em "Editando" há mais de 40 min cujo id NÃO está em fila/resultados.json: remova o id de fila/pedidos.json e mude a linha para "Gerando voz", Agente atual = "Voz"; a IDA logo abaixo a reenvia e o push dispara de novo as trabalhadoras. Sem isso a esteira inteira fica parada esperando um vídeo que nunca volta.
 Se uma linha voltar a "Gerando voz" depois de reprovada (id já na lista), remova o item antigo de pedidos.json e de resultados.json e acrescente de novo.
 Lista com mais de 120 itens: corte os mais antigos.
 Se algo mudou: commit só de fila/pedidos.json e fila/resultados.json ("Ponte: N pedido(s) novo(s)") e push na main (dispara as 3 trabalhadoras). Push recusado: git pull --rebase e tente uma vez. Nada mudou: sem commit.

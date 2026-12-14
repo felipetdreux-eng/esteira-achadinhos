@@ -50,5 +50,12 @@ class Duplicadas(unittest.TestCase):
             self.assertLess(p.hash_foto(foto("p.png", (0, 0, 9, 9), tam=(300, 300)))[0], p.MIN_LADO)
 
 
+class Partes(unittest.TestCase):
+    def test_um_trabalhador_no_actions_tambem_grava_parte(self):
+        self.assertTrue(p.usa_parte(1, em_actions=True))
+        self.assertTrue(p.usa_parte(5, em_actions=False))
+        self.assertFalse(p.usa_parte(1, em_actions=False))
+
+
 if __name__ == "__main__":
     unittest.main()

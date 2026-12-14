@@ -564,14 +564,25 @@ def processar(p, tmp, fake_tts=False):
     return audio, video, r
 
 
+def usa_parte(nshards, em_actions=None):
+    """No GitHub Actions todo trabalhador (mesmo se for só 1) grava fila/parte-N.json, que o job
+    'juntar' recolhe. Antes, com 1 só trabalhador o resultado ia pra fila/resultados.json dentro do
+    runner e se perdia (o vídeo ficava preso em 'Editando')."""
+    if em_actions is None:
+        em_actions = os.getenv("GITHUB_ACTIONS") == "true"
+    return nshards > 1 or em_actions
+
+
 def rodar_fila():
     fila = Path("fila")
     pedidos = json.loads((fila / "pedidos.json").read_text(encoding="utf-8"))
     res_arq = fila / "resultados.json"
     resultados = json.loads(res_arq.read_text(encoding="utf-8")) if res_arq.exists() else {}
     novos = [p for p in pedidos if p["id"] not in resultados][:MAX_VIDEOS]
+    em_partes = usa_parte(NSHARDS)
     if NSHARDS > 1:
         novos = novos[SHARD::NSHARDS]
+    if em_partes:
         resultados = {}  # cada trabalhador devolve só os seus; o job final junta tudo
     log(f"trabalhador {SHARD + 1}/{NSHARDS}: {len(novos)} pedido(s)")
     feitos = []
@@ -594,7 +605,7 @@ def rodar_fila():
             for p, audio, video, r in feitos:
                 r["audio"], r["video"] = link(audio.name), link(video.name)
                 resultados[p["id"]] = r
-    if NSHARDS > 1:
+    if em_partes:
         res_arq = fila / f"parte-{SHARD}.json"
     res_arq.write_text(json.dumps(resultados, ensure_ascii=False, indent=2), encoding="utf-8")
     log(json.dumps({"feitos": len(feitos), "total_resultados": len(resultados)}))
