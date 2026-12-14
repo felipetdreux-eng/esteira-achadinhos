@@ -74,14 +74,14 @@ class T(unittest.TestCase):
         (self.d / "postados.json").write_text(json.dumps({"x": {"em": "2026-12-14T09:30:00-03:00"}}))
         self.assertEqual(self.rodar(), "limite")
 
-    def test_nota_baixa(self):
+    def test_nota_baixa_mas_felipe_aprovou(self):
         self.res["nota"] = 7.0
-        self.assertEqual(self.rodar(), "nenhum")
+        self.assertEqual(self.rodar(), "postou")
 
-    def test_sem_revisao_ia(self):
+    def test_sem_revisao_ia_mas_felipe_aprovou(self):
         self.res["obs"] = "Revisão por IA indisponível nesta rodada (só regras automáticas)."
         self.res.pop("nota")
-        self.assertEqual(self.rodar(), "nenhum")
+        self.assertEqual(self.rodar(), "postou")
 
     def test_auto_sem_treino(self):
         self.apr[0]["origem"] = "auto"

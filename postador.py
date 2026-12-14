@@ -146,7 +146,9 @@ def avaliar(item, cfg, ctx):
     nota = res.get("nota")
     if res.get("etapa") != "Revisão Felipe":
         p.append("a Qualidade não aprovou este vídeo")
-    if not isinstance(nota, (int, float)) or "indisponível" in (res.get("obs") or "").lower():
+    if origem == "felipe":
+        pass  # o Felipe viu o vídeo e aprovou: vale mais que a nota da IA
+    elif not isinstance(nota, (int, float)) or "indisponível" in (res.get("obs") or "").lower():
         p.append("revisão por IA não rodou de verdade")
     elif nota < cfg.get("nota_minima", 8):
         p.append(f"nota {nota} abaixo de {cfg.get('nota_minima', 8)}")

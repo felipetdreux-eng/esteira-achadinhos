@@ -1,5 +1,5 @@
 {
-  "postar": false,
+  "postar": true,
   "auto_aprovar": false,
   "max_por_dia": 5,
   "nota_minima": 8,
