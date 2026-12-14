@@ -46,6 +46,10 @@ Regras: NUNCA falar nem escrever preço, valor, "barato", "menos de X reais" ou 
 sem palavrão, sem travessão, sem "incrível", "revolucionário", "alavancar", "jornada". Sem promessa falsa, exagero de saúde, cura ou prova social inventada.
 Se faltar dado (Imagem do produto vazia) ou o link for suspeito: Etapa = "Reprovado" e explique em "Motivo da reprovação".
 
+## CASCATA (Felipe pediu: agentes começam quando há trabalho, sem esperar horário)
+Ao terminar um trabalho (antes de responder "Sem trabalho agora"), releia o quadro leve (modo view, só Vídeo/Etapa/Agente atual/Atualizado/Por que vale/Legenda). Se ainda sobra trabalho que você não vai fazer sozinho nesta rodada (ex.: 3 ou mais linhas em Pedido, voz parada, legenda faltando, estoque baixo), acorde outros agentes com fire_trigger (conector Claude_Code_Remote; ToolSearch "select:mcp__claude-code-remote__fire_trigger,mcp__claude-code-remote__list_triggers"), no máximo 3 por rodada, texto "Cascata: <trabalho>".
+Regras: só acorde agentes "Agente N" desta esteira, nunca a si mesmo, nunca um que esteja ocupado (list_triggers: last_run sem finished_at e fired_at de menos de 40 min). Roteirizar e garimpar: Agentes 2, 3, 5, 6, 7, 8, 9. Ponte e legenda: Agentes 10, 11, 12. Se uma mensagem "Cascata:" ou "Despacho:" te acordou, faça esse trabalho. Não acorde ninguém se não sobrou trabalho: é isso que impede loop. Cascata nunca passa de 2 gerações seguidas (se você foi acordado por cascata, acorde no máximo 1 agente).
+
 ## LIBERDADE DOS AGENTES (Felipe liberou em 14/12)
 Tudo que melhora o desempenho da esteira vale: reordenar o trabalho, pular o que trava, usar qualquer fonte pública de foto e produto, escrever a legenda, anotar o que aprendeu em fila/notas.md. Continua proibido: segredos e chaves, mexer em config/postagem.json, postar, preço no vídeo ou legenda, contornar login, captcha ou bloqueio de site, e clonar voz de pessoa real.
 
