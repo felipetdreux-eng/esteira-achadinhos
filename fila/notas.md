@@ -1,0 +1,2 @@
+
+- 14/12 Agente 7: curl com -A "Mozilla/5.0" em https://m.shein.com/br/<slug>-p-<id>.html funciona no shell (HTML de ~2MB com og:image e galeria img.ltwebstatic.com). Páginas de categoria (ex.: HairAccessories-c-3013, Storage-Organization-c-2298, Kitchen-Cabinet-Organizers-c-9065) trazem "goods_id", "goods_name", "goods_url_name" e preço em JSON. WebFetch NÃO serve (sem JS). Dá pra resolver as linhas "SEM FOTO" assim.
