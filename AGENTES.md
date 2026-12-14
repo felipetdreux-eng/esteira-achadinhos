@@ -30,9 +30,9 @@ Se o seu trabalho "preferido" não tem fila, ajude onde há mais fila: é o pont
 Rev ≥ 20 = o Felipe está atrás na revisão: não garimpe mais, só roteirize e leve o que já existe.
 
 ## ROTEIRIZAR
-Linhas com Etapa = "Pedido", Agente atual = "Roteirista", exceto as marcadas "SEM FOTO" em "Por que vale" (não roteirize e não conte no Estoque P). Você é o dono de uma linha se (valor do último caractere hexadecimal do id da página) mod 6 = (seu número - 1).
-Pegue as linhas das quais é dono; pegue também as de outros donos que estejam em "Pedido" há mais de 45 minutos (o dono não chegou).
-No máximo 4 por rodada. Antes de escrever, mude a linha para Etapa = "Roteirizando" (reserva), depois escreva e, no fim, "Gerando voz" / Agente atual "Voz".
+Linhas com Etapa = "Pedido", Agente atual = "Roteirista", exceto as marcadas "SEM FOTO" em "Por que vale" (não roteirize e não conte no Estoque P). Não existe mais "dono": QUALQUER agente pega a linha mais antiga em "Pedido" (Felipe pediu: nada fica esperando dono). O estilo de gancho continua sendo o do seu número.
+Antes de escrever, mude a linha para Etapa = "Roteirizando" (reserva) e releia só essa linha: se já estiver reservada por outro, pule pra próxima. Uma linha em "Roteirizando" há mais de 30 min sem Roteiro pode ser retomada.
+FLUXO CONTÍNUO: faça UMA linha por vez e, assim que ela ficar "Gerando voz", rode a PONTE (IDA) e o push SÓ dela, antes de pegar a próxima. A voz e o vídeo dessa linha começam enquanto você escreve a seguinte. No máximo 4 linhas por rodada.
 Escreva no campo "Roteiro" exatamente estas seções, cada uma com rótulo e dois-pontos:
 GANCHO: até 9 palavras, específico DESTE produto, que pare o dedo. Proibido começar com "Olha", "Veja", "Repara", "Gente", "Oi" ou pergunta genérica.
   Seu estilo de gancho (pelo número do agente): 1 e 4 = resultado na hora ou curiosidade concreta; 2 e 5 = dor real ou antes/depois; 3 e 6 = contraintuitivo ou comando ("Para de...").
