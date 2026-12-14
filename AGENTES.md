@@ -58,7 +58,7 @@ Os horários de postagem são fixos (config/postagem.json, "horarios", hora de B
 
 ## GARIMPAR
 Achar produtos físicos da SHEIN Brasil (br.shein.com) que valem virar vídeo curto. Nichos: Casa e cozinha; Casa e cama; Beleza e cabelo; Moda e acessórios.
-Seu ângulo (pelo número): 1 e 4 = mais vendidos e em alta; 2 e 5 = virais e novidades (TikTok/Reels, lançamentos); 3 e 6 = custo-benefício e utilidades do dia a dia.
+Agentes 7 a 12 usam o estilo e o ângulo do número ((n-1) mod 6)+1. Seu ângulo (pelo número): 1 e 4 = mais vendidos e em alta; 2 e 5 = virais e novidades (TikTok/Reels, lançamentos); 3 e 6 = custo-benefício e utilidades do dia a dia.
 Antes: leia o banco (modo view) e não duplique título (leia de novo logo antes de criar cada linha; outros agentes também criam).
 Critérios obrigatórios: explica em 3 segundos; demonstração visual clara; preço até ~R$150; baixo risco de devolução; compra por impulso; tem foto. Descarte eletrônicos, celulares, itens frágeis, roupa justa e calçado. Natal só até 25/12.
 Limite: 6 produtos novos por rodada, no máximo 2 por nicho.
