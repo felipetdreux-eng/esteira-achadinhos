@@ -230,5 +230,48 @@
     "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153540-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153540-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.mp4"
+  },
+  "436539a7-214d-81b8-9926-c124c4adb938": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7.5,
+    "gancho_tipo": "problema",
+    "obs": "Uso de imagem de catálogo com medidas e texto em inglês no terceiro quadro.; Quase nenhuma variação de movimento entre 0,3s e 1,5s, deixando o ritmo lento.; A primeira linha do texto na tela não incluiu a palavra-chave do produto. | Gancho sugerido: Chega de brigar com sacola bagunçada na sua gaveta.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192741-t0/dispensador-de-sacolas-plasticas-de-parede.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192741-t0/dispensador-de-sacolas-plasticas-de-parede.mp4"
+  },
+  "436539a7-214d-815b-8748-ca9e87585e35": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5.5,
+    "gancho_tipo": "problema",
+    "obs": "Foto de catálogo no meio do vídeo com texto em inglês cortado e montagem dividida.; Sem movimento entre 0,3s e 1,5s (imagem parada repetida).; Texto do gancho na tela não contém a palavra-chave do produto ('suporte'). | Gancho sugerido: Chega de rolo de papel toalha caindo pela bancada.",
+    "motivo": "Qualidade: IA eliminatório: Texto da tela cortado (texto em inglês de catálogo cortado na lateral do quadro).; IA: nota 5.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192645-t1/suporte-vertical-inox-pra-papel-toalha-e-filme.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192645-t1/suporte-vertical-inox-pra-papel-toalha-e-filme.mp4"
+  },
+  "436539a7-214d-8149-884b-dbcabd8acdb0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192555-t2/escova-pra-definir-cachos-com-fita.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192555-t2/escova-pra-definir-cachos-com-fita.mp4"
+  },
+  "436539a7-214d-818a-ae22-d371322b9d7b": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192635-t3/organizador-giratorio-de-maquiagem-em-acrilico.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192635-t3/organizador-giratorio-de-maquiagem-em-acrilico.mp4"
+  },
+  "436539a7-214d-8171-a402-d543ea5a9f19": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6.0,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto sendo usado no cabelo, limitando a nota de demonstração.; A primeira linha do texto na tela não contém a palavra-chave do produto.; Falta dinamismo visual, mantendo a mesma foto estática no início. | Gancho sugerido: Mude seu penteado em três segundos com essas presilhas",
+    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.mp4"
   }
 }
