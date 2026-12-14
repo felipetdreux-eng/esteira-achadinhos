@@ -30,6 +30,7 @@ jobs:
       - run: pip install -q requests
       - name: Postar
         env:
+          MAKE_WEBHOOK_URL: ${{ secrets.MAKE_WEBHOOK_URL }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           PAGES_TOKEN: ${{ secrets.PAGES_TOKEN }}

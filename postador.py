@@ -63,7 +63,7 @@ class ErroPost(Exception):
 
 def esconder(txt):
     """Tira tokens de qualquer mensagem de erro antes de ela ir pro log."""
-    for nome in ("IG_TOKEN", "PAGES_TOKEN"):
+    for nome in ("IG_TOKEN", "PAGES_TOKEN", "MAKE_WEBHOOK_URL"):
         v = os.getenv(nome)
         if v:
             txt = txt.replace(v, "***")
@@ -198,6 +198,18 @@ def esperar_url(url, tentativas=40):
     raise ErroPost("o vídeo não ficou público a tempo (Pages demorou ou não está ligado)")
 
 
+def postar_via_make(hook, url, cap, item):
+    """Manda o vídeo e a legenda pro fluxo do Make, que posta o Reel. Espera o Make baixar o vídeo."""
+    try:
+        r = requests.post(hook, json={"video_url": url, "caption": cap, "id": item["id"]}, timeout=60)
+    except requests.RequestException as e:
+        raise ErroPost(esconder(f"rede (Make): {e}")) from None
+    if r.status_code != 200:
+        raise ErroPost(esconder(f"Make recusou: HTTP {r.status_code} {r.text[:200]}"))
+    time.sleep(int(os.getenv("MAKE_ESPERA", "240")))
+    return "make-" + item["id"][:8]
+
+
 def publicar_no_instagram(item, ped, res, cfg):
     """Devolve (media_id, permalink). Só roda depois de todas as travas."""
     cap = legenda(ped["titulo"], ped["roteiro"], cfg)
@@ -207,7 +219,8 @@ def publicar_no_instagram(item, ped, res, cfg):
     midia = os.environ["MIDIA_REPO"]
     token_midia = os.environ["PAGES_TOKEN"]
     dono, nome_repo = midia.split("/")
-    ig_id = os.environ["IG_USER_ID"]
+    hook = os.getenv("MAKE_WEBHOOK_URL")
+    ig_id = None if hook else os.environ["IG_USER_ID"]
     with tempfile.TemporaryDirectory() as t:
         subprocess.run(["gh", "release", "download", tag, "--repo", repo_video, "--pattern", nome,
                         "--dir", t], check=True)
@@ -215,6 +228,8 @@ def publicar_no_instagram(item, ped, res, cfg):
             trocar_midia(midia, token_midia, Path(t) / nome)
             url = f"https://{dono}.github.io/{nome_repo}/{nome}"
             esperar_url(url)
+            if hook:
+                return postar_via_make(hook, url, cap, item), ""
             c = ig("POST", f"{ig_id}/media", data={"media_type": "REELS", "video_url": url,
                                                    "caption": cap, "share_to_feed": "true"})["id"]
             for _ in range(60):
