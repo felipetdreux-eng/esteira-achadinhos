@@ -117,5 +117,48 @@
     "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223907/oculos-de-sol-redondo-retro-uv400.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223907/oculos-de-sol-redondo-retro-uv400.mp4"
+  },
+  "435539a7-214d-8188-8035-fa361980bdec": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 2,
+    "gancho_tipo": "preço",
+    "obs": "Preço mencionado na narração, o que é estritamente proibido e eliminatório.; Gancho estruturado em cima de preço em vez de dor, resultado ou curiosidade.; O texto inicial na tela não resumiu o gancho nem apresentou o produto. | Gancho sugerido: O kit em aço inox perfeito para você presentear.",
+    "motivo": "Qualidade: IA eliminatório: Preço falado na narração; IA: nota 2 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015727-t0/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015727-t0/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.mp4"
+  },
+  "436539a7-214d-8161-a191-c29bdcfbe8f1": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 7.5,
+    "gancho_tipo": "problema",
+    "obs": "A primeira linha do texto na tela não traz a palavra-chave do produto (garra).; Faltou demonstrar o movimento real de prender o cabelo, limitando-se a fotos com ele já pronto.; Os dois primeiros quadros são idênticos, faltando dinamismo no início. | Gancho sugerido: Seu coque vive soltando? Essa garra segura o dia todo.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015649-t1/garra-de-cabelo-ambar-com-esferas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015649-t1/garra-de-cabelo-ambar-com-esferas.mp4"
+  },
+  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015547-t2/organizador-2-andares-com-gaveta-deslizante.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015547-t2/organizador-2-andares-com-gaveta-deslizante.mp4"
+  },
+  "436539a7-214d-8187-9c6e-e985228b0f53": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6.8,
+    "gancho_tipo": "problema",
+    "obs": "Uso de apenas uma foto estática recortada ao longo do vídeo, sem atingir o mínimo de 4 fotos diferentes.; O primeiro texto da tela não resume o gancho nem traz a palavra-chave 'colar'.; Edição no meio do vídeo usa corte dividido da mesma foto, empobrecendo a demonstração. | Gancho sugerido: Sua bijuteria sempre escurece? Você precisa ver esse colar.",
+    "motivo": "Qualidade: IA: nota 6.8 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t3/colar-longo-em-y-com-duas-camadas-dourado.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t3/colar-longo-em-y-com-duas-camadas-dourado.mp4"
+  },
+  "436539a7-214d-818c-8956-f4dbc3968aff": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t4/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t4/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.mp4"
   }
 }
