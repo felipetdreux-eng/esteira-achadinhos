@@ -1,6 +1,6 @@
 {
   "postar": true,
-  "auto_aprovar": false,
+  "auto_aprovar": true,
   "max_por_dia": 20,
   "nota_minima": 8,
   "treino_min_videos": 20,
