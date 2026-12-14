@@ -14,12 +14,7 @@
     "#achadinhosshein",
     "#publi"
   ],
-  "horarios": [
-    "09:00",
-    "12:00",
-    "15:00",
-    "18:00",
-    "20:00"
-  ],
-  "tolerancia_min": 45
+  "janela_inicio": 9,
+  "janela_fim": 23,
+  "intervalo_min_horas": 0.5
 }

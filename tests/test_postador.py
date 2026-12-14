@@ -44,7 +44,7 @@ class T(unittest.TestCase):
         self.assertEqual(self.rodar(), "limite")  # mesmo dia, menos de 3h depois
 
     def test_entre_horarios(self):
-        os.environ["FAKE_NOW"] = "2026-12-14T10:00:00-03:00"
+        os.environ["FAKE_NOW"] = "2026-12-14T07:00:00-03:00"  # antes da janela das 9h
         self.assertEqual(self.rodar(), "limite")
 
     def test_cada_horario_um_post(self):
