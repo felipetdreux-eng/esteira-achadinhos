@@ -1,0 +1,12 @@
+{
+  "437539a7-214d-81d6-b8a5-f0f248263bfe": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 3,
+    "gancho_tipo": "problema",
+    "obs": "O vídeo utiliza apenas fotos de catálogo, sem mostrar o produto sendo usado.; A promessa de 'dobrar até caber na bolsa' não é demonstrada, apenas citada.; Falta ritmo dinâmico e demonstração real do produto em uso. | Gancho sugerido: Cansada de gastar com sacola plástica no mercado?",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA eliminatório: Mais de um produto ou mais de uma promessa no mesmo vídeo; IA: nota 3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183830-t5/sacola-dobravel-reutilizavel-pra-compras.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183830-t5/sacola-dobravel-reutilizavel-pra-compras.mp4"
+  }
+}
