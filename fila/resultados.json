@@ -686,5 +686,25 @@
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165609-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165609-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
+  },
+  "437539a7-214d-8116-9d15-f4270be51bed": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto sendo usado no cabelo, pescoço ou bolsa.; Imagens estáticas repetidas sem ritmo dinâmico ou variação de ângulos.; Falta pedido explícito para seguir a página por ter mais achados. | Gancho sugerido: Olha esse lenço que você usa de três jeitos",
+    "motivo": "Qualidade: duração 7.2s fora de 10 a 30s; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-172315-t0/lenco-de-seda-90x90-pra-cabelo-pescoco-e-bolsa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-172315-t0/lenco-de-seda-90x90-pra-cabelo-pescoco-e-bolsa.mp4"
+  },
+  "437539a7-214d-814d-a9ec-c324bc13ac24": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real de uso com mais fotos variadas.; O vídeo repete a mesma imagem estática no começo.; Falta dinamismo e troca rápida de ângulos do produto. | Gancho sugerido: Para de andar com carteira que estufa o bolso!",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-172411-t1/carteira-slim-porta-cartao-pequena.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-172411-t1/carteira-slim-porta-cartao-pequena.mp4"
   }
 }
