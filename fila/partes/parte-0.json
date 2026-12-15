@@ -1,0 +1,21 @@
+{
+  "437539a7-214d-8138-98c9-ed9daa7ad6f5": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6.5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta variação de quadros no início, repetindo a mesma imagem nos primeiros segundos.; Uso de foto estilo catálogo com linhas de medidas visíveis na metade do vídeo.; Poucas demonstrações práticas do produto em uso dinâmico na geladeira. | Gancho sugerido: Esse suporte de geladeira faz o ovo descer sozinho",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/porta-ovos-de-geladeira-4-andares-30-ovos.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/porta-ovos-de-geladeira-4-andares-30-ovos.mp4"
+  },
+  "437539a7-214d-813a-82f0-eb76c16cb32c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Pouca variação de cenas e ângulos nas trocas de imagem; Primeiro plano fica estático de 0,3s até 1,5s sem troca de imagem | Gancho sugerido: Passe roupa em qualquer mesa sem usar tábua pesada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/almofada-de-passar-roupa-dobravel-pra-mesa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/almofada-de-passar-roupa-dobravel-pra-mesa.mp4"
+  }
+}
