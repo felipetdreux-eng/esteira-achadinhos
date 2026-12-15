@@ -1,0 +1,12 @@
+{
+  "437539a7-214d-81a3-91d3-f5769e530837": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Ausência de transição de imagens nos primeiros 1,5 segundos.; Primeiro texto na tela não inclui a palavra-chave do produto.; Demonstração visual estática com pouca diversidade de ângulos. | Gancho sugerido: Evite molhar a pia usando esse tapete de silicone",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142643-t14/tapete-de-silicone-protetor-de-respingo-de-torneir.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142643-t14/tapete-de-silicone-protetor-de-respingo-de-torneir.mp4"
+  }
+}
