@@ -21,7 +21,7 @@ FILA = Path("fila")
 
 
 def cab():
-    return {"Authorization": "Bearer " + os.environ["NOTION_TOKEN"],
+    return {"Authorization": "Bearer " + os.environ["NOTION_TOKEN"].strip(),
             "Notion-Version": VERSAO, "Content-Type": "application/json"}
 
 
