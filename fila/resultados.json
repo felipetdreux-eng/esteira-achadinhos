@@ -1,322 +1,318 @@
 {
-  "435539a7-214d-8119-8f80-e05cba880590": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-8163-add4-f6e60e829a3e": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-81b6-a844-e016ad109a09": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-8199-8d0f-d2e1ee1554f7": {
-    "etapa": "Reprovado",
-    "fotos": 4,
-    "nota": 0,
-    "gancho_tipo": "problema",
-    "obs": "O vídeo mostra presilhas comuns de plástico/acrílico, sem nenhum laço de organza rosa.; O texto na tela contém caracteres corrompidos (quadradinhos após '3' e 'laço').; A tela indica 'Garra de metal' enquanto mostra garras retangulares de plástico fosco. | Gancho sugerido: Cansada de brigar com o cabelo solto no calor?",
-    "motivo": "Qualidade: IA: produto não aparece claro no começo; IA eliminatório: O produto não aparece claro e grande na tela desde o primeiro segundo (o produto do anúncio não aparece em nenhum momento); IA eliminatório: Texto da tela com caracteres quebrados/ilegíveis e diferente do produto mostrado; IA: nota 0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/garra-de-cabelo-laco-organza-rosa.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/garra-de-cabelo-laco-organza-rosa.mp4"
-  },
-  "435539a7-214d-816e-932d-e9dac1c70265": {
-    "etapa": "Reprovado",
-    "fotos": 3,
-    "nota": 4.5,
-    "gancho_tipo": "resultado",
-    "obs": "Uso de prova social sem comprovação na narração.; Foto de catálogo poluída com medidas sobre a imagem principal.; Falta de dinamismo: imagem quase idêntica de 0,3s a 1,5s. | Gancho sugerido: Deixe todos os seus temperos organizados em poucos segundos.",
-    "motivo": "Qualidade: IA eliminatório: 4. Prova social inventada ('nota 5 na página' sem fonte comprovada); IA: nota 4.5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-204332/kit-6-porta-temperos-acrilico.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-204332/kit-6-porta-temperos-acrilico.mp4"
-  },
-  "435539a7-214d-812c-8399-c442ff457e80": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 3.5,
-    "gancho_tipo": "resultado",
-    "obs": "A imagem mostra mais de 10 peças variadas, divergindo do kit de 4 esponjas anunciado.; O vídeo não demonstra a esponja crescendo molhada, quebrando a promessa do gancho.; Fotos estáticas de catálogo sem mostrar aplicação real ou resultado na pele. | Gancho sugerido: Olha o tamanho dessa esponja depois que você molha!",
-    "motivo": "Qualidade: IA eliminatório: Foto que mostra outro produto ou quantidade diferente do que o título diz (mostra dezenas de puffs e esponjas em vez do kit de 4); IA: nota 3.5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-4-esponjas-de-maquiagem.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-4-esponjas-de-maquiagem.mp4"
-  },
-  "435539a7-214d-8167-82a3-ede7d6720b93": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 6.5,
-    "gancho_tipo": "problema",
-    "obs": "Quadro da metade usa imagem de catálogo com texto em inglês sobreposto.; Falta demonstração dinâmica do uso real (enrolar e abotoar), ficando só em fotos estáticas.; O primeiro texto da tela não resume o gancho, apenas nomeia o produto. | Gancho sugerido: Cansada da toalha pesada caindo da sua cabeça?",
-    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/toalha-turbante-de-microfibra-pra-cabelo.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/toalha-turbante-de-microfibra-pra-cabelo.mp4"
-  },
-  "435539a7-214d-813a-88c0-d5e4302ba7b7": {
-    "etapa": "Reprovado",
-    "fotos": 2,
-    "nota": 3.0,
-    "gancho_tipo": "problema",
-    "obs": "O vídeo é apenas uma foto estática de catálogo sem troca de cenas ou demonstração.; A imagem contém promessas proibidas de crescimento capilar e combate à queda.; Não mostra o produto sendo usado de verdade no banho. | Gancho sugerido: Você ainda machuca a cabeça com a unha lavando o cabelo?",
-    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com promessas de crescimento e combate à queda como primeira e única imagem; IA eliminatório: Falta de vídeo ou fotos reais com demonstração do produto; IA: nota 3.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/escova-massageadora-de-couro-cabeludo.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/escova-massageadora-de-couro-cabeludo.mp4"
-  },
-  "435539a7-214d-8147-a0b8-c97cf50ea5ab": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 5.0,
-    "gancho_tipo": "contraintuitivo",
-    "obs": "Uso exclusivo de imagens de catálogo e montagens de estúdio sem fotos reais de uso.; Falta demonstração real do produto saindo do congelador ou sendo aplicado no rosto.; Quase não há variação visual entre 0,3s e 1,5s, quebrando o dinamismo. | Gancho sugerido: Por que você deveria colocar esse rolo no congelador?",
-    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA: nota 5.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/rolo-de-gelo-facial-grande.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/rolo-de-gelo-facial-grande.mp4"
-  },
-  "435539a7-214d-8149-94f0-cf41a3a1f5b5": {
-    "etapa": "Reprovado",
-    "fotos": 2,
-    "nota": 3.0,
-    "gancho_tipo": "preço",
-    "obs": "Texto na tela quebrado e sobreposto no meio do vídeo.; Vídeo estático feito com foto de catálogo, sem demonstração real de uso.; Nenhuma variação de ângulo ou cena entre os quadros. | Gancho sugerido: Cachos de salão sem chapinha gastando menos de dez reais.",
-    "motivo": "Qualidade: IA eliminatório: Texto da tela sobreposto e ilegível no terceiro quadro (Bast R$9,97zetim).; IA: nota 3.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-modelador-de-cachos-sem-calor-de-cetim.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-modelador-de-cachos-sem-calor-de-cetim.mp4"
-  },
-  "435539a7-214d-8157-9686-f1d6ef19cbe7": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 5.0,
-    "gancho_tipo": "contraintuitivo",
-    "obs": "Vídeo estático usando apenas a mesma foto de catálogo sem nenhuma demonstração real.; Exibição de imagem com medidas técnicas e texto em inglês.; Não cumpre o roteiro de demonstrar o celular entrando e a bolsa no corpo. | Gancho sugerido: Cansada de carregar bolsa pesada? Leve só o essencial.",
-    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto (apenas foto estática de catálogo repetida); IA: nota 5.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/mini-bolsa-transversal-matelasse-porta-celular.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/mini-bolsa-transversal-matelasse-porta-celular.mp4"
-  },
-  "435539a7-214d-8125-8a51-e1d4928a902e": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-812d-98a4-d486e66eb154": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-5-brincos-de-argola-com-flor-dourados.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-5-brincos-de-argola-com-flor-dourados.mp4"
-  },
-  "435539a7-214d-8139-97c2-f23f0023198c": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "nota": 7.8,
-    "gancho_tipo": "resultado",
-    "obs": "A imagem original não é 9:16 nativa, ficando com bordas borradas em cima e embaixo.; A narração não mencionou que o aro é regulável/ajustável, perdendo um benefício prático importante.; A troca visual entre 0,3s e 1,5s é estática, o que reduz o dinamismo inicial. | Gancho sugerido: Dois anéis empilhados e a sua mão já muda.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.mp4"
-  },
-  "435539a7-214d-8152-bf90-df1756f7c534": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223907/oculos-de-sol-redondo-retro-uv400.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223907/oculos-de-sol-redondo-retro-uv400.mp4"
-  },
-  "435539a7-214d-8188-8035-fa361980bdec": {
-    "etapa": "Reprovado",
-    "fotos": 4,
-    "nota": 2,
-    "gancho_tipo": "preço",
-    "obs": "Preço mencionado na narração, o que é estritamente proibido e eliminatório.; Gancho estruturado em cima de preço em vez de dor, resultado ou curiosidade.; O texto inicial na tela não resumiu o gancho nem apresentou o produto. | Gancho sugerido: O kit em aço inox perfeito para você presentear.",
-    "motivo": "Qualidade: IA eliminatório: Preço falado na narração; IA: nota 2 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015727-t0/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015727-t0/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.mp4"
-  },
-  "436539a7-214d-8161-a191-c29bdcfbe8f1": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "nota": 7.5,
-    "gancho_tipo": "problema",
-    "obs": "A primeira linha do texto na tela não traz a palavra-chave do produto (garra).; Faltou demonstrar o movimento real de prender o cabelo, limitando-se a fotos com ele já pronto.; Os dois primeiros quadros são idênticos, faltando dinamismo no início. | Gancho sugerido: Seu coque vive soltando? Essa garra segura o dia todo.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015649-t1/garra-de-cabelo-ambar-com-esferas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015649-t1/garra-de-cabelo-ambar-com-esferas.mp4"
-  },
-  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015547-t2/organizador-2-andares-com-gaveta-deslizante.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015547-t2/organizador-2-andares-com-gaveta-deslizante.mp4"
-  },
-  "436539a7-214d-8187-9c6e-e985228b0f53": {
-    "etapa": "Reprovado",
-    "fotos": 3,
-    "nota": 6.8,
-    "gancho_tipo": "problema",
-    "obs": "Uso de apenas uma foto estática recortada ao longo do vídeo, sem atingir o mínimo de 4 fotos diferentes.; O primeiro texto da tela não resume o gancho nem traz a palavra-chave 'colar'.; Edição no meio do vídeo usa corte dividido da mesma foto, empobrecendo a demonstração. | Gancho sugerido: Sua bijuteria sempre escurece? Você precisa ver esse colar.",
-    "motivo": "Qualidade: IA: nota 6.8 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t3/colar-longo-em-y-com-duas-camadas-dourado.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t3/colar-longo-em-y-com-duas-camadas-dourado.mp4"
-  },
-  "436539a7-214d-818c-8956-f4dbc3968aff": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t4/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t4/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.mp4"
-  },
-  "436539a7-214d-811a-90dd-ea7a12f3b44c": {
-    "etapa": "Revisão Felipe",
-    "fotos": 1,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-123348/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-123348/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.mp4"
-  },
-  "436539a7-214d-8157-98f3-ccc161223967": {
-    "etapa": "Reprovado",
-    "fotos": 1,
-    "nota": 5.0,
-    "gancho_tipo": "resultado",
-    "obs": "As tags de quebra de linha (<br />) vazaram no texto na tela e cortaram o conteúdo.; Pouca variação visual: o quadro quase não muda entre o início e a metade do vídeo.; Não mostrou a dor do armário cheio nem o cobertor sendo guardado conforme o roteiro. | Gancho sugerido: O jeito certo de você guardar cobertor sem lotar o armário",
-    "motivo": "Qualidade: IA eliminatório: Texto da tela cortado e com tags HTML aparentes (item 7); IA: nota 5.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
-  },
-  "436539a7-214d-8122-a8b9-eb4311b44d0d": {
-    "etapa": "Revisão Felipe",
-    "fotos": 1,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141124-t1/porta-talheres-de-aco-inox-com-4-divisoes.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141124-t1/porta-talheres-de-aco-inox-com-4-divisoes.mp4"
-  },
-  "436539a7-214d-8131-90cf-ea31540c70d9": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141232-t2/tiara-de-tranca-com-clipes-pra-pentear-sozinha.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141232-t2/tiara-de-tranca-com-clipes-pra-pentear-sozinha.mp4"
-  },
-  "436539a7-214d-813a-a0a7-f706045ecd0a": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "436539a7-214d-81c4-b5c0-db941eaa3564": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141223-t4/forro-antiderrapante-pra-gavetas-e-prateleiras.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141223-t4/forro-antiderrapante-pra-gavetas-e-prateleiras.mp4"
-  },
-  "436539a7-214d-8126-a00b-db03cf16137c": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-154522-t0/suporte-de-silicone-ajustavel-pra-esponja-e-pincel.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-154522-t0/suporte-de-silicone-ajustavel-pra-esponja-e-pincel.mp4"
-  },
-  "436539a7-214d-813b-a2de-c3532b1a12d7": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153758-t1/gancho-adesivo-reforcado-de-parede-que-aguenta-10-.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153758-t1/gancho-adesivo-reforcado-de-parede-que-aguenta-10-.mp4"
-  },
-  "436539a7-214d-8173-b006-ff98441d3a3c": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153513-t2/suporte-adesivo-pra-barbeador-e-utensilios-sem-fur.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153513-t2/suporte-adesivo-pra-barbeador-e-utensilios-sem-fur.mp4"
-  },
-  "436539a7-214d-81d8-af01-e1c16986c727": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153540-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153540-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.mp4"
-  },
-  "436539a7-214d-81b8-9926-c124c4adb938": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "nota": 7.5,
-    "gancho_tipo": "problema",
-    "obs": "Uso de imagem de catálogo com medidas e texto em inglês no terceiro quadro.; Quase nenhuma variação de movimento entre 0,3s e 1,5s, deixando o ritmo lento.; A primeira linha do texto na tela não incluiu a palavra-chave do produto. | Gancho sugerido: Chega de brigar com sacola bagunçada na sua gaveta.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192741-t0/dispensador-de-sacolas-plasticas-de-parede.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192741-t0/dispensador-de-sacolas-plasticas-de-parede.mp4"
-  },
-  "436539a7-214d-815b-8748-ca9e87585e35": {
-    "etapa": "Reprovado",
-    "fotos": 6,
-    "nota": 5.5,
-    "gancho_tipo": "problema",
-    "obs": "Foto de catálogo no meio do vídeo com texto em inglês cortado e montagem dividida.; Sem movimento entre 0,3s e 1,5s (imagem parada repetida).; Texto do gancho na tela não contém a palavra-chave do produto ('suporte'). | Gancho sugerido: Chega de rolo de papel toalha caindo pela bancada.",
-    "motivo": "Qualidade: IA eliminatório: Texto da tela cortado (texto em inglês de catálogo cortado na lateral do quadro).; IA: nota 5.5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192645-t1/suporte-vertical-inox-pra-papel-toalha-e-filme.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192645-t1/suporte-vertical-inox-pra-papel-toalha-e-filme.mp4"
-  },
-  "436539a7-214d-8149-884b-dbcabd8acdb0": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192555-t2/escova-pra-definir-cachos-com-fita.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192555-t2/escova-pra-definir-cachos-com-fita.mp4"
-  },
-  "436539a7-214d-818a-ae22-d371322b9d7b": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192635-t3/organizador-giratorio-de-maquiagem-em-acrilico.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192635-t3/organizador-giratorio-de-maquiagem-em-acrilico.mp4"
-  },
-  "436539a7-214d-8171-a402-d543ea5a9f19": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 6.0,
-    "gancho_tipo": "resultado",
-    "obs": "Não mostra o produto sendo usado no cabelo, limitando a nota de demonstração.; A primeira linha do texto na tela não contém a palavra-chave do produto.; Falta dinamismo visual, mantendo a mesma foto estática no início. | Gancho sugerido: Mude seu penteado em três segundos com essas presilhas",
-    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.mp4"
-  },
-  "437539a7-214d-81e9-bf30-e173914f8c63": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-113111/suporte-de-parede-pra-vassoura-rodo-e-pa.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-113111/suporte-de-parede-pra-vassoura-rodo-e-pa.mp4"
-  },
-  "437539a7-214d-8165-864c-cc879d2b34a4": {
-    "etapa": "Revisão Felipe",
-    "fotos": 7,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-115303/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-115303/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
-  },
-  "437539a7-214d-819e-9b00-f1fb3c82fba3": {
-    "etapa": "Revisão Felipe",
-    "fotos": 7,
-    "nota": 7.5,
-    "gancho_tipo": "resultado",
-    "obs": "O primeiro texto na tela é uma pergunta genérica e não inclui a palavra-chave do produto (ex: organizador ou prateleira).; Falta dinamismo e variedade de ângulos ou fotos mostrando o uso e a montagem na prática. | Gancho sugerido: Dobre o espaço da sua bancada com essa prateleira.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
-  },
-  "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "437539a7-214d-81bf-b127-fb04e11233a6": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125932-t1/sapateira-colmeia-transparente-5-nichos-2-andares.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125932-t1/sapateira-colmeia-transparente-5-nichos-2-andares.mp4"
-  },
-  "437539a7-214d-8148-9c69-ccfe4dd6476a": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "437539a7-214d-816a-9018-e7e1d49116c8": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125834-t3/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125834-t3/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
-  }
+ "435539a7-214d-8119-8f80-e05cba880590": {
+  "etapa": "Reprovado",
+  "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+ },
+ "435539a7-214d-8163-add4-f6e60e829a3e": {
+  "etapa": "Reprovado",
+  "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+ },
+ "435539a7-214d-81b6-a844-e016ad109a09": {
+  "etapa": "Reprovado",
+  "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+ },
+ "435539a7-214d-8199-8d0f-d2e1ee1554f7": {
+  "etapa": "Reprovado",
+  "fotos": 4,
+  "nota": 0,
+  "gancho_tipo": "problema",
+  "obs": "O vídeo mostra presilhas comuns de plástico/acrílico, sem nenhum laço de organza rosa.; O texto na tela contém caracteres corrompidos (quadradinhos após '3' e 'laço').; A tela indica 'Garra de metal' enquanto mostra garras retangulares de plástico fosco. | Gancho sugerido: Cansada de brigar com o cabelo solto no calor?",
+  "motivo": "Qualidade: IA: produto não aparece claro no começo; IA eliminatório: O produto não aparece claro e grande na tela desde o primeiro segundo (o produto do anúncio não aparece em nenhum momento); IA eliminatório: Texto da tela com caracteres quebrados/ilegíveis e diferente do produto mostrado; IA: nota 0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/garra-de-cabelo-laco-organza-rosa.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-202754/garra-de-cabelo-laco-organza-rosa.mp4"
+ },
+ "435539a7-214d-816e-932d-e9dac1c70265": {
+  "etapa": "Reprovado",
+  "fotos": 3,
+  "nota": 4.5,
+  "gancho_tipo": "resultado",
+  "obs": "Uso de prova social sem comprovação na narração.; Foto de catálogo poluída com medidas sobre a imagem principal.; Falta de dinamismo: imagem quase idêntica de 0,3s a 1,5s. | Gancho sugerido: Deixe todos os seus temperos organizados em poucos segundos.",
+  "motivo": "Qualidade: IA eliminatório: 4. Prova social inventada ('nota 5 na página' sem fonte comprovada); IA: nota 4.5 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-204332/kit-6-porta-temperos-acrilico.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-204332/kit-6-porta-temperos-acrilico.mp4"
+ },
+ "435539a7-214d-812c-8399-c442ff457e80": {
+  "etapa": "Reprovado",
+  "fotos": 5,
+  "nota": 3.5,
+  "gancho_tipo": "resultado",
+  "obs": "A imagem mostra mais de 10 peças variadas, divergindo do kit de 4 esponjas anunciado.; O vídeo não demonstra a esponja crescendo molhada, quebrando a promessa do gancho.; Fotos estáticas de catálogo sem mostrar aplicação real ou resultado na pele. | Gancho sugerido: Olha o tamanho dessa esponja depois que você molha!",
+  "motivo": "Qualidade: IA eliminatório: Foto que mostra outro produto ou quantidade diferente do que o título diz (mostra dezenas de puffs e esponjas em vez do kit de 4); IA: nota 3.5 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-4-esponjas-de-maquiagem.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-4-esponjas-de-maquiagem.mp4"
+ },
+ "435539a7-214d-8167-82a3-ede7d6720b93": {
+  "etapa": "Reprovado",
+  "fotos": 5,
+  "nota": 6.5,
+  "gancho_tipo": "problema",
+  "obs": "Quadro da metade usa imagem de catálogo com texto em inglês sobreposto.; Falta demonstração dinâmica do uso real (enrolar e abotoar), ficando só em fotos estáticas.; O primeiro texto da tela não resume o gancho, apenas nomeia o produto. | Gancho sugerido: Cansada da toalha pesada caindo da sua cabeça?",
+  "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/toalha-turbante-de-microfibra-pra-cabelo.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/toalha-turbante-de-microfibra-pra-cabelo.mp4"
+ },
+ "435539a7-214d-813a-88c0-d5e4302ba7b7": {
+  "etapa": "Reprovado",
+  "fotos": 2,
+  "nota": 3.0,
+  "gancho_tipo": "problema",
+  "obs": "O vídeo é apenas uma foto estática de catálogo sem troca de cenas ou demonstração.; A imagem contém promessas proibidas de crescimento capilar e combate à queda.; Não mostra o produto sendo usado de verdade no banho. | Gancho sugerido: Você ainda machuca a cabeça com a unha lavando o cabelo?",
+  "motivo": "Qualidade: IA eliminatório: Foto de catálogo com promessas de crescimento e combate à queda como primeira e única imagem; IA eliminatório: Falta de vídeo ou fotos reais com demonstração do produto; IA: nota 3.0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/escova-massageadora-de-couro-cabeludo.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/escova-massageadora-de-couro-cabeludo.mp4"
+ },
+ "435539a7-214d-8147-a0b8-c97cf50ea5ab": {
+  "etapa": "Reprovado",
+  "fotos": 5,
+  "nota": 5.0,
+  "gancho_tipo": "contraintuitivo",
+  "obs": "Uso exclusivo de imagens de catálogo e montagens de estúdio sem fotos reais de uso.; Falta demonstração real do produto saindo do congelador ou sendo aplicado no rosto.; Quase não há variação visual entre 0,3s e 1,5s, quebrando o dinamismo. | Gancho sugerido: Por que você deveria colocar esse rolo no congelador?",
+  "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA: nota 5.0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/rolo-de-gelo-facial-grande.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/rolo-de-gelo-facial-grande.mp4"
+ },
+ "435539a7-214d-8149-94f0-cf41a3a1f5b5": {
+  "etapa": "Reprovado",
+  "fotos": 2,
+  "nota": 3.0,
+  "gancho_tipo": "preço",
+  "obs": "Texto na tela quebrado e sobreposto no meio do vídeo.; Vídeo estático feito com foto de catálogo, sem demonstração real de uso.; Nenhuma variação de ângulo ou cena entre os quadros. | Gancho sugerido: Cachos de salão sem chapinha gastando menos de dez reais.",
+  "motivo": "Qualidade: IA eliminatório: Texto da tela sobreposto e ilegível no terceiro quadro (Bast R$9,97zetim).; IA: nota 3.0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-modelador-de-cachos-sem-calor-de-cetim.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/kit-modelador-de-cachos-sem-calor-de-cetim.mp4"
+ },
+ "435539a7-214d-8157-9686-f1d6ef19cbe7": {
+  "etapa": "Reprovado",
+  "fotos": 5,
+  "nota": 5.0,
+  "gancho_tipo": "contraintuitivo",
+  "obs": "Vídeo estático usando apenas a mesma foto de catálogo sem nenhuma demonstração real.; Exibição de imagem com medidas técnicas e texto em inglês.; Não cumpre o roteiro de demonstrar o celular entrando e a bolsa no corpo. | Gancho sugerido: Cansada de carregar bolsa pesada? Leve só o essencial.",
+  "motivo": "Qualidade: IA eliminatório: Sem foto real do produto (apenas foto estática de catálogo repetida); IA: nota 5.0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/mini-bolsa-transversal-matelasse-porta-celular.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-212003/mini-bolsa-transversal-matelasse-porta-celular.mp4"
+ },
+ "435539a7-214d-8125-8a51-e1d4928a902e": {
+  "etapa": "Reprovado",
+  "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+ },
+ "435539a7-214d-812d-98a4-d486e66eb154": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-5-brincos-de-argola-com-flor-dourados.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-5-brincos-de-argola-com-flor-dourados.mp4"
+ },
+ "435539a7-214d-8139-97c2-f23f0023198c": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "nota": 7.8,
+  "gancho_tipo": "resultado",
+  "obs": "A imagem original não é 9:16 nativa, ficando com bordas borradas em cima e embaixo.; A narração não mencionou que o aro é regulável/ajustável, perdendo um benefício prático importante.; A troca visual entre 0,3s e 1,5s é estática, o que reduz o dinamismo inicial. | Gancho sugerido: Dois anéis empilhados e a sua mão já muda.",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223253/kit-2-aneis-ajustaveis-borboleta-e-flor-dourados.mp4"
+ },
+ "435539a7-214d-8152-bf90-df1756f7c534": {
+  "etapa": "Revisão Felipe",
+  "fotos": 5,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223907/oculos-de-sol-redondo-retro-uv400.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261213-223907/oculos-de-sol-redondo-retro-uv400.mp4"
+ },
+ "435539a7-214d-8188-8035-fa361980bdec": {
+  "etapa": "Reprovado",
+  "fotos": 4,
+  "nota": 2,
+  "gancho_tipo": "preço",
+  "obs": "Preço mencionado na narração, o que é estritamente proibido e eliminatório.; Gancho estruturado em cima de preço em vez de dor, resultado ou curiosidade.; O texto inicial na tela não resumiu o gancho nem apresentou o produto. | Gancho sugerido: O kit em aço inox perfeito para você presentear.",
+  "motivo": "Qualidade: IA eliminatório: Preço falado na narração; IA: nota 2 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015727-t0/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015727-t0/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.mp4"
+ },
+ "436539a7-214d-8161-a191-c29bdcfbe8f1": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "nota": 7.5,
+  "gancho_tipo": "problema",
+  "obs": "A primeira linha do texto na tela não traz a palavra-chave do produto (garra).; Faltou demonstrar o movimento real de prender o cabelo, limitando-se a fotos com ele já pronto.; Os dois primeiros quadros são idênticos, faltando dinamismo no início. | Gancho sugerido: Seu coque vive soltando? Essa garra segura o dia todo.",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015649-t1/garra-de-cabelo-ambar-com-esferas.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015649-t1/garra-de-cabelo-ambar-com-esferas.mp4"
+ },
+ "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015547-t2/organizador-2-andares-com-gaveta-deslizante.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015547-t2/organizador-2-andares-com-gaveta-deslizante.mp4"
+ },
+ "436539a7-214d-8187-9c6e-e985228b0f53": {
+  "etapa": "Reprovado",
+  "fotos": 3,
+  "nota": 6.8,
+  "gancho_tipo": "problema",
+  "obs": "Uso de apenas uma foto estática recortada ao longo do vídeo, sem atingir o mínimo de 4 fotos diferentes.; O primeiro texto da tela não resume o gancho nem traz a palavra-chave 'colar'.; Edição no meio do vídeo usa corte dividido da mesma foto, empobrecendo a demonstração. | Gancho sugerido: Sua bijuteria sempre escurece? Você precisa ver esse colar.",
+  "motivo": "Qualidade: IA: nota 6.8 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t3/colar-longo-em-y-com-duas-camadas-dourado.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t3/colar-longo-em-y-com-duas-camadas-dourado.mp4"
+ },
+ "436539a7-214d-818c-8956-f4dbc3968aff": {
+  "etapa": "Revisão Felipe",
+  "fotos": 3,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t4/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-015629-t4/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.mp4"
+ },
+ "436539a7-214d-811a-90dd-ea7a12f3b44c": {
+  "etapa": "Revisão Felipe",
+  "fotos": 1,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-123348/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-123348/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.mp4"
+ },
+ "436539a7-214d-8157-98f3-ccc161223967": {
+  "etapa": "Reprovado",
+  "fotos": 1,
+  "nota": 5.0,
+  "gancho_tipo": "resultado",
+  "obs": "As tags de quebra de linha (<br />) vazaram no texto na tela e cortaram o conteúdo.; Pouca variação visual: o quadro quase não muda entre o início e a metade do vídeo.; Não mostrou a dor do armário cheio nem o cobertor sendo guardado conforme o roteiro. | Gancho sugerido: O jeito certo de você guardar cobertor sem lotar o armário",
+  "motivo": "Qualidade: IA eliminatório: Texto da tela cortado e com tags HTML aparentes (item 7); IA: nota 5.0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
+ },
+ "436539a7-214d-8122-a8b9-eb4311b44d0d": {
+  "etapa": "Revisão Felipe",
+  "fotos": 1,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141124-t1/porta-talheres-de-aco-inox-com-4-divisoes.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141124-t1/porta-talheres-de-aco-inox-com-4-divisoes.mp4"
+ },
+ "436539a7-214d-8131-90cf-ea31540c70d9": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141232-t2/tiara-de-tranca-com-clipes-pra-pentear-sozinha.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141232-t2/tiara-de-tranca-com-clipes-pra-pentear-sozinha.mp4"
+ },
+ "436539a7-214d-813a-a0a7-f706045ecd0a": {
+  "etapa": "Reprovado",
+  "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ },
+ "436539a7-214d-81c4-b5c0-db941eaa3564": {
+  "etapa": "Revisão Felipe",
+  "fotos": 6,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141223-t4/forro-antiderrapante-pra-gavetas-e-prateleiras.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141223-t4/forro-antiderrapante-pra-gavetas-e-prateleiras.mp4"
+ },
+ "436539a7-214d-8126-a00b-db03cf16137c": {
+  "etapa": "Revisão Felipe",
+  "fotos": 5,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-154522-t0/suporte-de-silicone-ajustavel-pra-esponja-e-pincel.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-154522-t0/suporte-de-silicone-ajustavel-pra-esponja-e-pincel.mp4"
+ },
+ "436539a7-214d-813b-a2de-c3532b1a12d7": {
+  "etapa": "Revisão Felipe",
+  "fotos": 5,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153758-t1/gancho-adesivo-reforcado-de-parede-que-aguenta-10-.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153758-t1/gancho-adesivo-reforcado-de-parede-que-aguenta-10-.mp4"
+ },
+ "436539a7-214d-8173-b006-ff98441d3a3c": {
+  "etapa": "Revisão Felipe",
+  "fotos": 5,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153513-t2/suporte-adesivo-pra-barbeador-e-utensilios-sem-fur.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153513-t2/suporte-adesivo-pra-barbeador-e-utensilios-sem-fur.mp4"
+ },
+ "436539a7-214d-81d8-af01-e1c16986c727": {
+  "etapa": "Revisão Felipe",
+  "fotos": 5,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153540-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-153540-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.mp4"
+ },
+ "436539a7-214d-81b8-9926-c124c4adb938": {
+  "etapa": "Revisão Felipe",
+  "fotos": 6,
+  "nota": 7.5,
+  "gancho_tipo": "problema",
+  "obs": "Uso de imagem de catálogo com medidas e texto em inglês no terceiro quadro.; Quase nenhuma variação de movimento entre 0,3s e 1,5s, deixando o ritmo lento.; A primeira linha do texto na tela não incluiu a palavra-chave do produto. | Gancho sugerido: Chega de brigar com sacola bagunçada na sua gaveta.",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192741-t0/dispensador-de-sacolas-plasticas-de-parede.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192741-t0/dispensador-de-sacolas-plasticas-de-parede.mp4"
+ },
+ "436539a7-214d-815b-8748-ca9e87585e35": {
+  "etapa": "Reprovado",
+  "fotos": 6,
+  "nota": 5.5,
+  "gancho_tipo": "problema",
+  "obs": "Foto de catálogo no meio do vídeo com texto em inglês cortado e montagem dividida.; Sem movimento entre 0,3s e 1,5s (imagem parada repetida).; Texto do gancho na tela não contém a palavra-chave do produto ('suporte'). | Gancho sugerido: Chega de rolo de papel toalha caindo pela bancada.",
+  "motivo": "Qualidade: IA eliminatório: Texto da tela cortado (texto em inglês de catálogo cortado na lateral do quadro).; IA: nota 5.5 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192645-t1/suporte-vertical-inox-pra-papel-toalha-e-filme.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192645-t1/suporte-vertical-inox-pra-papel-toalha-e-filme.mp4"
+ },
+ "436539a7-214d-8149-884b-dbcabd8acdb0": {
+  "etapa": "Revisão Felipe",
+  "fotos": 6,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192555-t2/escova-pra-definir-cachos-com-fita.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192555-t2/escova-pra-definir-cachos-com-fita.mp4"
+ },
+ "436539a7-214d-818a-ae22-d371322b9d7b": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192635-t3/organizador-giratorio-de-maquiagem-em-acrilico.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192635-t3/organizador-giratorio-de-maquiagem-em-acrilico.mp4"
+ },
+ "436539a7-214d-8171-a402-d543ea5a9f19": {
+  "etapa": "Reprovado",
+  "fotos": 5,
+  "nota": 6.0,
+  "gancho_tipo": "resultado",
+  "obs": "Não mostra o produto sendo usado no cabelo, limitando a nota de demonstração.; A primeira linha do texto na tela não contém a palavra-chave do produto.; Falta dinamismo visual, mantendo a mesma foto estática no início. | Gancho sugerido: Mude seu penteado em três segundos com essas presilhas",
+  "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-192703-t4/presilhas-de-metal-estrela-do-mar-2-pecas.mp4"
+ },
+ "437539a7-214d-81e9-bf30-e173914f8c63": {
+  "etapa": "Revisão Felipe",
+  "fotos": 4,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-113111/suporte-de-parede-pra-vassoura-rodo-e-pa.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-113111/suporte-de-parede-pra-vassoura-rodo-e-pa.mp4"
+ },
+ "437539a7-214d-8165-864c-cc879d2b34a4": {
+  "etapa": "Revisão Felipe",
+  "fotos": 7,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-115303/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-115303/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
+ },
+ "437539a7-214d-819e-9b00-f1fb3c82fba3": {
+  "etapa": "Revisão Felipe",
+  "fotos": 7,
+  "nota": 7.5,
+  "gancho_tipo": "resultado",
+  "obs": "O primeiro texto na tela é uma pergunta genérica e não inclui a palavra-chave do produto (ex: organizador ou prateleira).; Falta dinamismo e variedade de ângulos ou fotos mostrando o uso e a montagem na prática. | Gancho sugerido: Dobre o espaço da sua bancada com essa prateleira.",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
+ },
+ "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
+  "etapa": "Reprovado",
+  "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+ },
+ "437539a7-214d-81bf-b127-fb04e11233a6": {
+  "etapa": "Revisão Felipe",
+  "fotos": 6,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125932-t1/sapateira-colmeia-transparente-5-nichos-2-andares.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125932-t1/sapateira-colmeia-transparente-5-nichos-2-andares.mp4"
+ },
+ "437539a7-214d-816a-9018-e7e1d49116c8": {
+  "etapa": "Revisão Felipe",
+  "fotos": 6,
+  "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+  "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125834-t3/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
+  "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125834-t3/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
+ }
 }
