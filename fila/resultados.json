@@ -720,51 +720,95 @@
   "437539a7-214d-81af-a177-c2af21a8e305": {
     "etapa": "Reprovado",
     "fotos": 2,
-    "nota": 3,
-    "gancho_tipo": "resultado",
-    "obs": "Falta demonstração de uso real do produto, apenas fotos estáticas.; Ritmo estático, sem troca dinâmica de imagens a cada 2-3 segundos.; Gancho genérico e pouco atrativo. | Gancho sugerido: O truque pra mudar qualquer look em 3 segundos.",
-    "motivo": "Qualidade: IA: nota 3 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182448-t0/kit-4-cintos-femininos-com-fivela-dourada.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182448-t0/kit-4-cintos-femininos-com-fivela-dourada.mp4"
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "Falta demonstração do produto sendo usado (apenas fotos estáticas).; Uso de foto repetida logo no início (0,3s e 1,5s são iguais).; Falta de variedade de fotos e cenas de uso real. | Gancho sugerido: Esses quatro cintos salvam qualquer look básico.",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183517-t0/kit-4-cintos-femininos-com-fivela-dourada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183517-t0/kit-4-cintos-femininos-com-fivela-dourada.mp4"
   },
   "437539a7-214d-812e-9665-c6a4a1fed00a": {
     "etapa": "Reprovado",
     "fotos": 4,
-    "nota": 5,
-    "gancho_tipo": "resultado",
-    "obs": "A foto do meio possui medidas escritas por cima, o que polui a imagem.; Poucas variações de fotos e falta de dinamismo suficiente nas trocas.; O gancho foca no resultado mas poderia ser mais instigante. | Gancho sugerido: Seus frios organizados e sem ocupar espaço na geladeira!",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182615-t1/porta-frios-de-acrilico-com-tampa-2-andares.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182615-t1/porta-frios-de-acrilico-com-tampa-2-andares.mp4"
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "O gancho inicial é fraco e não traz dor real ou curiosidade concreta.; Faltou pedir explicitamente para seguir a página porque tem mais achados assim.; As imagens repetiram muito os mesmos ângulos nos quadros iniciais. | Gancho sugerido: Chega de frios bagunçados na sua geladeira!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183449-t1/porta-frios-de-acrilico-com-tampa-2-andares.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183449-t1/porta-frios-de-acrilico-com-tampa-2-andares.mp4"
   },
   "437539a7-214d-8187-ba01-c07d35bbb547": {
     "etapa": "Reprovado",
     "fotos": 6,
-    "nota": 5,
-    "gancho_tipo": "problema",
-    "obs": "Faltou o pedido explícito para seguir a página porque tem mais achados.; O gancho falhou em criar curiosidade forte ou apontar dor real direta.; Faltou mostrar o uso prático de forma mais dinâmica e variada. | Gancho sugerido: Olha como esticar essa caixa organizadora na gaveta!",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182349-t2/caixa-organizadora-extensivel-branca-pra-gaveta-e-.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182349-t2/caixa-organizadora-extensivel-branca-pra-gaveta-e-.mp4"
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho inicial é um pouco genérico e poderia focar mais na dor do espaço desorganizado.; Algumas imagens repetidas ou estáticas na transição.; Faltou mostrar claramente o uso prático em mais variações de tamanho no começo. | Gancho sugerido: Olha como você ajusta essa caixa no seu armário!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183554-t2/caixa-organizadora-extensivel-branca-pra-gaveta-e-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183554-t2/caixa-organizadora-extensivel-branca-pra-gaveta-e-.mp4"
   },
   "437539a7-214d-819e-a916-fa2afa41427f": {
     "etapa": "Reprovado",
     "fotos": 6,
-    "nota": 5,
+    "nota": 4,
     "gancho_tipo": "resultado",
-    "obs": "Usa foto de catálogo com texto em inglês logo no início.; Falta demonstração real do produto sendo colocado no cabelo.; Falta de variedade nas fotos, repetindo a mesma imagem principal. | Gancho sugerido: Olha esse rabo de cavalo com super volume!",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182342-t3/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182342-t3/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.mp4"
+    "obs": "Uso exclusivo de fotos de catálogo com texto em inglês e ícones; Falta de demonstração real do produto em uso; Texto na tela polui a imagem e contém informações de catálogo | Gancho sugerido: Cansada de rabo de cavalo sem volume?",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA eliminatório: Texto da tela cortado, ilegível ou diferente do que o produto é; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183800-t3/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183800-t3/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.mp4"
   },
   "437539a7-214d-81ee-89e2-db13109956ac": {
     "etapa": "Reprovado",
     "fotos": 5,
-    "nota": 5,
+    "nota": 4,
     "gancho_tipo": "resultado",
-    "obs": "Uso exclusivo de fotos de catálogo repetidas nas primeiras cenas.; Falta de demonstração real do produto sendo usado no dia a dia.; Falta de variação dinâmica com mais fotos e ângulos diferentes. | Gancho sugerido: A sombrinha compacta que cabe no seu bolso!",
+    "obs": "Uso de fotos estáticas de catálogo repetidas e sem demonstração real de uso.; Falta ritmo dinâmico e imagens mostrando o produto sendo manuseado.; Fechamento incompleto na chamada para seguir a página por ter mais achados. | Gancho sugerido: A sombrinha que é pequena mas te protege do sol.",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183801-t4/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183801-t4/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.mp4"
+  },
+  "437539a7-214d-81d6-b8a5-f0f248263bfe": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 3,
+    "gancho_tipo": "problema",
+    "obs": "O vídeo utiliza apenas fotos de catálogo, sem mostrar o produto sendo usado.; A promessa de 'dobrar até caber na bolsa' não é demonstrada, apenas citada.; Falta ritmo dinâmico e demonstração real do produto em uso. | Gancho sugerido: Cansada de gastar com sacola plástica no mercado?",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA eliminatório: Mais de um produto ou mais de uma promessa no mesmo vídeo; IA: nota 3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183830-t5/sacola-dobravel-reutilizavel-pra-compras.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183830-t5/sacola-dobravel-reutilizavel-pra-compras.mp4"
+  },
+  "437539a7-214d-813e-8a94-d270c5c200ca": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8128-8126-ee41960f1cda": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "A primeira foto é de catálogo estática e repete no segundo quadro.; Falta demonstração real suficiente do produto em uso nos primeiros segundos.; O gancho foi fraco e explicativo, não gerando curiosidade. | Gancho sugerido: Como descascar legumes sem perder tempo na cozinha?",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183722-t7/kit-4-utensilios-de-inox-triturador-de-alho-descas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183722-t7/kit-4-utensilios-de-inox-triturador-de-alho-descas.mp4"
+  },
+  "437539a7-214d-81d2-8cc9-f0bdb730f27a": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 0,
+    "gancho_tipo": "problema",
+    "obs": "O vídeo utiliza apenas fotos de catálogo, sem nenhuma demonstração real do produto em uso.; A presença de medidas técnicas na imagem polui a visualização e é proibida pela régua.; Falta ritmo dinâmico e demonstração prática do funcionamento do utensílio. | Gancho sugerido: Corte legumes e faça bolinhas perfeitas em segundos.",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA eliminatório: Foto de catálogo com medidas escritas por cima; IA: nota 0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183650-t8/cortador-ralador-4-em-1-com-boleador-pra-legumes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183650-t8/cortador-ralador-4-em-1-com-boleador-pra-legumes.mp4"
+  },
+  "437539a7-214d-81b6-9477-e66a5a97562f": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Gancho genérico e longo, sem focar na dor ou resultado.; Foto de catálogo com medidas escritas polui a imagem principal.; Poucas fotos de demonstração de uso. | Gancho sugerido: O truque pra organizar seus temperos sem bagunça",
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182455-t4/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182455-t4/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.mp4"
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183921-t9/kit-6-porta-tempero-com-tampa-dosadora.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-183921-t9/kit-6-porta-tempero-com-tampa-dosadora.mp4"
   }
 }
