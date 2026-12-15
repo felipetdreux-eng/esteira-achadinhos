@@ -299,12 +299,24 @@
   },
   "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
     "etapa": "Reprovado",
-    "fotos": 7,
-    "nota": 6.0,
-    "gancho_tipo": "problema",
-    "obs": "Não mostra o produto sendo usado no cabelo, limitando a demonstração.; Imagem estática entre 0,3s e 1,5s, sem dinâmica de cortes.; A primeira linha do texto na tela não tem o nome do produto. | Gancho sugerido: Chega de você prender o cabelo do jeito sem graça",
-    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125447/grampos-de-cabelo-estrela-coloridos-kit.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125447/grampos-de-cabelo-estrela-coloridos-kit.mp4"
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81bf-b127-fb04e11233a6": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125932-t1/sapateira-colmeia-transparente-5-nichos-2-andares.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125932-t1/sapateira-colmeia-transparente-5-nichos-2-andares.mp4"
+  },
+  "437539a7-214d-8148-9c69-ccfe4dd6476a": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-816a-9018-e7e1d49116c8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125834-t3/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-125834-t3/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
   }
 }
