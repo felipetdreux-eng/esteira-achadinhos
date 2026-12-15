@@ -51,7 +51,7 @@ jobs:
           res = json.loads(arq.read_text()) if arq.exists() else {}
           pend = min(len([p for p in ped if p["id"] not in res]), int(os.environ["MAX_VIDEOS"]))
           chaves = {k for k in re.split(r"[,\s;]+", ",".join(os.environ.get(n, "") for n in ["GEMINI_API_KEYS", "GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2, 11)])) if k}
-          n = max(1, min(pend, 5 * max(1, len(chaves)), 30))  # 5 trabalhadores por chave
+          n = max(1, min(pend, 5 * max(1, len(chaves)), 6))  # no máx. 6 trabalhadores: cada job gasta minutos só de preparo
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"n={n}\npartes={json.dumps(list(range(n)))}\n")
           print("pendentes", pend, "chaves", len(chaves), "trabalhadores", n)
@@ -61,7 +61,7 @@ jobs:
     needs: planejar
     # cada trabalhador faz voz + edição + qualidade dos seus vídeos
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -72,7 +72,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Instalar ffmpeg e fonte
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+        run: (command -v ffmpeg >/dev/null && fc-list | grep -qi dejavu) || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core)
       - run: pip install -q requests numpy pillow
       - name: Rodar trabalhador
         env:
