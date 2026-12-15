@@ -453,10 +453,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/almofada-de-passar-roupa-dobravel-pra-mesa.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/almofada-de-passar-roupa-dobravel-pra-mesa.mp4"
   },
-  "437539a7-214d-813c-95d5-e391b06e3b3f": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-8186-b344-c70cda8f4d6a": {
     "etapa": "Reprovado",
     "fotos": 2,
