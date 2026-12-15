@@ -475,7 +475,9 @@ def revisar_ia(titulo, sec, texto, frames):
     partes = [{"text": pedido}] + [
         {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}
         for f in frames]
-    for model in QA_MODELS:
+    for _volta, model in ((v, m) for v in range(3) for m in QA_MODELS):
+        if _volta:
+            time.sleep(20 * _volta) if model == QA_MODELS[0] else None
         r = gemini_post(GEMINI.format(model), timeout=120,
                         json={"contents": [{"parts": partes}],
                                 "generationConfig": {"responseMimeType": "application/json",
