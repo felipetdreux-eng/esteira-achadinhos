@@ -143,10 +143,6 @@
   "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
   "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261214-141239-t0/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
  },
- "436539a7-214d-813a-a0a7-f706045ecd0a": {
-  "etapa": "Reprovado",
-  "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
- },
  "436539a7-214d-81b8-9926-c124c4adb938": {
   "etapa": "Revisão Felipe",
   "fotos": 6,
@@ -184,10 +180,6 @@
   "obs": "O primeiro texto na tela é uma pergunta genérica e não inclui a palavra-chave do produto (ex: organizador ou prateleira).; Falta dinamismo e variedade de ângulos ou fotos mostrando o uso e a montagem na prática. | Gancho sugerido: Dobre o espaço da sua bancada com essa prateleira.",
   "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
   "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
- },
- "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
-  "etapa": "Reprovado",
-  "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
  },
  "437539a7-214d-81d5-a343-c92e2e520f0e": {
   "etapa": "Revisão Felipe",
