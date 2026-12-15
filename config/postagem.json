@@ -16,7 +16,7 @@
   ],
   "janela_inicio": 9,
   "janela_fim": 23,
-  "intervalo_min_horas": 0.5,
+  "intervalo_min_horas": 0,
   "horarios": [
     "06:00",
     "07:00",
