@@ -88,7 +88,7 @@ def legenda(titulo, roteiro, cfg, pronta=""):
     sec = parse_roteiro(roteiro)
     gancho = sem_preco(sec.get("GANCHO", "")).strip()
     site = cfg.get("site", "").replace("https://", "").rstrip("/")
-    partes = [gancho, titulo.strip(),
+    partes = [titulo.strip(), gancho,
               f"Link de afiliado na bio ({site})." if site else "Link de afiliado na bio.",
               "Segue a página: todo dia tem achado novo.",
               " ".join(cfg.get("hashtags", []))]
