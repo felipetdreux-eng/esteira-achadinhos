@@ -716,5 +716,55 @@
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-174334-t0/pochete-slim-de-corrida-e-academia.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-174334-t0/pochete-slim-de-corrida-e-academia.mp4"
+  },
+  "437539a7-214d-81af-a177-c2af21a8e305": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 3,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração de uso real do produto, apenas fotos estáticas.; Ritmo estático, sem troca dinâmica de imagens a cada 2-3 segundos.; Gancho genérico e pouco atrativo. | Gancho sugerido: O truque pra mudar qualquer look em 3 segundos.",
+    "motivo": "Qualidade: IA: nota 3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182448-t0/kit-4-cintos-femininos-com-fivela-dourada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182448-t0/kit-4-cintos-femininos-com-fivela-dourada.mp4"
+  },
+  "437539a7-214d-812e-9665-c6a4a1fed00a": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "A foto do meio possui medidas escritas por cima, o que polui a imagem.; Poucas variações de fotos e falta de dinamismo suficiente nas trocas.; O gancho foca no resultado mas poderia ser mais instigante. | Gancho sugerido: Seus frios organizados e sem ocupar espaço na geladeira!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182615-t1/porta-frios-de-acrilico-com-tampa-2-andares.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182615-t1/porta-frios-de-acrilico-com-tampa-2-andares.mp4"
+  },
+  "437539a7-214d-8187-ba01-c07d35bbb547": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Faltou o pedido explícito para seguir a página porque tem mais achados.; O gancho falhou em criar curiosidade forte ou apontar dor real direta.; Faltou mostrar o uso prático de forma mais dinâmica e variada. | Gancho sugerido: Olha como esticar essa caixa organizadora na gaveta!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182349-t2/caixa-organizadora-extensivel-branca-pra-gaveta-e-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182349-t2/caixa-organizadora-extensivel-branca-pra-gaveta-e-.mp4"
+  },
+  "437539a7-214d-819e-a916-fa2afa41427f": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Usa foto de catálogo com texto em inglês logo no início.; Falta demonstração real do produto sendo colocado no cabelo.; Falta de variedade nas fotos, repetindo a mesma imagem principal. | Gancho sugerido: Olha esse rabo de cavalo com super volume!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182342-t3/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182342-t3/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.mp4"
+  },
+  "437539a7-214d-81ee-89e2-db13109956ac": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Uso exclusivo de fotos de catálogo repetidas nas primeiras cenas.; Falta de demonstração real do produto sendo usado no dia a dia.; Falta de variação dinâmica com mais fotos e ângulos diferentes. | Gancho sugerido: A sombrinha compacta que cabe no seu bolso!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182455-t4/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-182455-t4/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.mp4"
   }
 }
