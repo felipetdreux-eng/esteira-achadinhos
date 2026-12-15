@@ -113,3 +113,5 @@ O agente "Maestro da esteira" conta a fila e acorda agentes com uma FATIA. Se a 
 - "Despacho: ROTEIRIZAR": só se o Roteirista do GitHub não escreveu (veja a seção ROTEIRIZAR).
 Fatias separadas evitam dois agentes fazendo o mesmo trabalho. Os horários antigos de cada agente continuam como reserva.
 Estado atual: postagem de hora em hora (20 horários, teto 20/dia, config/postagem.json); roteiro e legenda pelo Gemini no GitHub (8 em paralelo).
+- "Despacho: FOTO <metade>": nas linhas "SEM FOTO" em Pedido (sua metade), ache foto direta do mesmo produto em fonte pública (busca de imagens, Pinterest, blogs, reviews; URL .jpg/.png/.webp que abre sem login), preencha Imagem do produto e Imagens extras, tire "SEM FOTO" de Por que vale e acrescente o produto em fila/produtos.json (isso chama o Roteirista). A Shein mostra captcha pro navegador: NUNCA contorne captcha ou login; sem foto achável, deixe a linha como está.
+- Linhas Reprovado com motivo "Erro na esteira" (timeout de rede) não são vídeo ruim: a PONTE volta a linha pra "Gerando voz" e remove o id de fila/resultados.json.
