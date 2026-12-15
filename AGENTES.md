@@ -104,3 +104,12 @@ Commit só dos arquivos que mudaram, push na main. Nada mudou: sem commit. Conte
 
 ## Regras gerais
 Não poste nada, não envie mensagem a ninguém, não gaste dinheiro, não gere voz nem vídeo. Ao final, 2 linhas: o que fez e as contagens (P, V, E, Rev).
+
+## DESPACHO (Maestro, a cada hora)
+O agente "Maestro da esteira" conta a fila e acorda agentes com uma FATIA. Se a mensagem que te acordou começa com "Despacho:", faça SÓ essa fatia e pare (não escolha outro trabalho, não acorde ninguém):
+- "Despacho: GARIMPAR nicho=X": garimpe só o nicho X (até 6 produtos), mande pro fila/produtos.json.
+- "Despacho: PONTE parte=1|2|tudo": faça a PONTE (VOLTA, IDA, RECUPERAR, extras). parte=1 pega as linhas ímpares da lista, parte=2 as pares, tudo pega todas.
+- "Despacho: LEGENDAR": só legendas vazias.
+- "Despacho: ROTEIRIZAR": só se o Roteirista do GitHub não escreveu (veja a seção ROTEIRIZAR).
+Fatias separadas evitam dois agentes fazendo o mesmo trabalho. Os horários antigos de cada agente continuam como reserva.
+Estado atual: postagem de hora em hora (20 horários, teto 20/dia, config/postagem.json); roteiro e legenda pelo Gemini no GitHub (8 em paralelo).
