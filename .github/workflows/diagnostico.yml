@@ -1,0 +1,64 @@
+name: Diagnostico (segredos e Shein)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Segredos (so diz se existe)
+        env:
+          OR: ${{ secrets.OPENROUTER_API_KEY }}
+          NT: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          echo "OPENROUTER_API_KEY: $([ -n "$OR" ] && echo SET || echo UNSET)"
+          echo "NOTION_TOKEN: $([ -n "$NT" ] && echo SET || echo UNSET)"
+      - name: OpenRouter responde?
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os, requests
+          k = os.getenv("OPENROUTER_API_KEY")
+          if not k:
+              print("sem chave"); raise SystemExit
+          r = requests.get("https://openrouter.ai/api/v1/auth/key", headers={"Authorization": "Bearer " + k}, timeout=30)
+          print("auth/key HTTP", r.status_code)
+          r = requests.post("https://openrouter.ai/api/v1/chat/completions", headers={"Authorization": "Bearer " + k},
+              json={"model": "meta/muse-ember-1.1:free", "messages": [{"role": "user", "content": "Responda so: ok"}], "max_tokens": 5}, timeout=60)
+          print("chat HTTP", r.status_code, r.text[:200])
+          PY
+      - name: Notion enxerga o banco? (seco)
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, requests
+          t = os.getenv("NOTION_TOKEN")
+          if not t:
+              print("sem token"); raise SystemExit
+          r = requests.post("https://api.notion.com/v1/databases/434539a7214d81f589c6000bb8f0c890/query",
+              headers={"Authorization": "Bearer " + t, "Notion-Version": "2022-06-28"}, json={"page_size": 1}, timeout=30)
+          print("Notion HTTP", r.status_code, r.text[:150].replace(t, "***"))
+          PY
+      - name: Shein abre pelo GitHub?
+        run: |
+          python - <<'PY'
+          import json, re, requests
+          p = json.load(open("fila/produtos.json"))
+          url = p[0]["link_produto"]
+          r = requests.get(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept-Language": "pt-BR"}, timeout=30)
+          t = r.text
+          print("Shein HTTP", r.status_code, "bytes", len(t), "captcha" if re.search("captcha|verify|challenge", t, re.I) else "sem captcha")
+          print("imagens ltwebstatic:", len(set(re.findall(r"img\.ltwebstatic\.com/[^\"' ]+\.(?:jpg|webp|png)", t))))
+          PY
