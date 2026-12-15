@@ -984,5 +984,27 @@
     "motivo": "Qualidade: IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-214656-t6/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-214656-t6/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.mp4"
+  },
+  "437539a7-214d-813a-8db8-fb2788157f36": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta ritmo dinâmico com troca de fotos a cada 2 a 3 segundos.; Repetiu a mesma foto estática nas duas primeiras cenas.; Falta mostrar o processo de instalação ou uso real do adesivo. | Gancho sugerido: Organize seu box sem precisar furar a parede!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-222716-t0/kit-2-prateleiras-adesivas-pra-shampoo-e-sabonete.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-222716-t0/kit-2-prateleiras-adesivas-pra-shampoo-e-sabonete.mp4"
+  },
+  "437539a7-214d-8169-a31d-e01b4fd60434": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8157-8a5e-c6e90312a03f": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81e9-bf30-e173914f8c63": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
   }
 }
