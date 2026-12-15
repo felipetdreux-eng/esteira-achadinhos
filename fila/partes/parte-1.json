@@ -1,0 +1,12 @@
+{
+  "437539a7-214d-81a9-8cac-f0aff2404882": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5.5,
+    "gancho_tipo": "problema",
+    "obs": "Imagem estática de catálogo no início, sem troca de fotos nos primeiros 1,5s e sem mostrar o uso real.; Primeira linha do texto na tela não contém a palavra-chave do produto (ex: escorredor).; Falta demonstrar o produto funcionando na prática (menos de 4 imagens de uso). | Gancho sugerido: Sua pia vive bagunçada? Esse escorredor organiza tudo com você.",
+    "motivo": "Qualidade: IA: nota 5.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-141746-t1/escorredor-de-bancada-com-porta-utensilio-e-fenda-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-141746-t1/escorredor-de-bancada-com-porta-utensilio-e-fenda-.mp4"
+  }
+}
