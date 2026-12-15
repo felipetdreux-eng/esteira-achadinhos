@@ -1,0 +1,12 @@
+{
+  "436539a7-214d-8134-859d-e58db8fd0557": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Mostra o produto em cor diferente (estrutura branca) no mesmo vídeo.; Repetiu a mesma imagem na sequência do vídeo.; Falta demonstração real do produto sendo usado na prática. | Gancho sugerido: Quer acabar com a bagunça da sua casa rápido?",
+    "motivo": "Qualidade: IA eliminatório: Foto que mostra outra cor ou modelo do produto no mesmo vídeo; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-141842-t11/carrinho-organizador-multifuncional-com-rodinhas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-141842-t11/carrinho-organizador-multifuncional-com-rodinhas.mp4"
+  }
+}
