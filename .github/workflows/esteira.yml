@@ -40,6 +40,8 @@ jobs:
           GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OR_MODELS: ${{ vars.OR_MODELS || 'meta/muse-ember-1.1:free' }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
         run: |
           python3 - <<'PY'
@@ -83,6 +85,8 @@ jobs:
           GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OR_MODELS: ${{ vars.OR_MODELS || 'meta/muse-ember-1.1:free' }}
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           GH_TOKEN: ${{ github.token }}

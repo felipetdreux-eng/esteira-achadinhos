@@ -12,7 +12,7 @@ import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from pipeline import PRECO_RE, GEMINI, QA_MODELS, gemini_post
+from pipeline import PRECO_RE, GEMINI, QA_MODELS, gemini_post, openrouter_json
 
 FILA = Path("fila")
 PRODUTOS = FILA / "produtos.json"
@@ -110,6 +110,13 @@ def gerar(prod, idx):
             if not erros:
                 return rot, leg, None
             ultimo = f"{model}: " + ", ".join(erros)
+    d = openrouter_json(prompt)
+    if isinstance(d, dict) and d.get("roteiro") and d.get("legenda"):
+        rot, leg = limpar(d["roteiro"]), limpar(d["legenda"])
+        erros = validar(rot, leg)
+        if not erros:
+            return rot, leg, None
+        ultimo = "openrouter: " + ", ".join(erros)
     return None, None, ultimo
 
 

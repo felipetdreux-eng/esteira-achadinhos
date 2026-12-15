@@ -128,6 +128,40 @@ def gemini_post(url, **kw):
     return r
 
 
+# ---------------- OpenRouter (reserva quando o Gemini falha) ----------------
+OR_URL = "https://openrouter.ai/api/v1/chat/completions"
+OR_MODELS = [m.strip() for m in os.getenv("OR_MODELS", "meta/muse-ember-1.1:free").split(",") if m.strip()]
+
+
+def openrouter_json(texto, imagens=(), timeout=90):
+    """Pede JSON pra modelos do OpenRouter, na ordem de OR_MODELS. Devolve dict/list ou None.
+    Só roda se OPENROUTER_API_KEY existir. imagens = lista de caminhos .jpg."""
+    chave = os.getenv("OPENROUTER_API_KEY")
+    if not chave or not OR_MODELS:
+        return None
+    partes = [{"type": "text", "text": texto}] + [
+        {"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(Path(i).read_bytes()).decode()}}
+        for i in imagens]
+    for model in OR_MODELS:
+        try:
+            r = requests.post(OR_URL, headers={"Authorization": "Bearer " + chave, "X-Title": "esteira-achadinhos"},
+                              json={"model": model, "messages": [{"role": "user", "content": partes}],
+                                    "response_format": {"type": "json_object"}, "temperature": 0.3}, timeout=timeout)
+        except Exception as e:  # noqa: BLE001
+            log(f"  OpenRouter {model}: {type(e).__name__}")
+            continue
+        if r.status_code != 200:
+            log(f"  OpenRouter {model} falhou: HTTP {r.status_code} {r.text[:120]}")
+            continue
+        try:
+            txt = r.json()["choices"][0]["message"]["content"].strip()
+            txt = re.sub(r"^```(?:json)?|```$", "", txt).strip()
+            return json.loads(txt)
+        except (KeyError, ValueError, IndexError) as e:
+            log(f"  OpenRouter {model} resposta ruim: {e}")
+    return None
+
+
 # ---------------- Voz (Gemini TTS) ----------------
 def tts(texto, destino_wav):
     erro = None
@@ -457,7 +491,7 @@ def checar_regras(sec, video, audio):
 
 def revisar_ia(titulo, sec, texto, frames):
     """Agente de Qualidade: o Gemini lê a régua e olha quadros do vídeo."""
-    if not _chaves():
+    if not _chaves() and not os.getenv("OPENROUTER_API_KEY"):
         return None
     roteiro = {k: v for k, v in sec.items() if not k.startswith("_")}
     pedido = (
@@ -493,6 +527,12 @@ def revisar_ia(titulo, sec, texto, frames):
             return res
         except (KeyError, ValueError, IndexError) as e:
             log(f"  QA {model} resposta ruim: {e}")
+    res = openrouter_json(pedido, frames)
+    if isinstance(res, list) and res:
+        res = res[0]
+    if isinstance(res, dict) and "nota" in res:
+        res["modelo"] = "openrouter"
+        return res
     return None
 
 
