@@ -583,5 +583,45 @@
     "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês no início; IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142534-t9/bastao-enrolador-de-silicone-sem-calor-em-formato-.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142534-t9/bastao-enrolador-de-silicone-sem-calor-em-formato-.mp4"
+  },
+  "436539a7-214d-8159-a187-ff09c22e265f": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Poucas fotos diferentes exibidas ao longo do vídeo.; Faltou pedir para seguir a página porque tem mais achados assim no final.; Imagens estáticas demais, faltando dinamismo nas trocas. | Gancho sugerido: Como alcançar o fundo do armário sem esforço?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-152041-t0/organizador-deslizante-pra-armario-embaixo-da-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-152041-t0/organizador-deslizante-pra-armario-embaixo-da-pia.mp4"
+  },
+  "436539a7-214d-81f8-9c45-d41dfa541def": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Uso de foto de catálogo estática em vez de demonstração real.; Falta de ritmo dinâmico e troca de ângulos (apenas uma imagem repetida).; Gancho genérico e pouco atrativo. | Gancho sugerido: Chega de esponja molhada espalhando sujeira na sua pia.",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-151639-t1/porta-detergente-de-inox-com-escorredor-pra-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-151639-t1/porta-detergente-de-inox-com-escorredor-pra-pia.mp4"
+  },
+  "436539a7-214d-815d-8718-d0077815f71c": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Falta dinamismo: as imagens são estáticas e repetitivas.; Demonstração insuficiente: não mostra o uso real, apenas fotos de catálogo.; Ritmo lento: não há troca de ângulos ou cenas de uso que prendam a atenção. | Gancho sugerido: Cansada de bolsas espalhadas pelo seu guarda-roupa?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-151527-t2/bolsa-organizadora-suspensa-pra-guarda-roupa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-151527-t2/bolsa-organizadora-suspensa-pra-guarda-roupa.mp4"
+  },
+  "437539a7-214d-813c-95d5-e391b06e3b3f": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Falta variedade de imagens e demonstração real de uso, repetindo a mesma foto no começo.; Uso de foto de catálogo com medidas escritas polui a imagem.; Falta de dinamismo com poucas fotos diferentes do produto. | Gancho sugerido: Sua maquiagem vive espalhada pela bancada?",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-151822-t3/prateleira-acrilica-transparente-de-3-andares-pra-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-151822-t3/prateleira-acrilica-transparente-de-3-andares-pra-.mp4"
   }
 }
