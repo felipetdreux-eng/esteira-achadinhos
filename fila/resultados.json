@@ -490,22 +490,22 @@
   "435539a7-214d-8152-bf90-df1756f7c534": {
     "etapa": "Reprovado",
     "fotos": 3,
-    "nota": 4,
+    "nota": 5,
     "gancho_tipo": "outro",
-    "obs": "Falta de dinamismo: a mesma imagem se repete sem troca de ângulos.; Demonstração insuficiente: não mostra o produto sendo usado em diferentes situações.; Gancho genérico: não foca em um problema ou resultado específico. | Gancho sugerido: Esse óculos redondo transforma qualquer look básico em segundos.",
-    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-155039-t0/oculos-de-sol-redondo-retro-uv400.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-155039-t0/oculos-de-sol-redondo-retro-uv400.mp4"
+    "obs": "Poucas fotos diferentes exibidas ao longo do vídeo.; Imagens estáticas repetidas sem variação de ângulos.; Gancho fraco que não gera curiosidade imediata. | Gancho sugerido: Olha o estilo que esse óculos dá no look!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-161939-t0/oculos-de-sol-redondo-retro-uv400.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-161939-t0/oculos-de-sol-redondo-retro-uv400.mp4"
   },
   "437539a7-214d-8165-864c-cc879d2b34a4": {
     "etapa": "Reprovado",
     "fotos": 7,
     "nota": 4,
     "gancho_tipo": "problema",
-    "obs": "Texto em inglês na imagem polui a tela e fere a linguagem da conta.; Falta de fotos reais de uso; o vídeo utiliza apenas imagens de catálogo.; O texto na tela está sobreposto a elementos visuais, prejudicando a legibilidade. | Gancho sugerido: Cansada de bagunça com suas tampas de panela?",
-    "motivo": "Qualidade: IA eliminatório: Texto da tela cortado, ilegível ou diferente do que o produto é; IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-155039-t0/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-155039-t0/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
+    "obs": "Texto em inglês na imagem original polui o vídeo e é considerado ilegível.; Falta de ritmo dinâmico e troca de cenas conforme a régua.; Uso de imagens de catálogo com texto fixo em vez de demonstração real. | Gancho sugerido: Cansada de bagunça com tampas de panela no armário?",
+    "motivo": "Qualidade: IA eliminatório: 7. Texto da tela cortado, ilegível ou diferente do que o produto é.; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-161939-t0/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-161939-t0/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
   },
   "435539a7-214d-812d-98a4-d486e66eb154": {
     "etapa": "Reprovado",
@@ -622,10 +622,10 @@
     "fotos": 6,
     "nota": 4,
     "gancho_tipo": "problema",
-    "obs": "Falta de demonstração real do produto em uso (apenas fotos de catálogo).; Ritmo estático, sem troca dinâmica de imagens a cada 2-3 segundos.; Ausência de vídeo mostrando o corte ou a aplicação prática do forro. | Gancho sugerido: Cansada de gavetas bagunçadas? Veja esse truque de organização.",
+    "obs": "Uso de imagens estáticas repetidas, falta de dinamismo e demonstração real.; Gancho genérico que não gera curiosidade ou impacto imediato.; Falta de variedade de cenas (apenas 2 fotos usadas no vídeo todo). | Gancho sugerido: Cansada de ver suas gavetas bagunçadas e escorregando?",
     "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-160239-t7/forro-antiderrapante-pra-gavetas-e-prateleiras.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-160239-t7/forro-antiderrapante-pra-gavetas-e-prateleiras.mp4"
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-161222-t7/forro-antiderrapante-pra-gavetas-e-prateleiras.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-161222-t7/forro-antiderrapante-pra-gavetas-e-prateleiras.mp4"
   },
   "436539a7-214d-8126-a00b-db03cf16137c": {
     "etapa": "Reprovado",
