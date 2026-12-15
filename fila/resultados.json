@@ -814,11 +814,70 @@
   "437539a7-214d-810a-8ef9-cc84bc0953f9": {
     "etapa": "Reprovado",
     "fotos": 5,
-    "nota": 4,
+    "nota": 5,
     "gancho_tipo": "problema",
-    "obs": "Uso de foto de catálogo com medidas na tela; Falta de demonstração real do produto sendo usado no cabelo; Ritmo estático, sem troca dinâmica de imagens | Gancho sugerido: Cansada de acordar com o cabelo todo marcado?",
-    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com medidas escritas por cima na primeira imagem; IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-194329/bobes-de-espuma-pra-dormir-3-pecas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-194329/bobes-de-espuma-pra-dormir-3-pecas.mp4"
+    "obs": "Foto de catálogo com medidas escritas na imagem principal.; Falta demonstração real do produto sendo usado no cabelo.; Poucas imagens diferentes ao longo do vídeo. | Gancho sugerido: Acorde com ondas no cabelo sem usar calor",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195736-t0/bobes-de-espuma-pra-dormir-3-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195736-t0/bobes-de-espuma-pra-dormir-3-pecas.mp4"
+  },
+  "437539a7-214d-8142-aa9f-c1886ae502b2": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira imagem mostra bobes marrons diferentes da cor rosa anunciada.; Falta demonstração real em vídeo, apenas imagens estáticas.; Falta o pedido para seguir a página no final focando em mais achados. | Gancho sugerido: Olha esse bobe que deixa a franja cacheada em segundos.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195647-t1/bobes-grandes-autoadesivos-com-presilhas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195647-t1/bobes-grandes-autoadesivos-com-presilhas.mp4"
+  },
+  "437539a7-214d-815e-8d11-e16c5ddbb9e2": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto é de catálogo estática e repete no segundo quadro.; Falta o pedido para seguir a página porque tem mais achados assim no fechamento.; Poucas variações de fotos mostrando o uso real do produto. | Gancho sugerido: Cacho perfeito dormindo sem usar calor?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195658-t2/tiara-enroladora-de-cabelo-sem-calor-com-fita-de-s.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195658-t2/tiara-enroladora-de-cabelo-sem-calor-com-fita-de-s.mp4"
+  },
+  "437539a7-214d-819f-a1a8-ce0e78144360": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "As duas primeiras imagens são idênticas, perdendo ritmo e repetindo quadro.; A terceira imagem contém texto em inglês e formato de catálogo técnico.; Faltou mais variedade de imagens reais de uso do produto. | Gancho sugerido: Passe óleo no cabelo sem sujar a mão",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195539-t3/escova-aplicadora-de-oleo-pro-couro-cabeludo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195539-t3/escova-aplicadora-de-oleo-pro-couro-cabeludo.mp4"
+  },
+  "437539a7-214d-81cb-b26e-def59c5d4eb9": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Uso de imagem de catálogo com texto em inglês no terceiro quadro.; Pouca variação de cenas de uso prático real.; Faltou detalhar melhor o benefício principal no roteiro. | Gancho sugerido: Para de coçar a cabeça com a unha!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195619-t4/massageador-de-couro-cabeludo-de-ponta-de-dedo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195619-t4/massageador-de-couro-cabeludo-de-ponta-de-dedo.mp4"
+  },
+  "437539a7-214d-8187-8e10-e22d085d06fa": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 7,
+    "gancho_tipo": "resultado",
+    "obs": "Mesma imagem repetida nos primeiros quadros do vídeo.; Uso de imagem de catálogo com medidas escritas poluindo a tela.; Poucas variações de fotos e falta de demonstração real de uso. | Gancho sugerido: Você nunca mais vai molhar a pia com talher",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195148-t5/porta-talheres-de-inox-com-escorredor-pra-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195148-t5/porta-talheres-de-inox-com-escorredor-pra-pia.mp4"
+  },
+  "437539a7-214d-81a3-9937-de6d1fcc4854": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta de variedade suficiente de fotos mostrando o produto em uso real.; A imagem estática inicial se repete sem dinâmica adequada no começo.; Falta mais dinamismo nas trocas de cena para prender a atenção. | Gancho sugerido: Olha como esse suporte dobra o espaço do armário.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195527-t6/kit-3-suportes-de-prateleira-empilhaveis-pra-armar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-195527-t6/kit-3-suportes-de-prateleira-empilhaveis-pra-armar.mp4"
   }
 }
