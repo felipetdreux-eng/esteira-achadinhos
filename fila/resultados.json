@@ -340,10 +340,6 @@
   "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142645-t10/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.m4a",
   "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142645-t10/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.mp4"
  },
- "437539a7-214d-81dd-90fe-d075c0cd65da": {
-  "etapa": "Reprovado",
-  "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
- },
  "437539a7-214d-81ea-9e6e-f6c63e71e3ea": {
   "etapa": "Reprovado",
   "fotos": 7,
