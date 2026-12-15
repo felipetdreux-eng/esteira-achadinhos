@@ -1006,5 +1006,35 @@
   "437539a7-214d-81e9-bf30-e173914f8c63": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-812f-95f7-ed1e3ab4985e": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8139-a81f-c96b305e79ed": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8138-a3f7-e1a9c619f730": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-813d-9fd3-f682ec013124": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8166-a560-f90e3d001c6b": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real de uso no cabelo molhado.; Poucas fotos diferentes e sem variação dinâmica suficiente.; O gancho poderia ser mais específico sobre o pente de madeira. | Gancho sugerido: Para de puxar o cabelo molhado com esse pente de madeira",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-224128-t9/pente-de-madeira-de-dentes-largos-pra-massagem.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-224128-t9/pente-de-madeira-de-dentes-largos-pra-massagem.mp4"
   }
 }
