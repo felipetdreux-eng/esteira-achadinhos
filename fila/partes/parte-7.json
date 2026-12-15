@@ -1,0 +1,12 @@
+{
+  "437539a7-214d-8112-b7a0-df8797ba7af1": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico com 'Para de sofrer' em vez de ser direto.; A mesma imagem aparece repetida em 0,3s e 1,5s sem transição.; Falta variação com pelo menos 4 fotos diferentes mostrando o uso. | Gancho sugerido: Lave todos os cantos da pia com este bico",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203110-t7/bico-giratorio-360-pra-torneira-da-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203110-t7/bico-giratorio-360-pra-torneira-da-cozinha.mp4"
+  }
+}
