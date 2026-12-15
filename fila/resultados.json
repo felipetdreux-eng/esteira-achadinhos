@@ -287,5 +287,14 @@
     "obs": "Revisão por IA indisponível nesta rodada (só regras automáticas).",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-115303/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-115303/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
+  },
+  "437539a7-214d-819e-9b00-f1fb3c82fba3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "O primeiro texto na tela é uma pergunta genérica e não inclui a palavra-chave do produto (ex: organizador ou prateleira).; Falta dinamismo e variedade de ângulos ou fotos mostrando o uso e a montagem na prática. | Gancho sugerido: Dobre o espaço da sua bancada com essa prateleira.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-123410/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
   }
 }
