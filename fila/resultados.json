@@ -859,11 +859,108 @@
   "437539a7-214d-813e-8a94-d270c5c200ca": {
     "etapa": "Reprovado",
     "fotos": 7,
-    "nota": 5,
+    "nota": 4,
     "gancho_tipo": "outro",
-    "obs": "Gancho fraco e genérico que repete o título do produto.; Uso excessivo de fotos estáticas repetidas no começo do vídeo.; Falta demonstração dinâmica com mais ângulos e variedade de uso. | Gancho sugerido: O truque pra deixar sua pia sempre seca e organizada",
+    "obs": "Gancho fraco e genérico que repete o nome do produto.; Falta demonstração real em uso, limitando os ângulos e fotos diferentes.; Faltou pedir para seguir a página porque tem mais achado assim no fechamento. | Gancho sugerido: O truque pra deixar sua pia sempre organizada",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203512-t1/organizador-de-pia-anti-ferrugem-com-barra-de-toal.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203512-t1/organizador-de-pia-anti-ferrugem-com-barra-de-toal.mp4"
+  },
+  "437539a7-214d-8192-a29c-c99e371983ab": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 7.5,
+    "gancho_tipo": "problema",
+    "obs": "Falta foto ou vídeo do produto sendo usado no cabelo.; Pouca variação de fotos no vídeo, violando a regra de dinamismo.; A primeira linha do texto na tela não contém a palavra-chave 'touca'. | Gancho sugerido: Para de enrolar toalha pesada no seu cabelo.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203103-t0/kit-3-toucas-toalha-de-microfibra-pra-secar-o-cabe.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203103-t0/kit-3-toucas-toalha-de-microfibra-pra-secar-o-cabe.mp4"
+  },
+  "437539a7-214d-8153-ba36-f3f0d48693b3": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ae-8a55-da83b7086a4c": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "O gancho inicial é descritivo e fraco, não gerando curiosidade ou dor real.; Faltou variação suficiente de imagens demonstrando o corte do produto no começo.; O ritmo inicial ficou estagnado repetindo a mesma foto nos primeiros segundos. | Gancho sugerido: O truque pra sua gaveta nunca mais ficar bagunçada.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204106-t11/rolo-de-forro-antiderrapante-pra-gaveta-e-armario.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204106-t11/rolo-de-forro-antiderrapante-pra-gaveta-e-armario.mp4"
+  },
+  "436539a7-214d-813a-a0a7-f706045ecd0a": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta variedade de fotos e o vídeo repete a mesma imagem na sequência.; O gancho usou saudação disfarçada no início da fala.; Faltou pedir para seguir a página porque tem mais achado assim. | Gancho sugerido: Acabe com o fio embolado da sua chapinha.",
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-202647/organizador-de-pia-anti-ferrugem-com-barra-de-toal.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-202647/organizador-de-pia-anti-ferrugem-com-barra-de-toal.mp4"
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203910-t2/suporte-de-parede-pra-secador-e-chapinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203910-t2/suporte-de-parede-pra-secador-e-chapinha.mp4"
+  },
+  "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração do produto sendo usado no cabelo.; Ritmo lento: as imagens não trocam a cada 2-3 segundos.; Falta de trilha sonora e efeito sonoro no gancho. | Gancho sugerido: Cansada de prender o cabelo sempre do mesmo jeito?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204036-t3/grampos-de-cabelo-estrela-coloridos-kit.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204036-t3/grampos-de-cabelo-estrela-coloridos-kit.mp4"
+  },
+  "435539a7-214d-812d-98a4-d486e66eb154": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Usa fotos estáticas repetidas e sem demonstração de uso real.; Faltou pedir para seguir a página no fechamento de forma correta.; Falta dinamismo com troca rápida de imagens e vídeos de uso. | Gancho sugerido: Cansada de perder tempo combinando brinco?",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204139-t4/kit-5-brincos-de-argola-com-flor-dourados.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204139-t4/kit-5-brincos-de-argola-com-flor-dourados.mp4"
+  },
+  "436539a7-214d-81d8-af01-e1c16986c727": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Repetição de imagem idêntica no início do vídeo.; Falta de dinamismo na troca de quadros. | Gancho sugerido: Prenda todo o seu cabelo em segundos sem esforço.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-202937-t5/presilha-banana-grande-fosca-pra-rabo-de-cavalo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-202937-t5/presilha-banana-grande-fosca-pra-rabo-de-cavalo.mp4"
+  },
+  "437539a7-214d-81e9-bf30-e173914f8c63": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8112-b7a0-df8797ba7af1": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico com 'Para de sofrer' em vez de ser direto.; A mesma imagem aparece repetida em 0,3s e 1,5s sem transição.; Falta variação com pelo menos 4 fotos diferentes mostrando o uso. | Gancho sugerido: Lave todos os cantos da pia com este bico",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203110-t7/bico-giratorio-360-pra-torneira-da-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203110-t7/bico-giratorio-360-pra-torneira-da-cozinha.mp4"
+  },
+  "437539a7-214d-81a0-8a38-eb2319f8c6de": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "O gancho é descritivo e longo, não cria curiosidade.; Poucas imagens diferentes na demonstração.; O final poderia ser mais direto. | Gancho sugerido: Nunca mais sofra pra limpar gordura do fogão.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203845-t8/kit-4-protetores-de-fogao-reutilizaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-203845-t8/kit-4-protetores-de-fogao-reutilizaveis.mp4"
+  },
+  "437539a7-214d-817d-a139-f33fee1c35a9": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "A imagem inicial é uma foto estática de catálogo com texto em inglês.; Pouca variação de cenas reais de uso no vídeo.; Falta pedir para seguir a página porque tem mais achado. | Gancho sugerido: Chega de salgadinho murcho com este clipe fofo!",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204050-t9/clipes-de-vedacao-em-formato-de-batata-frita.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-204050-t9/clipes-de-vedacao-em-formato-de-batata-frita.mp4"
   }
 }
