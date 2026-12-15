@@ -9,6 +9,7 @@ import argparse
 import json
 import re
 import sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from pipeline import PRECO_RE, GEMINI, QA_MODELS, gemini_post
@@ -17,7 +18,8 @@ FILA = Path("fila")
 PRODUTOS = FILA / "produtos.json"
 PEDIDOS = FILA / "pedidos.json"
 ROTEIROS = FILA / "roteiros.json"
-MAX_POR_RODADA = 12
+MAX_POR_RODADA = 30
+TRABALHADORES = 8  # roteiros escritos ao mesmo tempo
 
 ESTILOS = {
     0: "resultado na hora ou curiosidade concreta",
@@ -89,7 +91,11 @@ def gerar(prod, idx):
     ultimo = "sem resposta"
     for model in QA_MODELS:
         for _ in range(2):
-            r = gemini_post(GEMINI.format(model), json=body, timeout=120)
+            try:
+                r = gemini_post(GEMINI.format(model), json=body, timeout=60)
+            except Exception as e:  # noqa: BLE001  (timeout de um não derruba os outros)
+                ultimo = f"{model}: {type(e).__name__}"
+                continue
             if r.status_code != 200:
                 ultimo = f"{model}: HTTP {r.status_code}"
                 break
@@ -120,8 +126,17 @@ def rodar(seco=False):
              and p.get("imagem") and p.get("link_produto")][:MAX_POR_RODADA]
     print(f"{len(novos)} produto(s) novo(s) pra roteirizar")
     ok = 0
-    for i, p in enumerate(novos):
-        rot, leg, erro = gerar(p, len(feitos) + i)
+
+    def um(args):
+        i, p = args
+        try:
+            return p, gerar(p, len(feitos) + i)
+        except Exception as e:  # noqa: BLE001
+            return p, (None, None, f"{type(e).__name__}: {e}")
+
+    with ThreadPoolExecutor(max_workers=max(1, min(TRABALHADORES, len(novos)))) as ex:
+        resultados = list(ex.map(um, enumerate(novos)))
+    for p, (rot, leg, erro) in resultados:
         if erro:
             print(f"  falhou {p['titulo'][:40]}: {erro}")
             continue
