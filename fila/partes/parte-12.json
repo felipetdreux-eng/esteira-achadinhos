@@ -1,0 +1,12 @@
+{
+  "436539a7-214d-8149-884b-dbcabd8acdb0": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Uso de fotos estáticas repetidas em vez de vídeos dinâmicos de demonstração.; Falta de ritmo com troca de imagens a cada 2 a 3 segundos.; Falta de pedidos claros para seguir a página por ter mais achados assim. | Gancho sugerido: Cachos definidos em segundos com essa escova mágica",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-154025-t12/escova-pra-definir-cachos-com-fita.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-154025-t12/escova-pra-definir-cachos-com-fita.mp4"
+  }
+}
