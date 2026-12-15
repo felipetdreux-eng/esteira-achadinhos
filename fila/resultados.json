@@ -651,30 +651,40 @@
     "etapa": "Reprovado",
     "fotos": 5,
     "nota": 4,
-    "gancho_tipo": "outro",
-    "obs": "Usa apenas foto de catálogo estática em vez de mostrar o produto sendo usado.; Falta demonstração real de uso e variação dinâmica de ângulos.; Gancho fraco e genérico que não gera curiosidade imediata. | Gancho sugerido: O truque pra acordar sem frizz no cabelo",
-    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-164449-t1/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-164449-t1/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.mp4"
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do produto sendo usado no cabelo.; Uso de fotos estáticas de catálogo com texto em inglês e medidas.; Falta ritmo dinâmico com mais fotos e variação. | Gancho sugerido: Acabe com o frizz dormindo com esta touca de cetim",
+    "motivo": "Qualidade: IA eliminatório: O vídeo usa foto de catálogo com texto em inglês e medidas como imagem principal e de demonstração.; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165845-t3/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165845-t3/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.mp4"
   },
   "437539a7-214d-810a-885b-f967b44b5255": {
     "etapa": "Reprovado",
     "fotos": 4,
     "nota": 4,
     "gancho_tipo": "outro",
-    "obs": "Falta demonstração real do produto sendo usado no cabelo.; Uso repetido da mesma foto estática, falta dinamismo.; Gancho genérico que apenas descreve o produto. | Gancho sugerido: O truque pra prender o cabelo sem marcar os fios.",
+    "obs": "Falta demonstração real do produto sendo usado no cabelo.; Ritmo estático: as imagens são praticamente iguais e não mostram o produto em uso.; Gancho genérico que apenas descreve o produto em vez de focar no benefício ou curiosidade. | Gancho sugerido: Cansada de elástico que quebra e marca seu cabelo?",
     "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-164257-t2/kit-scrunchies-de-cetim-grandes-3-pecas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-164257-t2/kit-scrunchies-de-cetim-grandes-3-pecas.mp4"
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165858-t1/kit-scrunchies-de-cetim-grandes-3-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165858-t1/kit-scrunchies-de-cetim-grandes-3-pecas.mp4"
   },
   "437539a7-214d-81da-9c8d-eb4d6010739a": {
     "etapa": "Reprovado",
     "fotos": 3,
     "nota": 4,
     "gancho_tipo": "problema",
-    "obs": "Foto de catálogo com texto em inglês poluindo a imagem principal.; Falta de dinamismo com repetição quase idêntica das mesmas fotos.; Menos de 4 fotos diferentes e sem demonstração real de uso. | Gancho sugerido: Deixe sua bolsa sem graça com muito estilo",
-    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-164138-t3/chaveiro-xicara-de-cafe-com-urso.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-164138-t3/chaveiro-xicara-de-cafe-com-urso.mp4"
+    "obs": "Texto em inglês na imagem polui a tela e é ilegível; Falta de demonstração real do produto em uso; Repetição da mesma imagem estática durante todo o vídeo | Gancho sugerido: Sua bolsa está sem graça? Olha esse chaveiro de urso!",
+    "motivo": "Qualidade: IA eliminatório: 7. Texto da tela cortado, ilegível ou diferente do que o produto é; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165620-t2/chaveiro-xicara-de-cafe-com-urso.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165620-t2/chaveiro-xicara-de-cafe-com-urso.mp4"
+  },
+  "437539a7-214d-816a-9018-e7e1d49116c8": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Uso de imagens de banco de imagens/catálogo em vez de fotos reais do produto.; Falta de ritmo dinâmico e troca de cenas insuficiente.; Gancho genérico que não foca na curiosidade ou resultado imediato. | Gancho sugerido: Pare de desperdiçar filme plástico com este truque simples.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165609-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-165609-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
   }
 }
