@@ -96,14 +96,14 @@ def legenda(titulo, roteiro, cfg, pronta=""):
 
 
 # ---------------- Travas ----------------
-def limites(cfg, postados, agora_):
+def limites(cfg, postados, agora_, forcar=False):
     """Horários de postagem, teto por dia e um post por horário."""
     p = []
     datas = sorted(dt.datetime.fromisoformat(v["em"]).astimezone(BRT) for v in postados.values() if v.get("em"))
     hoje = [d for d in datas if d.date() == agora_.date()]
     if len(hoje) >= cfg.get("max_por_dia", 5):
         p.append(f"já postou {len(hoje)} hoje (teto {cfg.get('max_por_dia', 5)})")
-    horarios = cfg.get("horarios")
+    horarios = None if forcar else cfg.get("horarios")
     if horarios:
         tol = dt.timedelta(minutes=cfg.get("tolerancia_min", 45))
         slot = None
@@ -118,7 +118,7 @@ def limites(cfg, postados, agora_):
     else:
         if not cfg.get("janela_inicio", 0) <= agora_.hour < cfg.get("janela_fim", 24):
             p.append(f"fora da janela de postagem ({cfg.get('janela_inicio')}h às {cfg.get('janela_fim')}h)")
-        if datas and (agora_ - datas[-1]).total_seconds() < cfg.get("intervalo_min_horas", 3) * 3600:
+        if datas and not forcar and (agora_ - datas[-1]).total_seconds() < cfg.get("intervalo_min_horas", 3) * 3600:
             p.append("último post foi há pouco (intervalo mínimo)")
     return p
 
@@ -271,7 +271,7 @@ def publicar_no_instagram(item, ped, res, cfg):
 
 
 # ---------------- Rodada ----------------
-def rodar(seco=False):
+def rodar(seco=False, forcar=False):
     cfg = ler(CFG_ARQ, {})
     if not cfg.get("postar") and not seco:
         log("Postador DESLIGADO (config/postagem.json: postar=false). Nada a fazer.")
@@ -285,7 +285,7 @@ def rodar(seco=False):
     if not fila:
         log("Nenhum vídeo aprovado esperando.")
         return {"acao": "vazio"}
-    barreiras = limites(cfg, postados, agora())
+    barreiras = limites(cfg, postados, agora(), forcar)
     if barreiras:
         log("Sem post agora:", "; ".join(barreiras))
         return {"acao": "limite", "motivos": barreiras}
@@ -331,8 +331,22 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--seco", action="store_true")
     ap.add_argument("--status", action="store_true")
+    ap.add_argument("--lote", type=int, default=0, help="posta N vídeos seguidos, ignorando os horários (teto do dia vale)")
+    ap.add_argument("--gap", type=int, default=8, help="minutos entre os posts do lote")
     a = ap.parse_args()
     if a.status:
         status()
+    elif a.lote > 0:
+        feitos = 0
+        for i in range(a.lote):
+            r = rodar(seco=a.seco, forcar=True).get("acao")
+            if r not in ("postou", "seco"):
+                log(f"Lote parou no item {i + 1}: {r}")
+                break
+            feitos += 1
+            if i < a.lote - 1 and not a.seco:
+                time.sleep(a.gap * 60)
+        log(f"Lote: {feitos} de {a.lote}")
+        sys.exit(0)
     else:
         sys.exit(1 if rodar(seco=a.seco).get("acao") == "erro" else 0)

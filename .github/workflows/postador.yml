@@ -10,6 +10,12 @@ on:
       seco:
         description: "Só simular (não posta nada)"
         default: "true"
+      lote:
+        description: "Lote: postar N vídeos seguidos, ignorando os horários (0 = normal)"
+        default: "0"
+      gap:
+        description: "Minutos entre os posts do lote"
+        default: "8"
 
 permissions:
   contents: write
@@ -21,7 +27,7 @@ concurrency:
 jobs:
   postar:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,8 +45,12 @@ jobs:
           MIDIA_REPO: ${{ vars.MIDIA_REPO || 'achadinhosdiarios/midia' }}
           GH_TOKEN: ${{ github.token }}
           SECO: ${{ github.event.inputs.seco }}
+          LOTE: ${{ github.event.inputs.lote || '0' }}
+          GAP: ${{ github.event.inputs.gap || '8' }}
         run: |
-          if [ "$SECO" = "true" ]; then python postador.py --seco; else python postador.py; fi
+          if [ "$LOTE" != "0" ]; then
+            if [ "$SECO" = "true" ]; then python postador.py --seco --lote "$LOTE" --gap "$GAP"; else python postador.py --lote "$LOTE" --gap "$GAP"; fi
+          elif [ "$SECO" = "true" ]; then python postador.py --seco; else python postador.py; fi
       - name: Salvar o que foi postado
         if: always()
         run: |
