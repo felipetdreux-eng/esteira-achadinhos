@@ -949,29 +949,33 @@
   },
   "437539a7-214d-815e-aad9-c31813ef950c": {
     "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 5,
-    "gancho_tipo": "outro",
-    "obs": "Uso de fotos estáticas de catálogo repetidas nas primeiras cenas.; Falta demonstração real de uso ou aplicação no vídeo.; Gancho genérico que apenas nomeia o produto. | Gancho sugerido: Nunca mais perca suas chaves com esse suporte adesivo",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-205255-t11/suporte-de-chaves-adesivo-de-parede-sem-furar.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-205255-t11/suporte-de-chaves-adesivo-de-parede-sem-furar.mp4"
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
   },
   "437539a7-214d-81ec-a1f7-fafc7969eff5": {
     "etapa": "Reprovado",
     "fotos": 6,
-    "nota": 4,
-    "gancho_tipo": "resultado",
-    "obs": "Uso de foto de catálogo com texto em inglês na primeira imagem.; Falta de demonstração real do produto sendo instalado ou usado.; Repetição da mesma imagem no início, falta de ritmo dinâmico. | Gancho sugerido: Organize sua casa sem precisar furar nenhuma parede.",
-    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-205627-t12/kit-de-cabides-de-madeira-de-parede-sem-furar.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-205627-t12/kit-de-cabides-de-madeira-de-parede-sem-furar.mp4"
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Uso excessivo de fotos estáticas idênticas no início.; Falta de demonstração real de uso em vídeo.; Falta pedido claro para seguir pedindo achados novos no final. | Gancho sugerido: Olha como organizar sua parede sem furar",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-213244-t1/kit-de-cabides-de-madeira-de-parede-sem-furar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-213244-t1/kit-de-cabides-de-madeira-de-parede-sem-furar.mp4"
   },
   "437539a7-214d-8186-84e6-fce535788162": {
     "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+    "fotos": 6,
+    "nota": 2,
+    "gancho_tipo": "problema",
+    "obs": "Uso de fotos de catálogo com texto em inglês e medidas.; Falta de vídeo real do produto sendo usado.; Repetição da mesma imagem estática. | Gancho sugerido: Cansada de perder tempo desembaraçando seus colares?",
+    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês e medidas; IA eliminatório: Falta de demonstração real do produto; IA: nota 2 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-211511-t2/organizador-de-colar-de-parede-autoadesivo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-211511-t2/organizador-de-colar-de-parede-autoadesivo.mp4"
   },
   "437539a7-214d-8180-abcb-f8bdb5a17051": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81e9-bf30-e173914f8c63": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
   }
