@@ -1,0 +1,22 @@
+{
+  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Usa apenas imagens estáticas repetidas, faltando demonstração real de uso.; Falta ritmo dinâmico e variedade de ângulos do produto.; O gancho foi genérico ao focar em pergunta vaga. | Gancho sugerido: Olha como dobrar o espaço da sua bancada.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-154725-t2/organizador-2-andares-com-gaveta-deslizante.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-154725-t2/organizador-2-andares-com-gaveta-deslizante.mp4"
+  },
+  "437539a7-214d-8148-9c69-ccfe4dd6476a": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta de demonstração real do produto em uso (apenas fotos de catálogo).; Ritmo estático: as imagens não trocam a cada 2-3 segundos.; Falta de variação de ângulos e cenas do produto sendo instalado. | Gancho sugerido: Cansada de ver pano de prato jogado na pia?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-154725-t2/toalheiro-de-porta-de-armario-sem-furar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-154725-t2/toalheiro-de-porta-de-armario-sem-furar.mp4"
+  }
+}
