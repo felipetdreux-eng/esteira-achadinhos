@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: write   # criar a Release e salvar fila/resultados.json
+  actions: write    # a esteira chama o Postador e se chama de novo enquanto houver fila
 
 concurrency:
   group: esteira
@@ -25,6 +26,7 @@ jobs:
     outputs:
       partes: ${{ steps.p.outputs.partes }}
       n: ${{ steps.p.outputs.n }}
+      pend: ${{ steps.p.outputs.pend }}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -53,7 +55,7 @@ jobs:
           chaves = {k for k in re.split(r"[,\s;]+", ",".join(os.environ.get(n, "") for n in ["GEMINI_API_KEYS", "GEMINI_API_KEY"] + [f"GEMINI_API_KEY_{i}" for i in range(2, 11)])) if k}
           n = max(1, min(pend, 5 * max(1, len(chaves)), 6))  # no máx. 6 trabalhadores: cada job gasta minutos só de preparo
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-              f.write(f"n={n}\npartes={json.dumps(list(range(n)))}\n")
+              f.write(f"n={n}\npend={len([p for p in ped if p['id'] not in res])}\npartes={json.dumps(list(range(n)))}\n")
           print("pendentes", pend, "chaves", len(chaves), "trabalhadores", n)
           PY
 
@@ -114,7 +116,7 @@ jobs:
           exit 1
 
   juntar:
-    needs: trabalhar
+    needs: [planejar, trabalhar]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -123,18 +125,31 @@ jobs:
       - name: Juntar resultados
         run: |
           python3 - <<'PY'
-          import json, glob, pathlib
+          import json, glob, pathlib, os
           arq = pathlib.Path("fila/resultados.json")
           res = json.loads(arq.read_text()) if arq.exists() else {}
           for f in sorted(glob.glob("fila/partes/*.json")):
               res.update(json.loads(pathlib.Path(f).read_text()))
+          # segunda chance automática (uma vez por vídeo): reprovado só por nota ou por erro da esteira volta pra fila
+          ref_arq = pathlib.Path("fila/refeitos.json")
+          refe = json.loads(ref_arq.read_text()) if ref_arq.exists() else []
+          ids = {p["id"] for p in json.loads(pathlib.Path("fila/pedidos.json").read_text())}
+          volta = [k for k, x in res.items() if x.get("etapa") == "Reprovado" and k in ids and k not in refe
+                   and not x.get("gancho_usado")
+                   and (x.get("motivo", "").startswith("Qualidade: IA: nota") or x.get("motivo", "").startswith("Erro na esteira"))][:8]
+          for k in volta:
+              del res[k]
+              refe.append(k)
+          ref_arq.write_text(json.dumps(refe, ensure_ascii=False))
+          print("voltaram pra fila:", len(volta))
+          open(os.environ["GITHUB_ENV"], "a").write(f"VOLTA={len(volta)}\n")
           arq.write_text(json.dumps(res, ensure_ascii=False, indent=2))
           PY
           git config user.name "esteira-bot"
           git config user.email "esteira-bot@users.noreply.github.com"
           git rm -q -r --cached fila/partes 2>/dev/null || true
           rm -rf fila/partes
-          git add fila/resultados.json
+          git add fila/resultados.json fila/refeitos.json
           git diff --cached --quiet || (git commit -m "Resultados da esteira" && git pull --rebase -q && git push)
       - name: Passar resultados pro Notion (precisa do segredo NOTION_TOKEN)
         if: always()
@@ -143,3 +158,15 @@ jobs:
         run: |
           pip install -q requests
           python notion_sync.py || true
+      - name: Encadear (chama o Postador e a própria esteira se ainda há fila)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PEND_INI: ${{ needs.planejar.outputs.pend }}
+        run: |
+          git pull -q --rebase || true
+          gh workflow run postador.yml -f seco=false || true
+          pend=$(python3 -c "import json;p=json.load(open('fila/pedidos.json'));r=json.load(open('fila/resultados.json'));print(len([x for x in p if x['id'] not in r]))")
+          echo "pendentes: $pend"
+          # só se chama de novo quando andou (evita loop se algo travar)
+          [ "$pend" -gt 0 ] && { [ "$pend" -lt "${PEND_INI:-0}" ] || [ "${VOLTA:-0}" -gt 0 ]; } && gh workflow run esteira.yml || true
