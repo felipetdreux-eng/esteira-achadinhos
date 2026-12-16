@@ -1,0 +1,21 @@
+{
+  "437539a7-214d-8195-b2fa-f81eabfa20eb": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração clara da garra sendo usada no cabelo.; Pouca variedade de imagens mostrando o uso prático. | Gancho sugerido: Veja como essa garra prende todo o seu cabelo facilmente",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.mp4"
+  },
+  "437539a7-214d-81a3-91d3-f5769e530837": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Fotos de catálogo possuem elementos gráficos sobrepostos. | Gancho sugerido: Cansada de secar a pia toda vez?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/tapete-de-silicone-protetor-de-respingo-de-torneir.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/tapete-de-silicone-protetor-de-respingo-de-torneir.mp4"
+  }
+}
