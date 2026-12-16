@@ -1,0 +1,26 @@
+{
+  "437539a7-214d-8189-8ba6-eb938af8cf05": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81d9-a3ac-fc1ab3b40e88": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Falta demonstração do produto sendo usado no rosto.; Imagens estáticas repetidas e sem ritmo dinâmico de troca.; Gancho fraco que apenas nomeia o produto em vez de gerar curiosidade ou dor. | Gancho sugerido: O segredo pra maquiagem nunca mais marcar a base!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102627-t3/kit-7-pinceis-de-maquiagem-rosa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102627-t3/kit-7-pinceis-de-maquiagem-rosa.mp4"
+  },
+  "437539a7-214d-8194-acdb-e476ef4a9672": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Faltam mais fotos e variação de uso para cumprir o ritmo dinâmico.; A terceira imagem contém texto em inglês sobreposto.; Faltou mostrar mais de 4 fotos diferentes do produto. | Gancho sugerido: Prenda o cabelo em segundos pra lavar o rosto",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102627-t3/kit-4-faixas-de-cabeca-autoadesivas-pra-skincare.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102627-t3/kit-4-faixas-de-cabeca-autoadesivas-pra-skincare.mp4"
+  }
+}
