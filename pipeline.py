@@ -88,6 +88,26 @@ def sem_preco(txt):
     return re.sub(r"\s+", " ", PRECO_RE.sub("", txt)).strip()
 
 
+def garantir_palavra_chave(titulo, sec):
+    """A primeira linha da tela precisa ter o nome do produto (régua da Qualidade). Se não tiver, entra uma linha curta com ele."""
+    tela = sec.get("_tela") or []
+    base = re.sub(r"^(kit\s+)?\d+\s+", "", titulo.strip(), flags=re.I)
+    palavras = []
+    for p in base.split():
+        if p.lower() in ("pra", "para", "com", "e", "sem", "que"):
+            break
+        palavras.append(p)
+        if len(palavras) == 4:
+            break
+    chave = [p.lower() for p in palavras if len(p) >= 4]
+    if not palavras or not chave:
+        return sec
+    if tela and any(c[:5] in tela[0].lower() for c in chave):
+        return sec
+    sec["_tela"] = ([" ".join(palavras)] + tela)[:5]
+    return sec
+
+
 def narracao(sec):
     fecho = sec.get("FECHAMENTO", "")
     partes = [HOOK_PREFIX, sec.get("GANCHO", ""),
@@ -624,6 +644,7 @@ def processar(p, tmp, fake_tts=False):
         tts_melhor(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
          str(audio)])
+    garantir_palavra_chave(titulo, sec)
     montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
 
     probs = checar_regras(sec, video, wav)

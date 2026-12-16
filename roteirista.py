@@ -38,7 +38,7 @@ GANCHO: até 9 palavras, específico DESTE produto, que pare o dedo e abra uma c
 DEMONSTRAÇÃO: 4 cenas curtas, uma a cada 2 segundos, mostrando o produto SENDO USADO (não só parado) (Cena 1: ..., Cena 2: ..., Cena 3: ..., Cena 4: ...).
 PROVA/BENEFÍCIO: 1 ou 2 frases curtas com detalhe concreto e verdadeiro (medida, material, quantidade, cores), só do que está nos dados do produto.
 FECHAMENTO: "O link tá na bio. Segue a página, que tem mais achado assim todo dia."
-TEXTO NA TELA: 3 a 5 linhas de até 5 palavras, cada uma começando com "- ". A primeira resume o gancho; a última é "- Segue pra mais achados".
+TEXTO NA TELA: 3 a 5 linhas de até 5 palavras, cada uma começando com "- ". A primeira resume o gancho E traz o nome do produto (ex.: "garra de cabelo", "organizador de gaveta"); a última é "- Segue pra mais achados".
 SUGESTÃO DE CENAS: quais fotos usar; prefira produto em uso.
 
 "legenda": texto pronto pra Instagram (busca do Instagram é por palavra-chave), até 600 caracteres: 1ª linha, até 125 caracteres, começa com a palavra-chave principal natural do produto (o que é + pra que serve, como alguém buscaria, sem encher de palavra); 2ª linha = o gancho; uma frase com o benefício concreto usando 2 ou 3 palavras-chave do mesmo assunto, sem repetir à toa; "Link de afiliado na bio."; "Segue a página: todo dia tem achado novo."; depois exatamente 5 hashtags: #achadinhos #shein, 2 do nicho do produto e #publi. A legenda tem que bater com o que aparece no vídeo (nada que o vídeo não mostre).
