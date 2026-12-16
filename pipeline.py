@@ -33,6 +33,7 @@ QA_MODELS = [m for m in os.getenv(
 QA_NOTA_MIN = float(os.getenv("QA_NOTA_MIN", "7"))
 VOICE = os.getenv("VOICE") or "Fenrir"
 HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # frase fixa opcional antes do gancho
+FECHO_PADRAO = "O link tá na bio. Segue a página, que tem mais achado assim todo dia."
 CTA_FALA = os.getenv("CTA_FALA") or "E segue a página, que todo dia tem achado novo assim."
 CTA_TELA = os.getenv("CTA_TELA") or "Segue pra mais achados"
 VOICE_STYLE = os.getenv(
@@ -330,6 +331,45 @@ def fotos_do_pedido(p, tmp):
     return fotos
 
 
+def triagem_fotos(fotos, titulo, tmp):
+    """Olha as fotos antes do vídeo: tira as de catálogo (texto, medidas, outro produto)
+    e põe as de uso primeiro. Uma chamada ao Gemini por vídeo; se falhar, não mexe."""
+    if len(fotos) < 2 or not _chaves():
+        return fotos
+    miniaturas = []
+    for i, f in enumerate(fotos):
+        m = tmp / f"tri{i}.jpg"
+        try:
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(f), "-vf", "scale=384:-2", "-frames:v", "1", str(m)])
+            miniaturas.append(m)
+        except Exception:  # noqa: BLE001
+            return fotos
+    pedido = (f"Produto: {titulo}. São {len(fotos)} fotos, na ordem. Para cada uma responda: "
+              "texto = tem texto, letreiro, seta, tabela ou medida escrita por cima; "
+              "uso = mostra o produto sendo usado (na mão, no corpo, no ambiente); "
+              "outro = mostra outro produto ou não dá pra ver este produto. "
+              'Responda só JSON: [{"texto": true/false, "uso": true/false, "outro": true/false}, ...]')
+    partes = [{"text": pedido}] + [{"inlineData": {"mimeType": "image/jpeg",
+              "data": base64.b64encode(m.read_bytes()).decode()}} for m in miniaturas]
+    try:
+        r = gemini_post(GEMINI.format(QA_MODELS[0]), timeout=90, json={"contents": [{"parts": partes}],
+                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+        av = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+    except Exception as e:  # noqa: BLE001
+        log(f"  triagem de fotos indisponível: {type(e).__name__}")
+        return fotos
+    if not isinstance(av, list) or len(av) != len(fotos):
+        return fotos
+    boas = [(f, a) for f, a in zip(fotos, av) if isinstance(a, dict) and not a.get("texto") and not a.get("outro")]
+    boas.sort(key=lambda x: not x[1].get("uso"))  # uso primeiro, resto na ordem original
+    if len(boas) < 2:  # uma foto só fica repetitiva: completa com as de texto, mas nunca com outro produto
+        boas += [(f, a) for f, a in zip(fotos, av) if isinstance(a, dict) and a.get("texto") and not a.get("outro")]
+    if not boas:
+        return fotos
+    log(f"  triagem: {len(boas)} de {len(fotos)} fotos ficaram, {sum(bool(a.get('uso')) for _, a in boas)} de uso")
+    return [f for f, _ in boas]
+
+
 # ---------------- Editor (ffmpeg) ----------------
 def duracao(arq):
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -564,12 +604,16 @@ def processar(p, tmp, fake_tts=False):
     fake_tts = fake_tts or bool(os.getenv("FAKE_TTS"))
     titulo = p.get("titulo") or "Produto"
     sec = parse_roteiro(p.get("roteiro", ""))
+    if "segue" not in sec.get("FECHAMENTO", "").lower():  # roteiros antigos não pediam pra seguir
+        sec["FECHAMENTO"] = FECHO_PADRAO
     texto = narracao(sec)
     if not texto:
         raise Reprovar("roteiro sem GANCHO/PROVA/FECHAMENTO pra narrar")
     fotos = [Path(f) for f in p.get("_fotos_locais", [])] or fotos_do_pedido(p, tmp)
     if not fotos:
         raise Reprovar("sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')")
+    if not fake_tts:
+        fotos = triagem_fotos(fotos, titulo, tmp)
 
     base = slug(titulo)
     wav, audio, video = tmp / f"{base}.wav", OUT / f"{base}.m4a", OUT / f"{base}.mp4"
