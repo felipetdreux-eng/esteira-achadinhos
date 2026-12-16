@@ -212,76 +212,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/almofada-de-passar-roupa-dobravel-pra-mesa.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143102-t0/almofada-de-passar-roupa-dobravel-pra-mesa.mp4"
   },
-  "437539a7-214d-81ea-9e6e-f6c63e71e3ea": {
-    "etapa": "Reprovado",
-    "fotos": 7,
-    "nota": 6,
-    "gancho_tipo": "problema",
-    "obs": "Gancho fraco e genérico que apenas repete o título do produto.; Falta chamada clara para seguir a página porque tem mais achados assim no final.; Uso de fotos de catálogo com textos em inglês na tela. | Gancho sugerido: Cansada de escovas espalhadas na sua pia?",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142539-t12/suporte-grande-pra-escova-e-pasta-de-dentes.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142539-t12/suporte-grande-pra-escova-e-pasta-de-dentes.mp4"
-  },
-  "437539a7-214d-81d7-864b-c856937e8472": {
-    "etapa": "Reprovado",
-    "fotos": 7,
-    "nota": 4,
-    "gancho_tipo": "problema",
-    "obs": "Falta demonstração de uso real (apenas fotos estáticas de catálogo).; Ritmo estático, sem troca dinâmica de ângulos ou cenas de uso.; Falta de trilha sonora e efeitos sonoros conforme régua. | Gancho sugerido: Cansada de perder tempo procurando maquiagem na sua bolsa?",
-    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142832-t13/necessaire-transparente-de-cosmeticos-com-ziper.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142832-t13/necessaire-transparente-de-cosmeticos-com-ziper.mp4"
-  },
-  "437539a7-214d-81a3-91d3-f5769e530837": {
-    "etapa": "Reprovado",
-    "fotos": 7,
-    "nota": 5,
-    "gancho_tipo": "problema",
-    "obs": "Ausência de transição de imagens nos primeiros 1,5 segundos.; Primeiro texto na tela não inclui a palavra-chave do produto.; Demonstração visual estática com pouca diversidade de ângulos. | Gancho sugerido: Evite molhar a pia usando esse tapete de silicone",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142643-t14/tapete-de-silicone-protetor-de-respingo-de-torneir.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142643-t14/tapete-de-silicone-protetor-de-respingo-de-torneir.mp4"
-  },
-  "437539a7-214d-8195-b2fa-f81eabfa20eb": {
-    "etapa": "Reprovado",
-    "fotos": 4,
-    "nota": 6,
-    "gancho_tipo": "resultado",
-    "obs": "Faltou mostrar o uso prático do produto no cabelo logo no começo.; Poucas variações de ângulos e imagens estáticas repetidas no início.; Faltou pedir explicitamente para seguir a página porque tem mais achados. | Gancho sugerido: Essa garra prende todo o seu cabelo sem cair!",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143119-t2/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143119-t2/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.mp4"
-  },
-  "436539a7-214d-8152-bcaa-e1336a0ebc04": {
-    "etapa": "Reprovado",
-    "fotos": 7,
-    "nota": 6,
-    "gancho_tipo": "problema",
-    "obs": "As duas primeiras imagens são praticamente iguais, parecendo repetição.; Faltou pedir explicitamente para seguir a página porque tem mais achado assim.; O gancho foca um pouco no problema genérico de gaveta bagunçada. | Gancho sugerido: Acabe com a gaveta bagunçada usando essa divisória transparente",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143119-t2/divisoria-transparente-de-gaveta-kit.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143119-t2/divisoria-transparente-de-gaveta-kit.mp4"
-  },
-  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 4,
-    "gancho_tipo": "outro",
-    "obs": "Uso de foto de catálogo com medidas técnicas sobrepostas.; Falta de demonstração real do produto em uso (apenas fotos estáticas).; Gancho genérico que não gera curiosidade ou mostra resultado imediato. | Gancho sugerido: Organize qualquer canto da sua casa com este carrinho giratório.",
-    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142928-t3/carrinho-giratorio-360-com-prateleiras-ajustaveis.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142928-t3/carrinho-giratorio-360-com-prateleiras-ajustaveis.mp4"
-  },
-  "437539a7-214d-8102-a043-c35861bcfa23": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 5,
-    "gancho_tipo": "problema",
-    "obs": "Uso excessivo de fotos estáticas de catálogo idênticas no começo.; Falta demonstração real do produto sendo usado e secando a água.; Gancho fraco e genérico baseado em problema comum. | Gancho sugerido: O tapete que seca seu pé na hora!",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143003-t4/tapete-de-banheiro-secagem-rapida-super-absorvente.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-143003-t4/tapete-de-banheiro-secagem-rapida-super-absorvente.mp4"
-  },
   "437539a7-214d-81bc-b15a-eef13f425a82": {
     "etapa": "Revisão Felipe",
     "fotos": 6,
@@ -298,16 +228,6 @@
   "437539a7-214d-8108-be8e-c4ae015a9ca5": {
     "etapa": "Reprovado",
     "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "437539a7-214d-81fa-89c6-f4a4171f655a": {
-    "etapa": "Reprovado",
-    "fotos": 6,
-    "nota": 5,
-    "gancho_tipo": "problema",
-    "obs": "Falta dinâmica nas primeiras imagens, que se repetem estáticas.; Uso de fotos de catálogo com textos em inglês na terceira imagem.; Faltou pedir para seguir a página reforçando que tem mais achados assim no final. | Gancho sugerido: Cabelo cacheado sem usar calor e sem queimar?",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142706-t8/kit-8-pecas-de-enrolar-franja-e-cabelo-sem-calor.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142706-t8/kit-8-pecas-de-enrolar-franja-e-cabelo-sem-calor.mp4"
   },
   "437539a7-214d-81ca-b97d-c831289bd657": {
     "etapa": "Reprovado",
@@ -1163,5 +1083,77 @@
     "gancho_usado": "Veja como você define o cabelo em poucos segundos.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-155834-t5/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-155834-t5/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.mp4"
+  },
+  "437539a7-214d-81a9-a530-fd7ead0784ce": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto sendo usado no cabelo.; O gancho é descritivo e pouco engajante. | Gancho sugerido: Veja como prender seu cabelo sem deixar nenhuma marca.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172803-t0/kit-9-elasticos-espirais-que-nao-marcam-o-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172803-t0/kit-9-elasticos-espirais-que-nao-marcam-o-cabelo.mp4"
+  },
+  "437539a7-214d-81e9-bf30-e173914f8c63": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Uso de foto de catálogo com medidas aparentes.; Texto inicial sobrepõe parcialmente o produto. | Gancho sugerido: Organize todas as suas vassouras na parede rapidamente.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Organize todas as suas vassouras na parede sem bagunça.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172803-t0/suporte-de-parede-pra-vassoura-rodo-e-pa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172803-t0/suporte-de-parede-pra-vassoura-rodo-e-pa.mp4"
+  },
+  "437539a7-214d-8138-a3f7-e1a9c619f730": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Presença de imagens de catálogo com texto em inglês; Ausência de demonstração clara do produto em uso real | Gancho sugerido: Chega de sujar a mão aplicando óleo no cabelo",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172952-t1/pente-aplicador-de-oleo-para-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172952-t1/pente-aplicador-de-oleo-para-cabelo.mp4"
+  },
+  "437539a7-214d-8186-84e6-fce535788162": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A última imagem é de catálogo com texto em inglês e medidas.; Texto sobreposto polui a imagem no segundo quadro. | Gancho sugerido: Chega de você perder tempo desfazendo nós em colares",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Chega de perder tempo desfazendo nós nos seus colares.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-171817-t2/organizador-de-colar-de-parede-autoadesivo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-171817-t2/organizador-de-colar-de-parede-autoadesivo.mp4"
+  },
+  "437539a7-214d-8139-a81f-c96b305e79ed": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Primeira imagem contém texto impresso do catálogo.; Pouca variação de fotos mostrando o uso prático.; Demonstração limitada a poucas trocas de ângulo. | Gancho sugerido: Cansado de demorar pra cortar cheiro verde na cozinha?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-171945-t3/tesoura-de-cozinha-com-5-laminas-pra-cheiro-verde.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-171945-t3/tesoura-de-cozinha-com-5-laminas-pra-cheiro-verde.mp4"
+  },
+  "437539a7-214d-8157-8a5e-c6e90312a03f": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "contraintuitivo",
+    "obs": "Primeira imagem é foto de catálogo com texto em inglês.; Pouca demonstração prática do jato de névoa acionado. | Gancho sugerido: Você ainda usa borrifador comum para arrumar o cabelo?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172041-t4/escova-de-cabelo-spray-2-em-1-pra-desembaracar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-172041-t4/escova-de-cabelo-spray-2-em-1-pra-desembaracar.mp4"
+  },
+  "437539a7-214d-8169-a31d-e01b4fd60434": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Foto de catálogo com medidas polui o vídeo.; Falta demonstração do produto em uso real.; Divergência de estampa e cor entre quadros. | Gancho sugerido: Proteja seu cabelo da água no banho com praticidade.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-171932-t5/touca-de-banho-elastica-dupla-camada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-171932-t5/touca-de-banho-elastica-dupla-camada.mp4"
   }
 }
