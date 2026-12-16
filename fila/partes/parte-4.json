@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-81fc-9a05-c7b7685c57a2": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "O gancho apenas diz o nome do produto e carece de dor ou curiosidade.; As imagens repetem a mesma foto estática no início, faltando variedade.; O vídeo foca em fotos estáticas em vez de demonstração real de uso. | Gancho sugerido: O truque pra sua louça secar sem acumular sujeira.",
+    "motivo": "Qualidade: IA eliminatório: Gancho genérico e descritivo que apenas nomeia o produto.; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102142-t4/escova-de-silicone-dupla-face-pra-lavar-louca.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102142-t4/escova-de-silicone-dupla-face-pra-lavar-louca.mp4"
+  },
+  "437539a7-214d-81d7-b607-f2c8ef3c37f2": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Uso de foto de catálogo com medidas escritas por cima, poluindo a imagem.; Falta variedade de fotos reais mostrando o produto em uso (apenas repetiu a mesma cena no início).; Faltou pedir para seguir a página porque tem mais achado assim no final. | Gancho sugerido: Cansada de ficar com dor nos pés na pia?",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102142-t4/tapete-de-cozinha-acolchoado-antifadiga.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102142-t4/tapete-de-cozinha-acolchoado-antifadiga.mp4"
+  },
+  "437539a7-214d-81ac-8792-c9786bbd1d34": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Poucas fotos diferentes exibidas, repetindo a mesma imagem no início.; Falta dinamismo e variedade de ângulos na demonstração do produto.; O gancho foca em um problema genérico e repete o título. | Gancho sugerido: Cansada de colar que descasca no pescoço?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102142-t4/conjunto-3-colares-minimalistas-oval-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102142-t4/conjunto-3-colares-minimalistas-oval-aco-inox.mp4"
+  }
+}
