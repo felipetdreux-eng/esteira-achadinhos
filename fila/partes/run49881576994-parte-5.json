@@ -1,0 +1,12 @@
+{
+  "437539a7-214d-8187-ba01-c07d35bbb547": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico e fraco na fala.; Textos de catálogo com especificações sobrepostos nas imagens.; Faltou pedir para seguir a página por ter mais achados. | Gancho sugerido: Você sofre com gaveta bagunçada? Olha essa caixa que estica.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-193550-t5/caixa-organizadora-extensivel-branca-pra-gaveta-e-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-193550-t5/caixa-organizadora-extensivel-branca-pra-gaveta-e-.mp4"
+  }
+}
