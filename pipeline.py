@@ -497,7 +497,9 @@ def revisar_ia(titulo, sec, texto, frames):
     pedido = (
         "Você é o agente de Qualidade de uma conta de vídeos de achadinhos. Siga a régua abaixo "
         "à risca e seja exigente: na dúvida, desconte. As imagens são quadros do vídeo: o "
-        "primeiro em 0,3s, o segundo em 1,5s e o último perto da metade.\n\n"
+        "primeiro em 0,3s, o segundo em 3,6s e o último perto da metade. A foto troca a cada 2 a 3 "
+        "segundos, então o primeiro quadro ainda ser a primeira foto no começo é normal; só reclame "
+        "de foto repetida se a mesma foto aparecer em quadros que deveriam ser fotos diferentes.\n\n"
         f"RÉGUA:\n{REGUA.read_text(encoding='utf-8')}\n\n"
         f"PRODUTO: {titulo}\nNARRAÇÃO FALADA: {texto}\nTEXTO NA TELA: {sec.get('_tela')}\n"
         f"ROTEIRO: {json.dumps(roteiro, ensure_ascii=False)}\n\n"
@@ -582,7 +584,7 @@ def processar(p, tmp, fake_tts=False):
 
     probs = checar_regras(sec, video, wav)
     d = duracao(video)
-    frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, 1.5, d / 2))]
+    frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, min(3.6, d * 0.4), d / 2))]
     ia = None if fake_tts else revisar_ia(titulo, sec, texto, frames)
     r = {"etapa": "Revisão Felipe", "fotos": len(fotos)}
     if ia:
@@ -597,12 +599,46 @@ def processar(p, tmp, fake_tts=False):
         if ia.get("gancho_melhor"):
             obs += f" | Gancho sugerido: {ia['gancho_melhor']}"
         r["obs"] = obs.strip(" |;")
+        if ia.get("gancho_melhor"):
+            r["_gancho_melhor"] = ia["gancho_melhor"].strip()
     else:
         r["obs"] = "Revisão por IA indisponível nesta rodada (só regras automáticas)."
     if probs:
         r["etapa"] = "Reprovado"
         r["motivo"] = "Qualidade: " + "; ".join(probs)
     log(f"  qualidade: {r['etapa']} nota={r.get('nota')} {r.get('motivo', '')} {r['obs']}")
+    return audio, video, r
+
+
+def trocar_gancho(roteiro, gancho):
+    """Põe o gancho sugerido pela Qualidade no roteiro (fala e primeira linha da tela)."""
+    gancho = gancho.strip().rstrip(".")
+    novo = re.sub(r"(GANCHO:\s*)(.+)", lambda m: m.group(1) + gancho, roteiro, count=1)
+    return re.sub(r"(TEXTO NA TELA:\s*\n?\s*-\s*)(.+)", lambda m: m.group(1) + gancho, novo, count=1)
+
+
+def processar_com_retry(p, tmp):
+    """Reprovou por nota e a IA sugeriu um gancho melhor: refaz uma vez com ele e fica com o melhor."""
+    audio, video, r = processar(p, tmp)
+    gm = r.pop("_gancho_melhor", None)
+    if r["etapa"] != "Reprovado" or not gm or len(gm.split()) > 12:
+        return audio, video, r
+    mot = (r.get("motivo") or "").lower()
+    if "eliminatório" in mot and "foto" in mot:
+        return audio, video, r  # problema de foto não se resolve trocando o gancho
+    log("  refazendo com o gancho sugerido:", gm)
+    p2 = dict(p, roteiro=trocar_gancho(p.get("roteiro", ""), gm))
+    tmp2 = tmp / "retry"
+    tmp2.mkdir()
+    try:
+        a2, v2, r2 = processar(p2, tmp2)
+    except Exception as e:
+        log("  retry falhou:", e)
+        return audio, video, r
+    r2.pop("_gancho_melhor", None)
+    r2["gancho_usado"] = gm
+    if r2["etapa"] != "Reprovado" or (r2.get("nota") or 0) > (r.get("nota") or 0):
+        return a2, v2, r2
     return audio, video, r
 
 
@@ -634,7 +670,7 @@ def rodar_fila():
             tmp = Path(t) / p["id"]
             tmp.mkdir()
             try:
-                feitos.append((p, *processar(p, tmp)))
+                feitos.append((p, *processar_com_retry(p, tmp)))
             except Reprovar as e:
                 resultados[p["id"]] = {"etapa": "Reprovado", "motivo": f"Qualidade: {e}"}
                 log("  REPROVADO:", e)

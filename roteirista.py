@@ -34,10 +34,10 @@ REGRAS = """Você escreve roteiro de vídeo curto vertical (TikTok e Reels) de a
 Devolva SÓ um JSON com duas chaves: "roteiro" e "legenda".
 
 "roteiro" é um texto com estas seções, cada uma com rótulo e dois-pontos, nesta ordem:
-GANCHO: até 9 palavras, específico DESTE produto, que pare o dedo e abra uma curiosidade que a demonstração fecha. Tire o gancho do detalhe mais surpreendente ou específico dos dados, nunca invente. Tem que funcionar sem som (vai na tela também), e a fala dos 3 primeiros segundos já cita o nome do produto em palavras que a pessoa buscaria (ex.: "organizador de maquiagem"). Proibido começar com "Olha", "Veja", "Repara", "Gente", "Oi" ou pergunta genérica. Estilo de gancho: {estilo}.
-DEMONSTRAÇÃO: 3 cenas curtas, uma a cada 2 segundos (Cena 1: ..., Cena 2: ..., Cena 3: ...).
+GANCHO: até 9 palavras, específico DESTE produto, que pare o dedo e abra uma curiosidade que a demonstração fecha. Tire o gancho do detalhe mais surpreendente ou específico dos dados, nunca invente. Tem que funcionar sem som (vai na tela também), e a fala dos 3 primeiros segundos já cita o nome do produto em palavras que a pessoa buscaria (ex.: "organizador de maquiagem"). Proibido começar com "Olha", "Veja", "Repara", "Gente", "Oi". Proibido gancho que só descreve a situação ("Cozinha pequena e...?") ou só nomeia o produto: ele tem que prometer um RESULTADO ou TRUQUE específico deste produto, com tempo, quantidade ou detalhe concreto (bons: "Prenda a franja em segundos sem bagunçar o cabelo", "Corte cebola em segundos sem chorar", "O truque pra louça secar sem pano"). Imagine que o gancho é a única coisa que a pessoa vai ler: ela precisa querer ver como. Estilo de gancho: {estilo}.
+DEMONSTRAÇÃO: 4 cenas curtas, uma a cada 2 segundos, mostrando o produto SENDO USADO (não só parado) (Cena 1: ..., Cena 2: ..., Cena 3: ..., Cena 4: ...).
 PROVA/BENEFÍCIO: 1 ou 2 frases curtas com detalhe concreto e verdadeiro (medida, material, quantidade, cores), só do que está nos dados do produto.
-FECHAMENTO: "O link tá na bio. E segue a página, que todo dia tem achado novo."
+FECHAMENTO: "O link tá na bio. Segue a página, que tem mais achado assim todo dia."
 TEXTO NA TELA: 3 a 5 linhas de até 5 palavras, cada uma começando com "- ". A primeira resume o gancho; a última é "- Segue pra mais achados".
 SUGESTÃO DE CENAS: quais fotos usar; prefira produto em uso.
 
