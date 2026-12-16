@@ -621,7 +621,8 @@ def processar_com_retry(p, tmp):
     """Reprovou por nota e a IA sugeriu um gancho melhor: refaz uma vez com ele e fica com o melhor."""
     audio, video, r = processar(p, tmp)
     gm = r.pop("_gancho_melhor", None)
-    if r["etapa"] != "Reprovado" or not gm or len(gm.split()) > 12:
+    if (r["etapa"] != "Reprovado" or not gm or len(gm.split()) > 12
+            or re.match(r"(olha|veja|repara|gente|oi)\b", gm, re.I)):
         return audio, video, r
     mot = (r.get("motivo") or "").lower()
     if "eliminatório" in mot and "foto" in mot:
