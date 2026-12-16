@@ -1,0 +1,12 @@
+{
+  "437539a7-214d-8157-8a5e-c6e90312a03f": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 2,
+    "gancho_tipo": "contraintuitivo",
+    "obs": "Primeira imagem é foto de catálogo cheia de textos em inglês.; Nenhuma imagem mostra o produto sendo usado em um cabelo de verdade.; Mesma imagem repetida nos primeiros quadros sem alternância de ângulos. | Gancho sugerido: Você ainda usa borrifador separado pra desembaraçar o cabelo?",
+    "motivo": "Qualidade: IA eliminatório: Primeira imagem é foto de catálogo com texto em inglês (violando regra de Qualidade); IA: nota 2 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-141829-t4/escova-de-cabelo-spray-2-em-1-pra-desembaracar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-141829-t4/escova-de-cabelo-spray-2-em-1-pra-desembaracar.mp4"
+  }
+}
