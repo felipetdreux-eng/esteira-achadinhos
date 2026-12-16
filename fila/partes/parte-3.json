@@ -1,0 +1,22 @@
+{
+  "437539a7-214d-81c7-85f6-c465a81953ac": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira foto é de catálogo com termos em inglês (Before/After).; Uso excessivo de imagens publicitárias estáticas. | Gancho sugerido: Remova os pelos do buço em segundos você mesma",
+    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês na primeira imagem; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-160700-t3/kit-3-removedores-de-pelo-facial-tipo-mola.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-160700-t3/kit-3-removedores-de-pelo-facial-tipo-mola.mp4"
+  },
+  "437539a7-214d-81c8-8dd6-e76000d47d02": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Pouca variação de ângulos mostrando a amarração no pescoço.; Troca de fotos poderia mostrar mais opções de estampas. | Gancho sugerido: Cansada de usar o cabelo do mesmo jeito todo dia?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-160700-t3/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-160700-t3/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.mp4"
+  }
+}
