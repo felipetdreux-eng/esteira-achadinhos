@@ -1,0 +1,31 @@
+{
+  "437539a7-214d-8102-913e-c43fc19bf2ce": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 3,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico e fraco que não cita o produto diretamente.; Uso de fotos estáticas e repetidas em vez de demonstração real de uso.; Falta chamada completa para seguir a página por ter mais achados. | Gancho sugerido: Você perde espaço usando porta talheres comum?",
+    "motivo": "Qualidade: IA: nota 3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102209-t2/kit-4-porta-talheres-de-gaveta-com-tampa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102209-t2/kit-4-porta-talheres-de-gaveta-com-tampa.mp4"
+  },
+  "437539a7-214d-8112-b7a0-df8797ba7af1": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Falta troca de imagem a cada 2 segundos no início do vídeo.; Pouca variação de ângulos do produto sendo utilizado. | Gancho sugerido: Veja como você limpa a pia toda sem sofrer",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102209-t2/bico-giratorio-360-pra-torneira-da-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102209-t2/bico-giratorio-360-pra-torneira-da-cozinha.mp4"
+  },
+  "437539a7-214d-8176-9351-e6a46ce85184": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Falta foto real de uso do produto na cozinha.; Poucas fotos diferentes exibidas ao longo do vídeo.; Gancho genérico que não gera curiosidade ou dor real. | Gancho sugerido: Cansada de queimar a mão tirando forma do forno?",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102209-t2/luva-termica-de-silicone-antiaderente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102209-t2/luva-termica-de-silicone-antiaderente.mp4"
+  }
+}
