@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-819b-943c-d3f21c61ccdd": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho apenas descreve o produto sem focar em dor ou resultado concreto.; Não mostra o produto sendo usado no rosto e repete foto no início.; Imagem de catálogo com medidas polui o vídeo. | Gancho sugerido: Como desinchar o rosto de manhã com este truque",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102223-t1/gua-sha-de-aco-inox-em-formato-de-coracao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102223-t1/gua-sha-de-aco-inox-em-formato-de-coracao.mp4"
+  },
+  "437539a7-214d-81ed-b31a-c0e362a89300": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 0,
+    "gancho_tipo": "problema",
+    "obs": "Aparece outro produto na tela (kit presente com caneca no frame 3).; Imagem estática repetida do início até 1,5s.; Não mostra o produto sendo colocado dentro de uma bolsa real. | Gancho sugerido: Suas joias vivem soltas na bolsa? Use este organizador",
+    "motivo": "Qualidade: IA eliminatório: Mais de um produto no mesmo vídeo; IA: nota 0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102223-t1/caixa-de-joias-portatil-coracao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102223-t1/caixa-de-joias-portatil-coracao.mp4"
+  },
+  "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração do produto sendo usado no cabelo.; Ritmo lento com poucas variações de cena.; Gancho genérico que não foca na curiosidade ou resultado imediato. | Gancho sugerido: O truque pra prender o cabelo em segundos.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102223-t1/grampos-de-cabelo-estrela-coloridos-kit.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-102223-t1/grampos-de-cabelo-estrela-coloridos-kit.mp4"
+  }
+}
