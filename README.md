@@ -1,5 +1,21 @@
 # Esteira de achadinhos
 
+## Mapa (atualiza sozinho)
+<!-- mapa:inicio -->
+```mermaid
+flowchart LR
+  A[Garimpo] --> B["Fila: 20<br/>esperando roteiro"]
+  B --> C["Roteirista Gemini<br/>roteiro pronto: 55"]
+  C --> D["Voz + vídeo + Qualidade"]
+  D -->|nota 8 ou mais| E["Postador<br/>postados: 13"]
+  D -->|abaixo de 8| F["Refaz com gancho novo<br/>abaixo da nota: 6"]
+  D -->|sem foto| G["Parado: 9"]
+  D -->|erro de voz ou rede| H["2ª chance: 10"]
+  F --> D
+  H --> D
+```
+<!-- mapa:fim -->
+
 Agentes Voz, Editor e Qualidade rodando de graça no GitHub Actions.
 
 Modo fila (o que está ligado): o agente Ponte (tarefa agendada do Claude) copia do Notion

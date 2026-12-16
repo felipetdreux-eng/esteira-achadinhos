@@ -1,20 +1,4 @@
 {
-  "435539a7-214d-8119-8f80-e05cba880590": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-8163-add4-f6e60e829a3e": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-81b6-a844-e016ad109a09": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "435539a7-214d-8125-8a51-e1d4928a902e": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
   "435539a7-214d-8139-97c2-f23f0023198c": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -60,10 +44,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-141815-t0/divisoria-colmeia-de-gaveta-com-7-cavidades.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-141815-t0/divisoria-colmeia-de-gaveta-com-7-cavidades.mp4"
   },
-  "437539a7-214d-81d4-b04b-ed15363d1959": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
   "437539a7-214d-81bb-b885-c2cdeca64bbc": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -90,14 +70,6 @@
     "obs": "A mesma foto se repete no início sem transição rápida.; Falta diversidade de fotos, com menos de 4 imagens diferentes de demonstração. | Gancho sugerido: Seu cabelo grosso não para preso? Essa garra segura tudo.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142614-t5/kit-4-garras-grandes-fosca-e-onca-pra-cabelo-gross.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261215-142614-t5/kit-4-garras-grandes-fosca-e-onca-pra-cabelo-gross.mp4"
-  },
-  "437539a7-214d-81ea-a29a-ea0095fe229e": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "437539a7-214d-8108-be8e-c4ae015a9ca5": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
   },
   "437539a7-214d-81bf-b127-fb04e11233a6": {
     "etapa": "Revisão Felipe",
@@ -161,81 +133,5 @@
     "obs": "Fotos de catálogo possuem elementos gráficos sobrepostos. | Gancho sugerido: Cansada de secar a pia toda vez?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/tapete-de-silicone-protetor-de-respingo-de-torneir.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/tapete-de-silicone-protetor-de-respingo-de-torneir.mp4"
-  },
-  "437539a7-214d-813a-8db8-fb2788157f36": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-8102-913e-c43fc19bf2ce": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-8120-b9c3-dff2d656b1c8": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-81a4-8e7b-c7d71fd3a7bd": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-8180-abcb-f8bdb5a17051": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-81ea-9e6e-f6c63e71e3ea": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-81c3-bd94-e5bfefb9ecd9": {
-    "etapa": "Reprovado",
-    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "437539a7-214d-81d3-989e-ced6a4c4dccd": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-8152-bcaa-e1336a0ebc04": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-8166-a560-f90e3d001c6b": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-819b-943c-d3f21c61ccdd": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-81c4-b5c0-db941eaa3564": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-818a-ae22-d371322b9d7b": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-818c-8956-f4dbc3968aff": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-813b-a2de-c3532b1a12d7": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "437539a7-214d-816a-9018-e7e1d49116c8": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
-  },
-  "436539a7-214d-8149-884b-dbcabd8acdb0": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
   }
 }

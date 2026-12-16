@@ -229,6 +229,7 @@ def _f0(path):
 
 
 VOZ_TOMADAS = int(os.getenv("VOZ_TOMADAS", "3"))
+VOZ_CUSTO_OK = float(os.getenv("VOZ_CUSTO_OK", "1.5"))  # custo abaixo disso: para de gerar tomadas
 VOZ_REF = Path(__file__).with_name("sons") / "voz_ref.wav"  # voz aprovada pelo Felipe (brincos); as novas tentam soar igual
 
 
@@ -265,9 +266,13 @@ def tts_melhor(texto, destino_wav):
             custo = 0.5 * abs(12 * np.log2(f0 / ref_f0)) + float(np.sqrt(((esp - ref_esp) ** 2).mean())) * 4
             log(f"  tomada {i}: {f0:.0f} Hz (ref {ref_f0:.0f}), custo {custo:.2f}")
             tomadas.append((custo, d))
+            if custo <= VOZ_CUSTO_OK:  # já soa igual à voz aprovada: poupa cota do Gemini
+                break
         except Exception as e:
             log("  tomada falhou:", str(e)[:150])
-            time.sleep(8)
+            if tomadas:
+                break
+            time.sleep(25 if ("429" in str(e) or "RESOURCE" in str(e)) else 8)
     if not tomadas:
         raise RuntimeError("nenhuma tomada de voz funcionou")
     tomadas.sort(key=lambda x: x[0])
@@ -324,18 +329,28 @@ def plano_trocas(dur, n_visuais, ideal_s=2.2, max_s=3.4):
     return trocas, dur / trocas
 
 
-def fotos_do_pedido(p, tmp):
-    urls = [p.get("imagem") or ""] + re.split(r"\s+", p.get("imagens_extras") or "")
-    urls = [u for u in urls if u.startswith(("http", "//"))]
-    if not urls and p.get("link_produto"):
-        try:
-            html = requests.get(p["link_produto"], headers={"User-Agent": UA}, timeout=30).text
-            urls = re.findall(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)',
-                              html)[:1]
-        except requests.RequestException:
-            pass
+def _urls_da_pagina(link):
+    """Fotos da própria página do produto (og:image + galeria). Sem captcha: se a Shein pedir, volta vazio."""
+    try:
+        l = re.sub(r"^https?://(br|www)\.shein\.com", "https://m.shein.com", link)
+        html = requests.get(l, headers={"User-Agent": UA}, timeout=30).text
+    except requests.RequestException:
+        return []
+    achadas = re.findall(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html)
+    achadas += re.findall(r'(?:https:)?//img\.ltwebstatic\.com/[^"\'\s\\<>]+?_thumbnail_\d+x\d*\.(?:jpg|webp)'
+                          r'|(?:https:)?//img\.ltwebstatic\.com/[^"\'\s\\<>]+?\.(?:jpg|webp)', html)
+    limpas = []
+    for u in achadas:
+        u = re.sub(r"_thumbnail_\d+x\d*", "", u.replace("\\u002F", "/"))
+        if u not in limpas and "/images3_spmp/" in u or "/v4/j/spmp/" in u or "/pi/" in u:
+            if u not in limpas:
+                limpas.append(u)
+    return limpas[:14]
+
+
+def _baixar_lista(urls, tmp, ini=0):
     fotos, hashes = [], []
-    for i, u in enumerate(dict.fromkeys(urls)):
+    for i, u in enumerate(dict.fromkeys(urls), ini):
         f = baixar(u, tmp / f"foto{i}.img")
         if not f:
             continue
@@ -348,6 +363,16 @@ def fotos_do_pedido(p, tmp):
         fotos.append(f)
         if len(fotos) == MAX_FOTOS:
             break
+    return fotos
+
+
+def fotos_do_pedido(p, tmp):
+    urls = [p.get("imagem") or ""] + re.split(r"\s+", p.get("imagens_extras") or "")
+    urls = [u for u in urls if u.startswith(("http", "//"))]
+    fotos = _baixar_lista(urls, tmp)
+    if not fotos and p.get("link_produto"):  # imagem do pedido morta (placeholder): pega da página do produto
+        log("  fotos do pedido não serviram; tentando a página do produto")
+        fotos = _baixar_lista(_urls_da_pagina(p["link_produto"]), tmp, ini=100)
     return fotos
 
 

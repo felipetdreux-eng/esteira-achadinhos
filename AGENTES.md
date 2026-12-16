@@ -61,7 +61,7 @@ Linhas em "Revisão Felipe" ou "Aprovado" com "Legenda" vazia. Todos os agentes 
 Escreva em "Legenda" (texto pronto pra colar no Instagram, até 600 caracteres), em português do dia a dia, sem travessão, sem palavrão:
 1) Primeira linha = o GANCHO do roteiro (é a linha que sobrevive ao "... mais"); 2) uma frase com o benefício concreto (use detalhe verdadeiro do roteiro); 3) "Link de afiliado na bio." e "Segue a página: todo dia tem achado novo."; 4) 5 a 8 hashtags: #achadinhos #shein #sheinbrasil + 2 a 4 do nicho do produto (ex.: #cabelo #cozinha #organizacao #acessorios) + #publi.
 Proibido: preço, valor, "barato", "em promoção", desconto, cupom, promessa falsa, saúde/cura, "incrível", "revolucionário". Não invente dados.
-Os horários de postagem são fixos (config/postagem.json, "horarios", hora de Brasília): 9h, 12h, 15h, 18h e 20h, 1 vídeo por horário, até 5 por dia. Quem posta é o Postador no GitHub; nenhum agente posta.
+Os horários de postagem estão em config/postagem.json ("horarios", hora de Brasília): 1 vídeo por hora dentro da janela 9h-23h, teto de 20 por dia. Quem posta é o Postador no GitHub; nenhum agente posta.
 
 ## GARIMPAR
 Achar produtos físicos da SHEIN Brasil (br.shein.com) que valem virar vídeo curto. Nichos: Casa e cozinha; Casa e cama; Beleza e cabelo; Moda e acessórios.
@@ -107,7 +107,7 @@ Commit só dos arquivos que mudaram, push na main. Nada mudou: sem commit. Conte
 ## Regras gerais
 Não poste nada, não envie mensagem a ninguém, não gaste dinheiro, não gere voz nem vídeo. Ao final, 2 linhas: o que fez e as contagens (P, V, E, Rev).
 
-## DESPACHO (Maestro, a cada hora)
+## DESPACHO (Maestro, no Claude Duet)
 O agente "Maestro da esteira" conta a fila e acorda agentes com uma FATIA. Se a mensagem que te acordou começa com "Despacho:", faça SÓ essa fatia e pare (não escolha outro trabalho, não acorde ninguém):
 - "Despacho: GARIMPAR nicho=X": garimpe só o nicho X (até 6 produtos), mande pro fila/produtos.json.
 - "Despacho: PONTE parte=1|2|tudo": faça a PONTE (VOLTA, IDA, RECUPERAR, extras). parte=1 pega as linhas ímpares da lista, parte=2 as pares, tudo pega todas.
