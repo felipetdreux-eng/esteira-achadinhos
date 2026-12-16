@@ -1,3 +1,5 @@
+> **16/12, economia de crédito:** PONTE e LEGENDAR estão DESLIGADAS. O GitHub é a fonte da verdade: o Roteirista escreve roteiro e legenda, a esteira refaz sozinha os 'Erro na esteira' e o Postador posta a partir de fila/. Se receber "Despacho: PONTE" ou "Despacho: LEGENDAR", responda "ponte desligada" e PARE sem ler o Notion. Garimpo e FOTO continuam iguais (mandam direto pro fila/produtos.json).
+
 # Manual dos agentes da esteira (leia inteiro antes de trabalhar)
 
 Esteira única de vídeos "achadinhos" (Shein) do Felipe. Existem 6 agentes iguais (Agente 1 a 6). Todos sabem fazer
