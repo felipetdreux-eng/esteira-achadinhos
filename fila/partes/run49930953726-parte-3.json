@@ -1,0 +1,14 @@
+{
+  "437539a7-214d-81ad-9479-d46f94a116e6": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ea-a29a-ea0095fe229e": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "437539a7-214d-8186-b344-c70cda8f4d6a": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  }
+}
