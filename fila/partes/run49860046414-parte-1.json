@@ -1,0 +1,16 @@
+{
+  "436539a7-214d-8152-bcaa-e1336a0ebc04": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Uso de foto de catálogo com medidas e texto em inglês.; Falta demonstração prática do produto sendo manuseado. | Gancho sugerido: Veja como você organiza qualquer canto com este carrinho giratório",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-180044-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-180044-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.mp4"
+  }
+}
