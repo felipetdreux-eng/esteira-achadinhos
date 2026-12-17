@@ -1,0 +1,25 @@
+{
+  "437539a7-214d-8187-a7f4-f694e25e3654": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 7.3,
+    "gancho_tipo": "resultado",
+    "obs": "Falta fotos do produto sendo usado de verdade no dia a dia.; A primeira foto foi repetida no terceiro quadro do vídeo.; Pouca variação de imagens ao longo do vídeo. | Gancho sugerido: Como organizar qualquer canto da sua casa em segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.mp4"
+  },
+  "437539a7-214d-81c8-8dd6-e76000d47d02": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho foca na pergunta genérica de penteado e pode ser mais específico.; Faltou mostrar o lenço aberto antes da amarração. | Gancho sugerido: Você vai amar esse lenço de cetim 90x90!",
+    "gancho_usado": "Você se cansou de usar sempre o mesmo penteado?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.mp4"
+  }
+}
