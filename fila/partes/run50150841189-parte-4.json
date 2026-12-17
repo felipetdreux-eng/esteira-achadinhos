@@ -1,0 +1,32 @@
+{
+  "436539a7-214d-8157-98f3-ccc161223967": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "As imagens estão praticamente repetidas ao longo dos quadros, faltando dinamismo e variedade de ângulos.; O texto na tela contém tags HTML mal formatadas (<br />).; Faltou mostrar mais fotos diferentes do produto sendo utilizado para garantir a demonstração completa. | Gancho sugerido: Guarde seus cobertores sem ocupar todo o armário!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
+  },
+  "436539a7-214d-815b-8748-ca9e87585e35": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Foto final de catálogo com texto em inglês polui a tela.; Troca de cores do produto nos quadros gera inconsistência. | Gancho sugerido: Cansado de ver o papel toalha rolando pela bancada?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/suporte-vertical-inox-pra-papel-toalha-e-filme.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/suporte-vertical-inox-pra-papel-toalha-e-filme.mp4"
+  },
+  "437539a7-214d-816a-9018-e7e1d49116c8": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6.8,
+    "gancho_tipo": "problema",
+    "obs": "Demonstração poderia variar mais o uso prático.; Texto na tela poderia resumir melhor o gancho. | Gancho sugerido: Você ainda sofre tentando fechar potes com filme plástico?",
+    "motivo": "Qualidade: IA: nota 6.8 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
+  }
+}
