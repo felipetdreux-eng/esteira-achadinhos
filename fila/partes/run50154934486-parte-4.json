@@ -1,0 +1,27 @@
+{
+  "437539a7-214d-81d4-b04b-ed15363d1959": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "436539a7-214d-81b8-9926-c124c4adb938": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto é de catálogo com medidas em inglês, poluindo a imagem principal.; O gancho foca na dor genérica em vez de criar curiosidade imediata. | Gancho sugerido: Olha como organizar todas as suas sacolas plásticas",
+    "gancho_usado": "Adeus gaveta entulhada de sacola plástica!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/dispensador-de-sacolas-plasticas-de-parede.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/dispensador-de-sacolas-plasticas-de-parede.mp4"
+  },
+  "437539a7-214d-819e-9b00-f1fb3c82fba3": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6.8,
+    "gancho_tipo": "resultado",
+    "obs": "Texto inicial demorou a trocar entre os primeiros quadros.; Poderia ter mostrado a prateleira sendo montada na prática. | Gancho sugerido: Como dobrar o espaço da bancada usando você mesmo",
+    "motivo": "Qualidade: IA: nota 6.8 abaixo de 7",
+    "gancho_usado": "Dobre o espaço da sua bancada com esse truque simples.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
+  }
+}
