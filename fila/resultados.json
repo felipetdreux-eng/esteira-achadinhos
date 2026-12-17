@@ -583,5 +583,9 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-055111-t3/organizador-giratorio-de-facas-e-utensilios-37cm.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-055111-t3/organizador-giratorio-de-facas-e-utensilios-37cm.mp4"
+  },
+  "437539a7-214d-8169-a31d-e01b4fd60434": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
   }
 }
