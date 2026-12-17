@@ -249,6 +249,27 @@ def _perfil(path):
     return np.median(_f0(path)), faixas - faixas.mean()
 
 
+PIPER_VOZ = Path(os.getenv("PIPER_VOZ", str(Path.home() / "piper" / "pt_BR-faber-medium.onnx")))
+
+
+def tts_reserva(texto, destino_wav):
+    """Voz reserva offline (Piper, pt-BR) quando o Gemini TTS falha. Não depende de chave nem de cota."""
+    if not PIPER_VOZ.exists():
+        log("  reserva de voz indisponível (modelo Piper não baixado)")
+        return False
+    try:
+        bruto = destino_wav.with_name(destino_wav.stem + "_piper.wav")
+        subprocess.run([sys.executable, "-m", "piper", "-m", str(PIPER_VOZ), "-f", str(bruto),
+                        "--length-scale", "0.92"], input=texto.encode("utf-8"), check=True,
+                       capture_output=True, timeout=180)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(bruto), "-ar", "24000", "-ac", "1", str(destino_wav)])
+        log("  voz ok (reserva Piper)")
+        return True
+    except Exception as e:  # noqa: BLE001
+        log("  reserva de voz falhou:", str(e)[:150])
+        return False
+
+
 def tts_melhor(texto, destino_wav):
     """Gera varias tomadas e fica com a que mais se parece com a voz aprovada (brincos)."""
     import numpy as np
@@ -256,7 +277,12 @@ def tts_melhor(texto, destino_wav):
         ref_f0, ref_esp = _perfil(VOZ_REF)
     except Exception as e:
         log("  sem referencia de voz:", e)
-        return tts(texto, destino_wav)
+        try:
+            return tts(texto, destino_wav)
+        except Exception as e2:  # noqa: BLE001
+            if tts_reserva(texto, destino_wav):
+                return
+            raise e2
     tomadas, erros_voz = [], []
     for i in range(VOZ_TOMADAS):
         d = destino_wav.with_name(f"{destino_wav.stem}_t{i}.wav")
@@ -274,6 +300,8 @@ def tts_melhor(texto, destino_wav):
             if tomadas:
                 break
             time.sleep(25 if ("429" in str(e) or "RESOURCE" in str(e)) else 8)
+    if not tomadas and tts_reserva(texto, destino_wav):
+        return
     if not tomadas:
         raise RuntimeError("nenhuma tomada de voz funcionou: " + (erros_voz[-1] if erros_voz else "sem detalhe"))
     tomadas.sort(key=lambda x: x[0])

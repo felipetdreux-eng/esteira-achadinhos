@@ -75,7 +75,18 @@ jobs:
           python-version: "3.12"
       - name: Instalar ffmpeg e fonte
         run: (command -v ffmpeg >/dev/null && fc-list | grep -qi dejavu) || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core)
-      - run: pip install -q requests numpy pillow
+      - run: pip install -q requests numpy pillow piper-tts
+      - name: Voz reserva (Piper pt-BR)
+        uses: actions/cache@v4
+        with:
+          path: ~/piper
+          key: piper-pt_BR-faber-medium
+      - name: Baixar voz reserva
+        run: |
+          mkdir -p ~/piper && cd ~/piper
+          for f in pt_BR-faber-medium.onnx pt_BR-faber-medium.onnx.json; do
+            [ -s "$f" ] || curl -sfL -o "$f" "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/$f" || true
+          done
       - name: Rodar trabalhador
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
