@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-813c-95d5-e391b06e3b3f": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Frase inicial do texto na tela está cortada no final.; Pouca variação de ângulos do produto em uso. | Gancho sugerido: Veja como organizar suas maquiagens com essa prateleira acrílica.",
+    "motivo": "Qualidade: IA eliminatório: Item 7: Texto da tela cortado ou incompleto (termina na preposição 'de'); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/prateleira-acrilica-transparente-de-3-andares-pra-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/prateleira-acrilica-transparente-de-3-andares-pra-.mp4"
+  },
+  "437539a7-214d-810a-9809-c53f835c9d18": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Mesmo quadro repetido no meio do vídeo; Falta demonstração clara do produto em uso aproximado | Gancho sugerido: Essa pochete slim não balança nada enquanto você corre",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/pochete-slim-de-corrida-e-academia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/pochete-slim-de-corrida-e-academia.mp4"
+  },
+  "437539a7-214d-81d6-b8a5-f0f248263bfe": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Divergência entre o áudio que menciona laço azul e a estampa marinha da foto. | Gancho sugerido: Chega de acumular sacola plástica: use essa bolsa dobrável",
+    "motivo": "Qualidade: IA eliminatório: Narração menciona estampa de laço azul, mas as imagens mostram estampas de animais marinhos.; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/sacola-dobravel-reutilizavel-pra-compras.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/sacola-dobravel-reutilizavel-pra-compras.mp4"
+  }
+}
