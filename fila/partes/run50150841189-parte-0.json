@@ -1,0 +1,19 @@
+{
+  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "436539a7-214d-818a-ae22-d371322b9d7b": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "436539a7-214d-81c4-b5c0-db941eaa3564": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração visual do corte do material durante o uso. | Gancho sugerido: Sua gaveta vive suja? Proteja tudo com esse forro.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-204319-t0/forro-antiderrapante-pra-gavetas-e-prateleiras.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-204319-t0/forro-antiderrapante-pra-gavetas-e-prateleiras.mp4"
+  }
+}
