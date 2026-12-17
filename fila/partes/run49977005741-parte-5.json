@@ -1,0 +1,16 @@
+{
+  "437539a7-214d-81ea-9e6e-f4e63e71e3ea": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8138-a3f7-e1a9c619f730": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Foto de catálogo com texto em inglês e promessa ('anti-hair loss') polui a imagem principal.; Uso de fotos de catálogo estáticas com textos em vez de demonstração real de uso.; Falta de imagens mostrando o produto sendo aplicado no cabelo. | Gancho sugerido: Como você passa óleo no cabelo sem sujar a mão",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-051745-t5/pente-aplicador-de-oleo-para-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-051745-t5/pente-aplicador-de-oleo-para-cabelo.mp4"
+  }
+}
