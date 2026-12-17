@@ -377,8 +377,9 @@ def _urls_da_pagina(link):
     return limpas[:14]
 
 
-def _baixar_lista(urls, tmp, ini=0):
-    fotos, hashes = [], []
+def _baixar_lista(urls, tmp, ini=0, hashes=None, ja=0):
+    fotos = []
+    hashes = [] if hashes is None else hashes
     for i, u in enumerate(dict.fromkeys(urls), ini):
         f = baixar(u, tmp / f"foto{i}.img")
         if not f:
@@ -390,7 +391,7 @@ def _baixar_lista(urls, tmp, ini=0):
         if h is not None:
             hashes.append(h[1])
         fotos.append(f)
-        if len(fotos) == MAX_FOTOS:
+        if len(fotos) + ja >= MAX_FOTOS:
             break
     return fotos
 
@@ -398,10 +399,11 @@ def _baixar_lista(urls, tmp, ini=0):
 def fotos_do_pedido(p, tmp):
     urls = [p.get("imagem") or ""] + re.split(r"\s+", p.get("imagens_extras") or "")
     urls = [u for u in urls if u.startswith(("http", "//"))]
-    fotos = _baixar_lista(urls, tmp)
-    if not fotos and p.get("link_produto"):  # imagem do pedido morta (placeholder): pega da página do produto
-        log("  fotos do pedido não serviram; tentando a página do produto")
-        fotos = _baixar_lista(_urls_da_pagina(p["link_produto"]), tmp, ini=100)
+    hashes = []
+    fotos = _baixar_lista(urls, tmp, hashes=hashes)
+    if len(fotos) < 6 and p.get("link_produto"):  # poucas fotos (ou placeholder): completa com a galeria da página
+        log(f"  {len(fotos)} foto(s) no pedido; completando com a galeria da página do produto")
+        fotos += _baixar_lista(_urls_da_pagina(p["link_produto"]), tmp, ini=100, hashes=hashes, ja=len(fotos))
     return fotos
 
 
@@ -504,10 +506,17 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
             stills.append(c)
             j += 1
     trocas, fatia = plano_trocas(dur, len(stills))
+    if trocas >= 3 and len(stills) >= 3:  # gancho: a 1ª foto troca rápido (1,1 s) pra o começo não ficar parado
+        trocas = min(trocas + 1, len(stills)) if dur / trocas > 2.0 else trocas
+        primeira = 1.1
+        resto = (dur - primeira) / (trocas - 1)
+        duracoes = [primeira] + [resto] * (trocas - 1)
+    else:
+        duracoes = [fatia] * trocas
     clipes = []
     for i in range(trocas):
         c = tmp / f"clipe{i}.mp4"
-        clipe_foto(stills[i % len(stills)], fatia + (XF if i < trocas - 1 else 0), c)
+        clipe_foto(stills[i % len(stills)], duracoes[i] + (XF if i < trocas - 1 else 0), c)
         clipes.append(c)
     # encadeia com transições
     base = tmp / "base.mp4"
@@ -515,7 +524,7 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
     for c in clipes:
         entradas += ["-i", str(c)]
     for i in range(1, len(clipes)):
-        off += fatia
+        off += duracoes[i - 1]
         prox = f"x{i}"
         fil.append(f"[{ant}][{i}:v]xfade=transition={TRANSICOES[(i - 1) % len(TRANSICOES)]}:"
                    f"duration={XF}:offset={off - XF / 2:.3f}[{prox}]")
@@ -525,7 +534,7 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
              "-map", f"[{ant}]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", str(base)])
     else:
         base = clipes[0]
-    trocas_t = [i * fatia for i in range(1, trocas)]
+    trocas_t = [sum(duracoes[:i]) for i in range(1, trocas)]
 
     linhas = list(linhas_tela or [titulo])
     if not any("segue" in l.lower() for l in linhas):

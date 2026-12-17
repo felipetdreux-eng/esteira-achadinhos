@@ -39,3 +39,4 @@ Quando o Felipe reprovar ou elogiar um vídeo, escreva aqui embaixo o motivo em 
 - Efeitos sonoros: só UM, no gancho, e é o único que pode ser alto. Trilha baixa, sem efeito nas trocas de foto. Edição limpa, sem excesso.
 - Preço: nunca falar nem escrever preço no vídeo (o valor muda e pode divergir do anúncio). Se aparecer preço na fala ou na tela, é eliminatório.
 - 13/12 Felipe: quer mais fotos por vídeo e o produto sendo usado. Menos de 4 fotos diferentes, ou nenhuma mostrando uso, limita "Produto e demonstração" a 1 de 3. Mesma foto reaparecendo na sequência desconta. Preço escrito dentro da foto conta como preço na tela (eliminatório).
+- 17/12 Esteira: a 1ª foto agora troca em 1,1 s e o vídeo completa até 6+ fotos com a galeria da página. Repetir a mesma foto em 0,3 s e 3,6 s só desconta se as duas cenas deveriam ser diferentes.
