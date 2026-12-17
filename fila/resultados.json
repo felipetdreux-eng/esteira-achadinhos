@@ -280,5 +280,127 @@
   "437539a7-214d-81e3-a095-d57c8a40ff4b": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81a6-af70-e68d77d82392": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Ausência de imagens mostrando o produto sendo usado no cabelo.; Pouca variedade de fotos, repetindo imagem estática de catálogo.; Não demonstra o resultado prático das ondas anunciadas. | Gancho sugerido: Veja como esse pente define seu cabelo em poucos segundos",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.mp4"
+  },
+  "437539a7-214d-8195-b2fa-f81eabfa20eb": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou demonstrar o produto sendo usado no cabelo para prender o volume. | Gancho sugerido: Você consegue prender todo o seu cabelo com essa garra",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.mp4"
+  },
+  "437539a7-214d-81ca-b97d-c831289bd657": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira imagem é de catálogo e contém texto em inglês.; Pouco destaque para o uso prático do produto nas primeiras fotos.; Imagens com textos em inglês poluindo a tela. | Gancho sugerido: Quer ter ondas no cabelo sem usar fonte de calor?",
+    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês na primeira imagem; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.mp4"
+  },
+  "437539a7-214d-8187-a7f4-f694e25e3654": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 7.3,
+    "gancho_tipo": "resultado",
+    "obs": "Falta fotos do produto sendo usado de verdade no dia a dia.; A primeira foto foi repetida no terceiro quadro do vídeo.; Pouca variação de imagens ao longo do vídeo. | Gancho sugerido: Como organizar qualquer canto da sua casa em segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.mp4"
+  },
+  "437539a7-214d-81c8-8dd6-e76000d47d02": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho foca na pergunta genérica de penteado e pode ser mais específico.; Faltou mostrar o lenço aberto antes da amarração. | Gancho sugerido: Você vai amar esse lenço de cetim 90x90!",
+    "gancho_usado": "Você se cansou de usar sempre o mesmo penteado?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/lenco-de-cetim-90x90-que-vira-bandana-pro-cabelo.mp4"
+  },
+  "437539a7-214d-81ad-9479-d46f94a116e6": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe0.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe1.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe2.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe3.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe4.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe5.mp4', '-filter_complex', '[0:v][1:v]xfade=transition=slideleft:duration=0.28:offset=0.960[x1];[x1][2:v]xfade=transition=zoomin:duration=0.28:offset=3.530[x2];[x2][3:v]xfade=transition=slideup:duration=0.28:offset=6.100[x3];[x3][4:v]xfade=transition=smoothleft:duration=0.28:offset=8.671[x4];[x4][5:v]xfade=transition=wiperight:duration=0.28:offset=11.241[x5]', '-map', '[x5]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/base.mp4']' died with <Signals.SIGSEGV: 11>."
+  },
+  "437539a7-214d-81ea-a29a-ea0095fe229e": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "437539a7-214d-8186-b344-c70cda8f4d6a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "A segunda e a terceira imagens são exatamente a mesma foto de catálogo repetida.; Faltou demonstrar mais ângulos de uso real do produto. | Gancho sugerido: Acabe com a bagunça do armário usando isso aqui",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220516-t3/kit-3-caixas-organizadoras-transparentes-com-trava.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220516-t3/kit-3-caixas-organizadoras-transparentes-com-trava.mp4"
+  },
+  "437539a7-214d-8108-be8e-c4ae015a9ca5": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "436539a7-214d-8134-859d-e58db8fd0557": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Pouca variação de ângulos nas fotos.; Falta demonstração do produto sendo usado na prática. | Gancho sugerido: Acabe com a bagunça da sua casa usando este carrinho.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220351-t4/carrinho-organizador-multifuncional-com-rodinhas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220351-t4/carrinho-organizador-multifuncional-com-rodinhas.mp4"
+  },
+  "436539a7-214d-8159-a187-ff09c22e265f": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho inicial na fala poderia ser mais direto ao problema do armário bagunçado.; Algumas imagens parecem renderizadas (estilo catálogo) e não uma gravação puramente caseira. | Gancho sugerido: Cansada de não achar nada no fundo do armário?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220351-t4/organizador-deslizante-pra-armario-embaixo-da-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220351-t4/organizador-deslizante-pra-armario-embaixo-da-pia.mp4"
+  },
+  "437539a7-214d-8138-98c9-ed9daa7ad6f5": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Pouca variação de fotos e ângulos durante o vídeo.; Repetição de enquadramento similar no meio do vídeo. | Gancho sugerido: Veja como esse porta ovos faz tudo descer sozinho",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/porta-ovos-de-geladeira-4-andares-30-ovos.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/porta-ovos-de-geladeira-4-andares-30-ovos.mp4"
+  },
+  "437539a7-214d-81fa-89c6-f4a4171f655a": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Uso de fotos de catálogo com textos em inglês.; Pouca variação de cenas demonstrando o uso real. | Gancho sugerido: Pare de danificar sua franja usando chapinha quente",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/kit-8-pecas-de-enrolar-franja-e-cabelo-sem-calor.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/kit-8-pecas-de-enrolar-franja-e-cabelo-sem-calor.mp4"
+  },
+  "436539a7-214d-81f8-9c45-d41dfa541def": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "A terceira foto repete exatamente a primeira imagem, gerando redundância visual.; Faltaram mais variações de ângulos e fotos mostrando o uso real do produto.; O gancho foca no nome do produto em vez de atacar um problema ou gerar curiosidade. | Gancho sugerido: Sua pia vive bagunçada? Olha esse organizador de inox.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/porta-detergente-de-inox-com-escorredor-pra-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/porta-detergente-de-inox-com-escorredor-pra-pia.mp4"
   }
 }
