@@ -1,0 +1,31 @@
+{
+  "437539a7-214d-81a6-af70-e68d77d82392": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Ausência de imagens mostrando o produto sendo usado no cabelo.; Pouca variedade de fotos, repetindo imagem estática de catálogo.; Não demonstra o resultado prático das ondas anunciadas. | Gancho sugerido: Veja como esse pente define seu cabelo em poucos segundos",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.mp4"
+  },
+  "437539a7-214d-8195-b2fa-f81eabfa20eb": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou demonstrar o produto sendo usado no cabelo para prender o volume. | Gancho sugerido: Você consegue prender todo o seu cabelo com essa garra",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/kit-4-garras-grandes-fosco-e-onca-pra-cabelo-gross.mp4"
+  },
+  "437539a7-214d-81ca-b97d-c831289bd657": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira imagem é de catálogo e contém texto em inglês.; Pouco destaque para o uso prático do produto nas primeiras fotos.; Imagens com textos em inglês poluindo a tela. | Gancho sugerido: Quer ter ondas no cabelo sem usar fonte de calor?",
+    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês na primeira imagem; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.mp4"
+  }
+}
