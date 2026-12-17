@@ -217,5 +217,67 @@
   "437539a7-214d-8187-a7f4-f694e25e3654": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "436539a7-214d-8171-a402-d543ea5a9f19": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8195-b2fa-f81eabfa20eb": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81e3-a095-d57c8a40ff4b": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81a6-af70-e68d77d82392": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8102-a043-c35861bcfa23": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81d7-864b-c856937e8472": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ad-9479-d46f94a116e6": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ea-a29a-ea0095fe229e": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "436539a7-214d-8134-859d-e58db8fd0557": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8108-be8e-c4ae015a9ca5": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "436539a7-214d-8159-a187-ff09c22e265f": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81fa-89c6-f4a4171f655a": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "436539a7-214d-81f8-9c45-d41dfa541def": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta variedade de fotos reais de uso do produto.; A terceira imagem está cortada e com má qualidade.; Faltou mostrar mais ângulos diferentes do produto. | Gancho sugerido: Olha como sua pia fica organizada em segundos!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-000519-t5/porta-detergente-de-inox-com-escorredor-pra-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-000519-t5/porta-detergente-de-inox-com-escorredor-pra-pia.mp4"
   }
 }
