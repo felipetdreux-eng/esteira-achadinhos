@@ -349,4 +349,24 @@ if __name__ == "__main__":
         log(f"Lote: {feitos} de {a.lote}")
         sys.exit(0)
     else:
-        sys.exit(1 if rodar(seco=a.seco).get("acao") == "erro" else 0)
+        r = rodar(seco=a.seco).get("acao")
+        if r == "erro":
+            sys.exit(1)
+        # Recuperar atraso: se hoje saiu menos do que 1 por hora desde o início da janela,
+        # posta mais alguns nesta mesma rodada (no máximo EXTRA_MAX, com GAP_ATRASO min entre eles).
+        if not a.seco and r in ("postou", "limite"):
+            cfg = ler(CFG_ARQ, {})
+            agora_ = agora()
+            ini = cfg.get("janela_inicio", 9)
+            if ini <= agora_.hour < cfg.get("janela_fim", 23):
+                esperado = min(cfg.get("max_por_dia", 20), agora_.hour - ini + 1)
+                hoje = sum(1 for v in ler(FILA / "postados.json", {}).values()
+                           if v.get("em") and dt.datetime.fromisoformat(v["em"]).astimezone(BRT).date() == agora_.date())
+                extra = min(int(os.getenv("EXTRA_MAX", "3")), esperado - hoje)
+                for i in range(max(0, extra)):
+                    if r == "postou" or i:
+                        time.sleep(int(os.getenv("GAP_ATRASO", "12")) * 60)
+                    if rodar(forcar=True).get("acao") != "postou":
+                        break
+                    log(f"Atraso: post extra {i + 1} de {extra}")
+        sys.exit(0)
