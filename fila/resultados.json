@@ -505,5 +505,65 @@
   "435539a7-214d-812d-98a4-d486e66eb154": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81d7-b607-f2c8ef3c37f2": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8113-ae67-c5618c076df2": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8139-a81f-c96b305e79ed": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8120-b9c3-dff2d656b1c8": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "437539a7-214d-812f-95f7-ed1e3ab4985e": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81e9-bf30-e173914f8c63": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81c3-bd94-e5bfefb9ecd9": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "437539a7-214d-81a9-a530-fd7ead0784ce": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "436539a7-214d-8152-bcaa-e1336a0ebc04": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Falta mostrar os itens citados na narração como talheres e meias.; Poderia ter mais variação de fotos mostrando o uso prático. | Gancho sugerido: Gaveta bagunçada? Essa divisória transparente resolve tudo pra você.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-051153-t4/divisoria-transparente-de-gaveta-kit.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-051153-t4/divisoria-transparente-de-gaveta-kit.mp4"
+  },
+  "437539a7-214d-81ea-9e6e-f4e63e71e3ea": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8138-a3f7-e1a9c619f730": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Foto de catálogo com texto em inglês e promessa ('anti-hair loss') polui a imagem principal.; Uso de fotos de catálogo estáticas com textos em vez de demonstração real de uso.; Falta de imagens mostrando o produto sendo aplicado no cabelo. | Gancho sugerido: Como você passa óleo no cabelo sem sujar a mão",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-051745-t5/pente-aplicador-de-oleo-para-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-051745-t5/pente-aplicador-de-oleo-para-cabelo.mp4"
   }
 }
