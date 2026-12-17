@@ -1,0 +1,26 @@
+{
+  "436539a7-214d-815d-8718-d0077815f71c": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-814d-a9ec-c324bc13ac24": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltaram mais fotos variadas demonstrando o uso real no bolso.; O gancho na fala começou com ordem direta mas poderia ser mais forte.; Faltou mostrar o produto sendo colocado no bolso da calça. | Gancho sugerido: Para de andar com carteira que estufa o bolso!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231347-t3/carteira-slim-porta-cartao-pequena.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231347-t3/carteira-slim-porta-cartao-pequena.mp4"
+  },
+  "437539a7-214d-81ee-89e2-db13109956ac": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Usa fotos de catálogo com medidas escritas por cima, o que polui a imagem.; Faltam fotos de uso real mostrando o produto guardado dentro da bolsa.; Gancho fraco e descritivo em vez de focar na dor ou resultado. | Gancho sugerido: Essa sombrinha cabe em qualquer bolsinha pequena.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231347-t3/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231347-t3/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.mp4"
+  }
+}
