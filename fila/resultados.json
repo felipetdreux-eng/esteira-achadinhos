@@ -371,5 +371,75 @@
   "436539a7-214d-813a-a0a7-f706045ecd0a": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81da-9c8d-eb4d6010739a": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "436539a7-214d-81d8-af01-e1c16986c727": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-813a-8db8-fb2788157f36": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81a0-8a38-eb2319f8c6de": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-816b-a484-d928639ad4a8": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-819e-a916-fa2afa41427f": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "As fotos 1 e 2 são praticamente idênticas, violando a regra de troca dinâmica.; A terceira foto contém texto em inglês e selos de catálogo poluindo a imagem.; Falta demonstração real de uso em vídeo dinâmico, limitando a nota de demonstração. | Gancho sugerido: Olha esse rabo de cavalo com muito volume!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-021555-t1/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-021555-t1/rabo-de-cavalo-encaracolado-de-sereia-com-faixa.mp4"
+  },
+  "437539a7-214d-81d6-b8a5-f0f248263bfe": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-817d-a139-f33fee1c35a9": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8153-ba36-f3f0d48693b3": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-815e-8d11-e16c5ddbb9e2": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ae-8a55-da83b7086a4c": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-8180-abcb-f8bdb5a17051": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81cb-b26e-def59c5d4eb9": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81ec-a1f7-fafc7969eff5": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
+  },
+  "437539a7-214d-81d3-989e-ced6a4c4dccd": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: nenhuma tomada de voz funcionou"
   }
 }
