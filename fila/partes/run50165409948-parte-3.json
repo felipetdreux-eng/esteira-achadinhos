@@ -1,0 +1,19 @@
+{
+  "437539a7-214d-81ad-9479-d46f94a116e6": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: Command '['ffmpeg', '-y', '-loglevel', 'error', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe0.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe1.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe2.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe3.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe4.mp4', '-i', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/clipe5.mp4', '-filter_complex', '[0:v][1:v]xfade=transition=slideleft:duration=0.28:offset=0.960[x1];[x1][2:v]xfade=transition=zoomin:duration=0.28:offset=3.530[x2];[x2][3:v]xfade=transition=slideup:duration=0.28:offset=6.100[x3];[x3][4:v]xfade=transition=smoothleft:duration=0.28:offset=8.671[x4];[x4][5:v]xfade=transition=wiperight:duration=0.28:offset=11.241[x5]', '-map', '[x5]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '/tmp/tmptmjyha8d/437539a7-214d-81ad-9479-d46f94a116e6/base.mp4']' died with <Signals.SIGSEGV: 11>."
+  },
+  "437539a7-214d-81ea-a29a-ea0095fe229e": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "437539a7-214d-8186-b344-c70cda8f4d6a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "A segunda e a terceira imagens são exatamente a mesma foto de catálogo repetida.; Faltou demonstrar mais ângulos de uso real do produto. | Gancho sugerido: Acabe com a bagunça do armário usando isso aqui",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220516-t3/kit-3-caixas-organizadoras-transparentes-com-trava.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220516-t3/kit-3-caixas-organizadoras-transparentes-com-trava.mp4"
+  }
+}
