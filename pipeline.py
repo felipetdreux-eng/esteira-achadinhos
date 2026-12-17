@@ -257,7 +257,7 @@ def tts_melhor(texto, destino_wav):
     except Exception as e:
         log("  sem referencia de voz:", e)
         return tts(texto, destino_wav)
-    tomadas = []
+    tomadas, erros_voz = [], []
     for i in range(VOZ_TOMADAS):
         d = destino_wav.with_name(f"{destino_wav.stem}_t{i}.wav")
         try:
@@ -270,11 +270,12 @@ def tts_melhor(texto, destino_wav):
                 break
         except Exception as e:
             log("  tomada falhou:", str(e)[:150])
+            erros_voz.append(str(e)[:300])
             if tomadas:
                 break
             time.sleep(25 if ("429" in str(e) or "RESOURCE" in str(e)) else 8)
     if not tomadas:
-        raise RuntimeError("nenhuma tomada de voz funcionou")
+        raise RuntimeError("nenhuma tomada de voz funcionou: " + (erros_voz[-1] if erros_voz else "sem detalhe"))
     tomadas.sort(key=lambda x: x[0])
     shutil.copy(tomadas[0][1], destino_wav)
 
