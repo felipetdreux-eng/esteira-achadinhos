@@ -1,0 +1,20 @@
+{
+  "436539a7-214d-8122-a8b9-eb4311b44d0d": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "436539a7-214d-8149-884b-dbcabd8acdb0": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81a9-8cac-f0aff2404882": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Fotos estilo catálogo sem demonstração de uso real.; Falha no enquadramento no terceiro quadro.; Falta variação de imagens do produto. | Gancho sugerido: Cansado de empilhar prato? Veja este escorredor prático.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-204614-t5/escorredor-de-bancada-com-porta-utensilio-e-fenda-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-204614-t5/escorredor-de-bancada-com-porta-utensilio-e-fenda-.mp4"
+  }
+}
