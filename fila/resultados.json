@@ -89,14 +89,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/tapete-de-silicone-protetor-de-respingo-de-torneir.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261216-175643-t0/tapete-de-silicone-protetor-de-respingo-de-torneir.mp4"
   },
-  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "436539a7-214d-818a-ae22-d371322b9d7b": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "436539a7-214d-81c4-b5c0-db941eaa3564": {
     "etapa": "Revisão Felipe",
     "fotos": 6,
@@ -135,10 +127,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-212827-t2/presilhas-de-metal-estrela-do-mar-2-pecas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-212827-t2/presilhas-de-metal-estrela-do-mar-2-pecas.mp4"
   },
-  "436539a7-214d-818c-8956-f4dbc3968aff": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "436539a7-214d-813b-a2de-c3532b1a12d7": {
     "etapa": "Reprovado",
     "fotos": 4,
@@ -159,10 +147,6 @@
     "gancho_usado": "Chega de bagunça com tampas de panela no armário.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214601-t3/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214601-t3/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
-  },
-  "436539a7-214d-811a-90dd-ea7a12f3b44c": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "436539a7-214d-8173-b006-ff98441d3a3c": {
     "etapa": "Reprovado",
@@ -194,10 +178,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
   },
-  "436539a7-214d-815b-8748-ca9e87585e35": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-816a-9018-e7e1d49116c8": {
     "etapa": "Revisão Felipe",
     "fotos": 6,
@@ -206,10 +186,6 @@
     "obs": "A variação de cores citada na narração não aparece bem nas fotos. | Gancho sugerido: Você ainda sofre tentando cobrir vasilhas com filme plástico?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-213834-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-213834-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
-  },
-  "436539a7-214d-8122-a8b9-eb4311b44d0d": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "436539a7-214d-8149-884b-dbcabd8acdb0": {
     "etapa": "Revisão Felipe",
@@ -277,10 +253,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
   },
-  "437539a7-214d-81e3-a095-d57c8a40ff4b": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-81a6-af70-e68d77d82392": {
     "etapa": "Reprovado",
     "fotos": 2,
@@ -309,10 +281,6 @@
     "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês na primeira imagem; IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.mp4"
-  },
-  "437539a7-214d-8187-a7f4-f694e25e3654": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "437539a7-214d-8133-bbf1-d2d56823bb0e": {
     "etapa": "Revisão Felipe",
@@ -402,10 +370,6 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/porta-detergente-de-inox-com-escorredor-pra-pia.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-223030-t5/porta-detergente-de-inox-com-escorredor-pra-pia.mp4"
-  },
-  "436539a7-214d-815d-8718-d0077815f71c": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "437539a7-214d-814d-a9ec-c324bc13ac24": {
     "etapa": "Reprovado",
