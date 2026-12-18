@@ -420,5 +420,33 @@
     "motivo": "Qualidade: IA eliminatório: Narração menciona estampa de laço azul, mas as imagens mostram estampas de animais marinhos.; IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/sacola-dobravel-reutilizavel-pra-compras.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-231024-t4/sacola-dobravel-reutilizavel-pra-compras.mp4"
+  },
+  "437539a7-214d-8102-a043-c35861bcfa23": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O segundo quadro apresenta uma imagem borrada ou com falha de renderização.; Faltou mostrar o uso prático do produto sendo molhado e secando. | Gancho sugerido: Cansado de molhar o chão do banheiro depois do banho?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/tapete-de-banheiro-secagem-rapida-super-absorvente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/tapete-de-banheiro-secagem-rapida-super-absorvente.mp4"
+  },
+  "437539a7-214d-81dd-90fe-d075c0cd65da": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Texto da tela cortado no primeiro segundo.; Faltou vídeo do produto sendo usado na demonstração.; Gancho um pouco genérico. | Gancho sugerido: Acabe com o frizz usando esta touca de cetim",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.mp4"
+  },
+  "437539a7-214d-8187-ba01-c07d35bbb547": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Fotos de catálogo possuem textos sobrepostos e medidas escritas.; Gancho poderia ser mais focado em dor real do armário bagunçado. | Gancho sugerido: O truque pra nunca mais bagunçar a gaveta!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/caixa-organizadora-extensivel-branca-pra-gaveta-e-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/caixa-organizadora-extensivel-branca-pra-gaveta-e-.mp4"
   }
 }
