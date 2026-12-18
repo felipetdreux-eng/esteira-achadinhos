@@ -4,13 +4,13 @@
 <!-- mapa:inicio -->
 ```mermaid
 flowchart LR
-  A[Garimpo] --> B["Fila: 23<br/>esperando roteiro"]
-  B --> C["Roteirista Gemini<br/>roteiro pronto: 51"]
+  A[Garimpo] --> B["Fila: 18<br/>esperando roteiro"]
+  B --> C["Roteirista Gemini<br/>roteiro pronto: 55"]
   C --> D["Voz + vídeo + Qualidade"]
   D -->|nota 8 ou mais| E["Postador<br/>postados: 19"]
   D -->|abaixo de 8| F["Refaz com gancho novo<br/>abaixo da nota: 5"]
-  D -->|sem foto| G["Parado: 17"]
-  D -->|erro de voz ou rede| H["2ª chance: 9"]
+  D -->|sem foto| G["Parado: 22"]
+  D -->|erro de voz ou rede| H["2ª chance: 1"]
   F --> D
   H --> D
 ```
