@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-8189-8ba6-eb938af8cf05": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "A primeira imagem é uma foto de catálogo dividida em quatro partes com texto em inglês ('STEPS 01', 'STEPS 02').; O gancho foi iniciado com a descrição técnica do produto em vez de focar no problema ou resultado.; Faltou demonstrar mais ângulos de uso real do produto nas cenas intermediárias. | Gancho sugerido: Como tirar milho da espiga em segundos sem esforço?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030933-t0/debulhador-de-milho-em-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030933-t0/debulhador-de-milho-em-aco-inox.mp4"
+  },
+  "437539a7-214d-8157-8a5e-c6e90312a03f": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "curiosidade",
+    "obs": "A primeira foto contém texto em inglês e detalhes de catálogo que poluem um pouco a imagem. | Gancho sugerido: O truque pra desembaraçar o cabelo direto na escova",
+    "gancho_usado": "O truque pra desembaraçar o cabelo borrifando água direto na escova.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030933-t0/escova-de-cabelo-spray-2-em-1-pra-desembaracar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030933-t0/escova-de-cabelo-spray-2-em-1-pra-desembaracar.mp4"
+  },
+  "437539a7-214d-8113-ae67-c5618c076df2": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "A mesma imagem estática repete-se em todos os quadros analisados, falhando na dinâmica de troca a cada 2-3 segundos.; Falta demonstração real do produto sendo colocado no cabelo, limitando os pontos de demonstração.; O gancho foca em crítica ao coque simples mas poderia ser mais forte e específico. | Gancho sugerido: Cansada do coque sem graça? Olha esse truque.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030933-t0/garra-de-cabelo-borboleta-com-borla.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030933-t0/garra-de-cabelo-borboleta-com-borla.mp4"
+  }
+}
