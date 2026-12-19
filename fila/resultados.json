@@ -1053,5 +1053,84 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030957-t5/suporte-grande-pra-escova-e-pasta-de-dentes.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030957-t5/suporte-grande-pra-escova-e-pasta-de-dentes.mp4"
+  },
+  "436539a7-214d-8163-a9ef-c8b4c2e61bda": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "O fechamento poderia enfatizar melhor que há mais achados todos os dias. | Gancho sugerido: O truque pra dobrar o espaço da sua bancada",
+    "gancho_usado": "O truque pra dobrar o espaço da bancada.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031419-t0/organizador-2-andares-com-gaveta-deslizante.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031419-t0/organizador-2-andares-com-gaveta-deslizante.mp4"
+  },
+  "436539a7-214d-8155-95cf-f51a0cb3ddda": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Texto longo nas fotos de catálogo; Falta o pedido para seguir a página por ter mais achados | Gancho sugerido: Evite estragar suas frutas usando este pote com escorredor",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031419-t0/kit-3-potes-hermeticos-de-geladeira-com-cesto-esco.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031419-t0/kit-3-potes-hermeticos-de-geladeira-com-cesto-esco.mp4"
+  },
+  "436539a7-214d-818c-8956-f4dbc3968aff": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira foto se repetiu no terceiro quadro (0,3s e na metade).; Faltou a palavra-chave exata 'garra' na primeira linha do texto da tela. | Gancho sugerido: Essa garra transforma qualquer penteado simples em produção!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.mp4"
+  },
+  "436539a7-214d-8117-bcd1-ea24bc83dd18": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7,
+    "gancho_tipo": "outro",
+    "obs": "O terceiro quadro mostra uma escova com cerdas tradicionais que difere do pente oco do título.; O gancho foca na descrição do produto em vez de um problema ou resultado direto. | Gancho sugerido: Cansada de sofrer pra desembaraçar o cabelo cacheado?",
+    "gancho_usado": "Desembarace o cabelo cacheado sem dor com este pente.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/pente-cacheado-oco-pra-desembaracar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/pente-cacheado-oco-pra-desembaracar.mp4"
+  },
+  "436539a7-214d-811a-90dd-ea7a12f3b44c": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "As fotos são praticamente idênticas entre os quadros, faltando variação de ângulos e demonstração de uso.; O gancho utiliza um tom imperativo leve que pode ser melhorado para focar mais na dor real.; Faltou maior variedade de fotos do produto sendo aplicado em diferentes itens (copos e mamadeiras). | Gancho sugerido: Cansada de não alcançar o fundo da garrafa?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.mp4"
+  },
+  "436539a7-214d-8147-9629-eb9f8da943af": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "O gancho apenas descreve o produto em vez de gerar curiosidade ou dor.; Faltam fotos mostrando o produto sendo usado no cabelo.; A mesma imagem de catálogo foi apenas aproximada (zoom), parecendo foto repetida. | Gancho sugerido: O truque pra fazer penteados variados em segundos!",
+    "motivo": "Qualidade: IA eliminatório: Gancho genérico e descritivo que não fala do problema ou resultado; IA eliminatório: Falta de fotos reais de uso do produto (apenas foto estática de catálogo repetida com zoom); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/kit-10-pecas-de-acessorios-de-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/kit-10-pecas-de-acessorios-de-cabelo.mp4"
+  },
+  "437539a7-214d-8158-90ed-c00de2ba5215": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "A terceira foto possui texto de catálogo com medidas em inglês no canto inferior.; Faltou mostrar o produto sendo usado no corpo.; Gancho um pouco genérico para o padrão exigido. | Gancho sugerido: Você vai se apaixonar por esse colar de cereja!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031451-t3/conjunto-colar-e-brincos-cereja-zirconia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031451-t3/conjunto-colar-e-brincos-cereja-zirconia.mp4"
+  },
+  "436539a7-214d-81bc-9ec1-d208661f56f1": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A segunda e a terceira imagem mostram múltiplos modelos e opções diferentes, violando a regra de focar em um único produto.; Uso de imagem de catálogo com medidas e especificações técnicas poluídas.; Gancho fraco por utilizar pergunta genérica sobre bagunça. | Gancho sugerido: Olha esse organizador pra cotonete e algodão!",
+    "motivo": "Qualidade: IA eliminatório: Mais de um produto no mesmo vídeo; IA: nota 6 abaixo de 7",
+    "gancho_usado": "Chega de bagunça com seus cotonetes e algodão!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031451-t3/dispenser-de-cotonete-com-tampa-transparente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031451-t3/dispenser-de-cotonete-com-tampa-transparente.mp4"
   }
 }
