@@ -1,0 +1,31 @@
+{
+  "437539a7-214d-81bb-b885-c2cdeca64bbc": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6.5,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto é de catálogo estática com texto explicativo e medidas/ícones, o que polui a imagem principal.; Faltou pedir explicitamente para seguir a página porque tem mais achados assim no final da narração.; O gancho foi fraco e explicativo, faltando criar maior curiosidade ou mostrar dor real. | Gancho sugerido: Você vai querer trocar todos os seus cabides depois disso.",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "gancho_usado": "Deixe seu guarda-roupa organizado em segundos com esse kit.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-de-cabides-reforcados-pra-guarda-roupa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-de-cabides-reforcados-pra-guarda-roupa.mp4"
+  },
+  "437539a7-214d-8192-a29c-c99e371983ab": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado no cabelo.; Poderia ter mais variedade de fotos de demonstração. | Gancho sugerido: Para de enrolar toalha pesada no cabelo.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-3-toucas-toalha-de-microfibra-pra-secar-o-cabe.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-3-toucas-toalha-de-microfibra-pra-secar-o-cabe.mp4"
+  },
+  "437539a7-214d-8153-ba36-f3f0d48693b3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A segunda imagem mostra uma cor diferente (branco) da primeira imagem (preto), o que pode confundir o cliente sobre o produto.; Falta demonstração real de uso em vídeo, apenas fotos estáticas. | Gancho sugerido: Chega de pano molhado na pia!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/suporte-de-pano-pra-torneira-sem-furar-gatinho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/suporte-de-pano-pra-torneira-sem-furar-gatinho.mp4"
+  }
+}
