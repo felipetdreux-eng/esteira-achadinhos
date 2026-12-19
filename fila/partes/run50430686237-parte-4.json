@@ -1,0 +1,20 @@
+{
+  "437539a7-214d-81bb-b885-c2cdeca64bbc": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-810a-8ef9-cc84bc0953f9": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81af-a177-c2af21a8e305": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Sem imagens do produto sendo usado em looks reais.; Mesma foto repetida com pequenos cortes durante o vídeo.; Gancho simples que desperdiça o interesse inicial. | Gancho sugerido: Transforme qualquer calça básica usando esses quatro cintos versáteis",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-023001-t4/kit-4-cintos-femininos-com-fivela-dourada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-023001-t4/kit-4-cintos-femininos-com-fivela-dourada.mp4"
+  }
+}
