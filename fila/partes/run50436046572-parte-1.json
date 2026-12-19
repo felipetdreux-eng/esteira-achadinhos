@@ -1,0 +1,21 @@
+{
+  "436539a7-214d-818c-8956-f4dbc3968aff": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira foto se repetiu no terceiro quadro (0,3s e na metade).; Faltou a palavra-chave exata 'garra' na primeira linha do texto da tela. | Gancho sugerido: Essa garra transforma qualquer penteado simples em produção!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.mp4"
+  },
+  "436539a7-214d-8117-bcd1-ea24bc83dd18": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7,
+    "gancho_tipo": "outro",
+    "obs": "O terceiro quadro mostra uma escova com cerdas tradicionais que difere do pente oco do título.; O gancho foca na descrição do produto em vez de um problema ou resultado direto. | Gancho sugerido: Cansada de sofrer pra desembaraçar o cabelo cacheado?",
+    "gancho_usado": "Desembarace o cabelo cacheado sem dor com este pente.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/pente-cacheado-oco-pra-desembaracar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/pente-cacheado-oco-pra-desembaracar.mp4"
+  }
+}
