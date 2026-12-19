@@ -1,0 +1,16 @@
+{
+  "9fc002bf-9664-43e9-ba7a-115be298eb89": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "6f35e8e7-98d9-449d-8405-d2e473ecf401": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Nenhuma foto mostra a bolsa sendo usada no corpo.; Pouca variação de ângulos e fotos do produto. | Gancho sugerido: Sua bolsa atual pesa muito? Veja essa opção leve",
+    "gancho_usado": "Cansada de bolsa pesada? Conheça essa opção leve.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235507-t1/bolsa-de-ombro-boemia-de-malha-oca-marrom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235507-t1/bolsa-de-ombro-boemia-de-malha-oca-marrom.mp4"
+  }
+}
