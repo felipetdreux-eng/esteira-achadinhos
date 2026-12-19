@@ -1,0 +1,31 @@
+{
+  "437539a7-214d-8180-abcb-f8bdb5a17051": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do produto sendo usado no cabelo.; O gancho foca na dor de forma genérica, falta especificar a praticidade.; Apenas fotos de catálogo/produto estático, faltam mais ângulos de uso. | Gancho sugerido: Prenda a franja em 3 segundos sem bagunçar o cabelo.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025838-t2/kit-mini-presilhas-de-cabelo-fosco-fofas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025838-t2/kit-mini-presilhas-de-cabelo-fosco-fofas.mp4"
+  },
+  "437539a7-214d-81a4-8e7b-c7d71fd3a7bd": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "O gancho foi puramente descritivo, faltando criar curiosidade ou urgência.; A terceira foto é de catálogo com medidas escritas, o que polui a imagem.; Faltou demonstrar mais ângulos de uso prático do produto. | Gancho sugerido: Chega de sujar a bancada na hora de cozinhar!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025838-t2/descanso-de-panela-e-suporte-de-tampas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025838-t2/descanso-de-panela-e-suporte-de-tampas.mp4"
+  },
+  "437539a7-214d-81a1-938d-c9c1d33fb7ba": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho poderia ser um pouco mais específico sobre a dor ou o visual.; Faltou uma chamada mais direta para seguir a página reforçando que tem mais achados. | Gancho sugerido: Deixe seu cabelo incrível com estes grampos de estrela.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025838-t2/grampos-de-cabelo-estrela-coloridos-kit.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025838-t2/grampos-de-cabelo-estrela-coloridos-kit.mp4"
+  }
+}
