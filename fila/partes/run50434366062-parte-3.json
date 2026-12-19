@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-81d3-989e-ced6a4c4dccd": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco, descreve o produto em vez de gerar dor ou curiosidade.; Falta demonstração real em vídeo (apenas fotos estáticas).; Uso de fotos de catálogo com texto em inglês e selos colados. | Gancho sugerido: Cansada de gastar muito azeite na airfryer?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025955-t3/borrifador-de-azeite-2-em-1-de-vidro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025955-t3/borrifador-de-azeite-2-em-1-de-vidro.mp4"
+  },
+  "437539a7-214d-81ed-b31a-c0e362a89300": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto mostra uma caixa de presente com outros itens diferentes do produto principal.; Faltou uma foto mostrando o produto sendo guardado ou usado na bolsa. | Gancho sugerido: Cansada de perder seus brincos na bolsa?",
+    "gancho_usado": "Cansada de perder seus brincos na bolsa?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025955-t3/caixa-de-joias-portatil-coracao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025955-t3/caixa-de-joias-portatil-coracao.mp4"
+  },
+  "437539a7-214d-8176-9351-e6a46ce85184": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho utiliza saudação indireta de pergunta comum, mas cumpre o papel.; Faltou mostrar o uso real com a mão inserida tirando algo do forno de fato. | Gancho sugerido: Chega de queimar a mão tirando a assadeira do forno!",
+    "gancho_usado": "Cansada de queimar a mão tirando a assadeira?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025955-t3/luva-termica-de-silicone-antiaderente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025955-t3/luva-termica-de-silicone-antiaderente.mp4"
+  }
+}
