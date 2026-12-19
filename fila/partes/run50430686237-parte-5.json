@@ -1,0 +1,31 @@
+{
+  "437539a7-214d-81d7-864b-c856937e8472": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "Demonstração poderia variar mais os ângulos de uso.; Repetição do título do produto na legenda da tela. | Gancho sugerido: Organize você mesma suas maquiagens rapidamente com essa necessaire.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/necessaire-transparente-de-cosmeticos-com-ziper.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/necessaire-transparente-de-cosmeticos-com-ziper.mp4"
+  },
+  "437539a7-214d-812e-9665-c6a4a1fed00a": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "As fotos 2 e 3 são idênticas, repetindo a mesma imagem na sequência.; Faltou uma variedade maior de fotos mostrando o produto em uso real.; O gancho foca na descrição e não cria curiosidade ou dor forte. | Gancho sugerido: Chega de frios bagunçados ocupando espaço na sua geladeira.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/porta-frios-de-acrilico-com-tampa-2-andares.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/porta-frios-de-acrilico-com-tampa-2-andares.mp4"
+  },
+  "437539a7-214d-8142-aa9f-c1886ae502b2": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Imagens com aparência de IA e variação inconsistente da cor do produto.; Terceiro quadro contém texto em inglês na imagem de catálogo. | Gancho sugerido: Veja como ter a franja perfeita sem usar calor.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/bobes-grandes-autoadesivos-com-presilhas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/bobes-grandes-autoadesivos-com-presilhas.mp4"
+  }
+}
