@@ -30,7 +30,7 @@ def montar(rows, atual, hoje):
     antigos = {p["id"]: p for p in atual}
     novos = []
     for r in rows:
-        if not (r.get("id") and r.get("titulo") and host_ok(r.get("afiliado"), "shein.com")
+        if not (r.get("id") and r.get("titulo") and (host_ok(r.get("afiliado"), "shein.com") or host_ok(r.get("afiliado"), "onelink.shein.com"))
                 and urlparse(r.get("imagem") or "").scheme == "https"):
             continue
         data = antigos.get(r["id"], {}).get("data") or r.get("data") or hoje.isoformat()

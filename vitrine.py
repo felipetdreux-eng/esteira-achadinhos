@@ -21,6 +21,9 @@ def main():
     prod = {p["id"]: p for p in ler("produtos.json", [])}
     afil, atual = ler("afiliados.json", {}), {r["id"]: r for r in ler("site.json", [])}
     rows = dict(atual)
+    for id_, r in rows.items():
+        if afil.get(id_):
+            r["afiliado"] = afil[id_]
     for id_, v in pos.items():
         p = ped.get(id_) or prod.get(id_) or {}
         link, img = afil.get(id_) or p.get("link_produto"), (p.get("imagem") or "").split("\n")[0].strip()
