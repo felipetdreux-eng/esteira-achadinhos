@@ -1,0 +1,25 @@
+{
+  "437539a7-214d-8187-8e10-e22d085d06fa": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-8102-913e-c43fc19bf2ce": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "As fotos mostram uso com acessórios variados (óculos, relógio, linhas) em vez de talheres especificamente. | Gancho sugerido: Você perde espaço usando porta talheres de gaveta comum.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030040-t0/kit-4-porta-talheres-de-gaveta-com-tampa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030040-t0/kit-4-porta-talheres-de-gaveta-com-tampa.mp4"
+  },
+  "437539a7-214d-815e-aad9-c31813ef950c": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho genérico que apenas repete o nome do produto sem gerar curiosidade ou dor.; Falta demonstração real de uso mostrando o produto sendo aplicado na parede. | Gancho sugerido: Nunca mais perca suas chaves com esse suporte adesivo",
+    "motivo": "Qualidade: IA eliminatório: 3; IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030040-t0/suporte-de-chaves-adesivo-de-parede-sem-furar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030040-t0/suporte-de-chaves-adesivo-de-parede-sem-furar.mp4"
+  }
+}
