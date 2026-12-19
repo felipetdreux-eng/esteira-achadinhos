@@ -1,0 +1,19 @@
+{
+  "437539a7-214d-81a3-9937-de6d1fcc4854": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-817d-a139-f33fee1c35a9": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "O primeiro texto na tela ficou incompleto ('Clipes de vedação em').; Faltou mostrar o produto selando sacos de comida reais na demonstração. | Gancho sugerido: Você nunca mais vai comer salgadinho murcho com isso.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024431-t5/clipes-de-vedacao-em-formato-de-batata-frita.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024431-t5/clipes-de-vedacao-em-formato-de-batata-frita.mp4"
+  }
+}
