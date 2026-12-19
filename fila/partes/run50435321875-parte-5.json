@@ -1,0 +1,26 @@
+{
+  "437539a7-214d-8139-a81f-c96b305e79ed": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81ea-9e6e-f4e63e71e3ea": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto exibe texto em inglês e diagramações de catálogo com medidas e divisões explicativas.; Faltou o pedido explícito para seguir a página porque tem mais achados assim no fechamento. | Gancho sugerido: Chega de escova e pasta espalhadas na pia!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030957-t5/suporte-grande-pra-escova-e-pasta-de-dentes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030957-t5/suporte-grande-pra-escova-e-pasta-de-dentes.mp4"
+  },
+  "437539a7-214d-8158-90ed-c00de2ba5215": {
+    "etapa": "Reprovado",
+    "fotos": 6,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que não gera curiosidade imediata.; Presença de medidas e texto em inglês na foto do produto.; Falta demonstração real do produto sendo usado no corpo. | Gancho sugerido: Quer presentear sem errar no tamanho? Olha esse conjunto!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030957-t5/conjunto-colar-e-brincos-cereja-zirconia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030957-t5/conjunto-colar-e-brincos-cereja-zirconia.mp4"
+  }
+}
