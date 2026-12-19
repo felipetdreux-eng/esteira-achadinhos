@@ -1,0 +1,31 @@
+{
+  "437539a7-214d-8187-8e10-e22d085d06fa": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A terceira imagem é uma foto de catálogo com medidas escritas por cima, o que polui a visualização.; Faltou pedir explicitamente para seguir a página porque tem mais achado assim no fechamento. | Gancho sugerido: Cansado de ver talher molhado melando a sua pia?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/porta-talheres-de-inox-com-escorredor-pra-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/porta-talheres-de-inox-com-escorredor-pra-pia.mp4"
+  },
+  "437539a7-214d-81a0-8a38-eb2319f8c6de": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Repetição da foto inicial no meio do vídeo.; Pouca variação de imagens mostrando o uso real. | Gancho sugerido: Veja como manter seu fogão limpo sem esfregar nada",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-4-protetores-de-fogao-reutilizaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-4-protetores-de-fogao-reutilizaveis.mp4"
+  },
+  "437539a7-214d-816b-a484-d928639ad4a8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho inicial poderia focar mais na dor de perder tempo combinando acessórios de forma direta.; Faltou mostrar o vídeo em uso real de forma mais dinâmica na demonstração. | Gancho sugerido: Cansada de perder tempo combinando acessórios? Olha isso",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.mp4"
+  }
+}
