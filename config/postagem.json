@@ -2,6 +2,7 @@
   "postar": true,
   "auto_aprovar": true,
   "max_por_dia": 20,
+  "intervalo_min_horas": 0.75,
   "nota_minima": 8,
   "treino_min_videos": 20,
   "treino_min_concordancia": 0.9,

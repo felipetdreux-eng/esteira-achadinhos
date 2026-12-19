@@ -157,11 +157,35 @@ def rodar(seco=False):
                         "imagens_extras": p.get("imagens_extras", "")})
         ok += 1
     if ok and not seco:
-        PEDIDOS.write_text(json.dumps(pedidos[-120:], ensure_ascii=False, indent=1))
+        PEDIDOS.write_text(json.dumps(cortar(pedidos), ensure_ascii=False, indent=1))
         ROTEIROS.write_text(json.dumps(roteiros, ensure_ascii=False, indent=1))
     print(f"{ok} roteiro(s) novo(s)")
     return ok
 
+
+
+def cortar(pedidos, limite=120):
+    """Corta a lista só nos pedidos que já acabaram (postados ou reprovados). Antes cortava os mais
+    antigos às cegas e vídeos aprovados sumiam de pedidos.json: o Postador nunca mais os postava."""
+    if len(pedidos) <= limite:
+        return pedidos
+    fila = PEDIDOS.parent
+    ler = lambda n, v: json.loads((fila / n).read_text(encoding="utf-8")) if (fila / n).exists() else v
+    res, pos = ler("resultados.json", {}), ler("postados.json", {})
+    apr = {a.get("id") for a in ler("aprovados.json", [])}
+
+    def acabou(p):
+        r = res.get(p["id"])
+        return p["id"] in pos or (r is not None and r.get("etapa") == "Reprovado" and p["id"] not in apr)
+
+    sobra = len(pedidos) - limite
+    out = []
+    for p in pedidos:  # mais antigos primeiro
+        if sobra and acabou(p):
+            sobra -= 1
+            continue
+        out.append(p)
+    return out
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
