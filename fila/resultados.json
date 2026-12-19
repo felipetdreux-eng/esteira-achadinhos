@@ -1132,5 +1132,45 @@
     "gancho_usado": "Chega de bagunça com seus cotonetes e algodão!",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031451-t3/dispenser-de-cotonete-com-tampa-transparente.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031451-t3/dispenser-de-cotonete-com-tampa-transparente.mp4"
+  },
+  "436539a7-214d-81ad-863b-f5b98082a589": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Imagens de catálogo com texto em inglês.; Fotos poluídas com instruções escritas.; Sem demonstração real do produto em uso. | Gancho sugerido: Lave o rosto sem molhar a franja usando esta faixa.",
+    "motivo": "Qualidade: IA eliminatório: Primeira imagem é foto de catálogo com texto em inglês; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031831-t0/faixa-elastica-de-skincare-pra-lavar-o-rosto.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031831-t0/faixa-elastica-de-skincare-pra-lavar-o-rosto.mp4"
+  },
+  "436539a7-214d-81c3-b4fa-d49e03bd48ac": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "Nenhuma foto mostra o produto em uso real no dia a dia.; Uso de imagens de catálogo com medidas escritas poluindo a visualização.; Texto na tela não inclui a palavra-chave principal do produto. | Gancho sugerido: Sua gaveta de utensílios vive uma bagunça total?",
+    "gancho_usado": "Cansada de gaveta cheia de facas e utensílios misturados?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031905-t1/organizador-giratorio-de-facas-e-utensilios-37cm.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031905-t1/organizador-giratorio-de-facas-e-utensilios-37cm.mp4"
+  },
+  "435539a7-214d-8152-bf90-df1756f7c534": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "As imagens 1 e 2 são muito parecidas devido à troca rápida inicial.; Poderia ter mais variedade de fotos mostrando o óculos em outros ângulos. | Gancho sugerido: Mude seu visual com esse óculos em 3 segundos!",
+    "gancho_usado": "Mude seu visual com esse óculos em 3 segundos!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-032113-t2/oculos-de-sol-redondo-retro-uv400.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-032113-t2/oculos-de-sol-redondo-retro-uv400.mp4"
+  },
+  "435539a7-214d-8188-8035-fa361980bdec": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "curiosidade",
+    "obs": "O gancho poderia ser um pouco mais direto sobre a dor do acessório escurecer.; Faltou mostrar o kit sendo manuseado mais de perto em vídeo. | Gancho sugerido: O colar que não preteja nem no banho!",
+    "gancho_usado": "Achou o presente de Natal perfeito que não preteja?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031808-t3/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031808-t3/kit-colar-coracao-vazado-pulseira-cobra-aco-inox.mp4"
   }
 }
