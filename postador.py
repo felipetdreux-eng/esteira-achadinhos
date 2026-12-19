@@ -116,7 +116,7 @@ def limites(cfg, postados, agora_, forcar=False):
         elif any(slot <= d < slot + tol for d in hoje):
             p.append("já postou neste horário")
     else:
-        if not cfg.get("janela_inicio", 0) <= agora_.hour < cfg.get("janela_fim", 24):
+        if not forcar and not cfg.get("janela_inicio", 0) <= agora_.hour < cfg.get("janela_fim", 24):
             p.append(f"fora da janela de postagem ({cfg.get('janela_inicio')}h às {cfg.get('janela_fim')}h)")
         if datas and not forcar and (agora_ - datas[-1]).total_seconds() < cfg.get("intervalo_min_horas", 3) * 3600:
             p.append("último post foi há pouco (intervalo mínimo)")
