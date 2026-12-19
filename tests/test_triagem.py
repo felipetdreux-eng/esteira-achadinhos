@@ -4,6 +4,7 @@ import pipeline
 
 
 class R:
+    status_code = 200
     def __init__(self, av): self.av = av
     def json(self): return {"candidates": [{"content": {"parts": [{"text": json.dumps(self.av)}]}}]}
 

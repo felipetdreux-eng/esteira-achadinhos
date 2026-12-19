@@ -465,12 +465,24 @@ def triagem_fotos(fotos, titulo, tmp):
               'Responda só JSON: [{"texto": true/false, "uso": true/false, "outro": true/false}, ...]')
     partes = [{"text": pedido}] + [{"inlineData": {"mimeType": "image/jpeg",
               "data": base64.b64encode(m.read_bytes()).decode()}} for m in miniaturas]
-    try:
-        r = gemini_post(GEMINI.format(QA_MODELS[0]), timeout=90, json={"contents": [{"parts": partes}],
-                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
-        av = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
-    except Exception as e:  # noqa: BLE001
-        log(f"  triagem de fotos indisponível: {type(e).__name__}")
+    av, erro = None, "sem modelo"
+    for model in QA_MODELS:  # antes só tentava o 1º modelo: com 429/503 a foto de catálogo passava e a Qualidade reprovava
+        if cota_acabou(GEMINI.format(model)):
+            continue
+        try:
+            r = gemini_post(GEMINI.format(model), timeout=90, json={"contents": [{"parts": partes}],
+                            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}})
+            if r.status_code != 200:
+                erro = f"{model} HTTP {r.status_code}"
+                continue
+            av = json.loads(r.json()["candidates"][0]["content"]["parts"][0]["text"])
+            break
+        except Exception as e:  # noqa: BLE001
+            erro = f"{model} {type(e).__name__}"
+    if av is None:
+        av = openrouter_json(pedido, miniaturas)
+    if av is None:
+        log(f"  triagem de fotos indisponível: {erro}")
         return fotos
     if not isinstance(av, list) or len(av) != len(fotos):
         return fotos

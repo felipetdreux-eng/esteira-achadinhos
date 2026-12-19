@@ -84,7 +84,11 @@ def treino(decisoes, cfg):
 def legenda(titulo, roteiro, cfg, pronta=""):
     pronta = (pronta or "").strip()
     if pronta and not PRECO_RE.search(pronta) and len(pronta) <= 2000:
-        return pronta
+        linhas = []
+        for l in pronta.splitlines():  # o Gemini às vezes repete a 1ª linha (título = gancho)
+            if not (linhas and l.strip() and l.strip().rstrip(".").lower() == linhas[-1].strip().rstrip(".").lower()):
+                linhas.append(l)
+        return "\n".join(linhas)
     sec = parse_roteiro(roteiro)
     gancho = sem_preco(sec.get("GANCHO", "")).strip()
     site = cfg.get("site", "").replace("https://", "").rstrip("/")
