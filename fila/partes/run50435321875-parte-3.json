@@ -1,0 +1,26 @@
+{
+  "437539a7-214d-81c3-bd94-e5bfefb9ecd9": {
+    "etapa": "Reprovado",
+    "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
+  },
+  "437539a7-214d-8138-a3f7-e1a9c619f730": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto contém texto em inglês e especificações que poluem um pouco a imagem. | Gancho sugerido: Como aplicar óleo no cabelo sem sujar a mão",
+    "gancho_usado": "Cansada de sujar a mão aplicando óleo no cabelo?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030742-t3/pente-aplicador-de-oleo-para-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030742-t3/pente-aplicador-de-oleo-para-cabelo.mp4"
+  },
+  "437539a7-214d-81ea-9e6e-f6c63e71e3ea": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Foto de catálogo com texto em inglês na terceira imagem.; Gancho fraco e descritivo em vez de focar no problema ou resultado.; Faltou o pedido para seguir a página reforçando que tem mais achados. | Gancho sugerido: Como você guarda suas escovas sem bagunçar a pia?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030742-t3/suporte-grande-pra-escova-e-pasta-de-dentes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030742-t3/suporte-grande-pra-escova-e-pasta-de-dentes.mp4"
+  }
+}
