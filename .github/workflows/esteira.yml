@@ -5,6 +5,8 @@ on:
   push:
     branches: [main]
     paths: ["fila/pedidos.json"]
+  schedule:
+    - cron: "17 */3 * * *"   # relógio: se a fila parou (cota do Gemini acabou), tenta de novo a cada 3 h sozinha
   workflow_dispatch:
     inputs:
       max_videos:

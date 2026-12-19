@@ -844,7 +844,13 @@ def rodar_fila():
             tmp = Path(t) / p["id"]
             tmp.mkdir()
             try:
-                feitos.append((p, *processar_com_retry(p, tmp)))
+                feito = (p, *processar_com_retry(p, tmp))
+                if "indisponível" in (feito[3].get("obs") or ""):
+                    # sem nota da IA o vídeo não pode ser auto-aprovado: não entrega, deixa o pedido
+                    # na fila e para; a próxima rodada (relógio da esteira) faz quando a cota voltar
+                    log("  Qualidade por IA sem cota: pedido volta pra fila, rodada encerrada")
+                    break
+                feitos.append(feito)
             except Reprovar as e:
                 resultados[p["id"]] = {"etapa": "Reprovado", "motivo": f"Qualidade: {e}"}
                 log("  REPROVADO:", e)
