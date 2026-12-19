@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-8187-a7f4-f694e25e3654": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Vídeo possui apenas 3 fotos diferentes, quando o mínimo recomendado é 4; Uso de imagens estilo catálogo com selos gráficos poluindo a tela | Gancho sugerido: Organize o seu armário em segundos com essas caixas",
+    "gancho_usado": "Acabe com a bagunça do armário em segundos.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/kit-2-caixas-organizadoras-com-tampa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/kit-2-caixas-organizadoras-com-tampa.mp4"
+  },
+  "437539a7-214d-8116-9d15-f4270be51bed": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "contraintuitivo",
+    "obs": "Narração levemente curta para o padrão do vídeo.; Poderia demonstrar o produto sendo usado em mais ângulos. | Gancho sugerido: Veja como mudar seu visual usando apenas um lenço.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/lenco-de-seda-90x90-pra-cabelo-pescoco-e-bolsa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/lenco-de-seda-90x90-pra-cabelo-pescoco-e-bolsa.mp4"
+  },
+  "437539a7-214d-81b6-9477-e66a5a97562f": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Gancho puramente descritivo, sem foco em problema ou resultado.; Imagem secundária traz medidas de catálogo polindo o visual.; Ausência de demonstração dinâmica do produto em uso. | Gancho sugerido: Olha como você organiza seus temperos sem fazer bagunça",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/kit-6-porta-tempero-com-tampa-dosadora.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/kit-6-porta-tempero-com-tampa-dosadora.mp4"
+  }
+}
