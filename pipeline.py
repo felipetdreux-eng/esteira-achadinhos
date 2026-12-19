@@ -129,23 +129,58 @@ def _chaves():
 
 
 _contador = [0]
+_batidas = {}
+_mortas = {}  # (chave, modelo) -> cota do DIA acabou: não insiste nessa combinação até o fim da rodada
+
+
+def _modelo_da_url(url):
+    m = re.search(r"models/([^:/?]+)", url)
+    return m.group(1) if m else url
+
+
+def cota_acabou(url):
+    """True quando todas as chaves já bateram na cota diária deste modelo nesta rodada."""
+    chaves = _chaves()
+    mod = _modelo_da_url(url)
+    return bool(chaves) and all((k, mod) in _mortas for k in chaves)
 
 
 def gemini_post(url, **kw):
-    """Faz o POST girando entre as chaves; se uma bater no limite (429), tenta a próxima."""
+    """Faz o POST girando entre as chaves; se uma bater no limite (429), tenta a próxima.
+    Cota do dia esgotada ("exceeded your current quota") não volta esperando: a chave é marcada
+    e não é mais usada pra esse modelo. Antes cada 429 custava ~70 s de espera e o trabalhador
+    estourava os 45 min sem entregar nada."""
     chaves = _chaves()
     if not chaves:
         raise RuntimeError("nenhuma chave do Gemini configurada")
+    mod = _modelo_da_url(url)
     inicio = (SHARD + _contador[0]) % len(chaves)
     _contador[0] += 1
     r = None
     for volta in range(3):
+        vivas = 0
         for i in range(len(chaves)):
             k = chaves[(inicio + i) % len(chaves)]
+            if (k, mod) in _mortas:
+                continue
+            vivas += 1
             r = requests.post(url, headers={"x-goog-api-key": k}, **kw)
             if r.status_code != 429:
                 return r
+            t = r.text.lower()
+            if "perday" in t:  # quotaId ...PerDay...: só volta amanhã
+                _mortas[(k, mod)] = True
+            elif "exceeded your current quota" in t:  # pode ser de minuto: só desiste na 2ª vez seguida
+                _batidas[(k, mod)] = _batidas.get((k, mod), 0) + 1
+                if _batidas[(k, mod)] >= 2:
+                    _mortas[(k, mod)] = True
+        if not vivas or cota_acabou(url):
+            break
         time.sleep(12 * (volta + 1))
+    if r is None:  # todas as chaves já estavam mortas: resposta falsa de 429, sem rede
+        r = requests.Response()
+        r.status_code = 429
+        r._content = b'{"error": {"code": 429, "message": "cota do dia esgotada em todas as chaves (pulado)"}}'
     return r
 
 
@@ -299,6 +334,9 @@ def tts_melhor(texto, destino_wav):
             erros_voz.append(str(e)[:300])
             if tomadas:
                 break
+            if "429" in str(e) and all(cota_acabou(GEMINI.format(m)) for m in TTS_MODELS):
+                log("  cota de voz do Gemini acabou em todas as chaves: vai direto pra voz reserva")
+                break
             time.sleep(25 if ("429" in str(e) or "RESOURCE" in str(e)) else 8)
     if not tomadas and tts_reserva(texto, destino_wav):
         return
@@ -336,7 +374,7 @@ def hash_foto(path):
         with Image.open(path) as im:
             lado = min(im.size)
             g = im.convert("L").resize((8, 8))
-        px = list(g.getdata())
+        px = list(g.tobytes())
         med = sum(px) / 64
         return lado, sum(1 << i for i, v in enumerate(px) if v > med)
     except Exception:
@@ -635,6 +673,8 @@ def revisar_ia(titulo, sec, texto, frames):
         {"inlineData": {"mimeType": "image/jpeg", "data": base64.b64encode(f.read_bytes()).decode()}}
         for f in frames]
     for _volta, model in ((v, m) for v in range(3) for m in QA_MODELS):
+        if cota_acabou(GEMINI.format(model)):
+            continue
         if _volta:
             time.sleep(20 * _volta) if model == QA_MODELS[0] else None
         r = gemini_post(GEMINI.format(model), timeout=120,
@@ -793,8 +833,13 @@ def rodar_fila():
         resultados = {}  # cada trabalhador devolve só os seus; o job final junta tudo
     log(f"trabalhador {SHARD + 1}/{NSHARDS}: {len(novos)} pedido(s)")
     feitos = []
+    inicio = time.monotonic()
+    limite = float(os.getenv("TEMPO_MAX_MIN", "30")) * 60  # o job morre em 45 min: para antes e entrega
     with tempfile.TemporaryDirectory() as t:
         for p in novos:
+            if time.monotonic() - inicio > limite:
+                log(f"tempo acabando: {len(novos) - novos.index(p)} pedido(s) ficam pra próxima rodada")
+                break
             log(f"- {p.get('titulo')}")
             tmp = Path(t) / p["id"]
             tmp.mkdir()

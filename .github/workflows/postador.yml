@@ -59,7 +59,15 @@ jobs:
           git config user.name "esteira-bot"
           git config user.email "esteira-bot@users.noreply.github.com"
           git add fila/postados.json fila/postagem_erros.json fila/aprovados.json
-          git diff --cached --quiet || (git commit -m "Postador: registro de posts" && git pull --rebase -q && git push)
+          git diff --cached --quiet && exit 0
+          git commit -qm "Postador: registro de posts"
+          # sem isso, um push que bate com outro (esteira, roteirista) perdia o registro e o vídeo era postado de novo
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase -q && git push -q && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
       - name: Relógio (religa o Postador na próxima hora cheia, das 8h às 22h)
         if: always() && github.event.inputs.seco != 'true' && (github.event.inputs.lote == '' || github.event.inputs.lote == '0')
         env:
