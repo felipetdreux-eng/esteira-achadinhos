@@ -606,5 +606,138 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/bobes-grandes-autoadesivos-com-presilhas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/bobes-grandes-autoadesivos-com-presilhas.mp4"
+  },
+  "437539a7-214d-81bb-b885-c2cdeca64bbc": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6.5,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto é de catálogo estática com texto explicativo e medidas/ícones, o que polui a imagem principal.; Faltou pedir explicitamente para seguir a página porque tem mais achados assim no final da narração.; O gancho foi fraco e explicativo, faltando criar maior curiosidade ou mostrar dor real. | Gancho sugerido: Você vai querer trocar todos os seus cabides depois disso.",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "gancho_usado": "Deixe seu guarda-roupa organizado em segundos com esse kit.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-de-cabides-reforcados-pra-guarda-roupa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-de-cabides-reforcados-pra-guarda-roupa.mp4"
+  },
+  "437539a7-214d-8192-a29c-c99e371983ab": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado no cabelo.; Poderia ter mais variedade de fotos de demonstração. | Gancho sugerido: Para de enrolar toalha pesada no cabelo.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-3-toucas-toalha-de-microfibra-pra-secar-o-cabe.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/kit-3-toucas-toalha-de-microfibra-pra-secar-o-cabe.mp4"
+  },
+  "437539a7-214d-8153-ba36-f3f0d48693b3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A segunda imagem mostra uma cor diferente (branco) da primeira imagem (preto), o que pode confundir o cliente sobre o produto.; Falta demonstração real de uso em vídeo, apenas fotos estáticas. | Gancho sugerido: Chega de pano molhado na pia!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/suporte-de-pano-pra-torneira-sem-furar-gatinho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/suporte-de-pano-pra-torneira-sem-furar-gatinho.mp4"
+  },
+  "437539a7-214d-813e-8a94-d270c5c200ca": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-815e-8d11-e16c5ddbb9e2": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Demonstração feita em manequim em vez de cabelo real.; Mudança na cor do produto entre os takes. | Gancho sugerido: Acorde com cachos perfeitos sem usar fonte de calor.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024546-t1/tiara-enroladora-de-cabelo-sem-calor-com-fita-de-s.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024546-t1/tiara-enroladora-de-cabelo-sem-calor-com-fita-de-s.mp4"
+  },
+  "437539a7-214d-81ae-8a55-da83b7086a4c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho poderia ser um pouco mais forte e focado em curiosidade ou problema. | Gancho sugerido: Deixe suas gavetas organizadas cortando este forro antiderrapante!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024546-t1/rolo-de-forro-antiderrapante-pra-gaveta-e-armario.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024546-t1/rolo-de-forro-antiderrapante-pra-gaveta-e-armario.mp4"
+  },
+  "437539a7-214d-819f-a1a8-ce0e78144360": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "436539a7-214d-813a-a0a7-f706045ecd0a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto mostra o produto mas usa um texto genérico no topo; Faltou mais variação de ângulos e uso real nas cenas intermediárias | Gancho sugerido: Acabou o fio embolado do seu secador!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024352-t2/suporte-de-parede-pra-secador-e-chapinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024352-t2/suporte-de-parede-pra-secador-e-chapinha.mp4"
+  },
+  "437539a7-214d-81ec-a1f7-fafc7969eff5": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto possui texto em inglês ao fundo que polui levemente a imagem.; Poderia ter mais variedade de fotos mostrando a aplicação prática na parede. | Gancho sugerido: Quer pendurar seus casacos sem furar a parede?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024352-t2/kit-de-cabides-de-madeira-de-parede-sem-furar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024352-t2/kit-de-cabides-de-madeira-de-parede-sem-furar.mp4"
+  },
+  "437539a7-214d-81cb-b26e-def59c5d4eb9": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "436539a7-214d-81d8-af01-e1c16986c727": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Texto em inglês visível na segunda imagem; Poderia ter mais variação de uso no cabelo | Gancho sugerido: Para de prender o cabelo com as duas mãos.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025311-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025311-t3/presilha-banana-grande-fosca-pra-rabo-de-cavalo.mp4"
+  },
+  "437539a7-214d-813a-8db8-fb2788157f36": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho puramente descritivo sem instigar curiosidade; Falta demonstrar a aplicação do adesivo em uso real | Gancho sugerido: Organize seu banheiro sem precisar furar a parede hoje",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025311-t3/kit-2-prateleiras-adesivas-pra-shampoo-e-sabonete.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-025311-t3/kit-2-prateleiras-adesivas-pra-shampoo-e-sabonete.mp4"
+  },
+  "437539a7-214d-81a0-8a38-eb2319f8c6de": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Repetição da foto inicial no meio do vídeo.; Pouca variação de imagens mostrando o uso real. | Gancho sugerido: Veja como manter seu fogão limpo sem esfregar nada",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-4-protetores-de-fogao-reutilizaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-4-protetores-de-fogao-reutilizaveis.mp4"
+  },
+  "437539a7-214d-816b-a484-d928639ad4a8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho inicial poderia focar mais na dor de perder tempo combinando acessórios de forma direta.; Faltou mostrar o vídeo em uso real de forma mais dinâmica na demonstração. | Gancho sugerido: Cansada de perder tempo combinando acessórios? Olha isso",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.mp4"
+  },
+  "437539a7-214d-81a3-9937-de6d1fcc4854": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "437539a7-214d-817d-a139-f33fee1c35a9": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "O primeiro texto na tela ficou incompleto ('Clipes de vedação em').; Faltou mostrar o produto selando sacos de comida reais na demonstração. | Gancho sugerido: Você nunca mais vai comer salgadinho murcho com isso.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024431-t5/clipes-de-vedacao-em-formato-de-batata-frita.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024431-t5/clipes-de-vedacao-em-formato-de-batata-frita.mp4"
   }
 }
