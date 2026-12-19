@@ -31,11 +31,13 @@ def montar(rows, atual, hoje):
     novos = []
     for r in rows:
         if not (r.get("id") and r.get("titulo") and host_ok(r.get("afiliado"), "shein.com")
-                and host_ok(r.get("imagem"), "ltwebstatic.com")):
+                and urlparse(r.get("imagem") or "").scheme == "https"):
             continue
         data = antigos.get(r["id"], {}).get("data") or r.get("data") or hoje.isoformat()
         novos.append({"id": r["id"], "titulo": r["titulo"].strip()[:80], "categoria": categoria(r),
                       "imagem": r["imagem"], "link": r["afiliado"], "data": data})
+    ids = {p["id"] for p in novos}
+    novos += [p for p in atual if p.get("id") not in ids]  # não apaga produto antigo da vitrine
     novos.sort(key=lambda p: p["data"], reverse=True)
     corte = (hoje - dt.timedelta(days=7)).isoformat()
     for i, p in enumerate(novos):
