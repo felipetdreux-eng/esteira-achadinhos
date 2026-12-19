@@ -1,0 +1,22 @@
+{
+  "436539a7-214d-811a-90dd-ea7a12f3b44c": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "As fotos são praticamente idênticas entre os quadros, faltando variação de ângulos e demonstração de uso.; O gancho utiliza um tom imperativo leve que pode ser melhorado para focar mais na dor real.; Faltou maior variedade de fotos do produto sendo aplicado em diferentes itens (copos e mamadeiras). | Gancho sugerido: Cansada de não alcançar o fundo da garrafa?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/escova-de-cabo-longo-pra-limpar-garrafa-e-copo.mp4"
+  },
+  "436539a7-214d-8147-9629-eb9f8da943af": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "O gancho apenas descreve o produto em vez de gerar curiosidade ou dor.; Faltam fotos mostrando o produto sendo usado no cabelo.; A mesma imagem de catálogo foi apenas aproximada (zoom), parecendo foto repetida. | Gancho sugerido: O truque pra fazer penteados variados em segundos!",
+    "motivo": "Qualidade: IA eliminatório: Gancho genérico e descritivo que não fala do problema ou resultado; IA eliminatório: Falta de fotos reais de uso do produto (apenas foto estática de catálogo repetida com zoom); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/kit-10-pecas-de-acessorios-de-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031311-t2/kit-10-pecas-de-acessorios-de-cabelo.mp4"
+  }
+}
