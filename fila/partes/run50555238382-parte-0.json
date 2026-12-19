@@ -1,0 +1,22 @@
+{
+  "5de08c26-e0c9-4d90-86b8-54191582453e": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta mostrar mais ângulos de uso.; Texto inicial se repetiu no segundo quadro. | Gancho sugerido: Organize seus talheres na bancada com este suporte fofo.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235547-t0/suporte-de-utensilios-de-bancada-com-design-fofo-n.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235547-t0/suporte-de-utensilios-de-bancada-com-design-fofo-n.mp4"
+  },
+  "693fc191-6a06-4a6b-abb2-799004aa353d": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou demonstrar o produto sendo usado no pescoço.; Pouca variação de cenas mostrando a funcionalidade do fecho. | Gancho sugerido: Procurando o presente ideal? Veja esse colar de anjo",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235547-t0/colar-asa-de-anjo-em-aco-inoxidavel.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235547-t0/colar-asa-de-anjo-em-aco-inoxidavel.mp4"
+  }
+}
