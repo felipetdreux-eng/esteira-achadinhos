@@ -1192,5 +1192,64 @@
     "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês na primeira imagem; IA eliminatório: Sem foto real do produto em uso; IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-234701-t5/escova-de-limpeza-facial-de-silicone-dupla-face.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-234701-t5/escova-de-limpeza-facial-de-silicone-dupla-face.mp4"
+  },
+  "5de08c26-e0c9-4d90-86b8-54191582453e": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Gancho genérico e fraco que não cria curiosidade real.; Falta de demonstração real de uso, apenas fotos estáticas.; Falta o pedido para seguir a página no final. | Gancho sugerido: Olha esse suporte de talheres fofo pra bancada!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000026-t0/suporte-de-utensilios-de-bancada-com-design-fofo-n.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000026-t0/suporte-de-utensilios-de-bancada-com-design-fofo-n.mp4"
+  },
+  "9fc002bf-9664-43e9-ba7a-115be298eb89": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Primeira foto exibe dois modelos diferentes lado a lado, podendo confundir o cliente sobre qual item está sendo vendido.; O gancho utiliza uma formulação levemente genérica, embora traga a palavra-chave. | Gancho sugerido: Cansada de bancada bagunçada? Use esta prateleira!",
+    "gancho_usado": "Organize sua bancada em segundos com esta prateleira!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235942-t1/prateleira-multicamadas-de-bancada-pra-lanches-e-t.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-235942-t1/prateleira-multicamadas-de-bancada-pra-lanches-e-t.mp4"
+  },
+  "ccf4a879-f668-459c-81e0-a10c2fb2d892": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto repete a primeira cena, o que limita a variedade visual.; O gancho poderia ser mais focado em uma dor real ou curiosidade rápida. | Gancho sugerido: Acabe com a bagunça nas suas gavetas para sempre.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000005-t2/caixa-organizadora-dobravel-de-roupa-intima-com-di.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000005-t2/caixa-organizadora-dobravel-de-roupa-intima-com-di.mp4"
+  },
+  "1fd0176f-d0a7-4770-9a18-086a408ae155": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Alternância na cor do produto entre as cenas (preto e branco).; Falta mostrar o movimento explícito do ajuste da peça. | Gancho sugerido: Como dobrar o espaço do seu armário rapidamente",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000609-t3/prateleira-de-metal-ajustavel-pra-armario.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000609-t3/prateleira-de-metal-ajustavel-pra-armario.mp4"
+  },
+  "0ef5d9a8-1018-43a5-8d69-9b1580a963b3": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Repetição de foto idêntica entre o primeiro e o terceiro quadro.; Pouca variação de ângulos mostrando o uso prático. | Gancho sugerido: Veja como prender seu coque firme em poucos segundos",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000050-t4/garra-de-cabelo-estrela-oca-bordo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000050-t4/garra-de-cabelo-estrela-oca-bordo.mp4"
+  },
+  "693fc191-6a06-4a6b-abb2-799004aa353d": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que não gera curiosidade imediata.; Faltou mostrar mais ângulos ou o produto sendo usado em mais variações.; O gancho precisa focar em dor, resultado ou curiosidade concreta. | Gancho sugerido: Achei o colar de asa de anjo mais lindo!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000205-t5/colar-asa-de-anjo-em-aco-inoxidavel.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000205-t5/colar-asa-de-anjo-em-aco-inoxidavel.mp4"
   }
 }
