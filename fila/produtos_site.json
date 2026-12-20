@@ -1,5 +1,14 @@
 [
  {
+  "id": "437539a7-214d-8138-a3f7-e1a9c619f730",
+  "titulo": "Pente aplicador de óleo para cabelo",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/07/c0/17860706296770f4e16113afecc5250588cb8fd1a7_thumbnail_405x552.jpg",
+  "link": "https://onelink.shein.com/64/6bprzbm8pwe5?ismg_ol=KR2KuFiGCcl_01_KOC-C",
+  "data": "2026-12-20",
+  "semana": true
+ },
+ {
   "id": "437539a7-214d-8192-a29c-c99e371983ab",
   "titulo": "Kit 3 toucas toalha de microfibra pra secar o cabelo",
   "categoria": "Beleza e moda",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/12/8d/1781262450ca570d0ae00783d9b30a628798c62c15.jpg",
   "link": "https://onelink.shein.com/64/6bpryrvxlclu?ismg_ol=6nabezgHmfL_01_KOC-C",
   "data": "2026-12-19",
-  "semana": true
+  "semana": false
  },
  {
   "id": "437539a7-214d-81ed-b31a-c0e362a89300",
