@@ -1,0 +1,15 @@
+{
+  "e33c6b9a-9fbc-48ab-820d-f57b3157ef4a": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "419400ec-6794-4f48-9cee-5430d94643d0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho poderia ser mais focado em curiosidade ou resultado.; Faltou um pouco mais de variação nas cenas de uso. | Gancho sugerido: Pique temperos em segundos com essa tesoura incrível.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172451-t3/tesoura-de-cozinha-com-5-laminas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172451-t3/tesoura-de-cozinha-com-5-laminas.mp4"
+  }
+}
