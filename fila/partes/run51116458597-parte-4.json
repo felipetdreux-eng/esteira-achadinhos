@@ -1,0 +1,15 @@
+{
+  "bfe45573-449a-4da0-8b45-c5eea9acf554": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "d8c2cfc1-4d75-42bd-b87c-eb0aea4fc0a3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "O gancho poderia ser mais curto e direto ao ponto.; Faltou criar um pouco mais de urgência no fechamento. | Gancho sugerido: Cozinhe sem riscar suas panelas com este kit",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170523-t4/kit-12-utensilios-de-silicone-pra-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170523-t4/kit-12-utensilios-de-silicone-pra-cozinha.mp4"
+  }
+}
