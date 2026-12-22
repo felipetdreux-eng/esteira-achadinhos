@@ -4,7 +4,7 @@
 <!-- mapa:inicio -->
 ```mermaid
 flowchart LR
-  A[Garimpo] --> B["Fila: 0<br/>esperando roteiro"]
+  A[Garimpo] --> B["Fila: 13<br/>esperando roteiro"]
   B --> C["Roteirista Gemini<br/>roteiro pronto: 0"]
   C --> D["Voz + vídeo + Qualidade"]
   D -->|nota 8 ou mais| E["Postador<br/>postados: 50"]
