@@ -1251,5 +1251,82 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000205-t5/colar-asa-de-anjo-em-aco-inoxidavel.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261220-000205-t5/colar-asa-de-anjo-em-aco-inoxidavel.mp4"
+  },
+  "988c8985-c434-4629-8a3d-f46616a925f6": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6.4,
+    "gancho_tipo": "resultado",
+    "obs": "Repetição da primeira foto no meio do vídeo.; Falta variação de imagens do produto em uso. | Gancho sugerido: Veja como você prende todo o cabelo num movimento só",
+    "motivo": "Qualidade: IA: nota 6.4 abaixo de 7",
+    "gancho_usado": "Como você prende todo o cabelo num movimento só",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170600-t1/garra-de-cabelo-grande-com-strass-10-cm.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170600-t1/garra-de-cabelo-grande-com-strass-10-cm.mp4"
+  },
+  "04d95c2f-9a66-42d2-919e-396f7952ab1f": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Vídeo composto apenas por fotos de catálogo, sem demonstração real do uso.; Falta de dinamismo e movimento real do produto.; A mesma imagem estática é repetida, falhando na demonstração. | Gancho sugerido: Cansada de procurar sua maquiagem na bagunça?",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170600-t1/organizador-giratorio-360-de-maquiagem.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170600-t1/organizador-giratorio-360-de-maquiagem.mp4"
+  },
+  "84501202-1fd7-488f-b37d-11bc10d82215": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "As fotos mostram apenas o produto estático sem demonstração real de uso no cabelo. | Gancho sugerido: Cansada de quebrar o cabelo ao pentear?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/mini-escova-de-cabelo-com-almofada-de-ar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/mini-escova-de-cabelo-com-almofada-de-ar.mp4"
+  },
+  "90c9ab5b-34e5-436b-8da8-70f86a2f64e5": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "O vídeo utiliza apenas imagens de catálogo geradas por IA, não fotos reais do produto.; Falta demonstração real de uso (o produto sendo manuseado).; O gancho é genérico e não cria curiosidade concreta. | Gancho sugerido: Cansada de perder tempo procurando sua maquiagem?",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/caixa-organizadora-de-maquiagem-com-gavetas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/caixa-organizadora-de-maquiagem-com-gavetas.mp4"
+  },
+  "419400ec-6794-4f48-9cee-5430d94643d0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho poderia ser mais focado em curiosidade ou resultado.; Faltou um pouco mais de variação nas cenas de uso. | Gancho sugerido: Pique temperos em segundos com essa tesoura incrível.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172451-t3/tesoura-de-cozinha-com-5-laminas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172451-t3/tesoura-de-cozinha-com-5-laminas.mp4"
+  },
+  "d8c2cfc1-4d75-42bd-b87c-eb0aea4fc0a3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "O gancho poderia ser mais curto e direto ao ponto.; Faltou criar um pouco mais de urgência no fechamento. | Gancho sugerido: Cozinhe sem riscar suas panelas com este kit",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170523-t4/kit-12-utensilios-de-silicone-pra-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170523-t4/kit-12-utensilios-de-silicone-pra-cozinha.mp4"
+  },
+  "44993ed7-c0b0-4d39-8466-615007bc421c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mais variedade de fotos para demonstrar o uso detalhado.; O gancho foca na dor mas poderia ser mais incisivo. | Gancho sugerido: Chega de deixar os shampoos espalhados no box!",
+    "gancho_usado": "Cansada de deixar os shampoos no chão do box?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/kit-prateleira-de-canto-adesiva-pra-banheiro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/kit-prateleira-de-canto-adesiva-pra-banheiro.mp4"
+  },
+  "9053f1ff-2239-47d4-ba78-1dfa68b55674": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto repete no terceiro quadro, gerando redundância visual. | Gancho sugerido: Corte massas e limpe a tábua num segundo!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.mp4"
   }
 }
