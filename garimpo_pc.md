@@ -9,3 +9,8 @@ Roda no navegador embutido do PC do Felipe (Shein abre sem captcha por lá; do G
 5. Acrescentar em fila/produtos.json: {id: uuid4, titulo, esteira, link_produto, imagem, imagens_extras (uma por linha), por_que_vale}; commit "Garimpo: N produto(s)" e push (chama o Roteirista sozinho).
 6. Depois, links de afiliado (m.shein.com/br/affiliate/convert-link, modo mobile, window.__conv) para os ids novos; salvar em fila/afiliados.json.
 Só garimpar se aprovados-não-postados < 12.
+
+## Aprendizado de 22/12
+- Dá pra garimpar também pelo Chrome do Mac (extensão), sem captcha.
+- Buscar por relevância (sem ?sort=9): vem mais foto de uso. Montar uma página com as miniaturas e escolher pelo olho: só fotos de uso, sem texto, medida ou inglês por cima.
+- O que deu mais view (perfil @achadinhos.shein.do.dia): cabelo (136, 134, 108). Priorizar cabelo.
