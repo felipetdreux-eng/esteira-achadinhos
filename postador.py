@@ -219,15 +219,21 @@ def esperar_url(url, tentativas=40):
 
 
 def postar_via_make(hook, url, cap, item):
-    """Manda o vídeo e a legenda pro fluxo do Make, que posta o Reel. Espera o Make baixar o vídeo."""
+    """Manda o vídeo e a legenda pro fluxo do Make e só aceita se ele confirmar que o Reel saiu.
+
+    O cenário responde "POSTADO:<id do post>" quando o Instagram publica e HTTP 500 quando recusa.
+    "Accepted" quer dizer que o Make só guardou o pedido (cenário desligado): isso NÃO é post.
+    """
     try:
-        r = requests.post(hook, json={"video_url": url, "caption": cap, "id": item["id"]}, timeout=60)
+        r = requests.post(hook, json={"video_url": url, "caption": cap, "id": item["id"]}, timeout=240)
     except requests.RequestException as e:
         raise ErroPost(esconder(f"rede (Make): {e}")) from None
     if r.status_code != 200:
         raise ErroPost(esconder(f"Make recusou: HTTP {r.status_code} {r.text[:200]}"))
-    time.sleep(int(os.getenv("MAKE_ESPERA", "240")))
-    return "make-" + item["id"][:8]
+    corpo = r.text.strip()
+    if not corpo.startswith("POSTADO:") or not corpo[8:].strip():
+        raise ErroPost(esconder(f"Make não confirmou o post (cenário desligado?): {corpo[:120]}"))
+    return corpo[8:].strip()
 
 
 def publicar_no_instagram(item, ped, res, cfg):

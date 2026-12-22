@@ -49,6 +49,7 @@ jobs:
           SECO: ${{ github.event.inputs.seco }}
           LOTE: ${{ github.event.inputs.lote || '0' }}
           GAP: ${{ github.event.inputs.gap || '8' }}
+          EXTRA_MAX: "0"  # sem rajada pra recuperar atraso: conta nova trava
         run: |
           if [ "$LOTE" != "0" ]; then
             if [ "$SECO" = "true" ]; then python postador.py --seco --lote "$LOTE" --gap "$GAP"; else python postador.py --lote "$LOTE" --gap "$GAP"; fi
