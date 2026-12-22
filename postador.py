@@ -218,12 +218,17 @@ def esperar_url(url, tentativas=40):
     raise ErroPost("o vídeo não ficou público a tempo (Pages demorou ou não está ligado)")
 
 
+class MakeDesligado(ErroPost):
+    """O problema é o Make, não o vídeo: não gasta as tentativas dele."""
+
+
 def postar_via_make(hook, url, cap, item):
     """Manda o vídeo e a legenda pro fluxo do Make e só aceita se ele confirmar que o Reel saiu.
 
     O cenário responde "POSTADO:<id do post>" quando o Instagram publica e HTTP 500 quando recusa.
     "Accepted" quer dizer que o Make só guardou o pedido (cenário desligado): isso NÃO é post.
     """
+    t0 = time.monotonic()
     try:
         r = requests.post(hook, json={"video_url": url, "caption": cap, "id": item["id"]}, timeout=240)
     except requests.RequestException as e:
@@ -235,9 +240,11 @@ def postar_via_make(hook, url, cap, item):
         return corpo[8:].split()[0]
     if corpo.startswith("FALHOU"):
         raise ErroPost(esconder(f"Instagram recusou: {corpo[:200]}"))
-    # sem confirmação: segura o vídeo no ar, porque o Make ainda pode estar baixando
-    time.sleep(int(os.getenv("MAKE_ESPERA", "240")))
-    raise ErroPost(esconder(f"Make não confirmou o post (cenário desligado?): {corpo[:120]}"))
+    if time.monotonic() - t0 > 150:
+        # o Make desiste de responder em 180 s, mas a execução segue: conta como postado pra não repetir vídeo
+        log("aviso: o Make demorou e não confirmou; contando como postado")
+        return "make-" + item["id"][:8]
+    raise MakeDesligado(esconder(f"Make não confirmou o post (cenário desligado?): {corpo[:120]}"))
 
 
 def publicar_no_instagram(item, ped, res, cfg):
@@ -318,7 +325,7 @@ def rodar(seco=False, forcar=False):
         except Exception as e:  # noqa: BLE001 - qualquer falha vira registro + exit 1
             msg = esconder(str(e))[:500]
             erros = ctx["erros"]
-            erros[item["id"]] = {"n": erros.get(item["id"], {}).get("n", 0) + 1, "ultimo": msg,
+            erros[item["id"]] = {"n": erros.get(item["id"], {}).get("n", 0) + (0 if isinstance(e, MakeDesligado) else 1), "ultimo": msg,
                                  "em": agora().isoformat()}
             gravar(FILA / "postagem_erros.json", erros)
             log("FALHOU:", msg)

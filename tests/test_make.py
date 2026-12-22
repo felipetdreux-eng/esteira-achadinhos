@@ -14,7 +14,6 @@ class R:
 
 
 def chama(monkeypatch, code, text):
-    monkeypatch.setenv("MAKE_ESPERA", "0")
     monkeypatch.setattr(postador.requests, "post", lambda *a, **k: R(code, text))
     return postador.postar_via_make("https://hook", "https://v.mp4", "oi", {"id": "abc"})
 
@@ -27,3 +26,9 @@ def test_confirmado(monkeypatch):
 def test_sem_confirmacao_e_erro(monkeypatch, code, text):
     with pytest.raises(postador.ErroPost):
         chama(monkeypatch, code, text)
+
+
+def test_make_lento_nao_repete(monkeypatch):
+    rel = iter([0, 200])
+    monkeypatch.setattr(postador.time, "monotonic", lambda: next(rel))
+    assert chama(monkeypatch, 200, "Accepted").startswith("make-")
