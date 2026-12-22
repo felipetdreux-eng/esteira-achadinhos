@@ -1328,5 +1328,33 @@
     "obs": "A primeira foto repete no terceiro quadro, gerando redundância visual. | Gancho sugerido: Corte massas e limpe a tábua num segundo!",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.mp4"
+  },
+  "8d083434-e901-4786-b387-8d83aa0a0293": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "Falta mais variedade de fotos mostrando o kit com 2 peças separadas.; O gancho poderia ser mais forte focando na dor do coque caindo. | Gancho sugerido: Cansada do coque caindo? Olha essa garra!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172804-t0/kit-2-garras-de-cabelo-de-bolinhas-ambar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172804-t0/kit-2-garras-de-cabelo-de-bolinhas-ambar.mp4"
+  },
+  "e33c6b9a-9fbc-48ab-820d-f57b3157ef4a": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "bfe45573-449a-4da0-8b45-c5eea9acf554": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "f9d2c070-dbd5-4b4e-869c-488459d74f29": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico e longo, não segue o padrão de até 10 palavras.; Falta demonstração real do uso (apenas fotos estáticas de catálogo).; Ritmo de troca de imagens lento e sem dinamismo. | Gancho sugerido: Pare de furar seu azulejo para instalar suportes!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Cansada de furar o azulejo pra colocar suporte?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172848-t3/suporte-de-papel-higienico-adesivo-sem-furo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172848-t3/suporte-de-papel-higienico-adesivo-sem-furo.mp4"
   }
 }
