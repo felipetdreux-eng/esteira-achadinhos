@@ -231,9 +231,13 @@ def postar_via_make(hook, url, cap, item):
     if r.status_code != 200:
         raise ErroPost(esconder(f"Make recusou: HTTP {r.status_code} {r.text[:200]}"))
     corpo = r.text.strip()
-    if not corpo.startswith("POSTADO:") or not corpo[8:].strip():
-        raise ErroPost(esconder(f"Make não confirmou o post (cenário desligado?): {corpo[:120]}"))
-    return corpo[8:].strip()
+    if corpo.startswith("POSTADO:") and corpo[8:].strip():
+        return corpo[8:].split()[0]
+    if corpo.startswith("FALHOU"):
+        raise ErroPost(esconder(f"Instagram recusou: {corpo[:200]}"))
+    # sem confirmação: segura o vídeo no ar, porque o Make ainda pode estar baixando
+    time.sleep(int(os.getenv("MAKE_ESPERA", "240")))
+    raise ErroPost(esconder(f"Make não confirmou o post (cenário desligado?): {corpo[:120]}"))
 
 
 def publicar_no_instagram(item, ped, res, cfg):

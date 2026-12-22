@@ -14,15 +14,16 @@ class R:
 
 
 def chama(monkeypatch, code, text):
+    monkeypatch.setenv("MAKE_ESPERA", "0")
     monkeypatch.setattr(postador.requests, "post", lambda *a, **k: R(code, text))
     return postador.postar_via_make("https://hook", "https://v.mp4", "oi", {"id": "abc"})
 
 
 def test_confirmado(monkeypatch):
-    assert chama(monkeypatch, 200, "POSTADO:1789") == "1789"
+    assert chama(monkeypatch, 200, "POSTADO:1789 ") == "1789"
 
 
-@pytest.mark.parametrize("code,text", [(200, "Accepted"), (200, "POSTADO:"), (500, "FALHOU"), (410, "gone")])
+@pytest.mark.parametrize("code,text", [(200, "Accepted"), (200, "POSTADO:"), (200, "FALHOU:1 Error 2207076"), (500, "FALHOU"), (410, "gone")])
 def test_sem_confirmacao_e_erro(monkeypatch, code, text):
     with pytest.raises(postador.ErroPost):
         chama(monkeypatch, code, text)
