@@ -1,0 +1,21 @@
+{
+  "44993ed7-c0b0-4d39-8466-615007bc421c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mais variedade de fotos para demonstrar o uso detalhado.; O gancho foca na dor mas poderia ser mais incisivo. | Gancho sugerido: Chega de deixar os shampoos espalhados no box!",
+    "gancho_usado": "Cansada de deixar os shampoos no chão do box?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/kit-prateleira-de-canto-adesiva-pra-banheiro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/kit-prateleira-de-canto-adesiva-pra-banheiro.mp4"
+  },
+  "9053f1ff-2239-47d4-ba78-1dfa68b55674": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto repete no terceiro quadro, gerando redundância visual. | Gancho sugerido: Corte massas e limpe a tábua num segundo!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.mp4"
+  }
+}
