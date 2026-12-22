@@ -1,0 +1,21 @@
+{
+  "84501202-1fd7-488f-b37d-11bc10d82215": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "As fotos mostram apenas o produto estático sem demonstração real de uso no cabelo. | Gancho sugerido: Cansada de quebrar o cabelo ao pentear?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/mini-escova-de-cabelo-com-almofada-de-ar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/mini-escova-de-cabelo-com-almofada-de-ar.mp4"
+  },
+  "90c9ab5b-34e5-436b-8da8-70f86a2f64e5": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "O vídeo utiliza apenas imagens de catálogo geradas por IA, não fotos reais do produto.; Falta demonstração real de uso (o produto sendo manuseado).; O gancho é genérico e não cria curiosidade concreta. | Gancho sugerido: Cansada de perder tempo procurando sua maquiagem?",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/caixa-organizadora-de-maquiagem-com-gavetas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170303-t2/caixa-organizadora-de-maquiagem-com-gavetas.mp4"
+  }
+}
