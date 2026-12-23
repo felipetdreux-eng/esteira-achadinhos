@@ -14,3 +14,8 @@ Só garimpar se aprovados-não-postados < 12.
 - Dá pra garimpar também pelo Chrome do Mac (extensão), sem captcha.
 - Buscar por relevância (sem ?sort=9): vem mais foto de uso. Montar uma página com as miniaturas e escolher pelo olho: só fotos de uso, sem texto, medida ou inglês por cima.
 - O que deu mais view (perfil @achadinhos.shein.do.dia): cabelo (136, 134, 108). Priorizar cabelo.
+
+## Meta do Felipe (22/12): no mínimo 15 posts por dia
+- Metade dos produtos garimpados passa na Qualidade (11 de 22), então são precisos uns 30 produtos por dia.
+- Esta regra vale no lugar do limite antigo de 12: garimpar se houver menos de 20 vídeos prontos, uns 14 produtos por rodada, 3 rodadas por dia.
+- Em toda conferência, contar os posts das últimas 24h. Se der menos de 15, achar a causa e avisar.
