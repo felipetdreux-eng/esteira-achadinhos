@@ -1566,5 +1566,42 @@
     "obs": "O gancho poderia ser mais focado em curiosidade ou dor prática.; A transição entre algumas cenas poderia ser mais dinâmica. | Gancho sugerido: Quer espremer limão sem sujar a sua cozinha inteira?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082014-t5/espremedor-de-limao-manual-de-aluminio.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082014-t5/espremedor-de-limao-manual-de-aluminio.mp4"
+  },
+  "7ace7f1d-1ab6-466b-8bfc-6ae4252d6798": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 10,
+    "gancho_tipo": "resultado",
+    "obs": "Gancho sugerido: Deixe seu penteado elegante em segundos com esse laço",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-160918-t0/kit-4-lacos-grandes-de-cetim-pra-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-160918-t0/kit-4-lacos-grandes-de-cetim-pra-cabelo.mp4"
+  },
+  "46a36df8-b854-48b9-8905-4d0e02066e64": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho poderia ser um pouco mais focado na dor do cabelo caindo no rosto. | Gancho sugerido: Prenda a franja em três segundos sem machucar",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-160945-t1/kit-6-tiaras-onduladas-de-metal-pretas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-160945-t1/kit-6-tiaras-onduladas-de-metal-pretas.mp4"
+  },
+  "4049e0af-9c28-4da0-aa2a-0f158bdf8ecb": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira foto contém um logotipo de marca (WOW) visível, mas aceitável pois não polui o produto principal. | Gancho sugerido: Cansada de procurar tempero na bagunça? Olha isso!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-160917-t2/porta-temperos-giratorio-com-9-potes-de-vidro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-160917-t2/porta-temperos-giratorio-com-9-potes-de-vidro.mp4"
+  },
+  "19d8af1a-a0b1-455b-8824-57bdb585d2e6": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto repete a mesma cena da segunda foto.; Faltou pedir para seguir a página reforçando que tem mais achados. | Gancho sugerido: Chega de cabo espalhado pela sua mesa!",
+    "gancho_usado": "Cansado de ver seus cabos espalhados pela mesa?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-161122-t3/kit-20-clipes-adesivos-pra-organizar-cabos.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-161122-t3/kit-20-clipes-adesivos-pra-organizar-cabos.mp4"
   }
 }
