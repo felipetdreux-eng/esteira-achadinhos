@@ -1,0 +1,21 @@
+{
+  "2913d6f7-27a5-41de-8518-80f1f5397ee5": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho poderia focar mais na praticidade ou no destaque do visual.; Faltou uma foto de costas ou mais ângulos do penteado pronto. | Gancho sugerido: Deixe o seu visual de praia pronto com essa presilha.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081701-t0/presilha-de-cabelo-de-lirio-rosa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081701-t0/presilha-de-cabelo-de-lirio-rosa.mp4"
+  },
+  "6f032d26-99dd-4947-99f8-0e9f8a6ca276": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "A terceira foto é idêntica à primeira foto, repetindo a imagem na sequência.; O gancho fala do produto mas não foca em um problema forte ou resultado imediato.; Faltou demonstrar o uso real com vídeo em movimento, limitando a nota de demonstração. | Gancho sugerido: Como você guarda seus brincos sem embolar?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081701-t0/porta-joias-de-acrilico-com-3-gavetas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081701-t0/porta-joias-de-acrilico-com-3-gavetas.mp4"
+  }
+}
