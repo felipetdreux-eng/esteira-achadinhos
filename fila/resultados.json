@@ -1454,5 +1454,59 @@
     "obs": "Nenhuma imagem mostra o produto sendo usado no cabelo, o que limita a nota de demonstração a 1. | Gancho sugerido: Chega de acordar com frizz usando essa touca de cetim.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-001535-t3/touca-de-cetim-dupla-face.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-001535-t3/touca-de-cetim-dupla-face.mp4"
+  },
+  "2913d6f7-27a5-41de-8518-80f1f5397ee5": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho poderia focar mais na praticidade ou no destaque do visual.; Faltou uma foto de costas ou mais ângulos do penteado pronto. | Gancho sugerido: Deixe o seu visual de praia pronto com essa presilha.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081701-t0/presilha-de-cabelo-de-lirio-rosa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081701-t0/presilha-de-cabelo-de-lirio-rosa.mp4"
+  },
+  "5638450d-095e-4d53-8218-4949cdce0e16": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Poderia mostrar mais ângulos de uso prático no cabelo. | Gancho sugerido: O truque pra dar volume no cabelo em segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081534-t3/tiara-zigue-zague-que-da-volume-no-topo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081534-t3/tiara-zigue-zague-que-da-volume-no-topo.mp4"
+  },
+  "5955b56a-e9ac-4aac-8e91-e66a17a24488": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "Gancho poderia ser mais impactante focando no problema da falta de tampa. | Gancho sugerido: Nunca mais perca tempo procurando a tampa certa pro pote",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081534-t3/kit-12-tampas-de-silicone-flexiveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081534-t3/kit-12-tampas-de-silicone-flexiveis.mp4"
+  },
+  "c27f4ff3-25a5-46c7-947c-c8872232458e": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Arruma o cabelo sem machucar a cabeça.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081658-t4/kit-2-tiaras-douradas-onduladas-fininhas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081658-t4/kit-2-tiaras-douradas-onduladas-fininhas.mp4"
+  },
+  "62b254d0-333b-4d08-83a1-03ea1e638b87": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Poderia ter mais variação nas fotos para enriquecer a demonstração. | Gancho sugerido: Chega de esponja mofada na sua pia!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081658-t4/suporte-de-metal-pra-esponja-e-pano-na-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081658-t4/suporte-de-metal-pra-esponja-e-pano-na-pia.mp4"
+  },
+  "dcfa5f91-a3c7-4c61-aeb8-af799abefb3f": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho direto na narração pode ser mais conversacional; Faltou mostrar o produto sendo esticado na prática | Gancho sugerido: Seu armário não cabe mais nada? Olha isso",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081530-t5/prateleira-expansivel-pra-sapatos-e-armario.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081530-t5/prateleira-expansivel-pra-sapatos-e-armario.mp4"
   }
 }
