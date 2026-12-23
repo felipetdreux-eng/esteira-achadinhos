@@ -1356,5 +1356,64 @@
     "gancho_usado": "Cansada de furar o azulejo pra colocar suporte?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172848-t3/suporte-de-papel-higienico-adesivo-sem-furo.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172848-t3/suporte-de-papel-higienico-adesivo-sem-furo.mp4"
+  },
+  "6b8b67d6-e648-4036-913c-577dca6bc31f": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho um pouco longo, pode ser mais direto.; Faltou detalhar mais o benefício no texto da tela. | Gancho sugerido: Cansada de bagunça na geladeira? Use potes transparentes!",
+    "gancho_usado": "Cansada de revirar a geladeira pra achar o que precisa?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000933-t0/potes-empilhaveis-transparentes-pra-geladeira.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000933-t0/potes-empilhaveis-transparentes-pra-geladeira.mp4"
+  },
+  "c521648e-b9bd-48aa-b335-cd80cfbbe1d5": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho fraco, focado em instrução genérica em vez de dor ou curiosidade concreta.; Faltou pedir explicitamente para seguir a página porque tem mais achados assim no fechamento. | Gancho sugerido: O truque pra prender o cabelo sem quebrar os fios",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000829-t1/kit-24-xuxinhas-de-cetim-antifrizz.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000829-t1/kit-24-xuxinhas-de-cetim-antifrizz.mp4"
+  },
+  "5fd3b6c9-ace2-4a34-a8a3-4ac0ed413a0d": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho poderia ser mais curto e direto ao ponto.; A última foto é um catálogo estático com cores diferentes. | Gancho sugerido: Seus pincéis de maquiagem nunca ficam limpos?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000829-t1/tapete-de-silicone-pra-limpar-pinceis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000829-t1/tapete-de-silicone-pra-limpar-pinceis.mp4"
+  },
+  "68c968b2-195b-46b8-b546-e33081231102": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Uso excessivo da mesma foto estática repetida em quase todos os quadros.; Falta demonstração real do produto em uso, limitando a nota de demonstração.; Falta variedade de imagens e ângulos trocando a cada 2 a 3 segundos. | Gancho sugerido: Quer cortar couve bem fininha sem esforço?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "gancho_usado": "Quer cortar couve bem fininha sem esforço?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000946-t2/cortador-de-couve-e-legumes-bem-fininho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000946-t2/cortador-de-couve-e-legumes-bem-fininho.mp4"
+  },
+  "96c3dd83-3e9d-4076-9ff3-42fafe513533": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto é quase idêntica à segunda.; O gancho poderia ser mais focado no problema real. | Gancho sugerido: Chega de sofrer pra limpar rejunte encardido.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000825-t3/escova-de-cerdas-duras-pra-limpar-frestas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000825-t3/escova-de-cerdas-duras-pra-limpar-frestas.mp4"
+  },
+  "41f0a3f6-8775-40f4-81ed-aec7c50cd3f9": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltam mais fotos ou vídeos mostrando o produto sendo usado na cabeça.; Falta o efeito sonoro específico no gancho. | Gancho sugerido: O truque pra tirar o cabelo do rosto sem marcar",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "O truque pra tirar o cabelo do rosto sem marcar",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000719-t5/faixa-de-cabelo-macia-com-laco-pra-skincare.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000719-t5/faixa-de-cabelo-macia-com-laco-pra-skincare.mp4"
   }
 }
