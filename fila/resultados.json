@@ -1508,5 +1508,63 @@
     "obs": "Gancho direto na narração pode ser mais conversacional; Faltou mostrar o produto sendo esticado na prática | Gancho sugerido: Seu armário não cabe mais nada? Olha isso",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081530-t5/prateleira-expansivel-pra-sapatos-e-armario.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-081530-t5/prateleira-expansivel-pra-sapatos-e-armario.mp4"
+  },
+  "c9988a81-98c3-4dc1-8870-9b6d41761c3a": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "Vídeo foca apenas em fotos estáticas na mão e não mostra o produto sendo usado no cabelo.; Falta de variedade nas imagens e cenas de aplicação prática conforme exigido.; Gancho fraco que apenas descreve o item em vez de gerar curiosidade ou focar na dor. | Gancho sugerido: Como prender o coque em 3 segundos",
+    "motivo": "Qualidade: IA eliminatório: Falta demonstração do produto em uso (só mostra na mão, sem prender o cabelo); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082401-t0/garra-de-cabelo-flor-grande-de-8-cm.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082401-t0/garra-de-cabelo-flor-grande-de-8-cm.mp4"
+  },
+  "cc3cdffa-3662-42d0-8e7d-3e3c79c46803": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do produto sendo usado no cabelo.; Imagens repetidas (segunda e terceira fotos são praticamente idênticas).; Gancho fraco que não gera curiosidade imediata. | Gancho sugerido: O truque pra prender a franja sem marcar.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082133-t1/kit-presilhas-de-flor-com-borda-dourada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082133-t1/kit-presilhas-de-flor-com-borda-dourada.mp4"
+  },
+  "1595f259-a471-40fc-b844-7ba86b1dd385": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico que apenas descreve o produto em vez de gerar curiosidade ou dor.; Falta demonstração real de uso sendo preenchido, apenas fotos de catálogo estáticas. | Gancho sugerido: Cansada de revirar a bolsa pra achar a maquiagem?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082204-t2/kit-3-necessaires-transparentes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082204-t2/kit-3-necessaires-transparentes.mp4"
+  },
+  "6f032d26-99dd-4947-99f8-0e9f8a6ca276": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho poderia ser mais focado em curiosidade ou problema direto.; A terceira imagem repete o mesmo modelo e ângulo da segunda. | Gancho sugerido: Como guardar seus anéis e brincos sem embolar?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082010-t3/porta-joias-de-acrilico-com-3-gavetas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082010-t3/porta-joias-de-acrilico-com-3-gavetas.mp4"
+  },
+  "b1355685-dfb9-4705-a948-33ccb39ab176": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "O gancho ficou um pouco longo e genérico, faltando focar mais na dor ou curiosidade.; A segunda imagem mostra a caixa na cor preta, diferente da primeira (branca) e do título, o que confunde o produto.; Faltou pedir explicitamente para seguir a página porque tem mais achado assim no fechamento. | Gancho sugerido: Chega de perder seus colares nessa bagunça!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082146-t4/caixa-de-joias-grande-com-3-camadas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082146-t4/caixa-de-joias-grande-com-3-camadas.mp4"
+  },
+  "2351e481-2eb6-48cb-9a48-69c46192dcd6": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho poderia ser mais focado em curiosidade ou dor prática.; A transição entre algumas cenas poderia ser mais dinâmica. | Gancho sugerido: Quer espremer limão sem sujar a sua cozinha inteira?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082014-t5/espremedor-de-limao-manual-de-aluminio.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-082014-t5/espremedor-de-limao-manual-de-aluminio.mp4"
   }
 }
