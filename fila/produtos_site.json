@@ -81,6 +81,15 @@
   "semana": true
  },
  {
+  "id": "61975e13-4d81-484b-849c-52fe9da1dfd2",
+  "titulo": "Touca de cetim dupla face",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/09/22/7a/17584864878f0b4d4f9862ff3b540ed1deb0f79693.jpg",
+  "link": "https://br.shein.com/1-Double-Sided-Satin-Cap-In-Various-Colors-p-191550067.html",
+  "data": "2026-12-23",
+  "semana": true
+ },
+ {
   "id": "436539a7-214d-8155-95cf-f51a0cb3ddda",
   "titulo": "Kit 3 potes herméticos de geladeira com cesto escorredor",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/pi/2026/12/03/f3/17962870226e761f5f28cd603e8882ccca596dac22.jpg",
   "link": "https://br.shein.com/Multi-Layer-Desktop-Storage-Rack-Space-Saving-Countertop-Snack-Drink-Organizer-Stable-Desktop-Shelf-Holder-For-Mugs-Sundries-Cosmetics-Seasoning-Bottles-Kitchen-Office-Desk-Storage-Organizer-Portable-Home-Decor-Storage-Holder-p-589680941.html",
   "data": "2026-12-22",
-  "semana": true
+  "semana": false
  },
  {
   "id": "ccf4a879-f668-459c-81e0-a10c2fb2d892",
