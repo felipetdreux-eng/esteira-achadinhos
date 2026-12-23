@@ -1,0 +1,13 @@
+{
+  "41f0a3f6-8775-40f4-81ed-aec7c50cd3f9": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltam mais fotos ou vídeos mostrando o produto sendo usado na cabeça.; Falta o efeito sonoro específico no gancho. | Gancho sugerido: O truque pra tirar o cabelo do rosto sem marcar",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "O truque pra tirar o cabelo do rosto sem marcar",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000719-t5/faixa-de-cabelo-macia-com-laco-pra-skincare.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-000719-t5/faixa-de-cabelo-macia-com-laco-pra-skincare.mp4"
+  }
+}
