@@ -1,0 +1,21 @@
+{
+  "e986e395-20b9-487f-bba4-15ffd8300cd3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira imagem repete a mesma foto da abertura.; Falta foto em tamanho cheio mostrando a mão usando a manivela.; O gancho soa um pouco mecânico ao citar a manivela de cara. | Gancho sugerido: O jeito mais fácil de você ralar queijo rapidinho",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/ralador-e-fatiador-de-manivela-com-3-laminas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/ralador-e-fatiador-de-manivela-com-3-laminas.mp4"
+  },
+  "b01b2256-36e6-472a-8021-b307610dd5a4": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "Falta de demonstração real do produto no corpo, apenas fotos estáticas do produto pendurado.; Imagens repetidas: o vídeo utiliza a mesma foto em todos os quadros, sem variação de ângulos ou uso.; Gancho genérico que apenas descreve o produto, sem criar curiosidade ou focar no benefício. | Gancho sugerido: O mix de pulseiras que combina com qualquer look seu.",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/kit-6-pulseiras-douradas-com-estrela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/kit-6-pulseiras-douradas-com-estrela.mp4"
+  }
+}
