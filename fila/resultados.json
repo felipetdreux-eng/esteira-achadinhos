@@ -1860,5 +1860,56 @@
     "obs": "Faltou demonstrar o produto em uso real com o prato posicionado sobre o jogo americano. | Gancho sugerido: Monte uma mesa linda pra você em um minuto",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/jogo-americano-redondo-pra-mesa-posta.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/jogo-americano-redondo-pra-mesa-posta.mp4"
+  },
+  "c2af0b13-a392-4aa1-a018-1f75b0f231da": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6.5,
+    "gancho_tipo": "resultado",
+    "obs": "Cenas iniciais com pouca variação de ângulo.; Imagem com texto em inglês ao fundo. | Gancho sugerido: Veja como fazer penteado de festa em segundos você mesma.",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083754-t0/presilha-de-cabelo-com-pedra-e-strass.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083754-t0/presilha-de-cabelo-com-pedra-e-strass.mp4"
+  },
+  "360ebea9-b977-4142-a0b4-2929a6ca8135": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta de fotos do produto em uso no cabelo; Foto repetida na demonstração; Pouca variação de ângulos apresentados | Gancho sugerido: Veja como arrumar sua franja em segundos você mesma",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083659-t1/tiara-com-presilhas-que-segura-a-franja.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083659-t1/tiara-com-presilhas-que-segura-a-franja.mp4"
+  },
+  "ae19f6b3-c8fb-4c19-a8bc-3ac982424f7b": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstrar o produto sendo usado por alguém.; Pouca variação visual nos quadros apresentados. | Gancho sugerido: Veja como esse chapéu de palha combina com você.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Quer o chapéu perfeito para combinar com tudo na praia?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-084106-t2/chapeu-de-praia-de-palha-trancada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-084106-t2/chapeu-de-praia-de-palha-trancada.mp4"
+  },
+  "1c9765f8-d500-4dbc-866a-8677dfdaad91": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração prática do uso real do tapete.; Pouca variação de ângulos entre as imagens exibidas. | Gancho sugerido: Você ainda molha todo o piso do banheiro após o banho?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Você ainda molha todo o piso do banheiro pós-banho?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083927-t3/tapete-de-banheiro-de-patinho-antiderrapante.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083927-t3/tapete-de-banheiro-de-patinho-antiderrapante.mp4"
+  },
+  "9176a94f-bd4e-48e3-b1f5-3ac0946583c4": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto em uso (ex.: despejando azeite ou temperando salada).; A demonstração ficou limitada a fotos estáticas sem ação prática. | Gancho sugerido: Use essa garrafa de azeite pra você não lambuzar nada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083803-t4/kit-3-garrafas-de-vidro-pra-azeite-500-ml.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083803-t4/kit-3-garrafas-de-vidro-pra-azeite-500-ml.mp4"
   }
 }
