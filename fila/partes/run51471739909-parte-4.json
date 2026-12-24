@@ -1,0 +1,16 @@
+{
+  "81bdecc5-c3c1-4737-9a92-ac4db3188e1c": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "87880adf-a218-4362-a01f-c1a6f83346cb": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "As duas primeiras imagens são iguais.; Faltou mostrar itens dentro da bolsa na demonstração. | Gancho sugerido: Essa bolsa gigante cabe tudo pra praia",
+    "gancho_usado": "Você nunca mais vai levar duas bolsas pra praia.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002859-t4/bolsa-de-palha-grande-pra-praia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002859-t4/bolsa-de-palha-grande-pra-praia.mp4"
+  }
+}
