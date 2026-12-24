@@ -1603,5 +1603,41 @@
     "gancho_usado": "Cansado de ver seus cabos espalhados pela mesa?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-161122-t3/kit-20-clipes-adesivos-pra-organizar-cabos.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-161122-t3/kit-20-clipes-adesivos-pra-organizar-cabos.mp4"
+  },
+  "9eff3214-ef35-4226-bb80-e7e486154cfe": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira foto se repete no terceiro quadro, reduzindo o dinamismo e a variedade do vídeo.; A segunda imagem mostra uma opção prateada que não é citada na narração.; Poderia mostrar o passo a passo da colocação em vez de fotos estáticas com o coque já pronto. | Gancho sugerido: O truque pra prender seu coque sem cair nada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/grampo-em-u-dourado-pra-coque-frances.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/grampo-em-u-dourado-pra-coque-frances.mp4"
+  },
+  "09efee81-7e65-449c-b4c9-27f9f58f2804": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho pode ser mais direto para gerar mais curiosidade.; Faltou mostrar mais variações de uso nas fotos. | Gancho sugerido: Como você leva sua escova na mala sem sujar tudo?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/estojo-de-viagem-pra-escova-e-pasta-de-dente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/estojo-de-viagem-pra-escova-e-pasta-de-dente.mp4"
+  },
+  "9c73107e-66d3-45e1-a5e5-e3f49084083b": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9.0,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho soou muito mecânico e descritivo.; A narração repete a mesma frase do gancho logo na sequência. | Gancho sugerido: O truque pra sua escova não pegar poeira no banheiro",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001713-t1/capinha-de-dentinho-pra-escova-de-dente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001713-t1/capinha-de-dentinho-pra-escova-de-dente.mp4"
+  },
+  "cd644f48-a3b9-465c-8a71-cdd5a0358419": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Uso de imagens estáticas geradas por IA em vez de vídeo real do produto em uso. | Gancho sugerido: Como secar louça pra 4 pessoas sem ocupar a pia?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001356-t4/escorredor-de-louca-de-2-andares.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001356-t4/escorredor-de-louca-de-2-andares.mp4"
   }
 }
