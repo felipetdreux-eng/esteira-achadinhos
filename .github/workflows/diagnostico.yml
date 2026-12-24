@@ -35,7 +35,7 @@ jobs:
           r = requests.get("https://openrouter.ai/api/v1/auth/key", headers={"Authorization": "Bearer " + k}, timeout=30)
           print("auth/key HTTP", r.status_code)
           r = requests.post("https://openrouter.ai/api/v1/chat/completions", headers={"Authorization": "Bearer " + k},
-              json={"model": "meta/muse-ember-1.1:free", "messages": [{"role": "user", "content": "Responda so: ok"}], "max_tokens": 5}, timeout=60)
+              json={"model": "google/gemma-4-31b-it:free", "messages": [{"role": "user", "content": "Responda so: ok"}], "max_tokens": 5}, timeout=60)
           print("chat HTTP", r.status_code, r.text[:200])
           PY
       - name: Notion enxerga o banco? (seco)

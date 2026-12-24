@@ -27,9 +27,9 @@ import requests
 
 MAX_VIDEOS = int(os.getenv("MAX_VIDEOS", "18"))
 TTS_MODELS = [m for m in os.getenv(
-    "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-2.5-flash-preview-tts").split(",") if m]
+    "TTS_MODELS", "gemini-3.1-flash-tts-preview,gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts,gemini-2.5-flash-preview-tts").split(",") if m]
 QA_MODELS = [m for m in os.getenv(
-    "QA_MODELS", "gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-flash-latest,gemini-2.5-flash").split(",") if m]
+    "QA_MODELS", "gemini-3.6-flash,gemini-3.8-flash,gemini-3.7-flash,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-flash-latest").split(",") if m]
 QA_NOTA_MIN = float(os.getenv("QA_NOTA_MIN", "7"))
 VOICE = os.getenv("VOICE") or "Fenrir"
 HOOK_PREFIX = os.getenv("HOOK_PREFIX", "")  # frase fixa opcional antes do gancho
@@ -186,7 +186,7 @@ def gemini_post(url, **kw):
 
 # ---------------- OpenRouter (reserva quando o Gemini falha) ----------------
 OR_URL = "https://openrouter.ai/api/v1/chat/completions"
-OR_MODELS = [m.strip() for m in os.getenv("OR_MODELS", "meta/muse-ember-1.1:free").split(",") if m.strip()]
+OR_MODELS = [m.strip() for m in os.getenv("OR_MODELS", "google/gemma-4-31b-it:free,nvidia/nemotron-3.5-super-vl:free,z-ai/glm-5.3:free,google/gemma-4-26b-a4b-it:free").split(",") if m.strip()]
 
 
 def openrouter_json(texto, imagens=(), timeout=90):

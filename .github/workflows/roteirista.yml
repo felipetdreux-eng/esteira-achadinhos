@@ -6,6 +6,8 @@ on:
   push:
     branches: [main]
     paths: ["fila/produtos.json"]
+  schedule:
+    - cron: "37 * * * *"  # quem falhou por cota ou modelo fora do ar tenta de novo
   workflow_dispatch:
 
 permissions:
@@ -39,7 +41,7 @@ jobs:
           GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
           GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          OR_MODELS: ${{ vars.OR_MODELS || 'meta/muse-ember-1.1:free' }}
+          OR_MODELS: google/gemma-4-31b-it:free,nvidia/nemotron-3.5-super-vl:free,z-ai/glm-5.3:free,google/gemma-4-26b-a4b-it:free
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -56,6 +58,7 @@ jobs:
           # push feito pelo próprio workflow não dispara outro: chama a esteira na mão
           gh workflow run esteira.yml
       - name: Preencher roteiro e legenda no Notion (precisa do segredo NOTION_TOKEN)
+        if: github.event_name == 'push'
         env:
           NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
         run: python notion_sync.py || true
