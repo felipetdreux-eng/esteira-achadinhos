@@ -1734,5 +1734,45 @@
     "obs": "O gancho inicial poderia focar mais em um problema específico ou curiosidade em vez do nome do produto.; Faltou um pouco mais de variedade de uso nas imagens da galeria. | Gancho sugerido: Seque o cabelo rápido e fique com as mãos livres",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002603-t5/toalha-turbante-de-microfibra-pra-cabelo.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002603-t5/toalha-turbante-de-microfibra-pra-cabelo.mp4"
+  },
+  "81bdecc5-c3c1-4737-9a92-ac4db3188e1c": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 6.3,
+    "gancho_tipo": "resultado",
+    "obs": "O vídeo usa a mesma foto estática em todos os quadros sem alternar imagens.; Não demonstra o produto sendo usado na prática em um cabelo.; Não exibe o acabamento em mármore prometido no nome do produto. | Gancho sugerido: Como você desembaraça o cabelo sem dor em segundos",
+    "motivo": "Qualidade: IA: nota 6.3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003434-t0/escova-de-cabelo-desembaracante-marmore.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003434-t0/escova-de-cabelo-desembaracante-marmore.mp4"
+  },
+  "95c3bd35-1ae1-47fd-ae35-2dadbe779507": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Nenhuma foto mostra o acessório sendo usado no cabelo.; A mesma foto do produto parado é repetida nos quadros analisados.; A narração foca em descrição técnica e quase não explora o benefício prático. | Gancho sugerido: O truque pra você transformar qualquer penteado simples em festa",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t1/kit-2-pentes-laterais-de-folha-e-perola.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t1/kit-2-pentes-laterais-de-folha-e-perola.mp4"
+  },
+  "8355cecf-36af-4eb7-a6c8-506f67bdc459": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 7.0,
+    "gancho_tipo": "outro",
+    "obs": "Gancho apenas descreve o produto em vez de trazer curiosidade, dor ou resultado.; Narração redundante repetindo a frase sobre usar juntas em seguida. | Gancho sugerido: O truque pra você deixar qualquer look muito mais delicado.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003410-t2/kit-5-pulseiras-delicadas-de-coracao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003410-t2/kit-5-pulseiras-delicadas-de-coracao.mp4"
+  },
+  "b01b2256-36e6-472a-8021-b307610dd5a4": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "As imagens 1, 2 e 3 usam exatamente a mesma foto estática repetida.; Faltam fotos mostrando o produto sendo usado no pulso.; Gancho fraco que não gera curiosidade ou dor real. | Gancho sugerido: O truque pra montar um mix de pulseiras perfeito",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "gancho_usado": "O segredo pra você ter o mix de pulseiras perfeito.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t3/kit-6-pulseiras-douradas-com-estrela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t3/kit-6-pulseiras-douradas-com-estrela.mp4"
   }
 }
