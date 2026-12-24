@@ -2016,5 +2016,37 @@
     "gancho_usado": "O truque pra você viajar sem melecar a mala",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162031-t5/saboneteira-de-viagem-com-tampa-que-nao-vaza.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162031-t5/saboneteira-de-viagem-com-tampa-que-nao-vaza.mp4"
+  },
+  "e78913d2-ba84-4c14-ac9f-bf1a605e4bda": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8.0,
+    "gancho_tipo": "outro",
+    "obs": "Gancho apenas lê o nome do produto em vez de puxar por curiosidade ou transformação no visual. | Gancho sugerido: Como empilhar anéis fininhos pra valorizar o seu look",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-163004-t0/kit-6-aneis-fininhos-torcidos.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-163004-t0/kit-6-aneis-fininhos-torcidos.mp4"
+  },
+  "777bd1ff-2c38-4d3d-b48a-85dd55d021da": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "8b4d9b78-41d9-429d-9429-731e8522865e": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "Uso de fotos de catálogo com texto em inglês e medidas; Gancho genérico e pouco atrativo; Falta de demonstração real do produto em uso | Gancho sugerido: Cansada de sujar o chão da cozinha descascando legumes?",
+    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês; IA eliminatório: Foto de catálogo com medidas escritas; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162818-t2/lixeira-de-9-litros-que-pendura-na-porta-do-armari.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162818-t2/lixeira-de-9-litros-que-pendura-na-porta-do-armari.mp4"
+  },
+  "cee8da2b-214f-4054-9f36-14e4cbf5c831": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A segunda imagem repete quase a mesma base de catálogo da primeira com pequenas variações.; Faltou mostrar o produto sendo usado em vídeo real de demonstração. | Gancho sugerido: Cansado de grumos no achocolatado? Olha isso",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162856-t3/mini-fouet-de-inox-com-cabo-de-madeira.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162856-t3/mini-fouet-de-inox-com-cabo-de-madeira.mp4"
   }
 }
