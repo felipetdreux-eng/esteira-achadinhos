@@ -1,0 +1,20 @@
+{
+  "9eff3214-ef35-4226-bb80-e7e486154cfe": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira foto se repete no terceiro quadro, reduzindo o dinamismo e a variedade do vídeo.; A segunda imagem mostra uma opção prateada que não é citada na narração.; Poderia mostrar o passo a passo da colocação em vez de fotos estáticas com o coque já pronto. | Gancho sugerido: O truque pra prender seu coque sem cair nada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/grampo-em-u-dourado-pra-coque-frances.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/grampo-em-u-dourado-pra-coque-frances.mp4"
+  },
+  "09efee81-7e65-449c-b4c9-27f9f58f2804": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho pode ser mais direto para gerar mais curiosidade.; Faltou mostrar mais variações de uso nas fotos. | Gancho sugerido: Como você leva sua escova na mala sem sujar tudo?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/estojo-de-viagem-pra-escova-e-pasta-de-dente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/estojo-de-viagem-pra-escova-e-pasta-de-dente.mp4"
+  }
+}
