@@ -1,0 +1,23 @@
+{
+  "b0f6dc27-6e1c-4e76-9031-1383a8b11e22": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que não gera curiosidade imediata.; Falta de demonstração do produto sendo usado na orelha.; Uso de fotos de catálogo com medidas escritas por cima. | Gancho sugerido: Você tem um brinco diferente pra cada look?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Mude seu visual todo dia com este kit de brincos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081942-t3/kit-brincos-dourados-variados.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081942-t3/kit-brincos-dourados-variados.mp4"
+  },
+  "1c9765f8-d500-4dbc-866a-8677dfdaad91": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Gancho fraco e genérico falando sobre evitar banheiro molhado.; Falta demonstração real do produto sendo usado, apenas fotos estáticas e repetidas.; Falta de variedade de ângulos e cenas de uso. | Gancho sugerido: Cansada de escorregar no piso molhado do banheiro?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081942-t3/tapete-de-banheiro-de-patinho-antiderrapante.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081942-t3/tapete-de-banheiro-de-patinho-antiderrapante.mp4"
+  }
+}
