@@ -63,6 +63,15 @@
   "semana": true
  },
  {
+  "id": "bec16ada-cb9b-4e00-8054-d6de89651f02",
+  "titulo": "Cabide com 7 divisórias pra calças",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/13/f0/17734109964b9f0b903152b0c34a0bb3d9707733a7.webp",
+  "link": "https://br.shein.com/Kit-Of-4-2-3-1-Hangers-With-7-Compartments-For-Pants-Towels-Scarves-Clothes-Organizer-Reinforced-Stainless-Steel-Durable-p-420210035.html",
+  "data": "2026-12-24",
+  "semana": true
+ },
+ {
   "id": "84501202-1fd7-488f-b37d-11bc10d82215",
   "titulo": "Mini escova de cabelo com almofada de ar",
   "categoria": "Beleza e moda",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/05/ef/174640771828580bb97752d1db8eebcba11eb9d8b6.webp",
   "link": "https://br.shein.com/Stainless-Spatula-Cutting-Pasta-And-Vegetables-With-Ruler-p-80396441.html",
   "data": "2026-12-23",
-  "semana": true
+  "semana": false
  },
  {
   "id": "6b8b67d6-e648-4036-913c-577dca6bc31f",
