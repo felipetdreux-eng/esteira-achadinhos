@@ -1639,5 +1639,100 @@
     "obs": "Uso de imagens estáticas geradas por IA em vez de vídeo real do produto em uso. | Gancho sugerido: Como secar louça pra 4 pessoas sem ocupar a pia?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001356-t4/escorredor-de-louca-de-2-andares.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001356-t4/escorredor-de-louca-de-2-andares.mp4"
+  },
+  "19ec58c0-fc68-4a8c-bd1b-a617b3aab297": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou demonstrar mais fotos de uso para atingir a nota máxima em demonstração.; Poderia ter mais variação de ângulos do produto. | Gancho sugerido: Como você esconde toda a sua roupa suja?",
+    "gancho_usado": "Como você esconde toda a sua roupa suja?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002407-t0/cesto-de-roupa-de-bambu-72-l-com-tampa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002407-t0/cesto-de-roupa-de-bambu-72-l-com-tampa.mp4"
+  },
+  "e92e551c-3285-43de-b381-d764330b8499": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9,
+    "gancho_tipo": "outro",
+    "obs": "O gancho poderia focar mais em curiosidade ou resultado imediato. | Gancho sugerido: Olha como essa xuxinha brilha muito na festa!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002407-t0/xuxinha-de-cabelo-com-luz-led-pra-festa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002407-t0/xuxinha-de-cabelo-com-luz-led-pra-festa.mp4"
+  },
+  "bec16ada-cb9b-4e00-8054-d6de89651f02": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "outro",
+    "obs": "A primeira e a terceira imagem são muito parecidas, falta mais variedade de ângulos no início.; O gancho é descritivo e poderia ser mais focado no problema ou resultado. | Gancho sugerido: Como guardar 7 calças no mesmo cabide!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002407-t0/cabide-com-7-divisorias-pra-calcas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002407-t0/cabide-com-7-divisorias-pra-calcas.mp4"
+  },
+  "5fcf815c-3289-42ec-99fa-42baac96b6e2": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho um pouco genérico na pergunta inicial.; Presença de textos em inglês nas fotos de catálogo. | Gancho sugerido: Você nunca acha onde guardar os brinquedos e as roupas?",
+    "gancho_usado": "Você guarda todos os brinquedos e roupas onde?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002518-t1/cesto-organizador-de-algodao-60-l-com-alcas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002518-t1/cesto-organizador-de-algodao-60-l-com-alcas.mp4"
+  },
+  "11b1bcc6-2b33-4fab-a326-534afe068c26": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "Poderia ter mais uma foto de demonstração no cabelo para enriquecer o vídeo. | Gancho sugerido: O truque pra prender o cabelo sem marcar.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002518-t1/kit-6-xuxinhas-grossas-neutras.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002518-t1/kit-6-xuxinhas-grossas-neutras.mp4"
+  },
+  "75b8ad5c-8310-49ee-9e2b-9e1d5e5e2b68": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Presença de texto em inglês nas imagens da galeria.; Gancho fraco que apenas nomeia o produto sem gerar curiosidade.; Falta de demonstração real de uso em vídeo fluido. | Gancho sugerido: Como guardar 10 calças sem ocupar espaço no armário?",
+    "motivo": "Qualidade: IA eliminatório: Foto de catálogo com texto em inglês na tela; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002518-t1/cabide-com-clipes-pra-calca-jeans-e-short.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002518-t1/cabide-com-clipes-pra-calca-jeans-e-short.mp4"
+  },
+  "813461a7-79d9-43d7-86bc-6a881ac7a089": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto repete a primeira cena do vídeo.; Poderia mostrar mais variedade de ângulos dos potes organizados. | Gancho sugerido: Como organizei todos os meus temperos rápido",
+    "gancho_usado": "Como organizei todos os meus temperos em segundos.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002626-t2/kit-10-potes-de-tempero-220-ml-com-etiquetas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002626-t2/kit-10-potes-de-tempero-220-ml-com-etiquetas.mp4"
+  },
+  "e986e395-20b9-487f-bba4-15ffd8300cd3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira imagem repete a mesma foto da abertura.; Falta foto em tamanho cheio mostrando a mão usando a manivela.; O gancho soa um pouco mecânico ao citar a manivela de cara. | Gancho sugerido: O jeito mais fácil de você ralar queijo rapidinho",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/ralador-e-fatiador-de-manivela-com-3-laminas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/ralador-e-fatiador-de-manivela-com-3-laminas.mp4"
+  },
+  "87880adf-a218-4362-a01f-c1a6f83346cb": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "As duas primeiras imagens são iguais.; Faltou mostrar itens dentro da bolsa na demonstração. | Gancho sugerido: Essa bolsa gigante cabe tudo pra praia",
+    "gancho_usado": "Você nunca mais vai levar duas bolsas pra praia.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002859-t4/bolsa-de-palha-grande-pra-praia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002859-t4/bolsa-de-palha-grande-pra-praia.mp4"
+  },
+  "0e6fe140-6b0f-40e1-aff7-69412d982382": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho inicial poderia focar mais em um problema específico ou curiosidade em vez do nome do produto.; Faltou um pouco mais de variedade de uso nas imagens da galeria. | Gancho sugerido: Seque o cabelo rápido e fique com as mãos livres",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002603-t5/toalha-turbante-de-microfibra-pra-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002603-t5/toalha-turbante-de-microfibra-pra-cabelo.mp4"
   }
 }
