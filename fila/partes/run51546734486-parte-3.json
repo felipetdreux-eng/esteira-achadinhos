@@ -1,0 +1,13 @@
+{
+  "1c9765f8-d500-4dbc-866a-8677dfdaad91": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração prática do uso real do tapete.; Pouca variação de ângulos entre as imagens exibidas. | Gancho sugerido: Você ainda molha todo o piso do banheiro após o banho?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Você ainda molha todo o piso do banheiro pós-banho?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083927-t3/tapete-de-banheiro-de-patinho-antiderrapante.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083927-t3/tapete-de-banheiro-de-patinho-antiderrapante.mp4"
+  }
+}
