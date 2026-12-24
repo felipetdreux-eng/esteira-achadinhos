@@ -1,0 +1,31 @@
+{
+  "24d64189-59c1-4ec0-9c77-d3205de863f8": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Vídeo composto apenas por fotos de catálogo/IA, sem uso real do produto.; Falta de demonstração prática do produto sendo colocado ou amarrado.; Ritmo estático, sem a dinâmica de troca de ângulos necessária. | Gancho sugerido: Transforme seu cabelo com esse lenço de renda fácil.",
+    "motivo": "Qualidade: IA eliminatório: Sem foto real do produto; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162328-t0/lenco-triangular-de-renda-pra-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162328-t0/lenco-triangular-de-renda-pra-cabelo.mp4"
+  },
+  "b3db9d2a-3f76-4bc2-9837-7f44c3adc4c7": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "outro",
+    "obs": "O gancho descreve o produto em vez de atacar um problema ou gerar curiosidade. | Gancho sugerido: Chega de manchar sua mesa de madeira!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162328-t0/porta-copos-de-silicone-flor-de-cerejeira.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162328-t0/porta-copos-de-silicone-flor-de-cerejeira.mp4"
+  },
+  "03a71339-2238-499a-8ec8-2066a9d7c2db": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Falta o pedido para seguir a página reforçando que tem mais achados.; O gancho poderia ser mais direto para prender a atenção nos primeiros segundos. | Gancho sugerido: Chega de sabonete derretendo no box!",
+    "gancho_usado": "Pare de deixar seu sabonete virar aquela papa nojenta.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162328-t0/saboneteira-de-parede-que-escorre-a-agua.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162328-t0/saboneteira-de-parede-que-escorre-a-agua.mp4"
+  }
+}
