@@ -1774,5 +1774,91 @@
     "gancho_usado": "O segredo pra você ter o mix de pulseiras perfeito.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t3/kit-6-pulseiras-douradas-com-estrela.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t3/kit-6-pulseiras-douradas-com-estrela.mp4"
+  },
+  "ec2989b7-37bf-4135-bd90-dbb679df32e4": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Chega de passar calor na praia com este chapéu",
+    "gancho_usado": "Não passe calor na praia com este chapéu de palha.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083249-t0/chapeu-de-palha-vazado-aba-larga.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-083249-t0/chapeu-de-palha-vazado-aba-larga.mp4"
+  },
+  "5c4fa7e0-edfe-49b0-8b6a-72163aa6ae3e": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Texto em inglês nas fotos polui um pouco a imagem.; O gancho poderia ser mais focado em curiosidade ou dor real. | Gancho sugerido: Cansada de queimar a mão tirando assadeira do forno?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082430-t1/luva-de-forno-de-silicone-acolchoada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082430-t1/luva-de-forno-de-silicone-acolchoada.mp4"
+  },
+  "fafc7afc-fdf9-4813-8376-3df2ef8d1c53": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O vídeo conta com pouca variedade de fotos (menos de 4 imagens diferentes).; A segunda e a terceira imagem são praticamente a mesma foto repetida. | Gancho sugerido: Evite looks sem graça usando esses óculos ovais retrô",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081930-t2/kit-2-oculos-ovais-retro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081930-t2/kit-2-oculos-ovais-retro.mp4"
+  },
+  "eab6e9b9-6a9c-4260-980d-9fd0c2740e0c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto é apenas a prateleira vazia, perdendo o contexto de uso.; O gancho poderia ser mais direto focando na dor da bagunça. | Gancho sugerido: Como dobrar o espaço da sua bancada.",
+    "gancho_usado": "Dobre o espaço da sua bancada com essa prateleira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081930-t2/prateleira-de-acrilico-2-andares-pra-maquiagem.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081930-t2/prateleira-de-acrilico-2-andares-pra-maquiagem.mp4"
+  },
+  "b0f6dc27-6e1c-4e76-9031-1383a8b11e22": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que não gera curiosidade imediata.; Falta de demonstração do produto sendo usado na orelha.; Uso de fotos de catálogo com medidas escritas por cima. | Gancho sugerido: Você tem um brinco diferente pra cada look?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Mude seu visual todo dia com este kit de brincos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081942-t3/kit-brincos-dourados-variados.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081942-t3/kit-brincos-dourados-variados.mp4"
+  },
+  "d7277bc4-75b4-4f8d-957c-fedf2ab1d25e": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A mesma foto reapareceu na sequência do vídeo.; Pouca variação de fotos e ângulos do produto. | Gancho sugerido: Transforme seu look básico usando esse brinco de flor",
+    "gancho_usado": "Transforme qualquer look básico usando só esse brinco de flor",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082215-t4/brinco-de-flor-vazada-em-metal.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082215-t4/brinco-de-flor-vazada-em-metal.mp4"
+  },
+  "6a978a00-501c-4a2e-b166-cf1c5270a5c8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Não corra o risco de você escorregar no banheiro",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082215-t4/tapete-de-banheiro-bolinha-40x60.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082215-t4/tapete-de-banheiro-bolinha-40x60.mp4"
+  },
+  "96a72e11-a715-4148-b53e-08ed4e43025d": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto sendo usado no corpo ou em roupas (apenas foto do cinto solto).; Falta de demonstração prática limita a nota de Produto e Demonstração a 1 de 3. | Gancho sugerido: Veja como esse cinto fininho valoriza qualquer vestido seu",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/cinto-fininho-de-couro-sintetico-com-fivela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/cinto-fininho-de-couro-sintetico-com-fivela.mp4"
+  },
+  "8ca9e576-1222-47ef-aaca-9eea4c903a8a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou demonstrar o produto em uso real com o prato posicionado sobre o jogo americano. | Gancho sugerido: Monte uma mesa linda pra você em um minuto",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/jogo-americano-redondo-pra-mesa-posta.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/jogo-americano-redondo-pra-mesa-posta.mp4"
   }
 }
