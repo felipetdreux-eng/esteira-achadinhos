@@ -2334,5 +2334,91 @@
     "obs": "Gancho sugerido: O truque pra você arrumar o cabelo em segundos",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-165741/kit-4-presilhas-de-gota-com-strass.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-165741/kit-4-presilhas-de-gota-com-strass.mp4"
+  },
+  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do produto sendo usado na bolsa.; Imagens estáticas de catálogo com pouca variação de ângulos.; O gancho poderia focar mais em curiosidade ou dor real. | Gancho sugerido: Nunca mais perca seus cartões no fundo da bolsa",
+    "gancho_usado": "Ache o porta-cartões na bolsa num segundo",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183032-t0/porta-cartoes-de-lacinho-com-pompom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183032-t0/porta-cartoes-de-lacinho-com-pompom.mp4"
+  },
+  "020280f8-ab41-43bc-a0b4-4a6023f3922c": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 4,
+    "gancho_tipo": "problema",
+    "obs": "A segunda imagem mostra uma bolsa preta, diferente da bolsa bege do título e da primeira foto.; Falta demonstração real de uso do produto sendo manuseado.; Falta pedido explícito para seguir a página porque tem mais achado assim no final. | Gancho sugerido: Cansada de cavar na bolsa pra achar a chave?",
+    "motivo": "Qualidade: IA eliminatório: Foto que mostra outro produto, outra cor ou outro material do que o título diz; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183032-t0/bolsa-transversal-ondulada-com-4-ziperes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183032-t0/bolsa-transversal-ondulada-com-4-ziperes.mp4"
+  },
+  "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A segunda e a terceira foto são muito parecidas, variando pouco o zoom.; Faltou mostrar o interior aberto com as divisórias de cartões nas imagens. | Gancho sugerido: Guarde todos os seus cartões nessa carteira super compacta!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182933-t1/carteira-feminina-compacta-com-porta-moedas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182933-t1/carteira-feminina-compacta-com-porta-moedas.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Falta mostrar o produto fixado diretamente na geladeira nas fotos da galeria; Poderia ter mais variedade de imagens mostrando o uso prático | Gancho sugerido: Deixe sua bancada livre em segundos com esse porta-temperos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182933-t1/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182933-t1/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  },
+  "eace7f26-f429-4b2e-8c5b-4b8fe9bf0608": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "Faltou a chamada explícita para seguir a página no fechamento cobrada pela régua. | Gancho sugerido: Esconda o vaso feio com esse cachepô trançado",
+    "gancho_usado": "Esconda o vaso feio com esse cachepô trançado",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182835-t2/kit-2-cachepos-trancados-marrons.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182835-t2/kit-2-cachepos-trancados-marrons.mp4"
+  },
+  "5e7a2714-8bc6-48af-9368-bba988ac22f0": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 6.5,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto exibe medidas escritas de catálogo, o que polui a imagem conforme a régua.; Faltou a chamada explícita para seguir a página pedindo por mais achados no final.; O gancho poderia ser mais focado em curiosidade ou dor real. | Gancho sugerido: Prenda o cabelo em segundos sem puxar os fios",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "gancho_usado": "Prenda o cabelo em segundos com este palito",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182848-t3/palito-de-cabelo-em-u-de-madeira-com-gatinho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182848-t3/palito-de-cabelo-em-u-de-madeira-com-gatinho.mp4"
+  },
+  "8a0252da-1bab-4ed2-b9a9-3e18b4ab52a8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Garra de cabelo grande que não escorrega do coque",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182742-t4/garra-de-cabelo-grande-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182742-t4/garra-de-cabelo-grande-pra-coque.mp4"
+  },
+  "ce7171e9-9149-49c2-8f55-a8a3422eb712": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração do produto sendo usado no cabelo.; Falta cena mostrando o uso do elástico como pulseira.; Faltou o pedido explícito para seguir a página no fechamento. | Gancho sugerido: Prenda o cabelo sem puxar nenhum fio",
+    "gancho_usado": "Prenda o cabelo sem puxar nenhum fio com esse elástico.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182940-t5/kit-6-elasticos-espirais-degrade.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182940-t5/kit-6-elasticos-espirais-degrade.mp4"
   }
 }
