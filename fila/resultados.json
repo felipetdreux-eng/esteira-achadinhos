@@ -2068,66 +2068,81 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083535-t2/relogio-feminino-retro-com-pulseira-de-couro-sinte.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083535-t2/relogio-feminino-retro-com-pulseira-de-couro-sinte.mp4"
   },
-  "d6e16dc1-9c52-4224-be27-686632a80e41": {
-    "etapa": "Reprovado",
-    "fotos": 3,
-    "nota": 6,
-    "gancho_tipo": "resultado",
-    "obs": "Pouca variação de ângulos do produto.; Imagens similares repetidas ao longo do vídeo. | Gancho sugerido: Veja como valorizar seu visual usando esta tornozeleira.",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-082545-t3/tornozeleira-dourada-de-corrente-dupla.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-082545-t3/tornozeleira-dourada-de-corrente-dupla.mp4"
-  },
-  "a55b2607-2a45-4ad7-87b2-5b4c92d21748": {
+  "8b62fdbf-a523-46a8-a681-afce07d679df": {
     "etapa": "Reprovado",
     "fotos": 4,
-    "nota": 6,
-    "gancho_tipo": "resultado",
-    "obs": "Gancho direto demais sem criar tanta curiosidade.; Demonstração de uso simples. | Gancho sugerido: Veja como cortar e servir seu churrasco com praticidade",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-082545-t3/tabua-de-corte-de-bambu-30x20-cm.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-082545-t3/tabua-de-corte-de-bambu-30x20-cm.mp4"
+    "nota": 6.5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real de uso do produto no dia a dia; Quantidade de fotos diferentes é baixa para preencher bem o requisito de demonstração | Gancho sugerido: Cansada da faixa que escorrega quando você treina?",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084617-t0/kit-5-faixas-de-cabelo-antiderrapantes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084617-t0/kit-5-faixas-de-cabelo-antiderrapantes.mp4"
   },
-  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  "e27648e2-feac-449f-8111-37ff3c923e69": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A primeira e a última foto são iguais, repetindo a mesma imagem no vídeo. | Gancho sugerido: Evite machucar suas plantas com este regador prático.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084617-t0/regador-de-5-litros-com-bico-chuveiro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084617-t0/regador-de-5-litros-com-bico-chuveiro.mp4"
   },
-  "eace7f26-f429-4b2e-8c5b-4b8fe9bf0608": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "d143ef99-f36b-4cc7-bb1c-0a76e4feca28": {
-    "etapa": "Reprovado",
-    "fotos": 5,
-    "nota": 6,
-    "gancho_tipo": "resultado",
-    "obs": "Gancho muito descritivo, pouco atrativo; Faltou mostrar o kit completo reunido | Gancho sugerido: Você ainda usa a mesma peneira pra tudo?",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083054-t4/kit-3-peneiras-de-inox.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083054-t4/kit-3-peneiras-de-inox.mp4"
-  },
-  "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "c7e759fd-d579-48ac-9466-c6c78b562377": {
+  "a61db033-37ad-4ebb-b2fc-dbf78f5fa407": {
     "etapa": "Reprovado",
     "fotos": 2,
-    "nota": 6,
-    "gancho_tipo": "resultado",
-    "obs": "Pouca variação nos ângulos das imagens; Imagens estáticas sem mostrar a medição em tempo real | Gancho sugerido: Pese seus ingredientes direto na colher sem sujar louça",
-    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083518-t5/colher-balanca-digital-de-cozinha.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083518-t5/colher-balanca-digital-de-cozinha.mp4"
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado de verdade na cabeça.; As imagens são apenas fotos estáticas de catálogo. | Gancho sugerido: Proteja sua escova no banho com esta touca impermeável",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/touca-de-banho-impermeavel-estampada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/touca-de-banho-impermeavel-estampada.mp4"
   },
-  "7392a6b0-b61d-46de-96fb-bcd72ff5c3cb": {
+  "402b9fcb-c618-460c-8a30-285a9912505a": {
     "etapa": "Reprovado",
     "fotos": 4,
     "nota": 6,
-    "gancho_tipo": "resultado",
-    "obs": "Falta demonstrar o pano sendo usado em uso real.; Fotos apenas mostram o produto parado. | Gancho sugerido: Como limpar a casa toda sem misturar a sujeira",
+    "gancho_tipo": "problema",
+    "obs": "Faltou pedir para seguir a página porque tem mais achado assim no final.; Poucas fotos diferentes mostrando uso real do produto.; Gancho iniciou com saudação ou formato um pouco genérico na fala. | Gancho sugerido: Como regar plantas sem molhar seu móvel?",
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083518-t5/kit-10-panos-de-microfibra-coloridos.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-083518-t5/kit-10-panos-de-microfibra-coloridos.mp4"
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/vaso-canelado-com-pratinho-pra-plantas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/vaso-canelado-com-pratinho-pra-plantas.mp4"
+  },
+  "0fd12a12-58da-4e61-98de-03f53fae599e": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou mostrar o produto sendo usado em uma bolsa real.; Fotos de catálogo repetitivas e sem variação de uso. | Gancho sugerido: Mude o visual da sua bolsa básica em 3 segundos",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/chaveiro-de-bolsa-coracao-com-laco.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/chaveiro-de-bolsa-coracao-com-laco.mp4"
+  },
+  "365cc141-81bf-4bf2-bb43-e9840c9db00b": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto em tecidos com pelos.; Imagens com aspecto de catálogo e pouca variedade visual. | Gancho sugerido: Veja como você tira pelos do sofá em segundos.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/rolo-tira-pelos-pra-roupa-e-sofa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/rolo-tira-pelos-pra-roupa-e-sofa.mp4"
+  },
+  "b49a36ba-5c05-43c7-8cd5-625f93b64038": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Uso de foto com medidas escritas polui a imagem.; Falta demonstração real do produto sendo usado no dia a dia. | Gancho sugerido: Veja como você organiza todo o seu material sem aperto.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084104-t3/mochila-feminina-grande-com-chaveiro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084104-t3/mochila-feminina-grande-com-chaveiro.mp4"
+  },
+  "ea51547f-fec5-4872-997f-4d1454ba5d74": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "408d73b6-e1c3-40fd-9eb3-ea9bbc3de3f9": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   }
 }
