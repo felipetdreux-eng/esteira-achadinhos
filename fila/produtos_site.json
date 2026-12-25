@@ -99,13 +99,22 @@
   "semana": true
  },
  {
+  "id": "e27648e2-feac-449f-8111-37ff3c923e69",
+  "titulo": "Regador de 5 litros com bico chuveiro",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/05/07/d5/17781661556d3c192e3651d6a8ba45895a5d6959c3_square.png",
+  "link": "https://br.shein.com/5-Liter-Plastic-Watering-Can-With-Removable-Shower-Nozzle-Metasul-Handle-Garden-Plants-Gardening-Yard-p-462568705.html",
+  "data": "2026-12-25",
+  "semana": true
+ },
+ {
   "id": "4049e0af-9c28-4da0-aa2a-0f158bdf8ecb",
   "titulo": "Porta-temperos giratório com 9 potes de vidro",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/05/21/29/1779373676bdf7fe33e799b5efb98d9abf50e7b7a5.webp",
   "link": "https://br.shein.com/Rotating-Spice-Rack-With-9-Glass-Jars-Black-Color-p-485527408.html",
   "data": "2026-12-24",
-  "semana": true
+  "semana": false
  },
  {
   "id": "19d8af1a-a0b1-455b-8824-57bdb585d2e6",
