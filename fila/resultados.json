@@ -2361,5 +2361,44 @@
     "gancho_usado": "Essa mini bolsa é o truque pra destacar seu look.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/mini-bolsa-com-corrente.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/mini-bolsa-com-corrente.mp4"
+  },
+  "ce7171e9-9149-49c2-8f55-a8a3422eb712": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou mostrar o produto sendo usado no cabelo para ilustrar melhor o benefício.; O gancho poderia ser mais focado em curiosidade ou problema direto. | Gancho sugerido: Prenda o cabelo sem puxar nenhum fio com isso",
+    "gancho_usado": "O elástico que prende o cabelo sem puxar nenhum fio",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163251-t0/kit-6-elasticos-espirais-degrade.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163251-t0/kit-6-elasticos-espirais-degrade.mp4"
+  },
+  "de7fa0c6-3872-4ebb-b91d-2a87cc3834f2": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Falta foto mostrando o produto em uso no pulso.; O gancho é descritivo e longo, precisava ser mais chamativo.; Faltou pedir para seguir a página por ter mais achados assim. | Gancho sugerido: Olha que linda essa pulseira de berloques do mar!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163150-t1/pulseira-de-berloques-tema-mar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163150-t1/pulseira-de-berloques-tema-mar.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A imagem 1 e a imagem 3 usam exatamente a mesma foto do produto na bancada.; Faltou mostrar o produto sendo usado fixado na geladeira. | Gancho sugerido: Deixe sua bancada livre com esse porta-temperos magnético",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163510-t2/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163510-t2/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  },
+  "e060151a-d14f-4277-9fc2-27a2d49d39d1": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Foto de catálogo com medidas escritas polui a imagem principal.; Uso de imagens estáticas de catálogo em vez de vídeos reais de uso.; Faltou mostrar o produto sendo usado na prática de forma dinâmica. | Gancho sugerido: Chega de roupa escorregando do cabide!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163354-t3/kit-50-cabides-de-veludo-antideslizantes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163354-t3/kit-50-cabides-de-veludo-antideslizantes.mp4"
   }
 }
