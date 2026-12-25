@@ -1,0 +1,31 @@
+{
+  "f60b7ac5-b506-463f-ba7c-3047208e7015": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A imagem 1 e a imagem 3 usam fotos muito parecidas.; Faltou mais variedade de ângulos no uso. | Gancho sugerido: O truque pra prender o cabelo em 3 segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/presilha-de-flor-de-cristal-pra-penteado.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/presilha-de-flor-de-cristal-pra-penteado.mp4"
+  },
+  "020280f8-ab41-43bc-a0b4-4a6023f3922c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado no corpo.; A terceira imagem repete o enquadramento muito próximo da primeira. | Gancho sugerido: Cansada de cavar a bolsa pra achar a chave?",
+    "gancho_usado": "Cansada de cavar a bolsa pra achar a chave?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/bolsa-transversal-ondulada-com-4-ziperes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/bolsa-transversal-ondulada-com-4-ziperes.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto repete exatamente a primeira imagem do vídeo.; Faltam cenas mostrando o produto em uso real (fixado na geladeira).; O gancho poderia ser mais focado no problema da bancada bagunçada. | Gancho sugerido: Deixe sua bancada livre em segundos com isso",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  }
+}
