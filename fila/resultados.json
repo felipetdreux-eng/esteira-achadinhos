@@ -2200,5 +2200,9 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085544-t5/colher-balanca-digital-de-cozinha.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085544-t5/colher-balanca-digital-de-cozinha.mp4"
+  },
+  "365cc141-81bf-4bf2-bb43-e9840c9db00b": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   }
 }
