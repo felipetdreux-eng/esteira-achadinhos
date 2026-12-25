@@ -2344,25 +2344,86 @@
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184636-t5/palito-de-cabelo-em-u-de-madeira-com-gatinho.mp4"
   },
   "f60b7ac5-b506-463f-ba7c-3047208e7015": {
-    "etapa": "Reprovado",
-    "fotos": 2,
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
     "formato": "A",
-    "nota": 5,
+    "nota": 8,
     "gancho_tipo": "problema",
-    "obs": "A segunda imagem está borrada e pixelada.; A terceira imagem repete exatamente a primeira foto.; Falta variedade de fotos e ângulos demonstrando o produto em uso. | Gancho sugerido: Olha como essa presilha prende o cabelo em segundos",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185242-t0/presilha-de-flor-de-cristal-pra-penteado.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185242-t0/presilha-de-flor-de-cristal-pra-penteado.mp4"
+    "obs": "Gancho soa mecânico ao citar o nome inteiro logo na primeira frase.; Falta mostrar a mão prendendo a presilha no cabelo em uso real. | Gancho sugerido: Você nunca mais vai sofrer com grampo caindo do cabelo.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185656-t2/presilha-de-flor-de-cristal-pra-penteado.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185656-t2/presilha-de-flor-de-cristal-pra-penteado.mp4"
   },
   "02280cab-6050-4f34-998e-7f3622e73e87": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "outro",
+    "obs": "A primeira foto se repete no terceiro quadro.; Gancho foca apenas na descrição do produto, sem gerar curiosidade ou dor real. | Gancho sugerido: O truque pra prender cabelo grosso em 3 segundos.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185602-t3/kit-3-grampos-franceses-em-u-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185602-t3/kit-3-grampos-franceses-em-u-pra-coque.mp4"
+  },
+  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto sendo usado no dia a dia; Uso de fotos muito parecidas repetidas na sequência; Falta maior variação de ângulos e cenas de uso | Gancho sugerido: Ache seus cartões na bolsa num segundo",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-cartoes-de-lacinho-com-pompom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-cartoes-de-lacinho-com-pompom.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Fotos repetidas entre o primeiro e o terceiro quadro.; Falta foto mostrando o produto fixado na geladeira. | Gancho sugerido: Deixe sua bancada livre com este porta-temperos!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  },
+  "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A segunda foto mostra uma cor diferente (bege) da marrom principal.; O fechamento repete imagem usada anteriormente no vídeo. | Gancho sugerido: Cansada de carteira gigante que não cabe na bolsa?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/carteira-feminina-compacta-com-porta-moedas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/carteira-feminina-compacta-com-porta-moedas.mp4"
+  },
+  "053115a3-17aa-458c-811f-b6fb353724c6": {
     "etapa": "Reprovado",
     "fotos": 3,
     "formato": "A",
     "nota": 6,
-    "gancho_tipo": "problema",
-    "obs": "A terceira foto repete exatamente a primeira imagem do vídeo, gerando redundância.; Faltam mais fotos ou ângulos diferentes para completar a demonstração ideal.; O gancho foi direto, mas poderia gerar mais curiosidade ou foco na dor real. | Gancho sugerido: O truque pra prender cabelo grosso em 3 segundos.",
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que não foca na dor real ou curiosidade forte.; O primeiro quadro repete a mesma imagem do terceiro quadro. | Gancho sugerido: O truque pra prender o cabelo em 3 segundos.",
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185225-t1/kit-3-grampos-franceses-em-u-pra-coque.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185225-t1/kit-3-grampos-franceses-em-u-pra-coque.mp4"
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/kit-4-presilhas-de-gota-com-strass.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/kit-4-presilhas-de-gota-com-strass.mp4"
+  },
+  "ce7171e9-9149-49c2-8f55-a8a3422eb712": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Faltam cenas mostrando o produto em uso no cabelo e no pulso.; A quarta foto repete o mesmo modelo e cor da primeira foto.; O gancho foca na descrição e não em um problema, resultado ou curiosidade. | Gancho sugerido: Prenda o cabelo sem puxar nenhum fio com você",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185621-t4/kit-6-elasticos-espirais-degrade.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185621-t4/kit-6-elasticos-espirais-degrade.mp4"
+  },
+  "145c3fe1-ad0e-46d0-9dc1-aa2b08ed1bb4": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho poderia ser mais focado em curiosidade ou resultado imediato. | Gancho sugerido: Dois jeitos de usar esse colar de pérolas incrível!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185627-t5/colar-de-perolas-de-duas-voltas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185627-t5/colar-de-perolas-de-duas-voltas.mp4"
   }
 }
