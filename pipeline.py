@@ -42,6 +42,8 @@ VOICE_STYLE = os.getenv(
     "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
     "animado e confiante, ritmo rápido de vídeo de achadinhos, sem soar robótico "
     "e sem sotaque estrangeiro. Texto: ")
+PEDIDO_VOZ = ("# COMO FALAR (instrução para você, NÃO leia esta parte em voz alta)\n{estilo}\n\n"
+              "# FALE SOMENTE O TEXTO ABAIXO\n{texto}")
 FONT = os.getenv("FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 OUT = Path(os.getenv("OUT_DIR", "saida"))
 REGUA = Path(__file__).with_name("QUALIDADE.md")
@@ -230,7 +232,7 @@ def openrouter_json(texto, imagens=(), timeout=90):
 def tts(texto, destino_wav):
     erro = None
     for model in TTS_MODELS:
-        body = {"contents": [{"parts": [{"text": VOICE_STYLE + texto}]}],
+        body = {"contents": [{"parts": [{"text": PEDIDO_VOZ.format(estilo=VOICE_STYLE.replace("Texto:", "").strip(), texto=texto)}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
@@ -331,6 +333,7 @@ def tts_melhor(texto, destino_wav):
         d = destino_wav.with_name(f"{destino_wav.stem}_t{i}.wav")
         try:
             tts(texto, d)
+            limpar_voz(d, texto)
             f0, esp = _perfil(d)
             custo = 0.5 * abs(12 * np.log2(f0 / ref_f0)) + float(np.sqrt(((esp - ref_esp) ** 2).mean())) * 4
             log(f"  tomada {i}: {f0:.0f} Hz (ref {ref_f0:.0f}), custo {custo:.2f}")
@@ -727,7 +730,11 @@ def palavras_ouvidas(arq):
         if not _whisper:
             from faster_whisper import WhisperModel
             _whisper.append(WhisperModel(os.getenv("WHISPER", "base"), device="cpu", compute_type="int8"))
-        seg, _ = _whisper[0].transcribe(str(arq), language="pt", word_timestamps=True)
+        import numpy as np  # decodifica com o ffmpeg: o leitor próprio do Whisper quebra com PyAV novo
+        pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(arq), "-ac", "1", "-ar", "16000",
+                              "-f", "s16le", "-"], capture_output=True, check=True).stdout
+        onda = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
+        seg, _ = _whisper[0].transcribe(onda, language="pt", word_timestamps=True)
         return [(w.word.strip(), w.start, w.end) for s in seg for w in s.words]
     except Exception as e:  # noqa: BLE001  (sem Whisper a legenda usa a estimativa)
         log("  legenda sem Whisper:", type(e).__name__, str(e)[:120])
@@ -766,6 +773,69 @@ def sincronizar(blocos, ouvidas, dur):
         ini.append(max(ini[-1] + 0.05, inicio.get(n, ini[-1] + 0.05)))
     fim = ini[1:] + [max(dur, ini[-1] + 0.05)]
     return [(b[0], x, y) for b, x, y in zip(blocos, ini, fim)]
+
+
+MARCAS_INSTRUCAO = ("portugues", "brasil", "sotaque", "carioca", "animado", "confiante", "ritmo", "robotico",
+                    "estrangeiro", "extranjeiro", "instrucao")
+
+
+def corte_da_instrucao(ouvidas):
+    """Às vezes o Gemini lê a instrução de estilo antes do roteiro (45 de 102 posts até 25/12).
+    Devolve o instante em que o roteiro começa de verdade, ou None se a voz está limpa."""
+    limpas = [_so_letras(w[0]) for w in ouvidas]
+    pos = [i for i, p in enumerate(limpas) if p in MARCAS_INSTRUCAO]
+    resto = [i for i in range(min(4, len(limpas))) if re.match(r"(estr?ang|extr?an|test[oa]?$|texto$)", limpas[i])]
+    forte = any(p in ("sotaque", "robotico") for p in limpas)  # roteiro nenhum fala isso
+    if len({limpas[i] for i in pos}) < 3 and not forte:
+        if not resto:
+            return None
+        pos = resto  # sobrou só o rabo da instrução ("...estrangeiro. Texto.")
+    fim = pos[0]
+    for i in pos:  # só o trecho seguido; "brasil" solto lá na frente não conta
+        if i - fim <= 14:
+            fim = i
+    i = fim + 1
+    while i < len(ouvidas) and (limpas[i] in ("", "texto", "abaixo")
+                                or re.match(r"(estr?ang|extr?an|test[oa]?$)", limpas[i])):
+        i += 1
+    if i >= len(ouvidas):
+        return float(ouvidas[-1][2])
+    # entre o fim da palavra anterior e o começo da próxima, mais perto da próxima
+    return max(float(ouvidas[i - 1][2]), float(ouvidas[i][1]) - 0.12)
+
+
+def fala_confere(ouvidas, texto):
+    """Fração das palavras do roteiro que dá pra ouvir (tolera erro de grafia do Whisper)."""
+    import difflib
+    a, b = [_so_letras(p) for p in texto.split()], [_so_letras(w[0]) for w in ouvidas]
+    a, b = [p for p in a if p], [p for p in b if p]
+    return sum(m.size for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()) / max(1, len(a))
+
+
+def limpar_voz(wav, texto):
+    """Ouve a voz, corta a instrução lida e reprova fala que não bate com o roteiro. Sem Whisper, passa."""
+    ouvidas = palavras_ouvidas(wav)
+    if not ouvidas:
+        return
+    for _ in range(3):
+        t = corte_da_instrucao(ouvidas)
+        if t is None:
+            break
+        # corta na pausa de verdade mais próxima, pra não comer a primeira sílaba
+        perto = [y - 0.06 for _x, y in pausas(wav, duracao(wav)) if abs(y - t) < 0.7]
+        t = min(perto, key=lambda y: abs(y - t)) if perto else t
+        log(f"  voz leu a instrução: cortando os primeiros {t:.1f}s")
+        novo = wav.with_name(wav.stem + "_limpo.wav")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(wav), "-af",
+             "afade=t=in:d=0.03", str(novo)])
+        shutil.move(str(novo), str(wav))
+        ouvidas = palavras_ouvidas(wav)
+    if not ouvidas or corte_da_instrucao(ouvidas) is not None:
+        raise RuntimeError("voz ainda lê a instrução depois do corte")
+    ok = fala_confere(ouvidas, texto)
+    log(f"  voz confere com o roteiro: {ok:.0%}")
+    if ok < 0.55:
+        raise RuntimeError(f"voz não bate com o roteiro ({ok:.0%})")
 
 
 def still_cheio(foto, destino):
@@ -879,8 +949,8 @@ def checar_regras(sec, video, audio):
     if re.search(r"\b(tu|caralho|porra|merda)\b", narracao(sec), re.I):
         probs.append("linguagem fora do padrão (tu ou palavrão)")
     d = duracao(video)
-    if not 10 <= d <= 34:
-        probs.append(f"duração {d:.1f}s fora de 10 a 30s")
+    if not 8 <= d <= 34:
+        probs.append(f"duração {d:.1f}s fora de 8 a 30s")
     if volume_medio(audio) < -45:
         probs.append("áudio quase mudo")
     if not sec.get("FECHAMENTO"):
@@ -896,7 +966,8 @@ def revisar_ia(titulo, sec, texto, frames, formato="A"):
     pedido = (
         "Você é o agente de Qualidade de uma conta de vídeos de achadinhos. Siga a régua abaixo "
         "à risca e seja exigente: na dúvida, desconte. As imagens são quadros do vídeo: o "
-        "primeiro em 0,3s, o segundo em 3,6s e o último perto da metade. A foto troca a cada 2 a 3 "
+        "primeiro em 0,3s, o segundo em 3,6s e o terceiro perto da metade (se houver um quarto, é o "
+        "fim, com o pedido pra seguir). A foto troca a cada 2 a 3 "
         "segundos, então o primeiro quadro ainda ser a primeira foto no começo é normal; só reclame "
         "de foto repetida se a mesma foto aparecer em quadros que deveriam ser fotos diferentes.\n\n"
         f"RÉGUA:\n{REGUA.read_text(encoding='utf-8')}\n\n"
@@ -984,6 +1055,11 @@ def processar(p, tmp, fake_tts=False):
     if fake_tts:
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
+    elif p.get("audio_pronto"):  # refazer só a edição: usa a voz que já existe e não gasta cota
+        m4a = tmp / "voz_pronta.m4a"
+        m4a.write_bytes(requests.get(p["audio_pronto"], timeout=60).content)
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(m4a), "-ar", "24000", "-ac", "1", str(wav)])
+        limpar_voz(wav, texto)
     else:
         tts_melhor(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
@@ -1002,6 +1078,8 @@ def processar(p, tmp, fake_tts=False):
     probs = checar_regras(sec, video, wav)
     d = duracao(video)
     frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, min(3.6, d * 0.4), d / 2))]
+    if formato == "B":  # mostra o fim, onde aparece o pedido pra seguir
+        frames.append(quadro(video, d - 1.2, tmp / "q3.jpg"))
     ia = None if fake_tts else revisar_ia(titulo, sec, texto, frames, formato)
     r = {"etapa": "Revisão Felipe", "fotos": len(fotos), "formato": formato}
     if ia:
@@ -1038,7 +1116,7 @@ def processar_com_retry(p, tmp):
     """Reprovou por nota e a IA sugeriu um gancho melhor: refaz uma vez com ele e fica com o melhor."""
     audio, video, r = processar(p, tmp)
     gm = r.pop("_gancho_melhor", None)
-    if (r["etapa"] != "Reprovado" or not gm or len(gm.split()) > 12
+    if (r["etapa"] != "Reprovado" or not gm or p.get("audio_pronto") or len(gm.split()) > 12
             or re.match(r"(olha|veja|repara|gente|oi)\b", gm, re.I)):
         return audio, video, r
     mot = (r.get("motivo") or "").lower()

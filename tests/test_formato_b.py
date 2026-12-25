@@ -38,3 +38,26 @@ def test_sincroniza_pela_voz_mesmo_com_grafia_errada():
     r = pl.sincronizar(blocos, ouv, 4.2)
     assert [x[1] for x in r] == [0.0, 1.5, 3.0, 3.6] and r[-1][2] == 4.2
     assert pl.sincronizar(blocos, [], 4) is None
+
+
+def _ouvidas(txt):
+    return [(p, i * 0.3, i * 0.3 + 0.25) for i, p in enumerate(txt.split())]
+
+
+def test_corta_a_instrucao_lida():
+    ins = "Leia em português do Brasil, com sotaque carioca natural, voz animado e confiante, sem sotaque estrangeiro. Testo."
+    w = _ouvidas(ins + " Prenda a franja em segundos")
+    t = pl.corte_da_instrucao(w)
+    ini = w[len(ins.split())][1]
+    assert w[len(ins.split()) - 1][2] <= t <= ini
+    assert pl.corte_da_instrucao(_ouvidas("Prenda a franja em segundos com ritmo do Brasil")) is None
+
+
+def test_fala_confere():
+    assert pl.fala_confere(_ouvidas("prenda a franja"), "Prenda a franja.") == 1
+    assert pl.fala_confere(_ouvidas("outra coisa qualquer"), "Prenda a franja.") == 0
+
+
+def test_corta_instrucao_no_meio():
+    w = _ouvidas("Ache o porta-cartões. Sem sotaque estrangeiro. Testo. Ache o porta-cartões na bolsa")
+    assert w[6][2] <= pl.corte_da_instrucao(w) <= w[7][1]

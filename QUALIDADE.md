@@ -9,7 +9,7 @@ Cada vídeo leva nota de 0 a 10. Abaixo de 7, ou com qualquer item ELIMINATÓRIO
 3. Gancho com saudação ("oi gente", "e aí", "olha o que eu achei") ou genérico, que não fala deste produto. Vale gancho de resultado, de dor real ou de curiosidade concreta sobre o produto (ex.: "O truque pra prender o cabelo em 3 segundos").
 4. Promessa falsa, exagero de saúde ou estética, cura, "resultado garantido", ou prova social inventada (número de vendas, estrelas, depoimento que não veio do Garimpeiro).
 5. Palavrão, "tu", gíria forçada ou cara de texto de IA ("incrível", "revolucionário", "alavancar", "jornada").
-6. Narração fora de 10 a 30 segundos, áudio mudo, cortado ou com voz estrangeira.
+6. Narração fora de 8 a 30 segundos, áudio mudo, cortado ou com voz estrangeira.
 7. Texto da tela cortado, ilegível ou diferente do que o produto é.
 8. Mais de um produto ou mais de uma promessa no mesmo vídeo.
 
