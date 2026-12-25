@@ -1,0 +1,6 @@
+{
+  "d143ef99-f36b-4cc7-bb1c-0a76e4feca28": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  }
+}
