@@ -1,0 +1,24 @@
+{
+  "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Uso repetido da mesma foto da carteira em diferentes quadros da demonstração.; Faltou mostrar o interior da carteira e os compartimentos em uso.; Fechamento incompleto na chamada final para seguir a página. | Gancho sugerido: Guarde todos os seus cartões nessa carteira compacta",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183625-t1/carteira-feminina-compacta-com-porta-moedas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183625-t1/carteira-feminina-compacta-com-porta-moedas.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta vídeo mostrando o produto em uso real (sendo fixado na geladeira); Uso de fotos repetidas em momentos diferentes do vídeo | Gancho sugerido: Deixe sua bancada livre em segundos com este porta-temperos",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183625-t1/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183625-t1/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  }
+}
