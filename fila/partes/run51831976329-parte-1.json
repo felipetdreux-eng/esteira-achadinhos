@@ -1,0 +1,13 @@
+{
+  "02280cab-6050-4f34-998e-7f3622e73e87": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto repete exatamente a primeira imagem do vídeo, gerando redundância.; Faltam mais fotos ou ângulos diferentes para completar a demonstração ideal.; O gancho foi direto, mas poderia gerar mais curiosidade ou foco na dor real. | Gancho sugerido: O truque pra prender cabelo grosso em 3 segundos.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185225-t1/kit-3-grampos-franceses-em-u-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185225-t1/kit-3-grampos-franceses-em-u-pra-coque.mp4"
+  }
+}
