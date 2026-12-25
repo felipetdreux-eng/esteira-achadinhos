@@ -1,0 +1,24 @@
+{
+  "5e7a2714-8bc6-48af-9368-bba988ac22f0": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "B",
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "O produto não aparece no primeiro segundo (quadro 1 mostra apenas a nuca sem o palito).; Mesma foto idêntica repetida em todos os quadros seguintes (2, 3 e 4), sem troca a cada 2 a 3 segundos.; Faltam fotos de diferentes ângulos e demonstração em vídeo do produto sendo aplicado. | Gancho sugerido: Como você prende o coque em 3 segundos fácil",
+    "motivo": "Qualidade: IA: produto não aparece claro no começo; IA eliminatório: O produto não aparece claro e grande na tela desde o primeiro segundo.; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184636-t5/palito-de-cabelo-em-u-de-madeira-com-gatinho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184636-t5/palito-de-cabelo-em-u-de-madeira-com-gatinho.mp4"
+  },
+  "145c3fe1-ad0e-46d0-9dc1-aa2b08ed1bb4": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco ou genérico que apenas nomeia o produto.; Faltam fotos mostrando o produto sendo usado no corpo de forma clara.; Falta o pedido explícito para seguir a página no final. | Gancho sugerido: Quer um colar que muda o look em segundos?",
+    "motivo": "Qualidade: IA eliminatório: 3; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184636-t5/colar-de-perolas-de-duas-voltas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184636-t5/colar-de-perolas-de-duas-voltas.mp4"
+  }
+}
