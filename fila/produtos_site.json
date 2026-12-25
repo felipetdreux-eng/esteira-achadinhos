@@ -1,5 +1,14 @@
 [
  {
+  "id": "9176a94f-bd4e-48e3-b1f5-3ac0946583c4",
+  "titulo": "Kit 3 garrafas de vidro pra azeite 500 ml",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/10/09/b8/17599706377cd1808d45189227c9f6fc17b6481aca.jpg",
+  "link": "https://br.shein.com/Set-Of-3-Glass-Cruet-Sets-500ml-Cork-Pourer-Vinegar-Olive-Oil-Oil-p-216553564.html",
+  "data": "2026-12-25",
+  "semana": true
+ },
+ {
   "id": "4049e0af-9c28-4da0-aa2a-0f158bdf8ecb",
   "titulo": "Porta-temperos giratório com 9 potes de vidro",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/10/26/ff/17299444651143b970390718f74261ee51c97945ba.jpg",
   "link": "https://br.shein.com/Multineos-Comercial-Large-Capacity-Straw-Bag-Casual-Holiday-Beach-Portable-New-Fashion-Woven-Shoulder-Bag-p-46093171.html",
   "data": "2026-12-24",
-  "semana": true
+  "semana": false
  },
  {
   "id": "0e6fe140-6b0f-40e1-aff7-69412d982382",
