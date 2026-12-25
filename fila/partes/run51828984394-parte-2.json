@@ -1,0 +1,13 @@
+{
+  "eace7f26-f429-4b2e-8c5b-4b8fe9bf0608": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "Faltou a chamada explícita para seguir a página no fechamento cobrada pela régua. | Gancho sugerido: Esconda o vaso feio com esse cachepô trançado",
+    "gancho_usado": "Esconda o vaso feio com esse cachepô trançado",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182835-t2/kit-2-cachepos-trancados-marrons.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-182835-t2/kit-2-cachepos-trancados-marrons.mp4"
+  }
+}
