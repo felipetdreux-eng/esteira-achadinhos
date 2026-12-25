@@ -1,0 +1,31 @@
+{
+  "5e7a2714-8bc6-48af-9368-bba988ac22f0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "As duas primeiras fotos são praticamente iguais, mudando apenas a roupa da modelo; Poderia ter mais variedade de cenas mostrando o uso em outros tipos de cabelo | Gancho sugerido: Prenda o coque em segundos com esse palito",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/palito-de-cabelo-em-u-de-madeira-com-gatinho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/palito-de-cabelo-em-u-de-madeira-com-gatinho.mp4"
+  },
+  "d57f410d-d3d0-4e5e-a9a1-6d59485c4157": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou mostrar mais variações de uso.; O gancho poderia ser mais focado em curiosidade. | Gancho sugerido: O colar de bolinhas 18K que não sai do pescoço",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/colar-de-bolinhas-em-aco-banhado-a-ouro-18k.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/colar-de-bolinhas-em-aco-banhado-a-ouro-18k.mp4"
+  },
+  "f1262f23-8617-4d79-aa8f-890c3e83aa89": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do uso, apenas fotos estáticas.; Ritmo lento, sem troca dinâmica de imagens.; Falta de música de fundo e efeito sonoro no gancho. | Gancho sugerido: Cansada de ver sua pia cheia de bagunça?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "gancho_usado": "Como deixar sua pia livre de bagunça num instante",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/organizador-de-pia-com-porta-detergente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/organizador-de-pia-com-porta-detergente.mp4"
+  }
+}
