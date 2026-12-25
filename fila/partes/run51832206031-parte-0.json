@@ -1,0 +1,23 @@
+{
+  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto sendo usado no dia a dia; Uso de fotos muito parecidas repetidas na sequência; Falta maior variação de ângulos e cenas de uso | Gancho sugerido: Ache seus cartões na bolsa num segundo",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-cartoes-de-lacinho-com-pompom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-cartoes-de-lacinho-com-pompom.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Fotos repetidas entre o primeiro e o terceiro quadro.; Falta foto mostrando o produto fixado na geladeira. | Gancho sugerido: Deixe sua bancada livre com este porta-temperos!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185755-t0/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  }
+}
