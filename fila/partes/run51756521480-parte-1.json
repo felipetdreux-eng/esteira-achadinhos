@@ -1,0 +1,22 @@
+{
+  "a61db033-37ad-4ebb-b2fc-dbf78f5fa407": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado de verdade na cabeça.; As imagens são apenas fotos estáticas de catálogo. | Gancho sugerido: Proteja sua escova no banho com esta touca impermeável",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/touca-de-banho-impermeavel-estampada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/touca-de-banho-impermeavel-estampada.mp4"
+  },
+  "402b9fcb-c618-460c-8a30-285a9912505a": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltou pedir para seguir a página porque tem mais achado assim no final.; Poucas fotos diferentes mostrando uso real do produto.; Gancho iniciou com saudação ou formato um pouco genérico na fala. | Gancho sugerido: Como regar plantas sem molhar seu móvel?",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/vaso-canelado-com-pratinho-pra-plantas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084811-t1/vaso-canelado-com-pratinho-pra-plantas.mp4"
+  }
+}
