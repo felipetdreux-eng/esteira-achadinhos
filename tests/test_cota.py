@@ -32,3 +32,14 @@ def test_429_de_minuto_ainda_espera(monkeypatch):
     monkeypatch.setattr(requests, "post", lambda url, **kw: next(seq))
     assert pipeline.gemini_post(pipeline.GEMINI.format("m"), json={}).status_code == 200
     assert dormiu == [12]
+
+
+def test_google_lento_vira_503(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEYS", "k1")
+    pipeline._mortas.clear()
+
+    def lento(url, **kw):
+        raise requests.ReadTimeout("120")
+    monkeypatch.setattr(requests, "post", lento)
+    r = pipeline.gemini_post(pipeline.GEMINI.format("m2"), json={})
+    assert r.status_code == 503 and "sem resposta" in r.text

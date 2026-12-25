@@ -164,7 +164,13 @@ def gemini_post(url, **kw):
             if (k, mod) in _mortas:
                 continue
             vivas += 1
-            r = requests.post(url, headers={"x-goog-api-key": k}, **kw)
+            try:
+                r = requests.post(url, headers={"x-goog-api-key": k}, **kw)
+            except (requests.Timeout, requests.ConnectionError) as e:
+                # Google lento: vira 503 pra quem chamou passar pro próximo modelo, em vez de reprovar o vídeo
+                r = requests.Response()
+                r.status_code = 503
+                r._content = json.dumps({"error": {"code": 503, "message": f"sem resposta ({type(e).__name__})"}}).encode()
             if r.status_code != 429:
                 return r
             t = r.text.lower()
