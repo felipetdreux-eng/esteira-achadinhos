@@ -1,0 +1,40 @@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import pipeline as pl
+
+
+def test_formato_fixo_e_metade():
+    ids = [f"id-{i}" for i in range(1000)]
+    a = [pl.formato_do(i) for i in ids]
+    assert a == [pl.formato_do(i) for i in ids]
+    assert 430 < a.count("B") < 570
+
+
+def test_legenda_cobre_tudo_em_ordem():
+    fala = "Prenda a franja em segundos. O kit tem 6 tiaras pretas de metal. O link tá na bio."
+    b = pl.blocos_legenda(fala, 10, [(2.5, 3.0), (7.0, 7.4)])
+    assert " ".join(x[0] for x in b) == fala.replace(".", "")
+    assert b[0][1] == 0 and b[-1][2] == 10
+    assert all(x[1] < x[2] for x in b)
+    assert all(abs(x[2] - y[1]) < 1e-6 for x, y in zip(b, b[1:]))
+    assert any(abs(x[2] - 3.0) < 1e-6 for x in b)  # fim da frase cai na pausa
+
+
+def test_legenda_vazia():
+    assert pl.blocos_legenda("", 5) == []
+
+
+def test_narracao_pontua_o_gancho():
+    assert pl.narracao({"GANCHO": "Corte sem chorar", "FECHAMENTO": "Segue a página."}) == \
+        "Corte sem chorar. Segue a página."
+
+
+def test_sincroniza_pela_voz_mesmo_com_grafia_errada():
+    blocos = [("Prenda a franja", 0, 1), ("em segundos", 1, 2), ("O link tá", 2, 3), ("na bio", 3, 4)]
+    ouv = [("prenda", 0.1, .4), ("a", .4, .5), ("franxa", .5, 1), ("em", 1.5, 1.6), ("segundos.", 1.6, 2),
+           ("O", 3.0, 3.1), ("link", 3.1, 3.3), ("tá", 3.3, 3.5), ("na", 3.6, 3.7), ("bio", 3.7, 4)]
+    r = pl.sincronizar(blocos, ouv, 4.2)
+    assert [x[1] for x in r] == [0.0, 1.5, 3.0, 3.6] and r[-1][2] == 4.2
+    assert pl.sincronizar(blocos, [], 4) is None

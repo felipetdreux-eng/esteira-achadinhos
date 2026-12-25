@@ -13,7 +13,8 @@ Só garimpar se aprovados-não-postados < 12.
 ## Aprendizado de 22/12
 - Dá pra garimpar também pelo Chrome do Mac (extensão), sem captcha.
 - Buscar por relevância (sem ?sort=9): vem mais foto de uso. Montar uma página com as miniaturas e escolher pelo olho: só fotos de uso, sem texto, medida ou inglês por cima.
-- O que deu mais view (perfil @achadinhos.shein.do.dia): cabelo (136, 134, 108). Priorizar cabelo.
+- Medido em 25/12 (81 vídeos): casa 9 views por vídeo, beleza/moda 7,5. Cabelo não é garantia: misturar metade casa/cozinha, metade beleza. Mais vistos: tiara preta 110, capinha de escova de dente 104, escova de frestas 59, forro de gaveta 57, tesoura 5 lâminas 49 (objeto curioso, com uso óbvio).
+- Teste A/B de formato desde 25/12: campo `formato` em fila/resultados.json (A antigo, B legenda falada). Comparar views por vídeo em 28/12.
 
 ## Meta do Felipe (22/12): no mínimo 15 posts por dia
 - Metade dos produtos garimpados passa na Qualidade (11 de 22), então são precisos uns 30 produtos por dia.

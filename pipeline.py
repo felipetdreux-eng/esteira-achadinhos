@@ -11,6 +11,7 @@ Uso:
 import argparse
 import base64
 import datetime as dt
+import hashlib
 import json
 import shutil
 import os
@@ -113,7 +114,8 @@ def narracao(sec):
     partes = [HOOK_PREFIX, sec.get("GANCHO", ""),
               sem_preco(sec.get("PROVA/BENEFÍCIO", "")), sem_preco(fecho),
               "" if "segue" in fecho.lower() else CTA_FALA]
-    return " ".join(p.strip() for p in partes if p.strip())
+    # cada parte termina com pontuação: a voz respira e a legenda não emenda o gancho no benefício
+    return " ".join(p.strip() if p.strip()[-1] in ".!?" else p.strip() + "." for p in partes if p.strip())
 
 
 # ---------------- Chaves do Gemini (varias contas = varias cotas) ----------------
@@ -640,6 +642,224 @@ def montar_video(titulo, linhas_tela, audio, fotos, destino, tmp):
          "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino)])
 
 
+# ---------------- Formato B: legenda falada (teste A/B, 25/12) ----------------
+# Metade dos vídeos sai no formato novo, sempre a mesma metade (pelo id), pra comparar as views.
+# Imagem firme (regra do Felipe): o ritmo vem de cortes mais curtos e da legenda que acompanha a voz.
+FORMATO_B = float(os.getenv("FORMATO_B", "0.5"))
+FONTE_B = Path(__file__).with_name("fontes") / "Poppins-Bold.ttf"
+
+
+def formato_do(id_):
+    h = int(hashlib.md5(str(id_).encode()).hexdigest()[:8], 16) / 0xFFFFFFFF
+    return "B" if h < FORMATO_B else "A"
+
+
+def pausas(arq, dur):
+    """Pausas da voz [(início, fim)], pra legenda parar junto com ela."""
+    out = subprocess.run(["ffmpeg", "-i", str(arq), "-af", "silencedetect=noise=-35dB:d=0.18",
+                          "-f", "null", "-"], capture_output=True, text=True).stderr
+    ini = [max(0.0, float(x)) for x in re.findall(r"silence_start: (-?[\d.]+)", out)]
+    fim = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", out)]
+    return list(zip(ini, fim + [dur] * (len(ini) - len(fim))))
+
+
+def blocos_legenda(texto, dur, silencios=(), max_letras=17):
+    """Corta a fala em blocos de até 3 palavras e divide o tempo falado (sem as pausas) pelo
+    tamanho de cada um. Fim de frase gruda na pausa mais próxima. Devolve [(bloco, início, fim)]."""
+    blocos, atual = [], []
+    for p in texto.split():
+        if atual and (len(atual) == 3 or len(" ".join(atual + [p])) > max_letras):
+            blocos.append(" ".join(atual))
+            atual = []
+        atual.append(p)
+        if p[-1] in ".!?:,;":
+            blocos.append(" ".join(atual))
+            atual = []
+    if atual:
+        blocos.append(" ".join(atual))
+    if not blocos:
+        return []
+
+    sil = [(a, b) for a, b in silencios if b > a]
+
+    def falado(t):  # quanto de voz já passou até o instante t
+        return t - sum(max(0.0, min(b, t) - a) for a, b in sil if a < t)
+
+    def relogio(v):  # instante em que a voz acumulada chega em v
+        t = v
+        for a, b in sil:
+            if t > a:
+                t += b - a
+        return min(t, dur)
+
+    pesos = [len(re.sub(r"[^\w]", "", b)) + 1 for b in blocos]
+    total, voz = sum(pesos), falado(dur)
+    marcas, ac = [0.0], 0
+    for w in pesos:
+        ac += w
+        marcas.append(relogio(voz * ac / total))
+    # âncoras: fim de frase gruda na pausa mais próxima (até 1,2 s) e o miolo se ajusta entre elas
+    ancoras = {0: 0.0, len(blocos): dur}
+    for n, b in enumerate(blocos[:-1], 1):
+        if b[-1] not in ".!?":
+            continue
+        perto = [(abs(y - marcas[n]), y) for x, y in sil if abs(y - marcas[n]) < 1.2]
+        if perto and min(perto)[1] > max(ancoras[q] for q in ancoras if q < n) + 0.3:
+            ancoras[n] = min(perto)[1]
+    pontos = sorted(ancoras)
+    for a, b in zip(pontos, pontos[1:]):
+        v0, v1 = falado(ancoras[a]), falado(ancoras[b])
+        soma, ac = sum(pesos[a:b]), 0
+        marcas[a] = ancoras[a]
+        for n in range(a, b - 1):
+            ac += pesos[n]
+            marcas[n + 1] = relogio(v0 + (v1 - v0) * ac / soma)
+    marcas[len(blocos)] = dur
+    return [(b.rstrip(".,;:"), marcas[n], marcas[n + 1]) for n, b in enumerate(blocos)]
+
+
+_whisper = []
+
+
+def palavras_ouvidas(arq):
+    """[(palavra, início, fim)] ouvidas pelo Whisper no próprio áudio. Vazio se ele não estiver aqui."""
+    try:
+        if not _whisper:
+            from faster_whisper import WhisperModel
+            _whisper.append(WhisperModel(os.getenv("WHISPER", "base"), device="cpu", compute_type="int8"))
+        seg, _ = _whisper[0].transcribe(str(arq), language="pt", word_timestamps=True)
+        return [(w.word.strip(), w.start, w.end) for s in seg for w in s.words]
+    except Exception as e:  # noqa: BLE001  (sem Whisper a legenda usa a estimativa)
+        log("  legenda sem Whisper:", type(e).__name__, str(e)[:120])
+        return []
+
+
+def _so_letras(p):
+    p = unicodedata.normalize("NFKD", p.lower()).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]", "", p)
+
+
+def sincronizar(blocos, ouvidas, dur):
+    """Acerta o começo de cada bloco pelo que foi ouvido. O texto continua o do roteiro (o Whisper
+    erra grafia). Casou menos da metade das palavras: devolve None e fica a estimativa."""
+    import difflib
+    roteiro = [(_so_letras(p), n) for n, b in enumerate(blocos) for p in b[0].split()]
+    a, b = [p for p, _ in roteiro], [_so_letras(w[0]) for w in ouvidas]
+    tempo, casou = {}, 0
+    for i, j, tam in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for q in range(tam):
+            tempo[i + q] = ouvidas[j + q][1]
+            casou += 1
+    if not a or casou < len(a) / 2:
+        return None
+    # palavra não casada: interpola entre as vizinhas
+    pts = sorted(tempo.items())
+    pts = ([(0, 0.0)] if pts[0][0] else []) + pts + [(len(a), dur)]
+    for (i0, t0), (i1, t1) in zip(pts, pts[1:]):
+        for i in range(i0, i1):
+            tempo.setdefault(i, t0 + (t1 - t0) * (i - i0) / (i1 - i0))
+    inicio = {}
+    for i, (_, n) in enumerate(roteiro):
+        inicio.setdefault(n, tempo[i])
+    ini = [0.0]
+    for n in range(1, len(blocos)):
+        ini.append(max(ini[-1] + 0.05, inicio.get(n, ini[-1] + 0.05)))
+    fim = ini[1:] + [max(dur, ini[-1] + 0.05)]
+    return [(b[0], x, y) for b, x, y in zip(blocos, ini, fim)]
+
+
+def still_cheio(foto, destino):
+    """Foto quase na tela toda (corta no máximo as bordas), com o fundo desfocado só no resto."""
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(foto), "-filter_complex",
+         f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+         f"boxblur=30:2,eq=brightness=-0.18[bg];"
+         f"[b]scale={W}:1350:force_original_aspect_ratio=increase,crop={W}:'min(ih,1500)'[fg];"
+         f"[bg][fg]overlay=0:(H-h)/2,scale={2 * W}:{2 * H}",
+         "-frames:v", "1", str(destino)])
+
+
+def montar_video_b(gancho, fala, audio, fotos, destino, tmp):
+    bruto = duracao(audio)
+    sil = pausas(audio, bruto)
+    # silêncio do fim do áudio não conta como fala
+    voz = sil[-1][0] if sil and sil[-1][1] >= bruto - 0.05 and sil[-1][0] > bruto * 0.6 else bruto
+    dur = voz + 0.4  # sem sobra parada no fim: o vídeo recomeça logo
+    stills = []
+    for i, f in enumerate(fotos):
+        st = tmp / f"bstill{i}.png"
+        still_cheio(f, st)
+        stills.append(st)
+    # cortes de ~1,7 s; faltou foto, entra close firme das mesmas fotos
+    quer = max(4, round(dur / 1.7))
+    reais, j = list(stills), 0
+    while len(stills) < quer and j < 2 * len(reais):
+        c = tmp / f"bclose{j}.png"
+        yy = (0.3, 0.65)[j // len(reais)]
+        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(reais[j % len(reais)]), "-vf",
+             f"crop=iw/1.4:ih/1.4:(iw-iw/1.4)/2:(ih-ih/1.4)*{yy},scale={2 * W}:{2 * H}",
+             "-frames:v", "1", str(c)])
+        stills.append(c)
+        j += 1
+    n = min(quer, len(stills))
+    primeira = 1.0
+    duracoes = [primeira] + [(dur - primeira) / (n - 1)] * (n - 1) if n > 1 else [dur]
+    lista = tmp / "blista.txt"
+    linhas, acum, usados = [], 0.0, 0
+    for i in range(n):
+        acum += duracoes[i]
+        q = round(acum * 30) - usados  # soma em quadros inteiros: não acumula atraso
+        usados += q
+        c = tmp / f"bclipe{i}.mp4"
+        clipe_foto(stills[i], q / 30, c)
+        linhas.append(f"file '{c}'")
+    lista.write_text("\n".join(linhas), encoding="utf-8")
+    base = tmp / "bbase.mp4"
+    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lista),
+         "-c", "copy", str(base)])
+
+    filtros, atual, k = [], "0:v", 0
+
+    def escreve(partes, tam, y0, estilo, ini, fim):
+        nonlocal atual, k
+        for m, parte in enumerate(partes):
+            tf = tmp / f"btxt_{k}.txt"
+            tf.write_text(parte, encoding="utf-8")
+            filtros.append(f"[{atual}]drawtext=fontfile={FONTE_B}:textfile={tf}:fontsize={tam}:{estilo}:"
+                           f"x=(w-text_w)/2:y={y0 + m * int(tam * 1.45)}:y_align=font:"
+                           f"enable='gte(t,{ini:.2f})*lt(t,{fim:.2f})'[b{k}]")
+            atual = f"b{k}"
+            k += 1
+
+    amarelo = "fontcolor=black:box=1:boxcolor=0xFFE14D:boxborderw=16"
+    contorno = "fontcolor={}:borderw=9:bordercolor=black"
+    fim_gancho = min(2.8, dur * 0.25)
+    escreve(textwrap.wrap(gancho.strip().rstrip("."), 18), 88, 260, amarelo, 0, fim_gancho)
+    blocos = blocos_legenda(fala, voz, [x for x in sil if x[1] < voz])
+    certos = sincronizar(blocos, palavras_ouvidas(audio), voz)
+    log("  legenda:", "sincronizada pela voz" if certos else "tempo estimado")
+    for m, (b, ini, fim) in enumerate(certos or blocos):
+        if fim <= fim_gancho:
+            continue  # o gancho já está escrito no alto
+        cor = "0xFFE14D" if m % 2 else "white"
+        ult = min(fim, dur)
+        escreve(textwrap.wrap(b, 18), 96, 1340, contorno.format(cor), max(ini, fim_gancho), ult)
+    escreve([CTA_TELA], 70, 260, amarelo, max(fim_gancho, dur - 2.6), dur + 1)
+    filtros[-1] = filtros[-1].rsplit("[", 1)[0] + "[vout]"
+
+    a = "aformat=sample_rates=44100:channel_layouts=stereo"
+    au = [f"[1:a]{a},apad=pad_dur=1.2,asplit=2[voz][sc]",
+          f"[2:a]{a},volume=0.16[mus]",
+          "[mus][sc]sidechaincompress=threshold=0.04:ratio=10:attack=15:release=350[musd]",
+          f"[3:a]{a}[wd0]",
+          "[voz][musd][wd0]amix=inputs=3:normalize=0:duration=longest,alimiter=limit=0.95[aout]"]
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(base), "-i", str(audio),
+         "-stream_loop", "-1", "-i", str(SONS / "trilha.m4a"), "-i", str(SONS / "whoosh.wav"),
+         "-filter_complex", ";".join(filtros + au), "-map", "[vout]", "-map", "[aout]",
+         "-t", f"{dur:.2f}", "-r", "30", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+         "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino)])
+
+
+
 def quadro(video, t, destino):
     run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v",
          "1", "-vf", "scale=540:-2", str(destino)])
@@ -668,7 +888,7 @@ def checar_regras(sec, video, audio):
     return probs
 
 
-def revisar_ia(titulo, sec, texto, frames):
+def revisar_ia(titulo, sec, texto, frames, formato="A"):
     """Agente de Qualidade: o Gemini lê a régua e olha quadros do vídeo."""
     if not _chaves() and not os.getenv("OPENROUTER_API_KEY"):
         return None
@@ -680,7 +900,10 @@ def revisar_ia(titulo, sec, texto, frames):
         "segundos, então o primeiro quadro ainda ser a primeira foto no começo é normal; só reclame "
         "de foto repetida se a mesma foto aparecer em quadros que deveriam ser fotos diferentes.\n\n"
         f"RÉGUA:\n{REGUA.read_text(encoding='utf-8')}\n\n"
-        f"PRODUTO: {titulo}\nNARRAÇÃO FALADA: {texto}\nTEXTO NA TELA: {sec.get('_tela')}\n"
+        f"PRODUTO: {titulo}\nNARRAÇÃO FALADA: {texto}\n"
+        + (f"TEXTO NA TELA: {sec.get('_tela')}\n" if formato == "A" else
+           "TEXTO NA TELA: gancho no alto, depois legenda da fala em blocos curtos e, no fim, "
+           f"'{CTA_TELA}'. Bloco curto da fala (até 3 palavras) é o formato, não é texto cortado.\n") +
         f"ROTEIRO: {json.dumps(roteiro, ensure_ascii=False)}\n\n"
         "Responda só com JSON neste formato: {\"nota\": número de 0 a 10, "
         "\"produto_visivel_no_inicio\": true ou false, \"eliminatorios\": [itens violados, vazia "
@@ -766,13 +989,21 @@ def processar(p, tmp, fake_tts=False):
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
          str(audio)])
     garantir_palavra_chave(titulo, sec)
-    montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
+    formato = p.get("formato") or formato_do(p.get("id") or titulo)
+    if formato == "B":
+        try:
+            montar_video_b(sec.get("GANCHO") or titulo, texto, wav, fotos, video, tmp)
+        except subprocess.CalledProcessError as e:  # formato novo quebrou: sai no antigo, não perde o vídeo
+            log("  formato B falhou, usando o A:", e)
+            formato = "A"
+    if formato == "A":
+        montar_video(titulo, sec["_tela"], wav, fotos, video, tmp)
 
     probs = checar_regras(sec, video, wav)
     d = duracao(video)
     frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, min(3.6, d * 0.4), d / 2))]
-    ia = None if fake_tts else revisar_ia(titulo, sec, texto, frames)
-    r = {"etapa": "Revisão Felipe", "fotos": len(fotos)}
+    ia = None if fake_tts else revisar_ia(titulo, sec, texto, frames, formato)
+    r = {"etapa": "Revisão Felipe", "fotos": len(fotos), "formato": formato}
     if ia:
         r["nota"] = ia.get("nota")
         r["gancho_tipo"] = ia.get("gancho_tipo")

@@ -78,6 +78,12 @@ jobs:
       - name: Instalar ffmpeg e fonte
         run: (command -v ffmpeg >/dev/null && fc-list | grep -qi dejavu) || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core)
       - run: pip install -q requests numpy pillow piper-tts
+      - run: pip install -q faster-whisper || true  # tempo das palavras na legenda; sem ele usa estimativa
+      - name: Modelo do Whisper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: faster-whisper-base
       - name: Voz reserva (Piper pt-BR)
         uses: actions/cache@v4
         with:
