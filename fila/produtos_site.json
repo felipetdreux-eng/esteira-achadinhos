@@ -81,6 +81,15 @@
   "semana": true
  },
  {
+  "id": "4e80a1e6-3d1e-40b3-8de3-cd6d5224ec3e",
+  "titulo": "Prateleira ajustável pra debaixo da pia",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/03/a9/1772508918f45ec831aa36146493c703616b2fac8a.webp",
+  "link": "https://br.shein.com/1pc-Set-Under-Sink-Organizer-Rack-With-Adjustable-Extension-Can-Avoid-Pipes-Create-Tidy-And-Organized-Kitchen-Storage-Installation-Video-Available-On-Homepage-p-416390322.html",
+  "data": "2026-12-25",
+  "semana": true
+ },
+ {
   "id": "4049e0af-9c28-4da0-aa2a-0f158bdf8ecb",
   "titulo": "Porta-temperos giratório com 9 potes de vidro",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/05/01/8d/17144998477a32adfe0e67f478e91874ab4d304f28.webp",
   "link": "https://br.shein.com/Travel-Toothbrush-Case-p-34756093.html",
   "data": "2026-12-24",
-  "semana": true
+  "semana": false
  },
  {
   "id": "9c73107e-66d3-45e1-a5e5-e3f49084083b",
