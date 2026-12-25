@@ -2117,16 +2117,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/chaveiro-de-bolsa-coracao-com-laco.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/chaveiro-de-bolsa-coracao-com-laco.mp4"
   },
-  "365cc141-81bf-4bf2-bb43-e9840c9db00b": {
-    "etapa": "Reprovado",
-    "fotos": 4,
-    "nota": 5,
-    "gancho_tipo": "resultado",
-    "obs": "Falta demonstração real do produto em tecidos com pelos.; Imagens com aspecto de catálogo e pouca variedade visual. | Gancho sugerido: Veja como você tira pelos do sofá em segundos.",
-    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/rolo-tira-pelos-pra-roupa-e-sofa.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/rolo-tira-pelos-pra-roupa-e-sofa.mp4"
-  },
   "b49a36ba-5c05-43c7-8cd5-625f93b64038": {
     "etapa": "Reprovado",
     "fotos": 2,
@@ -2144,5 +2134,71 @@
   "408d73b6-e1c3-40fd-9eb3-ea9bbc3de3f9": {
     "etapa": "Reprovado",
     "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "d6e16dc1-9c52-4224-be27-686632a80e41": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "eace7f26-f429-4b2e-8c5b-4b8fe9bf0608": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "A terceira foto repete o mesmo ângulo e imagem da primeira foto do vídeo. | Gancho sugerido: Esconda o vaso feio com esse cachepô trançado.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085458-t0/kit-2-cachepos-trancados-marrons.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085458-t0/kit-2-cachepos-trancados-marrons.mp4"
+  },
+  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto sendo utilizado de fato, como guardando cartões ou sendo retirado da bolsa. | Gancho sugerido: Ache seu porta-cartões na bolsa cheia em 3 segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085559-t1/porta-cartoes-de-lacinho-com-pompom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085559-t1/porta-cartoes-de-lacinho-com-pompom.mp4"
+  },
+  "7392a6b0-b61d-46de-96fb-bcd72ff5c3cb": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Falta mostrar o produto sendo usado na prática.; Fotos estáticas reduzem a pontuação de demonstração. | Gancho sugerido: Veja como organizar a limpeza da casa com você usando cores",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085559-t1/kit-10-panos-de-microfibra-coloridos.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085559-t1/kit-10-panos-de-microfibra-coloridos.mp4"
+  },
+  "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Uso de fotos estáticas de catálogo em vez de demonstração real em vídeo. | Gancho sugerido: Cansada de carteira gigante que não cabe na bolsa?",
+    "gancho_usado": "Cansada de carteira gigante que não cabe na bolsa?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085500-t2/carteira-feminina-compacta-com-porta-moedas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085500-t2/carteira-feminina-compacta-com-porta-moedas.mp4"
+  },
+  "a55b2607-2a45-4ad7-87b2-5b4c92d21748": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Reutilização de ângulo visual semelhante nos quadros 1 e 3.; O gancho poderia focar mais diretamente em uma dor ou facilidade. | Gancho sugerido: Veja como facilitar o corte e servir seu churrasco",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085225-t3/tabua-de-corte-de-bambu-30x20-cm.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085225-t3/tabua-de-corte-de-bambu-30x20-cm.mp4"
+  },
+  "d143ef99-f36b-4cc7-bb1c-0a76e4feca28": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
+  },
+  "c7e759fd-d579-48ac-9466-c6c78b562377": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "As imagens 2 e 3 utilizam praticamente a mesma foto de fundo, apenas com uma pequena alteracao na colher preta.; Faltam mais variacoes de fotos mostrando o produto em uso real para enriquecer a demonstracao.; O gancho peca por ser um pouco longo e focar na instrucao em vez de gerar curiosidade ou dor imediata. | Gancho sugerido: Pese os ingredientes direto na colher sem sujar nada",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085544-t5/colher-balanca-digital-de-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085544-t5/colher-balanca-digital-de-cozinha.mp4"
   }
 }
