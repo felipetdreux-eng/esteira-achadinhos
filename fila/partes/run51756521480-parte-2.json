@@ -1,0 +1,22 @@
+{
+  "0fd12a12-58da-4e61-98de-03f53fae599e": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou mostrar o produto sendo usado em uma bolsa real.; Fotos de catálogo repetitivas e sem variação de uso. | Gancho sugerido: Mude o visual da sua bolsa básica em 3 segundos",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/chaveiro-de-bolsa-coracao-com-laco.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/chaveiro-de-bolsa-coracao-com-laco.mp4"
+  },
+  "365cc141-81bf-4bf2-bb43-e9840c9db00b": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto em tecidos com pelos.; Imagens com aspecto de catálogo e pouca variedade visual. | Gancho sugerido: Veja como você tira pelos do sofá em segundos.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/rolo-tira-pelos-pra-roupa-e-sofa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-084656-t2/rolo-tira-pelos-pra-roupa-e-sofa.mp4"
+  }
+}
