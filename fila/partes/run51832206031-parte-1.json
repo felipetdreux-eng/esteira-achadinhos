@@ -1,0 +1,23 @@
+{
+  "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A segunda foto mostra uma cor diferente (bege) da marrom principal.; O fechamento repete imagem usada anteriormente no vídeo. | Gancho sugerido: Cansada de carteira gigante que não cabe na bolsa?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/carteira-feminina-compacta-com-porta-moedas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/carteira-feminina-compacta-com-porta-moedas.mp4"
+  },
+  "053115a3-17aa-458c-811f-b6fb353724c6": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que não foca na dor real ou curiosidade forte.; O primeiro quadro repete a mesma imagem do terceiro quadro. | Gancho sugerido: O truque pra prender o cabelo em 3 segundos.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/kit-4-presilhas-de-gota-com-strass.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-185659-t1/kit-4-presilhas-de-gota-com-strass.mp4"
+  }
+}
