@@ -852,7 +852,8 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/11/23/0e/1763907426ba42e7c9dbfde70297f034e738d8c992.webp",
   "imagens_extras": "https://img.ltwebstatic.com/v4/j/spmp/2025/11/23/4b/17639074265d9f44db865209ae7dc03c16b225ca85.jpg\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/11/23/34/176390742630f93e9ecf46110e87a32747dfb20472.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/11/23/36/1763907426fb90fa45ed08803877b957384efdd7f8.webp",
   "formato": "B",
-  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085559-t1/porta-cartoes-de-lacinho-com-pompom.m4a"
+  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085559-t1/porta-cartoes-de-lacinho-com-pompom.m4a",
+  "refeito": 3
  },
  {
   "id": "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d",
@@ -863,7 +864,8 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/03/f2/17462745155289fdb50e19d2e4cf849f2eb4cd505e.jpg",
   "imagens_extras": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/03/45/1746274504f8d93cec8ede25f911867788a2a33ff3.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/05/03/cd/174627449021843b838b3e443d60538368cb45f8ec.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/05/03/e5/1746274504b8f4fe00f5f2dae3d1010e13c8ad779f.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/05/03/0f/1746274661ac6ba9f63d5b478511ce053b69784cf1.webp",
   "formato": "B",
-  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085500-t2/carteira-feminina-compacta-com-porta-moedas.m4a"
+  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085500-t2/carteira-feminina-compacta-com-porta-moedas.m4a",
+  "refeito": 3
  },
  {
   "id": "0fd12a12-58da-4e61-98de-03f53fae599e",
@@ -1037,7 +1039,8 @@
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2023/11/24/a5/17008135116a59c72f00c3e3fc7ff859bf5f999045.jpg",
   "imagens_extras": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/25/40/1787650006e45b6828d2e68da5d5435ac5e647dde9.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2026/08/25/ce/1787650257b7191278eb2ebb76fc223ffbd8f4f738.webp\nhttps://img.ltwebstatic.com/images3_spmp/2023/11/24/2f/17008135104e326cc159764ff52f861bf07c425291.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2026/08/25/32/178765057888fe46e1e632f43655defd9aa1ad05c0.webp",
   "formato": "B",
-  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163251-t0/kit-6-elasticos-espirais-degrade.m4a"
+  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163251-t0/kit-6-elasticos-espirais-degrade.m4a",
+  "refeito": 3
  },
  {
   "id": "2a276bc3-2a61-4b28-8e6b-3110ee66bee6",
@@ -1090,7 +1093,8 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/07/19/46/17529342447c3e12dd0cea22a6f24cfb29b0daf504_square.jpg",
   "imagens_extras": "https://img.ltwebstatic.com/v4/j/spmp/2025/07/19/09/1752934324fc4be714ea89f54f2100ab1242f450ba.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/07/19/51/1752934336197d4345d0ecce8543f9640a489ddad1.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2025/07/19/a8/175293425509561f8fc58a491575330f326b1ef8a7.webp",
   "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/colar-de-perolas-de-duas-voltas.m4a",
-  "formato": "A"
+  "formato": "A",
+  "refeito": 3
  },
  {
   "id": "7b36fabc-adc1-48d1-a638-220b7e97368a",
@@ -1119,7 +1123,8 @@
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/03/13/f2/1710342031d055667e06ab68e544437bed70580b07_square.jpg",
   "imagens_extras": "https://img.ltwebstatic.com/images3_spmp/2024/03/13/fc/17103420305adbc030c916e2e859902c8a2de5d79e.webp\nhttps://img.ltwebstatic.com/images3_spmp/2024/03/13/f2/1710342031b74753e6808c7d47e599fde2255ce6b3.webp\nhttps://img.ltwebstatic.com/images3_spmp/2024/03/13/fc/1710342030c96d6fdbfd61f86dc07a4c7644478ac9.webp",
   "formato": "B",
-  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163510-t2/porta-temperos-magnetico-de-geladeira-6-potes.m4a"
+  "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-163510-t2/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+  "refeito": 3
  },
  {
   "id": "c7673ffe-c1b2-43ca-9523-0b404313d4a0",
@@ -1168,6 +1173,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/10/96/17810809319398f967907271aef361492458d0ccb9.webp",
   "imagens_extras": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/10/6c/1781080810a367ffe2758aa0107d521a1b035d91a6.jpg\nhttps://img.ltwebstatic.com/v4/j/spmp/2026/06/10/05/17810808217f7c09d0e6b974b54db24e2199bcda11.webp\nhttps://img.ltwebstatic.com/v4/j/spmp/2026/06/10/0c/1781080844aa166300af66b54d3ed9dba790507ff6.webp",
   "audio_pronto": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-165741/kit-4-presilhas-de-gota-com-strass.m4a",
-  "formato": "A"
+  "formato": "A",
+  "refeito": 3
  }
 ]
