@@ -2234,5 +2234,132 @@
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-090817-t4/rolo-tira-pelos-pra-roupa-e-sofa.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-090817-t4/rolo-tira-pelos-pra-roupa-e-sofa.mp4"
+  },
+  "f60b7ac5-b506-463f-ba7c-3047208e7015": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A imagem 1 e a imagem 3 usam fotos muito parecidas.; Faltou mais variedade de ângulos no uso. | Gancho sugerido: O truque pra prender o cabelo em 3 segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/presilha-de-flor-de-cristal-pra-penteado.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/presilha-de-flor-de-cristal-pra-penteado.mp4"
+  },
+  "020280f8-ab41-43bc-a0b4-4a6023f3922c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado no corpo.; A terceira imagem repete o enquadramento muito próximo da primeira. | Gancho sugerido: Cansada de cavar a bolsa pra achar a chave?",
+    "gancho_usado": "Cansada de cavar a bolsa pra achar a chave?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/bolsa-transversal-ondulada-com-4-ziperes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162302-t0/bolsa-transversal-ondulada-com-4-ziperes.mp4"
+  },
+  "02280cab-6050-4f34-998e-7f3622e73e87": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "O gancho inicial é descritivo e poderia ser mais chamativo para gerar curiosidade. | Gancho sugerido: Como prender cabelo pesado com um só grampo?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162256-t1/kit-3-grampos-franceses-em-u-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162256-t1/kit-3-grampos-franceses-em-u-pra-coque.mp4"
+  },
+  "584e1cba-a2d2-4379-b441-009f5a9d5669": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "As duas primeiras imagens são exatamente iguais, repetindo a foto no início e em 3,6s.; Faltam mais fotos variadas mostrando o produto em uso para atingir a nota máxima em demonstração.; O gancho foca em adjetivo genérico em vez de um benefício ou curiosidade mais forte. | Gancho sugerido: O óculos que deixa qualquer look estiloso",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "O óculos estilo Y2K que levanta qualquer look.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162256-t1/oculos-feminino-fininho-estilo-y2k.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162256-t1/oculos-feminino-fininho-estilo-y2k.mp4"
+  },
+  "c7673ffe-c1b2-43ca-9523-0b404313d4a0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho um pouco descritivo e longo demais.; Faltou mostrar mais ângulos de uso dinâmicos. | Gancho sugerido: Cansada de ficar com cheiro de alho na mão?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162256-t1/moedor-de-alho-manual-com-cortador.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162256-t1/moedor-de-alho-manual-com-cortador.mp4"
+  },
+  "5e7a2714-8bc6-48af-9368-bba988ac22f0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "As duas primeiras fotos são praticamente iguais, mudando apenas a roupa da modelo; Poderia ter mais variedade de cenas mostrando o uso em outros tipos de cabelo | Gancho sugerido: Prenda o coque em segundos com esse palito",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/palito-de-cabelo-em-u-de-madeira-com-gatinho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/palito-de-cabelo-em-u-de-madeira-com-gatinho.mp4"
+  },
+  "d57f410d-d3d0-4e5e-a9a1-6d59485c4157": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou mostrar mais variações de uso.; O gancho poderia ser mais focado em curiosidade. | Gancho sugerido: O colar de bolinhas 18K que não sai do pescoço",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/colar-de-bolinhas-em-aco-banhado-a-ouro-18k.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/colar-de-bolinhas-em-aco-banhado-a-ouro-18k.mp4"
+  },
+  "f1262f23-8617-4d79-aa8f-890c3e83aa89": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do uso, apenas fotos estáticas.; Ritmo lento, sem troca dinâmica de imagens.; Falta de música de fundo e efeito sonoro no gancho. | Gancho sugerido: Cansada de ver sua pia cheia de bagunça?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "gancho_usado": "Como deixar sua pia livre de bagunça num instante",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/organizador-de-pia-com-porta-detergente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162613-t2/organizador-de-pia-com-porta-detergente.mp4"
+  },
+  "8a0252da-1bab-4ed2-b9a9-3e18b4ab52a8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "nota": 8,
+    "gancho_tipo": "outro",
+    "obs": "O gancho foca na descrição do produto em vez de um problema real ou resultado imediato. | Gancho sugerido: O truque pra prender o coque sem soltar.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/garra-de-cabelo-grande-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/garra-de-cabelo-grande-pra-coque.mp4"
+  },
+  "145c3fe1-ad0e-46d0-9dc1-aa2b08ed1bb4": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho poderia ser um pouco mais dinâmico para gerar mais curiosidade imediata. | Gancho sugerido: Use este colar de duas voltas sem marcar",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/colar-de-perolas-de-duas-voltas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/colar-de-perolas-de-duas-voltas.mp4"
+  },
+  "b9fa5cee-d647-4b54-8127-809776e07e00": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "A segunda imagem mostra potes de tempero e não shampoo, gerando desconexão com o produto.; Falta demonstração real do produto sendo instalado, usando apenas imagens estáticas de catálogo.; Menos de 4 fotos diferentes utilizadas na demonstração. | Gancho sugerido: Chega de shampoo espalhado pelo chão do banheiro!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "gancho_usado": "Cansada de shampoo espalhado pelo chão do banheiro?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/kit-2-prateleiras-adesivas-pra-banheiro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162620-t3/kit-2-prateleiras-adesivas-pra-banheiro.mp4"
+  },
+  "7b36fabc-adc1-48d1-a638-220b7e97368a": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "nota": 6.5,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto repete exatamente a mesma imagem do primeiro segundo.; Faltou variedade de imagens demonstrando mais ângulos ou uso.; O fechamento pediu para seguir mas faltou reforçar o achado do dia. | Gancho sugerido: Esses três brincos de pérola salvam qualquer look!",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "gancho_usado": "Esses três brincos de pérola salvam qualquer look!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162757-t4/kit-3-pares-de-brincos-de-perola.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162757-t4/kit-3-pares-de-brincos-de-perola.mp4"
+  },
+  "2a276bc3-2a61-4b28-8e6b-3110ee66bee6": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira e a terceira imagem são repetidas.; Faltam mais fotos diferentes mostrando o interior ou uso real da bolsa. | Gancho sugerido: O truque pra destacar seu look com essa mini bolsa",
+    "gancho_usado": "Essa mini bolsa é o truque pra destacar seu look.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/mini-bolsa-com-corrente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/mini-bolsa-com-corrente.mp4"
   }
 }
