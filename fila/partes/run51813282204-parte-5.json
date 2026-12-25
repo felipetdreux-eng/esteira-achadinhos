@@ -1,0 +1,22 @@
+{
+  "2a276bc3-2a61-4b28-8e6b-3110ee66bee6": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "A primeira e a terceira imagem são repetidas.; Faltam mais fotos diferentes mostrando o interior ou uso real da bolsa. | Gancho sugerido: O truque pra destacar seu look com essa mini bolsa",
+    "gancho_usado": "Essa mini bolsa é o truque pra destacar seu look.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/mini-bolsa-com-corrente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/mini-bolsa-com-corrente.mp4"
+  },
+  "de7fa0c6-3872-4ebb-b91d-2a87cc3834f2": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Faltam fotos mostrando a pulseira no braço.; O gancho é descritivo e fraco, não cria curiosidade.; Falta variedade maior de ângulos do produto. | Gancho sugerido: Olha que linda essa pulseira de berloques do mar!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/pulseira-de-berloques-tema-mar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-162319-t5/pulseira-de-berloques-tema-mar.mp4"
+  }
+}
