@@ -20,3 +20,5 @@ Só garimpar se aprovados-não-postados < 12.
 - Metade dos produtos garimpados passa na Qualidade (11 de 22), então são precisos uns 30 produtos por dia.
 - Esta regra vale no lugar do limite antigo de 12: garimpar se houver menos de 20 vídeos prontos, uns 14 produtos por rodada, 3 rodadas por dia.
 - Em toda conferência, contar os posts das últimas 24h. Se der menos de 15, achar a causa e avisar.
+- 25/12: a voz do Gemini lia a instrução de estilo em voz alta em 45 de 102 posts. Agora o pipeline ouve tudo (Whisper), corta e confere com o roteiro. Em toda checagem, olhar no log da Esteira as linhas "voz confere com o roteiro".
+- Só garimpar produto com 4+ fotos boas e diferentes, da MESMA cor da foto principal, com o produto grande e pelo menos 1 em uso. Foto única ou cor misturada reprova.
