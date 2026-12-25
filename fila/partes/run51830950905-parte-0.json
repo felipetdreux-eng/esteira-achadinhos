@@ -1,0 +1,34 @@
+{
+  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltam mais fotos diferentes demonstrando o uso real na bolsa.; O gancho poderia ser mais específico sobre a dificuldade de achar itens na bolsa. | Gancho sugerido: Nunca mais sofra pra achar seus cartões na bolsa",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184525-t0/porta-cartoes-de-lacinho-com-pompom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184525-t0/porta-cartoes-de-lacinho-com-pompom.mp4"
+  },
+  "8a0252da-1bab-4ed2-b9a9-3e18b4ab52a8": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "A quarta imagem repete um visual muito similar ao início. | Gancho sugerido: Garra grande que não deixa o coque cair",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184525-t0/garra-de-cabelo-grande-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184525-t0/garra-de-cabelo-grande-pra-coque.mp4"
+  },
+  "fe44c657-a70b-4af9-8589-2707fd767ec8": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "A imagem 1 e a imagem 3 usam exatamente a mesma foto de fundo.; Faltam mais fotos diferentes e de uso real do produto.; Falta o pedido para seguir a página no final do vídeo. | Gancho sugerido: Deixe sua bancada livre em segundos",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184525-t0/porta-temperos-magnetico-de-geladeira-6-potes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-184525-t0/porta-temperos-magnetico-de-geladeira-6-potes.mp4"
+  }
+}
