@@ -1,0 +1,25 @@
+{
+  "f640a63f-485a-4acd-ab29-fa1af217ec71": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 8.0,
+    "gancho_tipo": "problema",
+    "obs": "A segunda imagem mostra praticamente a mesma cena da primeira, apenas com a carteira aberta.; Faltou mostrar o produto sendo usado dentro de uma bolsa real. | Gancho sugerido: Ache o porta-cartões na bolsa em um segundo",
+    "gancho_usado": "Ache o porta-cartões na bolsa num segundo",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183653-t0/porta-cartoes-de-lacinho-com-pompom.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183653-t0/porta-cartoes-de-lacinho-com-pompom.mp4"
+  },
+  "020280f8-ab41-43bc-a0b4-4a6023f3922c": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Falta demonstração real do produto sendo usado ou aberto.; A terceira foto repete exatamente a primeira imagem do vídeo.; Faltou o pedido para seguir a página por ter mais achados. | Gancho sugerido: Cansada de perder as coisas na bolsa? Olha isso",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "gancho_usado": "Cansada de cavar sua bolsa? Olha esse achado.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183653-t0/bolsa-transversal-ondulada-com-4-ziperes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-183653-t0/bolsa-transversal-ondulada-com-4-ziperes.mp4"
+  }
+}
