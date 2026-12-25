@@ -844,7 +844,7 @@ def still_cheio(foto, destino):
          f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
          f"boxblur=30:2,eq=brightness=-0.18[bg];"
          f"[b]scale={W}:1350:force_original_aspect_ratio=increase,crop={W}:'min(ih,1500)'[fg];"
-         f"[bg][fg]overlay=0:(H-h)/2,scale={2 * W}:{2 * H}",
+         f"[bg][fg]overlay=0:(H-h)/2+90,scale={2 * W}:{2 * H}",
          "-frames:v", "1", str(destino)])
 
 
@@ -903,7 +903,9 @@ def montar_video_b(gancho, fala, audio, fotos, destino, tmp):
     amarelo = "fontcolor=black:box=1:boxcolor=0xFFE14D:boxborderw=16"
     contorno = "fontcolor={}:borderw=9:bordercolor=black"
     fim_gancho = min(2.8, dur * 0.25)
-    escreve(textwrap.wrap(gancho.strip().rstrip("."), 18), 88, 260, amarelo, 0, fim_gancho)
+    # no alto, por cima do fundo desfocado: não pode tampar o produto no primeiro segundo
+    partes = textwrap.wrap(gancho.strip().rstrip("."), 22)
+    escreve(partes, 74, 150 if len(partes) > 2 else 200, amarelo, 0, fim_gancho)
     blocos = blocos_legenda(fala, voz, [x for x in sil if x[1] < voz])
     certos = sincronizar(blocos, palavras_ouvidas(audio), voz)
     log("  legenda:", "sincronizada pela voz" if certos else "tempo estimado")
@@ -966,8 +968,10 @@ def revisar_ia(titulo, sec, texto, frames, formato="A"):
     pedido = (
         "Você é o agente de Qualidade de uma conta de vídeos de achadinhos. Siga a régua abaixo "
         "à risca e seja exigente: na dúvida, desconte. As imagens são quadros do vídeo: o "
-        "primeiro em 0,3s, o segundo em 3,6s e o terceiro perto da metade (se houver um quarto, é o "
-        "fim, com o pedido pra seguir). A foto troca a cada 2 a 3 "
+        "primeiro em 0,3s, o segundo em 2,3s, o terceiro na metade" +
+        (" e o quarto no fim" if formato == "B" else "") +
+        ". O pedido pra seguir a página está na narração: não diga que falta se ele estiver lá. "
+        "A foto troca a cada 2 a 3 "
         "segundos, então o primeiro quadro ainda ser a primeira foto no começo é normal; só reclame "
         "de foto repetida se a mesma foto aparecer em quadros que deveriam ser fotos diferentes.\n\n"
         f"RÉGUA:\n{REGUA.read_text(encoding='utf-8')}\n\n"
@@ -1077,7 +1081,7 @@ def processar(p, tmp, fake_tts=False):
 
     probs = checar_regras(sec, video, wav)
     d = duracao(video)
-    frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, min(3.6, d * 0.4), d / 2))]
+    frames = [quadro(video, t, tmp / f"q{i}.jpg") for i, t in enumerate((0.3, min(2.3, d * 0.3), d / 2))]
     if formato == "B":  # mostra o fim, onde aparece o pedido pra seguir
         frames.append(quadro(video, d - 1.2, tmp / "q3.jpg"))
     ia = None if fake_tts else revisar_ia(titulo, sec, texto, frames, formato)
