@@ -61,3 +61,15 @@ def test_fala_confere():
 def test_corta_instrucao_no_meio():
     w = _ouvidas("Ache o porta-cartões. Sem sotaque estrangeiro. Testo. Ache o porta-cartões na bolsa")
     assert w[6][2] <= pl.corte_da_instrucao(w) <= w[7][1]
+
+
+def test_acha_inicio_do_roteiro():
+    txt = "O truque pra lavar e cortar com escorredor dobrável. Você consegue lavar, escorrer e cortar"
+    w = _ouvidas("o rápido de vídeo sensu arrobótico " + txt)
+    assert w[5][2] <= pl.inicio_do_roteiro(w, txt) <= w[6][1]
+    assert pl.inicio_do_roteiro(_ouvidas(txt), txt) is None
+
+
+def test_barra_promessa_de_saude():
+    assert pl.SAUDE.search("Acabe com a caspa no banho") and pl.SAUDE.search("estimulam a circulação")
+    assert not pl.SAUDE.search("Procurar a chave na bolsa e segurar o coque")

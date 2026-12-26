@@ -42,8 +42,7 @@ VOICE_STYLE = os.getenv(
     "Leia em português do Brasil, com sotaque carioca natural, voz de homem jovem, "
     "animado e confiante, ritmo rápido de vídeo de achadinhos, sem soar robótico "
     "e sem sotaque estrangeiro. Texto: ")
-PEDIDO_VOZ = ("# COMO FALAR (instrução para você, NÃO leia esta parte em voz alta)\n{estilo}\n\n"
-              "# FALE SOMENTE O TEXTO ABAIXO\n{texto}")
+ESTILO_CURTO = "Diga animado, com sotaque carioca: "  # flash-lite lê instrução longa em voz alta
 FONT = os.getenv("FONT", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
 OUT = Path(os.getenv("OUT_DIR", "saida"))
 REGUA = Path(__file__).with_name("QUALIDADE.md")
@@ -232,7 +231,7 @@ def openrouter_json(texto, imagens=(), timeout=90):
 def tts(texto, destino_wav):
     erro = None
     for model in TTS_MODELS:
-        body = {"contents": [{"parts": [{"text": PEDIDO_VOZ.format(estilo=VOICE_STYLE.replace("Texto:", "").strip(), texto=texto)}]}],
+        body = {"contents": [{"parts": [{"text": (ESTILO_CURTO if "lite" in model else VOICE_STYLE) + texto}]}],
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {
                                          "prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
@@ -804,6 +803,26 @@ def corte_da_instrucao(ouvidas):
     return max(float(ouvidas[i - 1][2]), float(ouvidas[i][1]) - 0.12)
 
 
+def inicio_do_roteiro(ouvidas, texto):
+    """Rede de segurança sem lista de palavras: acha onde a primeira frase do roteiro é falada.
+    Se vier algo antes (3+ palavras), devolve o instante do corte; senão None."""
+    import difflib
+    alvo = [p for p in (_so_letras(x) for x in texto.split()) if p][:7]
+    b = [_so_letras(w[0]) for w in ouvidas]
+    if len(alvo) < 4 or len(b) < 8:
+        return None
+    junto = "".join(alvo)
+    notas = [difflib.SequenceMatcher(None, junto, "".join(b[i:i + len(alvo)]), autojunk=False).ratio()
+             for i in range(min(len(b) - 4, 70))]
+    # repetiu o gancho (gancho, instrução, gancho de novo)? vale a última vez, no ponto que casa melhor
+    fortes = [n for n, x in enumerate(notas) if x >= 0.8]
+    perto = [n for n in fortes if fortes[-1] - n <= len(alvo) // 2] or range(len(notas))
+    i = max(perto, key=lambda n: notas[n])
+    if notas[i] < 0.7 or i < 3:
+        return None
+    return max(float(ouvidas[i - 1][2]), float(ouvidas[i][1]) - 0.12)
+
+
 def fala_confere(ouvidas, texto):
     """Fração das palavras do roteiro que dá pra ouvir (tolera erro de grafia do Whisper)."""
     import difflib
@@ -820,11 +839,13 @@ def limpar_voz(wav, texto):
     for _ in range(3):
         t = corte_da_instrucao(ouvidas)
         if t is None:
+            t = inicio_do_roteiro(ouvidas, texto)
+        if t is None:
             break
         # corta na pausa de verdade mais próxima, pra não comer a primeira sílaba
         perto = [y - 0.06 for _x, y in pausas(wav, duracao(wav)) if abs(y - t) < 0.7]
         t = min(perto, key=lambda y: abs(y - t)) if perto else t
-        log(f"  voz leu a instrução: cortando os primeiros {t:.1f}s")
+        log(f"  voz falou algo antes do roteiro: cortando os primeiros {t:.1f}s")
         novo = wav.with_name(wav.stem + "_limpo.wav")
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(wav), "-af",
              "afade=t=in:d=0.03", str(novo)])
@@ -836,6 +857,9 @@ def limpar_voz(wav, texto):
     log(f"  voz confere com o roteiro: {ok:.0%}")
     if ok < 0.55:
         raise RuntimeError(f"voz não bate com o roteiro ({ok:.0%})")
+    sobra = len(ouvidas) / max(1, len(texto.split()))
+    if sobra > 1.4:  # inventou fala que não está no roteiro
+        raise RuntimeError(f"voz falou {sobra:.1f}x o tamanho do roteiro")
 
 
 def still_cheio(foto, destino):
@@ -939,6 +963,11 @@ def quadro(video, t, destino):
 
 
 # ---------------- Qualidade ----------------
+# promessa de saúde ou estética que a conta não pode fazer
+SAUDE = re.compile(r"\b(caspa|queda de cabelo|antiqueda|anti-queda|crescimento|circula[çc][ãa]o|celulite|emagrec\w*|"
+                   r"cura\w*|dor de cabe[çc]a|enxaqueca|rugas?|acne)\b", re.I)
+
+
 def checar_regras(sec, video, audio):
     probs = []
     gancho = sec.get("GANCHO", "")
@@ -953,6 +982,9 @@ def checar_regras(sec, video, audio):
     d = duracao(video)
     if not 8 <= d <= 34:
         probs.append(f"duração {d:.1f}s fora de 8 a 30s")
+    saude = SAUDE.search(narracao(sec) + " " + " ".join(sec.get("_tela") or []))
+    if saude:
+        probs.append(f"promessa de saúde ou estética: {saude.group(0)}")
     if volume_medio(audio) < -45:
         probs.append("áudio quase mudo")
     if not sec.get("FECHAMENTO"):
