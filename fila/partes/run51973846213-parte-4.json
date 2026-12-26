@@ -1,0 +1,32 @@
+{
+  "437539a7-214d-8186-b344-c70cda8f4d6a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A mesma foto de catálogo se repete nos quadros 2, 3 e 4.; Vídeo possui apenas 2 fotos diferentes em todo o percurso. | Gancho sugerido: Organize seu armário e ache tudo fácil sem abrir nada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162225-t4/kit-3-caixas-organizadoras-transparentes-com-trava.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162225-t4/kit-3-caixas-organizadoras-transparentes-com-trava.mp4"
+  },
+  "437539a7-214d-8187-8e10-e22d085d06fa": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 7,
+    "gancho_tipo": "resultado",
+    "obs": "Nenhuma imagem mostra o produto sendo usado na prática.; A primeira imagem é foto de catálogo com texto em inglês.; Pouca variação de fotos e repetição de ângulo. | Gancho sugerido: Como secar seus talheres sem ocupar espaço na pia",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162225-t4/porta-talheres-de-inox-com-escorredor-pra-pia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162225-t4/porta-talheres-de-inox-com-escorredor-pra-pia.mp4"
+  },
+  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A terceira imagem repete o produto estático sem mostrar o uso prático. | Gancho sugerido: Pente de madeira que desembaraça sem puxar o cabelo",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162225-t4/pente-de-madeira-de-dentes-largos-pra-massagem.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162225-t4/pente-de-madeira-de-dentes-largos-pra-massagem.mp4"
+  }
+}
