@@ -445,7 +445,9 @@ def _baixar_lista(urls, tmp, ini=0, hashes=None, ja=0):
 
 
 def fotos_do_pedido(p, tmp):
-    urls = [p.get("imagem") or ""] + re.split(r"\s+", p.get("imagens_extras") or "")
+    extras = p.get("imagens_extras") or ""
+    extras = "\n".join(extras) if isinstance(extras, list) else extras
+    urls = [p.get("imagem") or ""] + re.split(r"\s+", extras)
     urls = [u for u in urls if u.startswith(("http", "//"))]
     hashes = []
     fotos = _baixar_lista(urls, tmp, hashes=hashes)

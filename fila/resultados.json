@@ -2425,10 +2425,6 @@
     "etapa": "Reprovado",
     "motivo": "Produto repetido: tesoura de 5 lâminas já postada"
   },
-  "437539a7-214d-819f-a1a8-ce0e78144360": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: expected string or bytes-like object, got 'list'"
-  },
   "436539a7-214d-81b8-9926-c124c4adb938": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -2448,10 +2444,6 @@
     "obs": "Algumas fotos de catálogo exibem textos em inglês.; O terceiro quadro mostra cores e modelos diferentes do pente principal. | Gancho sugerido: Quer desembaraçar o cabelo cacheado sem dor?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162538-t0/pente-cacheado-oco-pra-desembaracar.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162538-t0/pente-cacheado-oco-pra-desembaracar.mp4"
-  },
-  "437539a7-214d-81cb-b26e-def59c5d4eb9": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: expected string or bytes-like object, got 'list'"
   },
   "437539a7-214d-816a-9018-e7e1d49116c8": {
     "etapa": "Revisão Felipe",
