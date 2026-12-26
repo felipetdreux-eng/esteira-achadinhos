@@ -63,6 +63,15 @@
   "semana": true
  },
  {
+  "id": "2a42e47d-f115-4618-a324-48838b2e01be",
+  "titulo": "Garra de cabelo francesa de 13 cm",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/18/36/17239726480029073ec8b70897f8bc4ec4450f2100.webp",
+  "link": "https://br.shein.com/5PCS-3PCS-2PCS-1pc-Large-13CM-Hair-Claw-Clip-For-Women-French-Vintage-Style-Hair-Claw-For-Back-Of-Head-Updo-2026-New-Design-p-41043246.html",
+  "data": "2026-12-26",
+  "semana": true
+ },
+ {
   "id": "9176a94f-bd4e-48e3-b1f5-3ac0946583c4",
   "titulo": "Kit 3 garrafas de vidro pra azeite 500 ml",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/07/15/60/172105175853020a45d18383eae9975e9bbd7b7d67.webp",
   "link": "https://br.shein.com/Large-Fitness-Picnic-Portable-Thermal-Bag-For-Snacks-Foldable-Lunch-Box-Adjustable-Strap-p-40476008.html",
   "data": "2026-12-25",
-  "semana": true
+  "semana": false
  },
  {
   "id": "971855bf-7ff0-4441-ad2a-da6d52f3626f",
