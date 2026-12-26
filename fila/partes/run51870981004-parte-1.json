@@ -1,0 +1,13 @@
+{
+  "4f57fcf0-6ac0-429d-a802-8227e0b9a7de": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "A mesma foto inicial está se repetindo no terceiro e quarto quadros.; Faltam mais fotos de uso real do produto fechando pacotes. | Gancho sugerido: Esses clipes fecham qualquer pacote aberto na hora",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-003200-t1/clipes-de-metal-coloridos-pra-fechar-pacote.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-003200-t1/clipes-de-metal-coloridos-pra-fechar-pacote.mp4"
+  }
+}
