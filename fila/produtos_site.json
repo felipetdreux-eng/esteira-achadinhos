@@ -36,6 +36,15 @@
   "semana": true
  },
  {
+  "id": "dab737e8-9157-46c3-9764-c9f83c2ac320",
+  "titulo": "Bolsa de palha grande bege pra praia",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/04/11/29/174437113189825fb0fdfbfc9f74c75f5555e3e2f5.webp",
+  "link": "https://br.shein.com/Large-Straw-Bag-Premium-Beach-And-Pool-Bag-p-67151123.html",
+  "data": "2026-12-26",
+  "semana": true
+ },
+ {
   "id": "9176a94f-bd4e-48e3-b1f5-3ac0946583c4",
   "titulo": "Kit 3 garrafas de vidro pra azeite 500 ml",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2023/08/07/8c/16913944993b1da9e1429b26c3d188ab0fb4a26f82.jpg",
   "link": "https://br.shein.com/6pcs-Set-Simple-European-And-American-Style-Twisted-Double-Layer-Personalized-Luxury-Women-s-Daily-Wear-Ring-p-21108533.html",
   "data": "2026-12-25",
-  "semana": true
+  "semana": false
  },
  {
   "id": "cee8da2b-214f-4054-9f36-14e4cbf5c831",
