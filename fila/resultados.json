@@ -2565,29 +2565,29 @@
     "formato": "A",
     "nota": 7,
     "gancho_tipo": "resultado",
-    "obs": "A narração repete a mesma frase sobre lavar na torneira duas vezes.; Poderia exibir mais variações de uso no preparo de carnes. | Gancho sugerido: Veja como você limpa essa tábua de metal super fácil.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083330-t0/tabua-de-corte-de-metal.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083330-t0/tabua-de-corte-de-metal.mp4"
+    "obs": "Dinamismo das trocas de imagem pode ser aprimorado. | Gancho sugerido: Veja como limpar esta tábua de metal na torneira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084334-t0/tabua-de-corte-de-metal.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084334-t0/tabua-de-corte-de-metal.mp4"
   },
   "2c99181c-e259-4ea9-b676-3a88c0fa9ee2": {
     "etapa": "Revisão Felipe",
     "fotos": 2,
     "formato": "A",
-    "nota": 8,
+    "nota": 8.5,
     "gancho_tipo": "problema",
-    "obs": "Poucas fotos diferentes exibidas ao longo do vídeo (menos de 4 fotos). | Gancho sugerido: Evite embolar suas correntes usando este colar de 3 camadas",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083330-t0/colar-de-3-camadas-com-coracao.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083330-t0/colar-de-3-camadas-com-coracao.mp4"
+    "obs": "A terceira imagem é apenas um recorte aproximado da foto anterior.; Falta mostrar o colar sendo colocado na prática para valorizar o uso. | Gancho sugerido: Chega de correntes emboladas no pescoço: use esse colar triplo.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084334-t0/colar-de-3-camadas-com-coracao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084334-t0/colar-de-3-camadas-com-coracao.mp4"
   },
   "d297b120-cf56-4fe0-a2cf-37d3caa7ab77": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
     "formato": "A",
-    "nota": 10,
+    "nota": 9,
     "gancho_tipo": "resultado",
-    "obs": "Gancho sugerido: Organize suas roupas íntimas sem bagunçar as gavetas nunca mais",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082926-t1/organizador-de-gaveta-com-divisorias-pra-roupa-int.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082926-t1/organizador-de-gaveta-com-divisorias-pra-roupa-int.mp4"
+    "obs": "O gancho é descritivo demais e poderia gerar mais curiosidade ou impacto. | Gancho sugerido: O segredo pra você nunca mais bagunçar sua gaveta",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084710-t1/organizador-de-gaveta-com-divisorias-pra-roupa-int.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084710-t1/organizador-de-gaveta-com-divisorias-pra-roupa-int.mp4"
   },
   "4fb43850-5eb7-42f5-b4a2-02ca28dccd56": {
     "etapa": "Revisão Felipe",
@@ -2595,9 +2595,9 @@
     "formato": "B",
     "nota": 10,
     "gancho_tipo": "resultado",
-    "obs": "Gancho sugerido: O truque pra destacar qualquer look básico em segundos",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082926-t1/colar-fininho-com-bolinhas-coloridas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082926-t1/colar-fininho-com-bolinhas-coloridas.mp4"
+    "obs": "Gancho sugerido: Veja como esse colar fininho de bolinhas destaca você",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084710-t1/colar-fininho-com-bolinhas-coloridas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084710-t1/colar-fininho-com-bolinhas-coloridas.mp4"
   },
   "73b2034b-15b1-4577-b671-ec8b30753e5f": {
     "etapa": "Revisão Felipe",
@@ -2605,19 +2605,9 @@
     "formato": "B",
     "nota": 8,
     "gancho_tipo": "resultado",
-    "obs": "Não mostra o produto sendo usado no cabelo.; Pouca variação de imagens do produto. | Gancho sugerido: Enfeite sua trança em segundos com essas mini presilhas",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082752-t2/mini-presilhas-coloridas-de-margarida.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082752-t2/mini-presilhas-coloridas-de-margarida.mp4"
-  },
-  "2d7b22a9-52ef-4920-9943-5ff9c1834ee6": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "formato": "B",
-    "nota": 7,
-    "gancho_tipo": "resultado",
-    "obs": "Faltou mostrar o produto sendo usado no cabelo.; Foram usadas apenas 2 fotos diferentes com repetição da primeira imagem. | Gancho sugerido: Veja como você prende a franja rapidinho com essa piranha",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083406-t3/mini-piranhas-de-cabelo-em-tons-neutros.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083406-t3/mini-piranhas-de-cabelo-em-tons-neutros.mp4"
+    "obs": "Apenas duas fotos diferentes no vídeo todo.; Nenhum quadro mostra as presilhas sendo usadas no cabelo.; Mesma foto repetida nos quadros 1, 3 e 4. | Gancho sugerido: O truque rápido pra enfeitar sua trança em segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084001-t2/mini-presilhas-coloridas-de-margarida.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084001-t2/mini-presilhas-coloridas-de-margarida.mp4"
   },
   "ebd05407-c9fe-4205-8e3b-1cdcc6a76151": {
     "etapa": "Revisão Felipe",
@@ -2625,20 +2615,8 @@
     "formato": "A",
     "nota": 8,
     "gancho_tipo": "problema",
-    "obs": "Não mostra o produto em uso de fato penteando o cabelo. | Gancho sugerido: Você sofre pra desembaraçar o cabelo fora de casa?",
-    "gancho_usado": "Cabelo embolando na bolsa?",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083450-t4/mini-escova-de-cabelo-em-formato-de-ovo.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083450-t4/mini-escova-de-cabelo-em-formato-de-ovo.mp4"
-  },
-  "2f18da09-3228-44b1-8156-9ce9750d658b": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "formato": "B",
-    "nota": 8,
-    "gancho_tipo": "problema",
-    "obs": "Nenhuma foto mostra o curvador sendo usado de verdade.; A mesma foto se repete nos quadros 1 e 3, somando apenas 3 fotos distintas. | Gancho sugerido: O truque pra você nunca mais perder o curvador",
-    "gancho_usado": "O curvador perfeito pra você nunca perder na necessaire",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083025-t5/curvador-de-cilios-com-estrela-rosa.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083025-t5/curvador-de-cilios-com-estrela-rosa.mp4"
+    "obs": "Menos de 4 fotos diferentes apresentadas no vídeo. | Gancho sugerido: Para de embolar seu cabelo com essa mini escova.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083948-t4/mini-escova-de-cabelo-em-formato-de-ovo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-083948-t4/mini-escova-de-cabelo-em-formato-de-ovo.mp4"
   }
 }
