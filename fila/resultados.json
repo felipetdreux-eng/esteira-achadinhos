@@ -178,15 +178,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/saco-organizador-pra-cobertor-e-edredom-75l.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-205506-t4/saco-organizador-pra-cobertor-e-edredom-75l.mp4"
   },
-  "437539a7-214d-816a-9018-e7e1d49116c8": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "nota": 7,
-    "gancho_tipo": "problema",
-    "obs": "A variação de cores citada na narração não aparece bem nas fotos. | Gancho sugerido: Você ainda sofre tentando cobrir vasilhas com filme plástico?",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-213834-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-213834-t0/tampas-elasticas-ajustaveis-pra-potes-e-tigelas.mp4"
-  },
   "436539a7-214d-8149-884b-dbcabd8acdb0": {
     "etapa": "Revisão Felipe",
     "fotos": 6,
@@ -232,16 +223,6 @@
     "etapa": "Reprovado",
     "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
   },
-  "436539a7-214d-81b8-9926-c124c4adb938": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "nota": 7,
-    "gancho_tipo": "problema",
-    "obs": "A terceira foto é de catálogo com medidas em inglês, poluindo a imagem principal.; O gancho foca na dor genérica em vez de criar curiosidade imediata. | Gancho sugerido: Olha como organizar todas as suas sacolas plásticas",
-    "gancho_usado": "Adeus gaveta entulhada de sacola plástica!",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/dispensador-de-sacolas-plasticas-de-parede.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-214302-t4/dispensador-de-sacolas-plasticas-de-parede.mp4"
-  },
   "437539a7-214d-819e-9b00-f1fb3c82fba3": {
     "etapa": "Reprovado",
     "fotos": 7,
@@ -282,15 +263,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220053-t0/bastao-enrolador-de-silicone-sem-calor-em-formato-.mp4"
   },
-  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "nota": 7.3,
-    "gancho_tipo": "resultado",
-    "obs": "Falta fotos do produto sendo usado de verdade no dia a dia.; A primeira foto foi repetida no terceiro quadro do vídeo.; Pouca variação de imagens ao longo do vídeo. | Gancho sugerido: Como organizar qualquer canto da sua casa em segundos",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-221300-t1/carrinho-giratorio-360-com-prateleiras-ajustaveis.mp4"
-  },
   "437539a7-214d-81c8-8dd6-e76000d47d02": {
     "etapa": "Revisão Felipe",
     "fotos": 6,
@@ -308,15 +280,6 @@
   "437539a7-214d-81ea-a29a-ea0095fe229e": {
     "etapa": "Reprovado",
     "motivo": "Qualidade: sem foto do produto (preencher 'Imagem do produto' e voltar pra 'Gerando voz')"
-  },
-  "437539a7-214d-8186-b344-c70cda8f4d6a": {
-    "etapa": "Revisão Felipe",
-    "fotos": 2,
-    "nota": 7,
-    "gancho_tipo": "problema",
-    "obs": "A segunda e a terceira imagens são exatamente a mesma foto de catálogo repetida.; Faltou demonstrar mais ângulos de uso real do produto. | Gancho sugerido: Acabe com a bagunça do armário usando isso aqui",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220516-t3/kit-3-caixas-organizadoras-transparentes-com-trava.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261217-220516-t3/kit-3-caixas-organizadoras-transparentes-com-trava.mp4"
   },
   "437539a7-214d-8108-be8e-c4ae015a9ca5": {
     "etapa": "Reprovado",
@@ -449,10 +412,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/caixa-organizadora-extensivel-branca-pra-gaveta-e-.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261218-000328-t1/caixa-organizadora-extensivel-branca-pra-gaveta-e-.mp4"
   },
-  "436539a7-214d-815d-8718-d0077815f71c": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "436539a7-214d-815b-8748-ca9e87585e35": {
     "etapa": "Reprovado",
     "fotos": 4,
@@ -564,10 +523,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/kit-6-porta-tempero-com-tampa-dosadora.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022710-t3/kit-6-porta-tempero-com-tampa-dosadora.mp4"
   },
-  "437539a7-214d-810a-8ef9-cc84bc0953f9": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-81af-a177-c2af21a8e305": {
     "etapa": "Reprovado",
     "fotos": 1,
@@ -577,15 +532,6 @@
     "motivo": "Qualidade: IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-023001-t4/kit-4-cintos-femininos-com-fivela-dourada.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-023001-t4/kit-4-cintos-femininos-com-fivela-dourada.mp4"
-  },
-  "437539a7-214d-81d7-864b-c856937e8472": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "nota": 7,
-    "gancho_tipo": "problema",
-    "obs": "Demonstração poderia variar mais os ângulos de uso.; Repetição do título do produto na legenda da tela. | Gancho sugerido: Organize você mesma suas maquiagens rapidamente com essa necessaire.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/necessaire-transparente-de-cosmeticos-com-ziper.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-022610-t5/necessaire-transparente-de-cosmeticos-com-ziper.mp4"
   },
   "437539a7-214d-812e-9665-c6a4a1fed00a": {
     "etapa": "Reprovado",
@@ -636,10 +582,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/suporte-de-pano-pra-torneira-sem-furar-gatinho.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024333-t0/suporte-de-pano-pra-torneira-sem-furar-gatinho.mp4"
   },
-  "437539a7-214d-813e-8a94-d270c5c200ca": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-815e-8d11-e16c5ddbb9e2": {
     "etapa": "Reprovado",
     "fotos": 7,
@@ -659,10 +601,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024546-t1/rolo-de-forro-antiderrapante-pra-gaveta-e-armario.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024546-t1/rolo-de-forro-antiderrapante-pra-gaveta-e-armario.mp4"
   },
-  "437539a7-214d-819f-a1a8-ce0e78144360": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "436539a7-214d-813a-a0a7-f706045ecd0a": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -680,10 +618,6 @@
     "obs": "A primeira foto possui texto em inglês ao fundo que polui levemente a imagem.; Poderia ter mais variedade de fotos mostrando a aplicação prática na parede. | Gancho sugerido: Quer pendurar seus casacos sem furar a parede?",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024352-t2/kit-de-cabides-de-madeira-de-parede-sem-furar.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024352-t2/kit-de-cabides-de-madeira-de-parede-sem-furar.mp4"
-  },
-  "437539a7-214d-81cb-b26e-def59c5d4eb9": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "436539a7-214d-81d8-af01-e1c16986c727": {
     "etapa": "Revisão Felipe",
@@ -723,14 +657,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024336-t4/kit-aneis-de-zirconia-empilhaveis-5-6-ou-7-pecas.mp4"
   },
-  "437539a7-214d-81a3-9937-de6d1fcc4854": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "437539a7-214d-81ae-b1fc-e5dd2f51c47c": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-817d-a139-f33fee1c35a9": {
     "etapa": "Revisão Felipe",
     "fotos": 6,
@@ -739,10 +665,6 @@
     "obs": "O primeiro texto na tela ficou incompleto ('Clipes de vedação em').; Faltou mostrar o produto selando sacos de comida reais na demonstração. | Gancho sugerido: Você nunca mais vai comer salgadinho murcho com isso.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024431-t5/clipes-de-vedacao-em-formato-de-batata-frita.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-024431-t5/clipes-de-vedacao-em-formato-de-batata-frita.mp4"
-  },
-  "437539a7-214d-8187-8e10-e22d085d06fa": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "437539a7-214d-8102-913e-c43fc19bf2ce": {
     "etapa": "Revisão Felipe",
@@ -762,10 +684,6 @@
     "motivo": "Qualidade: IA eliminatório: 3; IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030040-t0/suporte-de-chaves-adesivo-de-parede-sem-furar.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030040-t0/suporte-de-chaves-adesivo-de-parede-sem-furar.mp4"
-  },
-  "437539a7-214d-813d-9fd3-f682ec013124": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "437539a7-214d-81fc-9a05-c7b7685c57a2": {
     "etapa": "Revisão Felipe",
@@ -1040,10 +958,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030915-t4/kit-2-potes-com-tampa-de-rosca-3-6l.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-030915-t4/kit-2-potes-com-tampa-de-rosca-3-6l.mp4"
   },
-  "437539a7-214d-8139-a81f-c96b305e79ed": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
   "437539a7-214d-81ea-9e6e-f4e63e71e3ea": {
     "etapa": "Reprovado",
     "fotos": 7,
@@ -1081,16 +995,6 @@
     "obs": "A primeira foto se repetiu no terceiro quadro (0,3s e na metade).; Faltou a palavra-chave exata 'garra' na primeira linha do texto da tela. | Gancho sugerido: Essa garra transforma qualquer penteado simples em produção!",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/garra-de-cabelo-com-flores-roxas-e-folhas-douradas.mp4"
-  },
-  "436539a7-214d-8117-bcd1-ea24bc83dd18": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "nota": 7,
-    "gancho_tipo": "outro",
-    "obs": "O terceiro quadro mostra uma escova com cerdas tradicionais que difere do pente oco do título.; O gancho foca na descrição do produto em vez de um problema ou resultado direto. | Gancho sugerido: Cansada de sofrer pra desembaraçar o cabelo cacheado?",
-    "gancho_usado": "Desembarace o cabelo cacheado sem dor com este pente.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/pente-cacheado-oco-pra-desembaracar.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031412-t1/pente-cacheado-oco-pra-desembaracar.mp4"
   },
   "436539a7-214d-811a-90dd-ea7a12f3b44c": {
     "etapa": "Reprovado",
@@ -1142,16 +1046,6 @@
     "motivo": "Qualidade: IA eliminatório: Primeira imagem é foto de catálogo com texto em inglês; IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031831-t0/faixa-elastica-de-skincare-pra-lavar-o-rosto.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031831-t0/faixa-elastica-de-skincare-pra-lavar-o-rosto.mp4"
-  },
-  "436539a7-214d-81c3-b4fa-d49e03bd48ac": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "nota": 7,
-    "gancho_tipo": "problema",
-    "obs": "Nenhuma foto mostra o produto em uso real no dia a dia.; Uso de imagens de catálogo com medidas escritas poluindo a visualização.; Texto na tela não inclui a palavra-chave principal do produto. | Gancho sugerido: Sua gaveta de utensílios vive uma bagunça total?",
-    "gancho_usado": "Cansada de gaveta cheia de facas e utensílios misturados?",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031905-t1/organizador-giratorio-de-facas-e-utensilios-37cm.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261219-031905-t1/organizador-giratorio-de-facas-e-utensilios-37cm.mp4"
   },
   "435539a7-214d-8152-bf90-df1756f7c534": {
     "etapa": "Revisão Felipe",
@@ -1328,23 +1222,6 @@
     "obs": "A primeira foto repete no terceiro quadro, gerando redundância visual. | Gancho sugerido: Corte massas e limpe a tábua num segundo!",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-170447-t5/espatula-de-inox-com-regua-pra-cortar-massa.mp4"
-  },
-  "8d083434-e901-4786-b387-8d83aa0a0293": {
-    "etapa": "Revisão Felipe",
-    "fotos": 6,
-    "nota": 7,
-    "gancho_tipo": "problema",
-    "obs": "Falta mais variedade de fotos mostrando o kit com 2 peças separadas.; O gancho poderia ser mais forte focando na dor do coque caindo. | Gancho sugerido: Cansada do coque caindo? Olha essa garra!",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172804-t0/kit-2-garras-de-cabelo-de-bolinhas-ambar.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261222-172804-t0/kit-2-garras-de-cabelo-de-bolinhas-ambar.mp4"
-  },
-  "e33c6b9a-9fbc-48ab-820d-f57b3157ef4a": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
-  },
-  "bfe45573-449a-4da0-8b45-c5eea9acf554": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "f9d2c070-dbd5-4b4e-869c-488459d74f29": {
     "etapa": "Reprovado",
@@ -1604,15 +1481,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-161122-t3/kit-20-clipes-adesivos-pra-organizar-cabos.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261223-161122-t3/kit-20-clipes-adesivos-pra-organizar-cabos.mp4"
   },
-  "9eff3214-ef35-4226-bb80-e7e486154cfe": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "nota": 7.5,
-    "gancho_tipo": "resultado",
-    "obs": "A primeira foto se repete no terceiro quadro, reduzindo o dinamismo e a variedade do vídeo.; A segunda imagem mostra uma opção prateada que não é citada na narração.; Poderia mostrar o passo a passo da colocação em vez de fotos estáticas com o coque já pronto. | Gancho sugerido: O truque pra prender seu coque sem cair nada",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/grampo-em-u-dourado-pra-coque-frances.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-001358-t0/grampo-em-u-dourado-pra-coque-frances.mp4"
-  },
   "09efee81-7e65-449c-b4c9-27f9f58f2804": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -1707,15 +1575,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002626-t2/kit-10-potes-de-tempero-220-ml-com-etiquetas.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002626-t2/kit-10-potes-de-tempero-220-ml-com-etiquetas.mp4"
   },
-  "e986e395-20b9-487f-bba4-15ffd8300cd3": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "nota": 7.5,
-    "gancho_tipo": "resultado",
-    "obs": "A terceira imagem repete a mesma foto da abertura.; Falta foto em tamanho cheio mostrando a mão usando a manivela.; O gancho soa um pouco mecânico ao citar a manivela de cara. | Gancho sugerido: O jeito mais fácil de você ralar queijo rapidinho",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/ralador-e-fatiador-de-manivela-com-3-laminas.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-002531-t3/ralador-e-fatiador-de-manivela-com-3-laminas.mp4"
-  },
   "87880adf-a218-4362-a01f-c1a6f83346cb": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -1754,15 +1613,6 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t1/kit-2-pentes-laterais-de-folha-e-perola.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003315-t1/kit-2-pentes-laterais-de-folha-e-perola.mp4"
-  },
-  "8355cecf-36af-4eb7-a6c8-506f67bdc459": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "nota": 7.0,
-    "gancho_tipo": "outro",
-    "obs": "Gancho apenas descreve o produto em vez de trazer curiosidade, dor ou resultado.; Narração redundante repetindo a frase sobre usar juntas em seguida. | Gancho sugerido: O truque pra você deixar qualquer look muito mais delicado.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003410-t2/kit-5-pulseiras-delicadas-de-coracao.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-003410-t2/kit-5-pulseiras-delicadas-de-coracao.mp4"
   },
   "b01b2256-36e6-472a-8021-b307610dd5a4": {
     "etapa": "Reprovado",
@@ -1842,15 +1692,6 @@
     "obs": "Gancho sugerido: Não corra o risco de você escorregar no banheiro",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082215-t4/tapete-de-banheiro-bolinha-40x60.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-082215-t4/tapete-de-banheiro-bolinha-40x60.mp4"
-  },
-  "96a72e11-a715-4148-b53e-08ed4e43025d": {
-    "etapa": "Revisão Felipe",
-    "fotos": 2,
-    "nota": 7.5,
-    "gancho_tipo": "resultado",
-    "obs": "Não mostra o produto sendo usado no corpo ou em roupas (apenas foto do cinto solto).; Falta de demonstração prática limita a nota de Produto e Demonstração a 1 de 3. | Gancho sugerido: Veja como esse cinto fininho valoriza qualquer vestido seu",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/cinto-fininho-de-couro-sintetico-com-fivela.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-081627-t5/cinto-fininho-de-couro-sintetico-com-fivela.mp4"
   },
   "8ca9e576-1222-47ef-aaca-9eea4c903a8a": {
     "etapa": "Revisão Felipe",
@@ -1980,15 +1821,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162238-t2/kit-28-aneis-dourados-estilo-boho.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162238-t2/kit-28-aneis-dourados-estilo-boho.mp4"
   },
-  "b19b5743-c781-4646-9235-6f343ba0fb3e": {
-    "etapa": "Revisão Felipe",
-    "fotos": 2,
-    "nota": 7,
-    "gancho_tipo": "outro",
-    "obs": "O gancho foi puramente descritivo, sem focar em dor ou curiosidade forte.; Faltou mostrar o produto sendo colocado na gaveta na prática. | Gancho sugerido: Acabe com a bagunça dos talheres na gaveta!",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162238-t2/porta-talheres-de-bambu-com-4-divisorias.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-162238-t2/porta-talheres-de-bambu-com-4-divisorias.mp4"
-  },
   "971855bf-7ff0-4441-ad2a-da6d52f3626f": {
     "etapa": "Revisão Felipe",
     "fotos": 5,
@@ -1997,15 +1829,6 @@
     "obs": "O gancho descreve o produto mas poderia ser mais focado em curiosidade ou resultado. | Gancho sugerido: Olha o brilho desse colar de gota no pescoço!",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-161806-t4/colar-delicado-de-gota.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-161806-t4/colar-delicado-de-gota.mp4"
-  },
-  "120c57bf-1680-413c-b0bb-e606eed329cc": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "nota": 7,
-    "gancho_tipo": "resultado",
-    "obs": "Falta mostrar o produto sendo usado de verdade em vídeo.; O gancho poderia ser mais focado em um problema ou resultado direto. | Gancho sugerido: Deixe sua sala nova com esta capa de almofada",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-161806-t4/capa-de-almofada-de-chenille-verde.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-161806-t4/capa-de-almofada-de-chenille-verde.mp4"
   },
   "46f658b6-26d9-468a-a365-7932d9cd3ed8": {
     "etapa": "Revisão Felipe",
@@ -2025,10 +1848,6 @@
     "obs": "Gancho apenas lê o nome do produto em vez de puxar por curiosidade ou transformação no visual. | Gancho sugerido: Como empilhar anéis fininhos pra valorizar o seu look",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-163004-t0/kit-6-aneis-fininhos-torcidos.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261224-163004-t0/kit-6-aneis-fininhos-torcidos.mp4"
-  },
-  "777bd1ff-2c38-4d3d-b48a-85dd55d021da": {
-    "etapa": "Reprovado",
-    "motivo": "Erro na esteira: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120)"
   },
   "8b4d9b78-41d9-429d-9429-731e8522865e": {
     "etapa": "Reprovado",
@@ -2157,16 +1976,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085544-t5/colher-balanca-digital-de-cozinha.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-085544-t5/colher-balanca-digital-de-cozinha.mp4"
   },
-  "d6e16dc1-9c52-4224-be27-686632a80e41": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "nota": 7.2,
-    "gancho_tipo": "resultado",
-    "obs": "Gancho com construção forçada ao colocar 'com você' solto no final da frase.; Falta variedade de fotos mostrando a peça com sandália, conforme citado na narração.; O texto inicial ficou grande na tela e cobriu boa parte do enquadramento. | Gancho sugerido: Veja como essa tornozeleira dupla valoriza o seu visual",
-    "gancho_usado": "Valorize seu visual usando essa tornozeleira dourada com você.",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-091313-t0/tornozeleira-dourada-de-corrente-dupla.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-091313-t0/tornozeleira-dourada-de-corrente-dupla.mp4"
-  },
   "ea51547f-fec5-4872-997f-4d1454ba5d74": {
     "etapa": "Revisão Felipe",
     "fotos": 4,
@@ -2176,15 +1985,6 @@
     "gancho_usado": "Evite que você viaje com joias emboladas.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-091237-t1/porta-joias-de-tecido-bordado-pra-viagem.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-091237-t1/porta-joias-de-tecido-bordado-pra-viagem.mp4"
-  },
-  "d143ef99-f36b-4cc7-bb1c-0a76e4feca28": {
-    "etapa": "Revisão Felipe",
-    "fotos": 5,
-    "nota": 7,
-    "gancho_tipo": "resultado",
-    "obs": "O gancho poderia focar mais na dor de fazer sujeira na cozinha. | Gancho sugerido: Veja como você peneira tudo sem fazer bagunça na cozinha",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-090825-t2/kit-3-peneiras-de-inox.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261225-090825-t2/kit-3-peneiras-de-inox.mp4"
   },
   "408d73b6-e1c3-40fd-9eb3-ea9bbc3de3f9": {
     "etapa": "Reprovado",
@@ -2436,16 +2236,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002303-t0/caixa-organizadora-de-cabos-com-divisorias.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002303-t0/caixa-organizadora-de-cabos-com-divisorias.mp4"
   },
-  "b0b3c54d-8283-4261-b9c1-a51b65a2c176": {
-    "etapa": "Revisão Felipe",
-    "fotos": 3,
-    "formato": "A",
-    "nota": 7,
-    "gancho_tipo": "resultado",
-    "obs": "A primeira e a terceira imagem são praticamente idênticas, faltando variedade de ângulos no início.; Faltou mostrar o produto sendo usado de fato dentro do vaso sanitário.; O gancho poderia ser mais focado em curiosidade ou resultado imediato. | Gancho sugerido: Deixe seu vaso brilhando em segundos com essa escova!",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002303-t0/escova-de-silicone-pra-vaso-sanitario-com-suporte.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002303-t0/escova-de-silicone-pra-vaso-sanitario-com-suporte.mp4"
-  },
   "dab737e8-9157-46c3-9764-c9f83c2ac320": {
     "etapa": "Revisão Felipe",
     "fotos": 2,
@@ -2559,16 +2349,6 @@
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082235-t2/escova-massageadora-de-couro-cabeludo.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082235-t2/escova-massageadora-de-couro-cabeludo.mp4"
   },
-  "7634f0d5-a738-4419-9c38-8cebbac6d4a0": {
-    "etapa": "Revisão Felipe",
-    "fotos": 4,
-    "formato": "A",
-    "nota": 7,
-    "gancho_tipo": "resultado",
-    "obs": "Dinamismo das trocas de imagem pode ser aprimorado. | Gancho sugerido: Veja como limpar esta tábua de metal na torneira",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084334-t0/tabua-de-corte-de-metal.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-084334-t0/tabua-de-corte-de-metal.mp4"
-  },
   "2c99181c-e259-4ea9-b676-3a88c0fa9ee2": {
     "etapa": "Revisão Felipe",
     "fotos": 2,
@@ -2640,5 +2420,9 @@
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-085256-t1/curvador-de-cilios-com-estrela-rosa.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-085256-t1/curvador-de-cilios-com-estrela-rosa.mp4"
+  },
+  "437539a7-214d-8139-a81f-c96b305e79ed": {
+    "etapa": "Reprovado",
+    "motivo": "Produto repetido: tesoura de 5 lâminas já postada"
   }
 }

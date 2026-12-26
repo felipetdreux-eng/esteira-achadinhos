@@ -23,3 +23,4 @@ Só garimpar se aprovados-não-postados < 12.
 - 25/12: a voz do Gemini lia a instrução de estilo em voz alta em 45 de 102 posts. Agora o pipeline ouve tudo (Whisper), corta e confere com o roteiro. Em toda checagem, olhar no log da Esteira as linhas "voz confere com o roteiro".
 - Só garimpar produto com 4+ fotos boas e diferentes, da MESMA cor da foto principal, com o produto grande e pelo menos 1 em uso. Foto única ou cor misturada reprova.
 - 26/12: depois de ~20 buscas seguidas a Shein passa a devolver página vazia (~93 mil letras, sem foto). Quando vier isso em 2 buscas seguidas, parar e deixar pra próxima rodada; no máximo 15 buscas por rodada.
+- 26/12 13h: a Shein passou a pedir CAPTCHA nas páginas de produto (a "página vazia" de 93 mil letras É o CAPTCHA). Não resolver nem contornar; abrir UM produto normal na próxima conferência e, se ainda pedir, parar. Estoque reserva: refazer produtos com foto que ficaram com nota 7 a 7,9 ou deram erro de conexão.
