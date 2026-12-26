@@ -1,0 +1,33 @@
+{
+  "2eb27e2c-3658-4cd8-9a5e-3ac1e5ef18a3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "As primeiras imagens são muito parecidas, parecendo a mesma foto com zoom levemente diferente.; O gancho pode ser mais instigante focando na proteção higiênica. | Gancho sugerido: Você protege sua escova de dente contra poeira?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002554-t1/capa-de-escova-de-dente-transparente-com-cereja.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002554-t1/capa-de-escova-de-dente-transparente-com-cereja.mp4"
+  },
+  "b078aa9c-c92c-41f1-85dd-6e551a9cd541": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Poucas fotos diferentes exibidas ao longo do vídeo.; A primeira e a segunda imagem são praticamente idênticas.; Falta demonstração prática do uso com mais variação de ângulos. | Gancho sugerido: Faça um coque perfeito em segundos com você",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002554-t1/piranha-de-cabelo-grande-marrom-pra-coque.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002554-t1/piranha-de-cabelo-grande-marrom-pra-coque.mp4"
+  },
+  "7a57a0a8-7ccc-4a7c-9e2a-a7f34cf27511": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 9,
+    "gancho_tipo": "outro",
+    "obs": "Gancho foca apenas no nome do produto em vez de um problema ou resultado. | Gancho sugerido: Essa bolsa de palha fecha e não deixa cair nada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002554-t1/bolsa-balde-de-palha-com-cordao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-002554-t1/bolsa-balde-de-palha-com-cordao.mp4"
+  }
+}
