@@ -2590,5 +2590,110 @@
     "motivo": "Qualidade: IA eliminatório: Sem foto real do produto (apenas foto de catálogo); IA eliminatório: Produto e demonstração (não mostra o produto sendo usado, apenas fotos estáticas do cinto); IA: nota 4 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162144-t5/cinto-fininho-de-couro-sintetico-com-fivela.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162144-t5/cinto-fininho-de-couro-sintetico-com-fivela.mp4"
+  },
+  "777bd1ff-2c38-4d3d-b48a-85dd55d021da": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 8.5,
+    "gancho_tipo": "resultado",
+    "obs": "As duas primeiras imagens usam a mesma foto, faltando variação de ângulos no início.; Faltou mostrar mais fotos do produto em uso para atingir a demonstração ideal. | Gancho sugerido: Olha como esse colar de laço transforma a blusa",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163917-t0/colar-com-pingente-de-laco.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163917-t0/colar-com-pingente-de-laco.mp4"
+  },
+  "436539a7-214d-815d-8718-d0077815f71c": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "As três primeiras imagens são praticamente idênticas, parecendo foto estática repetida.; Faltam mais ângulos e demonstração de uso real com variação de fotos.; O gancho foca no problema, mas poderia ser mais dinâmico para prender a atenção. | Gancho sugerido: Guarda-roupa lotado? Olha essa bolsa organizadora suspensa!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163449-t1/bolsa-organizadora-suspensa-pra-guarda-roupa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163449-t1/bolsa-organizadora-suspensa-pra-guarda-roupa.mp4"
+  },
+  "120c57bf-1680-413c-b0bb-e606eed329cc": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Falta mostrar o produto sendo usado/vestido na prática.; Pouca variedade de fotos (menos de 4 fotos diferentes no vídeo). | Gancho sugerido: Mude o visual das suas almofadas em poucos segundos",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163443-t2/capa-de-almofada-de-chenille-verde.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163443-t2/capa-de-almofada-de-chenille-verde.mp4"
+  },
+  "437539a7-214d-813e-8a94-d270c5c200ca": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho genêcuterico e longo que apenas repete o título do produto.; Fotos repetidas ao longo dos quadros (mesma imagem de catálogo reaproveitada).; Falta demonstração real em uso. | Gancho sugerido: Cansada da pia bagunçada? Olha esse organizador!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163443-t2/organizador-de-pia-anti-ferrugem-com-barra-de-toal.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163443-t2/organizador-de-pia-anti-ferrugem-com-barra-de-toal.mp4"
+  },
+  "d6e16dc1-9c52-4224-be27-686632a80e41": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "outro",
+    "obs": "As fotos 3 e 4 são exatamente a mesma imagem usada na foto 2.; Gancho fraco e genérico que pede melhoria na especificidade. | Gancho sugerido: Quer o efeito de duas tornozeleiras em uma só?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t3/tornozeleira-dourada-de-corrente-dupla.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t3/tornozeleira-dourada-de-corrente-dupla.mp4"
+  },
+  "437539a7-214d-810a-8ef9-cc84bc0953f9": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração de uso do produto no cabelo.; Uso excessivo de fotos estáticas repetidas sem mostrar o produto sendo aplicado.; Falta um gancho mais forte e específico. | Gancho sugerido: Ondas perfeitas sem calor enquanto você dorme",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "gancho_usado": "Você acorda com ondas perfeitas usando este bobe",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t3/bobes-de-espuma-pra-dormir-3-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t3/bobes-de-espuma-pra-dormir-3-pecas.mp4"
+  },
+  "d143ef99-f36b-4cc7-bb1c-0a76e4feca28": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Peneire tudo sem sujeira com esse kit incrível!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t4/kit-3-peneiras-de-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t4/kit-3-peneiras-de-inox.mp4"
+  },
+  "e33c6b9a-9fbc-48ab-820d-f57b3157ef4a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "Poderia ter mais variedade de imagens reais de uso no final. | Gancho sugerido: Como guardar 24 peças em segundos na gaveta",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t4/organizador-dobravel-de-gaveta-com-24-divisorias.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163419-t4/organizador-dobravel-de-gaveta-com-24-divisorias.mp4"
+  },
+  "7634f0d5-a738-4419-9c38-8cebbac6d4a0": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Lave tábua de metal direto na torneira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/tabua-de-corte-de-metal.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/tabua-de-corte-de-metal.mp4"
+  },
+  "bfe45573-449a-4da0-8b45-c5eea9acf554": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto se repete visualmente com a primeira cena. | Gancho sugerido: O truque pra sua verdura durar a semana toda!",
+    "gancho_usado": "O truque pra sua verdura durar a semana toda!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/kit-3-potes-de-geladeira-com-cesto-escorredor.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/kit-3-potes-de-geladeira-com-cesto-escorredor.mp4"
   }
 }
