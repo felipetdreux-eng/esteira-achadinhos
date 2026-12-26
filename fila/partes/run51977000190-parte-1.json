@@ -1,0 +1,13 @@
+{
+  "437539a7-214d-81cb-b26e-def59c5d4eb9": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho genérico que apenas repete o nome do produto.; Falta demonstração real em vídeo, usando apenas imagens estáticas.; A terceira imagem repete exatamente a primeira, sem alternar as fotos corretamente. | Gancho sugerido: Olha esse massageador para lavar o cabelo relaxando!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-164503-t1/massageador-de-couro-cabeludo-de-ponta-de-dedo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-164503-t1/massageador-de-couro-cabeludo-de-ponta-de-dedo.mp4"
+  }
+}
