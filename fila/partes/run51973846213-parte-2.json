@@ -1,0 +1,33 @@
+{
+  "437539a7-214d-8133-bbf1-d2d56823bb0e": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "outro",
+    "obs": "A imagem da metade repete a primeira foto, faltando variação de ângulos e demonstração de uso real.; O gancho usou uma frase descritiva em vez de focar num problema real ou resultado forte. | Gancho sugerido: Você vai organizar qualquer cantinho com este carrinho 360°!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162104-t2/carrinho-giratorio-360-com-prateleiras-ajustaveis.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162104-t2/carrinho-giratorio-360-com-prateleiras-ajustaveis.mp4"
+  },
+  "9eff3214-ef35-4226-bb80-e7e486154cfe": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 7,
+    "gancho_tipo": "outro",
+    "obs": "A segunda e a terceira foto são praticamente iguais, mostrando a mesma tomada dos grampos na mão.; O gancho descreve o produto em vez de focar na dor ou no resultado imediato. | Gancho sugerido: Como prender o coque em três segundos sem cair.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162104-t2/grampo-em-u-dourado-pra-coque-frances.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162104-t2/grampo-em-u-dourado-pra-coque-frances.mp4"
+  },
+  "8355cecf-36af-4eb7-a6c8-506f67bdc459": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Falta demonstração real do produto em uso; Uso excessivo de fotos de catálogo estáticas; Falta ritmo dinâmico e variação de ângulos | Gancho sugerido: Veja como combinar essas 5 pulseiras de coração.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162104-t2/kit-5-pulseiras-delicadas-de-coracao.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162104-t2/kit-5-pulseiras-delicadas-de-coracao.mp4"
+  }
+}
