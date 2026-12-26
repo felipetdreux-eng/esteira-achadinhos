@@ -22,3 +22,4 @@ Só garimpar se aprovados-não-postados < 12.
 - Em toda conferência, contar os posts das últimas 24h. Se der menos de 15, achar a causa e avisar.
 - 25/12: a voz do Gemini lia a instrução de estilo em voz alta em 45 de 102 posts. Agora o pipeline ouve tudo (Whisper), corta e confere com o roteiro. Em toda checagem, olhar no log da Esteira as linhas "voz confere com o roteiro".
 - Só garimpar produto com 4+ fotos boas e diferentes, da MESMA cor da foto principal, com o produto grande e pelo menos 1 em uso. Foto única ou cor misturada reprova.
+- 26/12: depois de ~20 buscas seguidas a Shein passa a devolver página vazia (~93 mil letras, sem foto). Quando vier isso em 2 buscas seguidas, parar e deixar pra próxima rodada; no máximo 15 buscas por rodada.
