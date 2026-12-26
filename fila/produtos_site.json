@@ -99,13 +99,22 @@
   "semana": true
  },
  {
+  "id": "26dfe4da-073c-4647-b656-f158c6bdadc5",
+  "titulo": "Escova massageadora de couro cabeludo",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/images3_pi/2022/07/28/1658986297476fdaa3429c04b6234fc53b70b8119c.webp",
+  "link": "https://br.shein.com/SHEIN-BASIC-LIVING-Valentine-s-Day-Color-Block-Shampoo-Massage-Brush-p-9480862.html",
+  "data": "2026-12-26",
+  "semana": true
+ },
+ {
   "id": "9176a94f-bd4e-48e3-b1f5-3ac0946583c4",
   "titulo": "Kit 3 garrafas de vidro pra azeite 500 ml",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/10/09/b8/17599706377cd1808d45189227c9f6fc17b6481aca.jpg",
   "link": "https://br.shein.com/Set-Of-3-Glass-Cruet-Sets-500ml-Cork-Pourer-Vinegar-Olive-Oil-Oil-p-216553564.html",
   "data": "2026-12-25",
-  "semana": true
+  "semana": false
  },
  {
   "id": "b3db9d2a-3f76-4bc2-9837-7f44c3adc4c7",
