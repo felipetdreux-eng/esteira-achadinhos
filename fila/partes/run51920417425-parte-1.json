@@ -1,0 +1,13 @@
+{
+  "7634f0d5-a738-4419-9c38-8cebbac6d4a0": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "O enquadramento do texto inicial ocupa muito espaço vertical.; A transição entre os ângulos de uso poderia ter mais dinamismo. | Gancho sugerido: Veja como você limpa essa tábua em segundos",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082111-t1/tabua-de-corte-de-metal.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-082111-t1/tabua-de-corte-de-metal.mp4"
+  }
+}
