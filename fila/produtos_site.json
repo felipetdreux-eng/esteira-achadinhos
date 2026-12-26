@@ -54,6 +54,15 @@
   "semana": true
  },
  {
+  "id": "7a57a0a8-7ccc-4a7c-9e2a-a7f34cf27511",
+  "titulo": "Bolsa balde de palha com cordão",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/12/7e/17732949447bc2542b10f97d6ae41bfb423799afc1.webp",
+  "link": "https://br.shein.com/1pc-Drawstring-Straw-Bucket-Bag-With-Chain-Metal-Pearl-Decor-Shoulder-Crossbody-Lipstick-Pouch-For-Vacation-Beach-Boho-p-426308802.html",
+  "data": "2026-12-26",
+  "semana": true
+ },
+ {
   "id": "9176a94f-bd4e-48e3-b1f5-3ac0946583c4",
   "titulo": "Kit 3 garrafas de vidro pra azeite 500 ml",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/05/19/89/1779171725b541651a5f7c3cf686a906d2236617d3.jpg",
   "link": "https://br.shein.com/1pc-Water-Drop-Pendant-Necklace-Minimalist-Luxury-Design-Elegant-Delicate-Clavicle-Chain-Suitable-For-Daily-Wear-Dates-Parties-p-475305007.html",
   "data": "2026-12-25",
-  "semana": true
+  "semana": false
  },
  {
   "id": "46f658b6-26d9-468a-a365-7932d9cd3ed8",
