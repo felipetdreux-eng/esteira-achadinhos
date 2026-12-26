@@ -1,0 +1,26 @@
+{
+  "437539a7-214d-819f-a1a8-ce0e78144360": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: expected string or bytes-like object, got 'list'"
+  },
+  "436539a7-214d-81b8-9926-c124c4adb938": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "O texto na tela não segue exatamente o roteiro sugerido.; A narração está um pouco acelerada em relação às imagens. | Gancho sugerido: Cansada de gaveta entulhada com sacolas plásticas?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162538-t0/dispensador-de-sacolas-plasticas-de-parede.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162538-t0/dispensador-de-sacolas-plasticas-de-parede.mp4"
+  },
+  "436539a7-214d-8117-bcd1-ea24bc83dd18": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Algumas fotos de catálogo exibem textos em inglês.; O terceiro quadro mostra cores e modelos diferentes do pente principal. | Gancho sugerido: Quer desembaraçar o cabelo cacheado sem dor?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162538-t0/pente-cacheado-oco-pra-desembaracar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-162538-t0/pente-cacheado-oco-pra-desembaracar.mp4"
+  }
+}
