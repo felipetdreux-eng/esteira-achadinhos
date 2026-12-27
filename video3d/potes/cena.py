@@ -326,7 +326,7 @@ def simula(tam, raios, nasce, dur, semente, g=26.0):
     n = len(raios)
     R = np.array(raios)
     lx, ly = W * .82 / 2, D * .82 / 2
-    p = np.c_[rng.uniform(-.7, .7, n) * lx, rng.uniform(-.7, .7, n) * ly, 3.6 + rng.uniform(0, .5, n)]
+    p = np.c_[rng.uniform(-.7, .7, n) * lx, rng.uniform(-.7, .7, n) * ly, 5.4 + rng.uniform(0, .5, n)]
     v = np.c_[rng.uniform(-.5, .5, (n, 2)), -rng.uniform(4, 6, n)]
     nasce = np.array(nasce)
     sub, dt = 8, 1 / (FPS * 8)
@@ -356,9 +356,7 @@ def simula(tam, raios, nasce, dur, semente, g=26.0):
             v[at] = np.clip(v[at], -9, 6)
             lento = np.linalg.norm(v, axis=1) < .5
             v[lento] *= .92
-        p2 = p.copy()
-        p2[t < nasce] = (0, 0, 50)
-        saida.append(p2)
+        saida.append(p.copy())
     return np.array(saida)
 
 
@@ -576,7 +574,7 @@ class Filme:
             nasce = [1.05 * i / len(tipos) + rnd.uniform(0, .04) for i in range(len(tipos))]
             itens, traj = s.com.monta(tipos, raios, sem), simula(tam, raios, nasce, 3.0, sem)
             acomoda(itens, traj[-1], tam, nome == "h")
-            s.rec[nome] = (itens, traj, tipos)
+            s.rec[nome] = (itens, traj, nasce)
         s.agua, s.forma = agua_malha(s.M, GRANDE)
         s.gobj, s.mb = gotas_obj(s.M, 520)
         rnd = random.Random(11)
@@ -591,22 +589,22 @@ class Filme:
 
     # poses
     def poe_recheio(s, nome, base, t=None, some=False, incl=None):
-        itens, traj, tipos = s.rec[nome]
+        itens, traj, nasce = s.rec[nome]
         q_ = len(traj) - 1 if t is None else clamp(t * FPS, 0, len(traj) - 1)
         a = int(q_)
         b = min(a + 1, len(traj) - 1)
-        P = traj[a] * (1 - (q_ - a)) + traj[b] * (q_ - a) if traj[a].max() < 40 and traj[b].max() < 40 else traj[int(round(q_))]
-        for it, p in zip(itens, P):
+        P = traj[a] * (1 - (q_ - a)) + traj[b] * (q_ - a)
+        for it, p, tn in zip(itens, P, nasce):
             o = it["o"]
-            o.hide_render = bool(some or p[2] > 20)
+            o.hide_render = bool(some or (t is not None and t < tn + .02))
             for c in o.children:
                 c.hide_render = o.hide_render
             loc = Vector(p)
             q = it["q"]
             if t is not None:
-                alt = max(0.0, p[2] - .9)
+                alt = max(0.0, p[2] - 1.5)
                 q = Quaternion(it["eixo"], it["giro"] * alt) @ q
-            loc += it["emp"] * clamp(1.6 - p[2])
+            loc += it["emp"] * clamp((2.3 - p[2]) / .8)
             if t is None:
                 loc = Vector(p) + it["emp"]
             if incl:
@@ -683,22 +681,24 @@ class Filme:
             b = u - 1
             return .16 * abs(math.sin(b * 3.6)) * math.exp(-b * 2.6)
         abre = suave((t - 1.55) / .75)
-        px = [(0, -.55), (-1.22, .95), (1.18, .95)]
+        giro = math.radians(12 * abre + 12 * max(0, t - 1.6))
+        px = [(0, .75), (-.80, -1.05), (.98, -1.15)]
         for (p, n), (x, y), t1 in zip(((s.G, "g"), (s.Md, "m"), (s.P, "p")), px, (-.22, .02, .24)):
             mostra(p, True)
             z = cai(t1)
-            lado = 1.15 * suave((t - 1.45) / .7) * (0 if n == "g" else (-1 if n == "m" else 1))
+            lado = 2.9 * suave((t - 1.38) / .75) * (0 if n == "g" else (-1 if n == "m" else 1))
+            gira = 0 if n == "g" else math.radians(14 if n == "m" else -16)
             if n == "g":
                 fl = .06 * math.sin(t * 3) * abre
                 bz = z + .12 * abre
                 s.poe(p, (x, y, bz), cesto=1.02 * abre + fl, tampa=1.98 * abre + fl * 1.6, trava=.85 * suave((t - 1.3) / .35),
-                      rot=math.radians(16 * abre))
-                s.poe_recheio(n, (x, y, bz + 1.02 * abre + fl), incl=Quaternion((0, 0, 1), math.radians(16 * abre)))
+                      rot=giro)
+                s.poe_recheio(n, (x, y, bz + 1.02 * abre + fl), incl=Quaternion((0, 0, 1), giro))
             else:
-                s.poe(p, (x + lado, y + .5 * abs(lado), z), tampa=0)
-                s.poe_recheio(n, (x + lado, y + .5 * abs(lado), z))
+                s.poe(p, (x + lado, y, z), tampa=0, rot=gira)
+                s.poe_recheio(n, (x + lado, y, z), incl=Quaternion((0, 0, 1), gira))
         k, q = suave(t / 1.4), suave((t - 1.4) / 1.4)
-        mira(s.cam, 20 - 16 * k - 22 * q, 24 - 3 * k - 8 * q, 10.6 - .5 * k - 1.0 * q, (0, .1 * (1 - q) - .3 * q, .55 + .95 * q), 58)
+        mira(s.cam, 24 - 20 * k - 20 * q, 30 - 4 * k - 12 * q, 12.2 - .7 * k - 1.0 * q, (0, -.2 + .9 * q, .55 + .95 * q), 58)
 
     def tomadaC(s, t):
         """Lava: verdura e água caem no cesto. Tampa: encaixa e trava. Guarda: empilha."""
@@ -710,7 +710,7 @@ class Filme:
         trava = 1 - clamp((t - 1.52) / .14)
         amassa = 0
         s.poe(s.G, (0, 0, 0), cesto=z, tampa=tampa, trava=trava)
-        s.poe_recheio("g", (0, 0, z), t=t + .64)
+        s.poe_recheio("g", (0, 0, z), t=t + .74 + .9 * suave((t - .95) / .42))
         L = []
         if t < 1.02:  # chuveiro
             for i, j in enumerate(s.jatos):
@@ -745,15 +745,15 @@ class Filme:
         mostra(s.G, True)
         mostra(s.Md, True)
         mostra(s.P, True)
-        e = mola(t * 1.1, 6, 1.1)
-        s.poe(s.G, (0, .55, 0), tampa=None)
-        s.poe_recheio("h", (0, .55, 0))
-        s.poe(s.Md, (-.86, -1.25, 0), rot=math.radians(14))
-        s.poe_recheio("m", (-.86, -1.25, 0), incl=Quaternion((0, 0, 1), math.radians(14)))
-        s.poe(s.P, (.98, -1.32, 0), rot=math.radians(-16))
-        s.poe_recheio("p", (.98, -1.32, 0), incl=Quaternion((0, 0, 1), math.radians(-16)))
-        k = sai(t / 3.8, 1.6)
-        mira(s.cam, -26 + 44 * k, 33 - 5 * k, 12.0 - .8 * k, (0, -.35, .62), 56)
+        # tomate e verdura chovem nos três; a cena assenta antes do "segue a página"
+        c = t + .55
+        s.poe(s.G, (0, .55, 0))
+        s.poe_recheio("h", (0, .55, 0), t=c)
+        for p, n, (x, y), a in ((s.Md, "m", (-.86, -1.25), 14), (s.P, "p", (.98, -1.32), -16)):
+            s.poe(p, (x, y, 0), rot=math.radians(a))
+            s.poe_recheio(n, (x, y, 0), t=c - (.12 if n == "m" else .28), incl=Quaternion((0, 0, 1), math.radians(a)))
+        k = sai(t / 3.8, 1.35)
+        mira(s.cam, -34 + 46 * k, 36 - 9 * k, 12.6 - .9 * k, (.06, -.35, .85 - .25 * k), 56)
 
 
 # ---------------------------------------------------------------- render
