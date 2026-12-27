@@ -722,20 +722,21 @@ def blocos_legenda(texto, dur, silencios=(), max_letras=17):
     return [(b.rstrip(".,;:"), marcas[n], marcas[n + 1]) for n, b in enumerate(blocos)]
 
 
-_whisper = []
+_whisper = {}
+ESCUTAS = ("base", "small")  # um só às vezes pula o trecho sobrando; os dois têm que aprovar
 
 
-def palavras_ouvidas(arq):
+def palavras_ouvidas(arq, modelo="base"):
     """[(palavra, início, fim)] ouvidas pelo Whisper no próprio áudio. Vazio se ele não estiver aqui."""
     try:
-        if not _whisper:
+        if modelo not in _whisper:
             from faster_whisper import WhisperModel
-            _whisper.append(WhisperModel(os.getenv("WHISPER", "small"), device="cpu", compute_type="int8"))
+            _whisper[modelo] = WhisperModel(modelo, device="cpu", compute_type="int8")
         import numpy as np  # decodifica com o ffmpeg: o leitor próprio do Whisper quebra com PyAV novo
         pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(arq), "-ac", "1", "-ar", "16000",
                               "-f", "s16le", "-"], capture_output=True, check=True).stdout
         onda = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768
-        seg, _ = _whisper[0].transcribe(onda, language="pt", word_timestamps=True)
+        seg, _ = _whisper[modelo].transcribe(onda, language="pt", word_timestamps=True)
         return [(w.word.strip(), w.start, w.end) for s in seg for w in s.words]
     except Exception as e:  # noqa: BLE001  (sem Whisper a legenda usa a estimativa)
         log("  legenda sem Whisper:", type(e).__name__, str(e)[:120])
@@ -833,15 +834,30 @@ def fala_confere(ouvidas, texto):
     return sum(m.size for m in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()) / max(1, len(a))
 
 
+def fala_pulada(ouvidas, wav):
+    """O Whisper começou a transcrever tarde, mas já tinha voz antes? Devolve o começo do que ele ouviu."""
+    t = float(ouvidas[0][1])
+    mudo = sum(min(b, t) - a for a, b in pausas(wav, duracao(wav)) if a < t)
+    return max(0.0, t - 0.12) if t - mudo > 1.0 else None
+
+
 def limpar_voz(wav, texto):
+    """Confere com cada modelo; o segundo já ouve o áudio cortado pelo primeiro."""
+    for modelo in ESCUTAS:
+        _limpar_voz(wav, texto, modelo)
+
+
+def _limpar_voz(wav, texto, modelo):
     """Ouve a voz, corta a instrução lida e reprova fala que não bate com o roteiro. Sem Whisper, passa."""
-    ouvidas = palavras_ouvidas(wav)
+    ouvidas = palavras_ouvidas(wav, modelo)
     if not ouvidas:
         return
     for _ in range(3):
         t = corte_da_instrucao(ouvidas)
         if t is None:
             t = inicio_do_roteiro(ouvidas, texto)
+        if t is None:
+            t = fala_pulada(ouvidas, wav)
         if t is None:
             break
         # corta na pausa de verdade mais próxima, pra não comer a primeira sílaba
@@ -852,11 +868,11 @@ def limpar_voz(wav, texto):
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(wav), "-af",
              "afade=t=in:d=0.03", str(novo)])
         shutil.move(str(novo), str(wav))
-        ouvidas = palavras_ouvidas(wav)
+        ouvidas = palavras_ouvidas(wav, modelo)
     if not ouvidas or corte_da_instrucao(ouvidas) is not None:
         raise RuntimeError("voz ainda lê a instrução depois do corte")
     ok = fala_confere(ouvidas, texto)
-    log(f"  voz confere com o roteiro: {ok:.0%}")
+    log(f"  voz confere com o roteiro: {ok:.0%} ({modelo})")
     if ok < 0.55:
         raise RuntimeError(f"voz não bate com o roteiro ({ok:.0%})")
     sobra = len(ouvidas) / max(1, len(texto.split()))

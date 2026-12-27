@@ -83,7 +83,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/.cache/huggingface
-          key: faster-whisper-small
+          key: faster-whisper-base-small
       - name: Voz reserva (Piper pt-BR)
         uses: actions/cache@v4
         with:
