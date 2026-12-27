@@ -1,0 +1,33 @@
+{
+  "402b9fcb-c618-460c-8a30-285a9912505a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Foto da janela repetida no meio do vídeo; Faltou mostrar a demonstração real do produto sendo regado; Menos de 4 fotos diferentes mostradas no vídeo | Gancho sugerido: Como regar suas plantas sem molhar o seu móvel",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163740-t2/vaso-canelado-com-pratinho-pra-plantas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163740-t2/vaso-canelado-com-pratinho-pra-plantas.mp4"
+  },
+  "437539a7-214d-8189-8ba6-eb938af8cf05": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 7,
+    "gancho_tipo": "resultado",
+    "obs": "Apenas 3 fotos distintas demonstradas nos quadros, limitando a nota de demonstração conforme a régua.; O gancho inicial é bastante direto e poderia focar mais na praticidade ou no problema de usar faca. | Gancho sugerido: Veja como você tira grãos de milho sem fazer sujeira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163740-t2/debulhador-de-milho-em-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163740-t2/debulhador-de-milho-em-aco-inox.mp4"
+  },
+  "68c968b2-195b-46b8-b546-e33081231102": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "A mesma foto estática se repete nas cenas 2 e 3 sem mostrar o uso real.; Faltam mais fotos ou vídeos mostrando o produto sendo manuseado.; Gancho baseado em pergunta genérica de problema. | Gancho sugerido: Corte couve bem fininha em segundos.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163740-t2/cortador-de-couve-e-legumes-bem-fininho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163740-t2/cortador-de-couve-e-legumes-bem-fininho.mp4"
+  }
+}
