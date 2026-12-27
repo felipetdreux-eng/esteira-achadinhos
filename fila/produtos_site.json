@@ -99,13 +99,22 @@
   "semana": true
  },
  {
+  "id": "7b36fabc-adc1-48d1-a638-220b7e97368a",
+  "titulo": "Kit 3 pares de brincos de pérola",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/09/05/d6/1757035110d752a218613e2b8e14f648ea4dcd3986.webp",
+  "link": "https://br.shein.com/3-Pairs-Elegant-Minimalist-Faux-Pearl-Stud-Earrings-Set-For-Women-s-Daily-Wedding-And-Party-Wear-p-174621643.html",
+  "data": "2026-12-27",
+  "semana": true
+ },
+ {
   "id": "fe44c657-a70b-4af9-8589-2707fd767ec8",
   "titulo": "Porta-temperos magnético de geladeira 6 potes",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/03/13/f2/1710342031d055667e06ab68e544437bed70580b07_square.jpg",
   "link": "https://br.shein.com/Magnetic-Stainless-Steel-Spice-And-Condiment-Holder-With-6-Jars-And-Fridge-Magnet-p-47413521.html",
   "data": "2026-12-26",
-  "semana": true
+  "semana": false
  },
  {
   "id": "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d",
