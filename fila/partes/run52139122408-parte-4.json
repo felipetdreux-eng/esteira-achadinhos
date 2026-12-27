@@ -1,0 +1,24 @@
+{
+  "437539a7-214d-8158-90ed-c00de2ba5215": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Faltam imagens mostrando o produto sendo usado na pessoa.; O gancho fala de presente mas poderia ser mais forte.; Poucas fotos reais de demonstração na galeria. | Gancho sugerido: Você vai querer dar esse colar de presente!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164552-t4/conjunto-colar-e-brincos-cereja-zirconia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164552-t4/conjunto-colar-e-brincos-cereja-zirconia.mp4"
+  },
+  "1595f259-a471-40fc-b844-7ba86b1dd385": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "formato": "A",
+    "nota": 6.5,
+    "gancho_tipo": "problema",
+    "obs": "Faltou demonstração real de uso, apenas fotos estáticas de catálogo.; Gancho fraco, poderia ser mais direto para prender a atenção.; Faltou vídeo mostrando o produto sendo manuseado. | Gancho sugerido: Cansada de revirar a bolsa pra achar suas coisas?",
+    "motivo": "Qualidade: IA: nota 6.5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164552-t4/kit-3-necessaires-transparentes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164552-t4/kit-3-necessaires-transparentes.mp4"
+  }
+}
