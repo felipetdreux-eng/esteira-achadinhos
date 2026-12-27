@@ -2728,5 +2728,15 @@
     "obs": "Faltou mostrar o produto sendo efetivamente usado dentro do vaso na demonstração.; Algumas fotos são de catálogo estático e não de uso real. | Gancho sugerido: Limpe o vaso sanitário em segundos sem esforço.",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-164336-t3/escova-de-silicone-pra-vaso-sanitario-com-suporte.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-164336-t3/escova-de-silicone-pra-vaso-sanitario-com-suporte.mp4"
+  },
+  "e33c6b9a-9fbc-48ab-820d-f57b3157ef4a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "A foto do primeiro e do terceiro quadro são repetidas. | Gancho sugerido: Guarde 24 peças em segundos no organizador de gaveta",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-002041/organizador-dobravel-de-gaveta-com-24-divisorias.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-002041/organizador-dobravel-de-gaveta-com-24-divisorias.mp4"
   }
 }
