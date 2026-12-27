@@ -2,3 +2,4 @@ saida/
 __pycache__/
 *.wav
 !sons/*.wav
+__pycache__/

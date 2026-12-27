@@ -1,0 +1,46 @@
+name: Render 3D
+on:
+  workflow_dispatch:
+    inputs:
+      cena: {description: "pasta em video3d/", default: "potes"}
+      escala: {description: "% de 1080x1920", default: "75"}
+      spp: {description: "amostras por pixel", default: "28"}
+permissions:
+  contents: read
+concurrency:
+  group: render3d-${{ inputs.cena }}-${{ inputs.escala }}
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    env:
+      CENA: ${{ inputs.cena }}
+      ESCALA: ${{ inputs.escala }}
+      SPP: ${{ inputs.spp }}
+      PARTE: ${{ matrix.parte }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0
+          pip install -q bpy==5.3.1 numpy
+      - name: Render
+        run: |
+          cd "video3d/$CENA"
+          TOTAL=$(python3 -c "import re;print(re.search(r'TOTAL = .*?(\d+)$', open('cena.py').read(), re.M).group(1))")
+          INI=$((TOTAL * PARTE / 16)); FIM=$((TOTAL * (PARTE + 1) / 16 - 1))
+          python3 cena.py --frames "$INI-$FIM" --saida q --escala "$ESCALA" --spp "$SPP" | grep -E "quadro|Error|line"
+          N=$(ls q/*.png | wc -l); test "$N" -eq $((FIM - INI + 1))
+          mkdir s; ffmpeg -y -loglevel error -framerate 30 -start_number "$INI" -i q/%04d.png -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p "s/$(printf %02d "$PARTE").mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: parte-${{ matrix.parte }}
+          path: video3d/${{ inputs.cena }}/s
+          retention-days: 7
