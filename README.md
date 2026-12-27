@@ -5,11 +5,11 @@
 ```mermaid
 flowchart LR
   A[Garimpo] --> B["Fila: 0<br/>esperando roteiro"]
-  B --> C["Roteirista Gemini<br/>roteiro pronto: 1"]
+  B --> C["Roteirista Gemini<br/>roteiro pronto: 0"]
   C --> D["Voz + vídeo + Qualidade"]
   D -->|nota 8 ou mais| E["Postador<br/>postados: 142"]
   D -->|abaixo de 8| F["Refaz com gancho novo<br/>abaixo da nota: 2"]
-  D -->|sem foto| G["Parado: 135"]
+  D -->|sem foto| G["Parado: 136"]
   D -->|erro de voz ou rede| H["2ª chance: 1"]
   F --> D
   H --> D
