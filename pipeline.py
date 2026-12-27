@@ -730,7 +730,7 @@ def palavras_ouvidas(arq):
     try:
         if not _whisper:
             from faster_whisper import WhisperModel
-            _whisper.append(WhisperModel(os.getenv("WHISPER", "base"), device="cpu", compute_type="int8"))
+            _whisper.append(WhisperModel(os.getenv("WHISPER", "small"), device="cpu", compute_type="int8"))
         import numpy as np  # decodifica com o ffmpeg: o leitor próprio do Whisper quebra com PyAV novo
         pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(arq), "-ac", "1", "-ar", "16000",
                               "-f", "s16le", "-"], capture_output=True, check=True).stdout
