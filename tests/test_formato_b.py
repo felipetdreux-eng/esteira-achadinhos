@@ -73,3 +73,15 @@ def test_acha_inicio_do_roteiro():
 def test_barra_promessa_de_saude():
     assert pl.SAUDE.search("Acabe com a caspa no banho") and pl.SAUDE.search("estimulam a circulação")
     assert not pl.SAUDE.search("Procurar a chave na bolsa e segurar o coque")
+
+
+def test_gancho_perdido_reprova(monkeypatch, tmp_path):
+    import pytest
+    txt = "Como você prende todo o cabelo num movimento só. Essa garra é leve e prende o cabelo inteiro. O link tá na bio."
+    monkeypatch.setattr(pl, "pausas", lambda *a: [])
+    monkeypatch.setattr(pl, "duracao", lambda *a: 9.0)
+    monkeypatch.setattr(pl, "palavras_ouvidas", lambda *a: _ouvidas("Leve e prende o cabelo inteiro. O link tá na bio. Essa garra é leve sempre"))
+    with pytest.raises(RuntimeError):
+        pl._limpar_voz(tmp_path / "x.wav", txt, "base")
+    monkeypatch.setattr(pl, "palavras_ouvidas", lambda *a: _ouvidas(txt))
+    pl._limpar_voz(tmp_path / "x.wav", txt, "base")

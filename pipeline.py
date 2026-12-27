@@ -875,6 +875,10 @@ def _limpar_voz(wav, texto, modelo):
     log(f"  voz confere com o roteiro: {ok:.0%} ({modelo})")
     if ok < 0.55:
         raise RuntimeError(f"voz não bate com o roteiro ({ok:.0%})")
+    # o gancho é a primeira coisa que se ouve: se ele sumiu, o vídeo começa no meio da frase
+    comeco = " ".join(texto.split()[:6])
+    if fala_confere(ouvidas[:14], comeco) < 0.4:
+        raise RuntimeError("a voz não fala o gancho no começo")
     sobra = len(ouvidas) / max(1, len(texto.split()))
     if sobra > 1.4:  # inventou fala que não está no roteiro
         raise RuntimeError(f"voz falou {sobra:.1f}x o tamanho do roteiro")
