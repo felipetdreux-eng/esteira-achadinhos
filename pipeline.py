@@ -1114,10 +1114,14 @@ def processar(p, tmp, fake_tts=False):
         run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
              "sine=frequency=220:duration=14", str(wav)])
     elif p.get("audio_pronto"):  # refazer só a edição: usa a voz que já existe e não gasta cota
-        m4a = tmp / "voz_pronta.m4a"
-        m4a.write_bytes(requests.get(p["audio_pronto"], timeout=60).content)
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(m4a), "-ar", "24000", "-ac", "1", str(wav)])
-        limpar_voz(wav, texto)
+        try:
+            m4a = tmp / "voz_pronta.m4a"
+            m4a.write_bytes(requests.get(p["audio_pronto"], timeout=60).content)
+            run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(m4a), "-ar", "24000", "-ac", "1", str(wav)])
+            limpar_voz(wav, texto)
+        except (RuntimeError, subprocess.CalledProcessError, requests.RequestException) as e:
+            log("  voz pronta não serve, gravando outra:", str(e)[:120])
+            tts_melhor(texto, wav)
     else:
         tts_melhor(texto, wav)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "aac", "-b:a", "160k",
