@@ -2666,15 +2666,13 @@
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/tabua-de-corte-de-metal.mp4"
   },
   "bfe45573-449a-4da0-8b45-c5eea9acf554": {
-    "etapa": "Refazendo em 3D",
+    "etapa": "Revisão Felipe",
     "fotos": 5,
-    "formato": "B",
+    "formato": "3D",
     "nota": 9,
-    "gancho_tipo": "resultado",
-    "obs": "A terceira foto se repete visualmente com a primeira cena. | Gancho sugerido: O truque pra sua verdura durar a semana toda!",
-    "gancho_usado": "O truque pra sua verdura durar a semana toda!",
-    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/kit-3-potes-de-geladeira-com-cesto-escorredor.m4a",
-    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261226-163445-t5/kit-3-potes-de-geladeira-com-cesto-escorredor.mp4"
+    "obs": "Vídeo 3D conferido à mão (imagem, voz e legenda), sem nota da IA",
+    "audio": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/kit-3-potes-3d.m4a",
+    "video": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/kit-3-potes-3d.mp4"
   },
   "437539a7-214d-819f-a1a8-ce0e78144360": {
     "etapa": "Reprovado",
