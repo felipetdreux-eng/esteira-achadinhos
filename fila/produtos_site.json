@@ -72,6 +72,15 @@
   "semana": true
  },
  {
+  "id": "7634f0d5-a738-4419-9c38-8cebbac6d4a0",
+  "titulo": "Tábua de corte de metal",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/08/17/a6/17869634409c3adff6a6e9a3c701b9a8a21f171853.webp",
+  "link": "https://br.shein.com/3pcs-1pc-Titanium-Alloy-Cutting-Board-Titanium-Alloy-Kitchen-Cutting-Board-304-Stainless-Steel-Cutting-Board-Suitable-For-Meat-Fruits-And-Vegetables-p-398083469.html",
+  "data": "2026-12-27",
+  "semana": true
+ },
+ {
   "id": "fe44c657-a70b-4af9-8589-2707fd767ec8",
   "titulo": "Porta-temperos magnético de geladeira 6 potes",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/11/24/9a/17954990592454cbb9edaabeb5de1948ed2bc8f7f9.webp",
   "link": "https://br.shein.com/1pc-11-22-Slot-USB-Cable-Storage-Box-Desktop-Drawer-Cable-Organizer-Suitable-For-Home-And-Office-p-553695827.html",
   "data": "2026-12-26",
-  "semana": true
+  "semana": false
  },
  {
   "id": "dab737e8-9157-46c3-9764-c9f83c2ac320",
