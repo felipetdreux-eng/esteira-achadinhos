@@ -2606,5 +2606,113 @@
     "obs": "Gancho genérico que não foca na dor ou resultado específico; Algumas imagens de catálogo estáticas em vez de uso real | Gancho sugerido: Corte legumes e faça bolinhas perfeitas em segundos!",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/cortador-ralador-4-em-1-com-boleador-pra-legumes.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/cortador-ralador-4-em-1-com-boleador-pra-legumes.mp4"
+  },
+  "437539a7-214d-819e-9b00-f1fb3c82fba3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "formato": "A",
+    "nota": 9.0,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou a palavra-chave principal 'prateleira' no texto da tela para identificar o produto de forma direta. | Gancho sugerido: Dobre o espaço da sua bancada usando esta prateleira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
+  },
+  "437539a7-214d-81d3-989e-ced6a4c4dccd": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 7.0,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto borrifando a névoa fina prometida, apenas despejando em fio.; Segunda foto tem selos e textos gráficos em inglês de catálogo.; Narração repete 'névoa fina' e '2 em 1' de forma redundante. | Gancho sugerido: Você nunca mais vai encharcar a comida com esse borrifador",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/borrifador-de-azeite-2-em-1-de-vidro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/borrifador-de-azeite-2-em-1-de-vidro.mp4"
+  },
+  "437539a7-214d-815e-8d11-e16c5ddbb9e2": {
+    "etapa": "Reprovado",
+    "motivo": "Erro na esteira: voz não bate com o roteiro (42%)"
+  },
+  "437539a7-214d-81a9-a530-fd7ead0784ce": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "formato": "B",
+    "nota": 7,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto sendo usado no cabelo.; Repete a mesma foto do início no final do vídeo.; Gancho narrado apenas com o nome do produto. | Gancho sugerido: O truque pra você prender o cabelo sem marcar.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084342-t1/kit-9-elasticos-espirais-que-nao-marcam-o-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084342-t1/kit-9-elasticos-espirais-que-nao-marcam-o-cabelo.mp4"
+  },
+  "437539a7-214d-8186-84e6-fce535788162": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "B",
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Mostra dois modelos e cores de organizador totalmente diferentes no mesmo vídeo.; Fotos estáticas de catálogo sem demonstração de uso real ou aplicação na parede.; Repetição da mesma imagem nos quadros finais do vídeo. | Gancho sugerido: O truque pra você nunca mais embolar seus colares",
+    "motivo": "Qualidade: IA eliminatório: Foto que mostra outro produto, cor ou material diferente entre os quadros (modelo preto no primeiro quadro e transparente nos demais); IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084311-t2/organizador-de-colar-de-parede-autoadesivo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084311-t2/organizador-de-colar-de-parede-autoadesivo.mp4"
+  },
+  "437539a7-214d-81d9-a3ac-fc1ab3b40e88": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "A terceira foto mostra pincéis com cores e cabos diferentes do kit rosa anunciado.; Nenhuma foto mostra o produto sendo usado na pele (limita nota de demonstração). | Gancho sugerido: O truque pra espalhar a base sem marcar a pele",
+    "motivo": "Qualidade: IA eliminatório: Foto que mostra outro produto, cor ou material diferente do título no terceiro quadro; IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084311-t2/kit-7-pinceis-de-maquiagem-rosa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084311-t2/kit-7-pinceis-de-maquiagem-rosa.mp4"
+  },
+  "437539a7-214d-813a-8db8-fb2788157f36": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "formato": "A",
+    "nota": 5.0,
+    "gancho_tipo": "outro",
+    "obs": "O gancho apenas lê o nome do produto em vez de focar na dor ou resultado.; A narração é redundante e repete a mesma frase duas vezes.; A terceira foto diverge da quantidade vendida e parece render de catálogo. | Gancho sugerido: Você organiza todo o seu box sem furar a parede",
+    "motivo": "Qualidade: IA eliminatório: A terceira foto mostra 3 prateleiras em vez do kit com 2 anunciado; IA: nota 5.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084853-t3/kit-2-prateleiras-adesivas-pra-shampoo-e-sabonete.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084853-t3/kit-2-prateleiras-adesivas-pra-shampoo-e-sabonete.mp4"
+  },
+  "1fd0176f-d0a7-4770-9a18-086a408ae155": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "A",
+    "nota": 10,
+    "gancho_tipo": "resultado",
+    "obs": "Gancho sugerido: Dobre o espaço do seu armário com essa prateleira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084853-t3/prateleira-de-metal-ajustavel-pra-armario.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084853-t3/prateleira-de-metal-ajustavel-pra-armario.mp4"
+  },
+  "437539a7-214d-81a4-8e7b-c7d71fd3a7bd": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e genérico que apenas repete o nome do produto.; Pouca variedade de imagens (foto do segundo quadro repete no último). | Gancho sugerido: Cansada de sujar a bancada enquanto cozinha? Olha isso!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084957-t4/descanso-de-panela-e-suporte-de-tampas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084957-t4/descanso-de-panela-e-suporte-de-tampas.mp4"
+  },
+  "988c8985-c434-4629-8a3d-f46616a925f6": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "A terceira imagem repete o mesmo visual da primeira cena. | Gancho sugerido: Como você prende todo o cabelo num segundo",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084957-t4/garra-de-cabelo-grande-com-strass-10-cm.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084957-t4/garra-de-cabelo-grande-com-strass-10-cm.mp4"
+  },
+  "437539a7-214d-8189-8ba6-eb938af8cf05": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 9,
+    "gancho_tipo": "resultado",
+    "obs": "O gancho inicial é muito descritivo, poderia focar mais na dor ou no resultado imediato. | Gancho sugerido: Veja como você debulha milho em segundos sem esforço",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084116-t5/debulhador-de-milho-em-aco-inox.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084116-t5/debulhador-de-milho-em-aco-inox.mp4"
   }
 }
