@@ -1,0 +1,32 @@
+{
+  "c7e759fd-d579-48ac-9466-c6c78b562377": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Mesma foto estática repetida na maior parte do vídeo.; Pouca variação de fotos e sem demonstração de uso ativo. | Gancho sugerido: Como você pesa ingredientes direto na receita sem sujar nada",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/colher-balanca-digital-de-cozinha.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/colher-balanca-digital-de-cozinha.mp4"
+  },
+  "437539a7-214d-81fa-89c6-f4a4171f655a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "A",
+    "nota": 8.0,
+    "gancho_tipo": "problema",
+    "obs": "Uso de fotos de catálogo com textos em inglês a partir da segunda imagem.; Pouca variedade de demonstração prática do produto em uso. | Gancho sugerido: Pare de queimar sua franja usando este kit sem calor",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/kit-8-pecas-de-enrolar-franja-e-cabelo-sem-calor.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/kit-8-pecas-de-enrolar-franja-e-cabelo-sem-calor.mp4"
+  },
+  "437539a7-214d-81d2-8cc9-f0bdb730f27a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 5,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "Gancho genérico que não foca na dor ou resultado específico; Algumas imagens de catálogo estáticas em vez de uso real | Gancho sugerido: Corte legumes e faça bolinhas perfeitas em segundos!",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/cortador-ralador-4-em-1-com-boleador-pra-legumes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082708-t5/cortador-ralador-4-em-1-com-boleador-pra-legumes.mp4"
+  }
+}
