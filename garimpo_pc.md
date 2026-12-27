@@ -27,4 +27,4 @@ Só garimpar se aprovados-não-postados < 12.
 - Plano se a Shein seguir no CAPTCHA (26/12 noite): na conferência das 5h, com a cota de voz renovada, devolver pra fila uns 15 produtos nota 6 a 6,8 com 5+ fotos (reprovados na esteira antiga), sem repetir produto já postado; tirar o resultado deles e recriar o pedido pelo fila/roteiros.json.
 - 26/12 noite: vídeo 3D (Blender) mora em video3d/<produto>/ (cena.py, rotulos.py, montagem.py); render pelo workflow "Render 3D" (16 máquinas, ~50 min). Formato "3D" em resultados.json: comparar views com A e B.
 - Reserva (27/12): ainda há uns 60 produtos nota 5 a 6 da esteira velha (formato "-" em resultados.json) pra refazer se a Shein seguir no CAPTCHA; passa cerca de metade.
-- 27/12 13h: lote 2 da reserva refeito (10 de 28 passaram). Sobram uns 19 de beleza nota 5 a 6; casa acabou.
+- 27/12 13h: lote 2 da reserva refeito (9 de 28 passaram). Sobram uns 19 de beleza nota 5 a 6; casa acabou.
