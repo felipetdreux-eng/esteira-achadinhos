@@ -1,0 +1,23 @@
+{
+  "437539a7-214d-810a-9809-c53f835c9d18": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "formato": "B",
+    "nota": 9.0,
+    "gancho_tipo": "resultado",
+    "obs": "A imagem em grade estática se repete do meio até o final do vídeo sem trocas dinâmicas de fotos. | Gancho sugerido: O truque pra correr com celular sem a pochete balançar",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164529-t1/pochete-slim-de-corrida-e-academia.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164529-t1/pochete-slim-de-corrida-e-academia.mp4"
+  },
+  "0ef5d9a8-1018-43a5-8d69-9b1580a963b3": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Uso repetido da mesma foto de costas em diferentes quadros.; Pouca variedade de imagens demonstrando o uso real do produto.; Falta de fotos extras mostrando diferentes ângulos. | Gancho sugerido: Prenda o cabelo em segundos com esta garra de estrela",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164529-t1/garra-de-cabelo-estrela-oca-bordo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164529-t1/garra-de-cabelo-estrela-oca-bordo.mp4"
+  }
+}
