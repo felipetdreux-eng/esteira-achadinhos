@@ -1,0 +1,33 @@
+{
+  "7392a6b0-b61d-46de-96fb-bcd72ff5c3cb": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltam mais fotos ou vídeos de demonstração em uso real.; A quantidade de fotos diferentes na galeria ficou abaixo do ideal.; Falta de variedade de ângulos mostrando o produto aplicado nos cômodos. | Gancho sugerido: Use um pano de microfibra diferente para cada cômodo",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163024-t3/kit-10-panos-de-microfibra-coloridos.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163024-t3/kit-10-panos-de-microfibra-coloridos.mp4"
+  },
+  "436539a7-214d-815b-8748-ca9e87585e35": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "As imagens mostram cores diferentes do suporte (dourado e preto), o que pode confundir o cliente. | Gancho sugerido: Cansada do papel toalha rolando pela bancada?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163024-t3/suporte-vertical-inox-pra-papel-toalha-e-filme.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163024-t3/suporte-vertical-inox-pra-papel-toalha-e-filme.mp4"
+  },
+  "10fb9d89-9b32-4176-9073-d37b10a264b7": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 10,
+    "gancho_tipo": "problema",
+    "obs": "Gancho sugerido: Prenda a franja fácil usando mini piranha",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163024-t3/kit-mini-piranhas-de-cabelo-com-poa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163024-t3/kit-mini-piranhas-de-cabelo-com-poa.mp4"
+  }
+}
