@@ -1,0 +1,34 @@
+{
+  "f1262f23-8617-4d79-aa8f-890c3e83aa89": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 9.0,
+    "gancho_tipo": "resultado",
+    "obs": "A foto do meio é de catálogo em fundo branco sem demonstração de uso.; O produto ainda está com o adesivo de fábrica da embalagem nas cenas. | Gancho sugerido: Veja como deixar sua pia organizada sem ocupar quase nada de espaço",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-162940-t5/organizador-de-pia-com-porta-detergente.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-162940-t5/organizador-de-pia-com-porta-detergente.mp4"
+  },
+  "f9d2c070-dbd5-4b4e-869c-488459d74f29": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 0,
+    "gancho_tipo": "problema",
+    "obs": "O terceiro quadro mostra uma prateleira/saboneteira preta, que é um produto totalmente diferente do suporte de papel cinza. | Gancho sugerido: Você nunca mais vai furar a parede do banheiro",
+    "motivo": "Qualidade: IA eliminatório: Foto que mostra outro produto, outra cor ou outro material do que o título diz; IA: nota 0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-162940-t5/suporte-de-papel-higienico-adesivo-sem-furo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-162940-t5/suporte-de-papel-higienico-adesivo-sem-furo.mp4"
+  },
+  "436539a7-214d-8171-a402-d543ea5a9f19": {
+    "etapa": "Reprovado",
+    "fotos": 5,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou vídeo do produto sendo usado no cabelo.; Fotos repetidas ou muito parecidas ao longo do vídeo.; Falta demonstração real de uso para atingir a nota máxima. | Gancho sugerido: Mude seu penteado em três segundos com isso",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-162940-t5/presilhas-de-metal-estrela-do-mar-2-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-162940-t5/presilhas-de-metal-estrela-do-mar-2-pecas.mp4"
+  }
+}
