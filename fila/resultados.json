@@ -2698,5 +2698,47 @@
     "obs": "O gancho inicial é muito descritivo, poderia focar mais na dor ou no resultado imediato. | Gancho sugerido: Veja como você debulha milho em segundos sem esforço",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084116-t5/debulhador-de-milho-em-aco-inox.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084116-t5/debulhador-de-milho-em-aco-inox.mp4"
+  },
+  "437539a7-214d-8166-a560-f90e3d001c6b": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 6.0,
+    "gancho_tipo": "resultado",
+    "obs": "Apenas duas fotos no vídeo todo, repetindo a mesma imagem de catálogo do meio até o fim.; Nenhuma foto ou cena mostra o produto sendo usado na prática.; A narração ficou muito parecida com ficha técnica em vez de focar na dor do dia a dia. | Gancho sugerido: Você vai picar todos os legumes em poucos segundos",
+    "motivo": "Qualidade: IA: nota 6.0 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085904-t0/fatiador-multifuncional-de-legumes-e-frutas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085904-t0/fatiador-multifuncional-de-legumes-e-frutas.mp4"
+  },
+  "437539a7-214d-8165-864c-cc879d2b34a4": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A primeira imagem é de catálogo com texto em inglês visível.; A foto do primeiro quadro é repetida no final do vídeo.; Fotos com textos em inglês poluem a demonstração do produto. | Gancho sugerido: O jeito certo de organizar suas tampas sem bagunça",
+    "gancho_usado": "Como organizar todas as suas tampas de panela sem bagunça",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085947-t1/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085947-t1/suporte-de-cozinha-pra-tampas-de-panela-e-escorrer.mp4"
+  },
+  "437539a7-214d-812e-9665-c6a4a1fed00a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 7,
+    "gancho_tipo": "problema",
+    "obs": "A mesma foto do início se repete na metade do vídeo.; Falta de fotos variadas mostrando o produto em uso real.; O gancho falado soa ambíguo na construção da frase. | Gancho sugerido: Você nunca mais vai ressecar presunto na sua geladeira.",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085512-t2/porta-frios-de-acrilico-com-tampa-2-andares.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085512-t2/porta-frios-de-acrilico-com-tampa-2-andares.mp4"
+  },
+  "437539a7-214d-815e-8d11-e16c5ddbb9e2": {
+    "etapa": "Revisão Felipe",
+    "fotos": 6,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Vídeo possui menos de 4 fotos diferentes durante a demonstração.; Repetição do ângulo do manequim no final do vídeo. | Gancho sugerido: Acorde com cachos perfeitos sem usar fonte de calor",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085458-t3/tiara-enroladora-de-cabelo-sem-calor-com-fita-de-s.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-085458-t3/tiara-enroladora-de-cabelo-sem-calor-com-fita-de-s.mp4"
   }
 }
