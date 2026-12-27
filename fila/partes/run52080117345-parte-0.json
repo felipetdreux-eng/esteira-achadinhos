@@ -1,0 +1,34 @@
+{
+  "81bdecc5-c3c1-4737-9a92-ac4db3188e1c": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Ausência de demonstração do produto em uso no cabelo.; Pouca variação de ângulos e fotos durante o vídeo.; Imagens praticamente estáticas entre os quadros. | Gancho sugerido: Veja como desembaraçar seu cabelo sem sentir dor rapidamente.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082733-t0/escova-de-cabelo-desembaracante-marmore.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082733-t0/escova-de-cabelo-desembaracante-marmore.mp4"
+  },
+  "7b36fabc-adc1-48d1-a638-220b7e97368a": {
+    "etapa": "Revisão Felipe",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Pouca variação de imagens no vídeo (menos de 4 fotos diferentes).; A mesma foto da demonstração se repete nos quadros do meio e do fim. | Gancho sugerido: Você tem o brinco certo para qualquer look com esse kit",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082733-t0/kit-3-pares-de-brincos-de-perola.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082733-t0/kit-3-pares-de-brincos-de-perola.mp4"
+  },
+  "437539a7-214d-81dd-90fe-d075c0cd65da": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Texto inicial na tela está incompleto e cortado ('toucas de dormir de').; Não mostra o produto sendo usado na cabeça de uma pessoa.; Vídeo tem menos de 4 fotos diferentes e apenas imagens estáticas de catálogo. | Gancho sugerido: Você acorda com frizz? Use essa touca de cetim.",
+    "motivo": "Qualidade: IA eliminatório: 7. Texto da tela cortado, ilegível ou incompleto ('toucas de dormir de' sem a palavra cetim).; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082733-t0/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-082733-t0/kit-2-toucas-de-dormir-de-cetim-pra-proteger-o-cab.mp4"
+  }
+}
