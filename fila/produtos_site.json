@@ -45,6 +45,15 @@
   "semana": true
  },
  {
+  "id": "777bd1ff-2c38-4d3d-b48a-85dd55d021da",
+  "titulo": "Colar com pingente de laço",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/31/6c/17251077604fda5f184651cd3119b62959decf1c92.jpg",
+  "link": "https://br.shein.com/1pc-Simple-Bow-Decor-Pendant-Necklace-Suitable-For-Daily-Wear-Women-Valentines-p-42046932.html",
+  "data": "2026-12-27",
+  "semana": true
+ },
+ {
   "id": "fe44c657-a70b-4af9-8589-2707fd767ec8",
   "titulo": "Porta-temperos magnético de geladeira 6 potes",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/12/7e/17732949447bc2542b10f97d6ae41bfb423799afc1.webp",
   "link": "https://br.shein.com/1pc-Drawstring-Straw-Bucket-Bag-With-Chain-Metal-Pearl-Decor-Shoulder-Crossbody-Lipstick-Pouch-For-Vacation-Beach-Boho-p-426308802.html",
   "data": "2026-12-26",
-  "semana": true
+  "semana": false
  },
  {
   "id": "2a42e47d-f115-4618-a324-48838b2e01be",
