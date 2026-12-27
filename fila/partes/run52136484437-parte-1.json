@@ -1,0 +1,33 @@
+{
+  "a55b2607-2a45-4ad7-87b2-5b4c92d21748": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 7.5,
+    "gancho_tipo": "resultado",
+    "obs": "A cena do homem cortando carne reaparece repetida no terceiro quadro.; Faltam 4 fotos/cenas totalmente distintas demonstrando o produto. | Gancho sugerido: Veja como essa tábua facilita cortar e servir seu churrasco",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163007-t1/tabua-de-corte-de-bambu-30x20-cm.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163007-t1/tabua-de-corte-de-bambu-30x20-cm.mp4"
+  },
+  "e060151a-d14f-4277-9fc2-27a2d49d39d1": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 9,
+    "gancho_tipo": "problema",
+    "obs": "A primeira foto possui marcações de medidas e textos de catálogo. | Gancho sugerido: Chega de perder alcinha no armário com este cabide",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163007-t1/kit-50-cabides-de-veludo-antideslizantes.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163007-t1/kit-50-cabides-de-veludo-antideslizantes.mp4"
+  },
+  "5de08c26-e0c9-4d90-86b8-54191582453e": {
+    "etapa": "Reprovado",
+    "fotos": 7,
+    "formato": "B",
+    "nota": 6,
+    "gancho_tipo": "resultado",
+    "obs": "Uso de fotos estáticas de catálogo em vez de demonstração real do produto.; Repetição de imagem (a segunda foto reaparece no último quadro).; Falta de vídeo mostrando o uso prático na bancada. | Gancho sugerido: Olha que fofo esse suporte para organizar seus talheres!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163007-t1/suporte-de-utensilios-de-bancada-com-design-fofo-n.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-163007-t1/suporte-de-utensilios-de-bancada-com-design-fofo-n.mp4"
+  }
+}
