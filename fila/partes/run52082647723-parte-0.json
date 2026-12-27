@@ -1,0 +1,22 @@
+{
+  "437539a7-214d-819e-9b00-f1fb3c82fba3": {
+    "etapa": "Revisão Felipe",
+    "fotos": 7,
+    "formato": "A",
+    "nota": 9.0,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou a palavra-chave principal 'prateleira' no texto da tela para identificar o produto de forma direta. | Gancho sugerido: Dobre o espaço da sua bancada usando esta prateleira",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/prateleira-elevada-de-bancada-pra-panelas-e-tigela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/prateleira-elevada-de-bancada-pra-panelas-e-tigela.mp4"
+  },
+  "437539a7-214d-81d3-989e-ced6a4c4dccd": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 7.0,
+    "gancho_tipo": "resultado",
+    "obs": "Não mostra o produto borrifando a névoa fina prometida, apenas despejando em fio.; Segunda foto tem selos e textos gráficos em inglês de catálogo.; Narração repete 'névoa fina' e '2 em 1' de forma redundante. | Gancho sugerido: Você nunca mais vai encharcar a comida com esse borrifador",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/borrifador-de-azeite-2-em-1-de-vidro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-084707-t0/borrifador-de-azeite-2-em-1-de-vidro.mp4"
+  }
+}
