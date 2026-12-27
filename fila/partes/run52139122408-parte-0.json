@@ -1,0 +1,24 @@
+{
+  "68c968b2-195b-46b8-b546-e33081231102": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "problema",
+    "obs": "Mostra cores diferentes do produto na mesma foto base, gerando confusão.; Falta demonstração real do produto sendo usado nas imagens.; Gancho utiliza pergunta genérica em vez de focar no problema direto ou resultado. | Gancho sugerido: Corte couve bem fininha sem esforço na tábua",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164710-t0/cortador-de-couve-e-legumes-bem-fininho.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164710-t0/cortador-de-couve-e-legumes-bem-fininho.mp4"
+  },
+  "437539a7-214d-8142-aa9f-c1886ae502b2": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 3,
+    "gancho_tipo": "resultado",
+    "obs": "Vídeo composto inteiramente por imagens geradas por IA, sem fotos reais do produto.; Falta demonstração real do uso do produto no cabelo.; Falta ritmo dinâmico com trocas de imagens reais. | Gancho sugerido: Volume na franja sem usar calor, você precisa ver isso.",
+    "motivo": "Qualidade: IA eliminatório: 2. Sem foto real do produto.; IA: nota 3 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164710-t0/bobes-grandes-autoadesivos-com-presilhas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-164710-t0/bobes-grandes-autoadesivos-com-presilhas.mp4"
+  }
+}
