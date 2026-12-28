@@ -2554,5 +2554,179 @@
     "motivo": "Qualidade: IA: nota 6 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-165426/faixa-de-cabelo-macia-com-laco-pra-skincare.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261227-165426/faixa-de-cabelo-macia-com-laco-pra-skincare.mp4"
+  },
+  "95c3bd35-1ae1-47fd-ae35-2dadbe779507": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "A",
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Falta foto mostrando o produto sendo usado no cabelo.; As imagens 1, 2 e 3 usam essencialmente a mesma foto de catálogo estática com zoom.; Pouca variação de ângulos e falta de dinamismo na demonstração. | Gancho sugerido: O truque pra deixar o penteado simples com cara de festa",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002520-t0/kit-2-pentes-laterais-de-folha-e-perola.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002520-t0/kit-2-pentes-laterais-de-folha-e-perola.mp4"
+  },
+  "0fd12a12-58da-4e61-98de-03f53fae599e": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Faltam fotos mostrando o produto sendo usado na bolsa.; Excesso de imagens estáticas repetidas de catálogo.; Gancho fraco e genérico sem foco no resultado. | Gancho sugerido: Olha como esse chaveiro deixa a bolsa linda",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002520-t0/chaveiro-de-bolsa-coracao-com-laco.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002520-t0/chaveiro-de-bolsa-coracao-com-laco.mp4"
+  },
+  "437539a7-214d-810a-885b-f967b44b5255": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Faltam fotos de demonstração real do produto sendo usado no cabelo.; A mesma imagem estática repete em quase todos os quadros do vídeo.; Gancho fraco e genérico apenas citando o título do produto. | Gancho sugerido: O truque pra prender o cabelo sem marcar os fios.",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002520-t0/kit-scrunchies-de-cetim-grandes-3-pecas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002520-t0/kit-scrunchies-de-cetim-grandes-3-pecas.mp4"
+  },
+  "b01b2256-36e6-472a-8021-b307610dd5a4": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "B",
+    "nota": 4,
+    "gancho_tipo": "curiosidade",
+    "obs": "Falta demonstração real do produto sendo usado no pulso.; Mesma foto estática repetida em todos os quadros do vídeo.; Falta variedade de ângulos e cenas do produto. | Gancho sugerido: O mix de pulseiras perfeito que você precisa.",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002216-t1/kit-6-pulseiras-douradas-com-estrela.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002216-t1/kit-6-pulseiras-douradas-com-estrela.mp4"
+  },
+  "b49a36ba-5c05-43c7-8cd5-625f93b64038": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Foto de catálogo com medidas escritas polui a imagem principal.; Faltam fotos de uso real mostrando o produto por dentro.; Gancho fraco e descritivo, não gera curiosidade nem mostra dor. | Gancho sugerido: Você vai caber tudo nessa mochila com chaveiro!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002216-t1/mochila-feminina-grande-com-chaveiro.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002216-t1/mochila-feminina-grande-com-chaveiro.mp4"
+  },
+  "437539a7-214d-8116-9d15-f4270be51bed": {
+    "etapa": "Revisão Felipe",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "resultado",
+    "obs": "Faltam mais fotos mostrando o produto em uso na bolsa e no pescoço para garantir nota máxima em demonstração. | Gancho sugerido: Três jeitos de usar esse lenço de seda",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002216-t1/lenco-de-seda-90x90-pra-cabelo-pescoco-e-bolsa.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002216-t1/lenco-de-seda-90x90-pra-cabelo-pescoco-e-bolsa.mp4"
+  },
+  "360ebea9-b977-4142-a0b4-2929a6ca8135": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Uso repetido de fotos idênticas ao longo do vídeo.; Falta demonstração do produto sendo usado no cabelo.; Gancho fraco, descreve a ação em vez de gerar curiosidade ou dor. | Gancho sugerido: O truque pra prender a franja em 3 segundos!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/tiara-com-presilhas-que-segura-a-franja.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/tiara-com-presilhas-que-segura-a-franja.mp4"
+  },
+  "437539a7-214d-81ee-89e2-db13109956ac": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Usa apenas fotos de catálogo sem nenhuma demonstração real do produto sendo usado.; Falta de fotos mostrando o uso prático (como dobrar ou guardar na bolsa).; Falta de variedade dinâmica nas imagens reais. | Gancho sugerido: Essa sombrinha compacta cabe em qualquer bolsa!",
+    "motivo": "Qualidade: IA eliminatório: 2. Sem foto real do produto.; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.mp4"
+  },
+  "de7fa0c6-3872-4ebb-b91d-2a87cc3834f2": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Falta demonstração real do produto em uso (fotos apenas estáticas de catálogo).; Gancho fraco e descritivo em vez de focar em dor, resultado ou curiosidade.; Pouca variação real de imagens e ângulos do produto. | Gancho sugerido: Olha essa pulseira de berloques do fundo do mar!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002153-t3/pulseira-de-berloques-tema-mar.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002153-t3/pulseira-de-berloques-tema-mar.mp4"
+  },
+  "693fc191-6a06-4a6b-abb2-799004aa353d": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "Gancho fraco e descritivo, falta apelo de curiosidade ou problema.; O gancho inicial tem mais de 10 palavras.; Faltou mostrar mais variações de uso do colar. | Gancho sugerido: Você vai se apaixonar por este colar de anjo!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002153-t3/colar-asa-de-anjo-em-aco-inoxidavel.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002153-t3/colar-asa-de-anjo-em-aco-inoxidavel.mp4"
+  },
+  "ae19f6b3-c8fb-4c19-a8bc-3ac982424f7b": {
+    "etapa": "Reprovado",
+    "fotos": 3,
+    "formato": "A",
+    "nota": 4,
+    "gancho_tipo": "outro",
+    "obs": "Faltam fotos de demonstração real do produto sendo usado (biquíni/vestido).; Uso excessivo de fotos repetidas do mesmo catálogo estático.; Gancho genérico com pergunta vaga sobre combinar na praia. | Gancho sugerido: O chapéu de palha que combina com todo biquíni",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002443-t4/chapeu-de-praia-de-palha-trancada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002443-t4/chapeu-de-praia-de-palha-trancada.mp4"
+  },
+  "437539a7-214d-81e3-a095-d57c8a40ff4b": {
+    "etapa": "Revisão Felipe",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 8,
+    "gancho_tipo": "problema",
+    "obs": "A segunda e terceira fotos são idênticas, falta variedade de imagens.; O gancho é um pouco longo mas foca no problema correto. | Gancho sugerido: Cansada de sofrer pra desembaraçar o cabelo?",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002443-t4/escova-raquete-flex-pra-desembaracar-cabelo.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002443-t4/escova-raquete-flex-pra-desembaracar-cabelo.mp4"
+  },
+  "a19f054d-11c6-4549-a9c7-bd9cf916de8d": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Primeira foto mostra outro modelo de acessório e o produto fica cortado/pequeno.; Terceira foto mostra um palito de material diferente (tartaruga) do anunciado (metal).; Gancho genérico com saudação implícita ou pouco chamativo. | Gancho sugerido: Olha esse palito de coque em formato de espada!",
+    "motivo": "Qualidade: IA: produto não aparece claro no começo; IA eliminatório: O produto não aparece claro e grande na tela desde o primeiro segundo.; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002443-t4/palito-de-coque-retro-em-formato-de-espada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002443-t4/palito-de-coque-retro-em-formato-de-espada.mp4"
+  },
+  "a61db033-37ad-4ebb-b2fc-dbf78f5fa407": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado no cabelo; Poucas variações de fotos reais de uso | Gancho sugerido: Proteja sua escova no banho com essa touca",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/touca-de-banho-impermeavel-estampada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/touca-de-banho-impermeavel-estampada.mp4"
+  },
+  "437539a7-214d-81a6-af70-e68d77d82392": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou demonstração do produto sendo usado no cabelo; Faltou variedade suficiente de fotos reais de uso | Gancho sugerido: Ondas perfeitas em segundos com esse pente",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.mp4"
+  },
+  "cc3cdffa-3662-42d0-8e7d-3e3c79c46803": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Faltam imagens mostrando o produto sendo usado no cabelo.; Poucas fotos diferentes exibidas durante o vídeo.; Gancho fraco focado apenas em descrever o produto em vez de gerar curiosidade ou dor real. | Gancho sugerido: Cansada da franja caindo no olho o dia todo?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/kit-presilhas-de-flor-com-borda-dourada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/kit-presilhas-de-flor-com-borda-dourada.mp4"
   }
 }
