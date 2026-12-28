@@ -24,8 +24,8 @@ def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
     if t < 2.0:
-        cola(q, G1, W / 2, 205)
-        cola(q, G2, W / 2, 348, 1 + .07 * max(0, 1 - abs(t - .24) / .14))
+        cola(q, G1, W / 2, 310)
+        cola(q, G2, W / 2, 453, 1 + .07 * max(0, 1 - abs(t - .24) / .14))
     if 6.6 <= t < 7.6:
         cola(q, G3, W / 2, 290, pula(t - 6.6), min(1, (7.6 - t) / .2))
     if t >= 7.8:

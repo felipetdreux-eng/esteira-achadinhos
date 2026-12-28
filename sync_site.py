@@ -20,6 +20,11 @@ def host_ok(url, sufixo):
     return p.scheme == "https" and (p.hostname or "").endswith(sufixo)
 
 
+def paga(p):
+    """Link de afiliado (onelink) rende comissão; link comum da loja não."""
+    return host_ok(p.get("link"), "onelink.shein.com")
+
+
 def categoria(r):
     if r.get("nicho") in CAT:
         return CAT[r["nicho"]]
@@ -38,10 +43,14 @@ def montar(rows, atual, hoje):
                       "imagem": r["imagem"], "link": r["afiliado"], "data": data})
     ids = {p["id"] for p in novos}
     novos += [p for p in atual if p.get("id") not in ids]  # não apaga produto antigo da vitrine
-    novos.sort(key=lambda p: p["data"], reverse=True)
+    # no mesmo dia, quem paga comissão vem primeiro
+    novos.sort(key=lambda p: (p["data"], paga(p)), reverse=True)
     corte = (hoje - dt.timedelta(days=7)).isoformat()
-    for i, p in enumerate(novos):
-        p["semana"] = p["data"] >= corte and i < MAX_SEMANA
+    recentes = [p for p in novos if p["data"] >= corte]
+    recentes.sort(key=paga, reverse=True)  # estável: mantém os mais novos na frente
+    destaque = {p["id"] for p in recentes[:MAX_SEMANA]}
+    for p in novos:
+        p["semana"] = p["id"] in destaque
     return novos
 
 

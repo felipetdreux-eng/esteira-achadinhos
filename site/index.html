@@ -66,7 +66,7 @@ footer{max-width:1080px;margin:0 auto;padding:10px 16px 44px;font-size:12px;colo
   <img src="logo.png" alt="Achadinhos">
   <h1>achadinhos</h1>
   <p>Os achados dos vídeos, num lugar só</p>
-  <a class="ig" href="https://www.instagram.com/achadinhos.diariosshein/" target="_blank" rel="noopener">📸 Segue no Instagram</a>
+  <a class="ig" href="https://www.instagram.com/achadinhos.shein.do.dia/" target="_blank" rel="noopener">📸 Segue no Instagram</a>
 </header>
 <main>
   <div class="topo">
@@ -158,7 +158,7 @@ function chips(){
   }));
 }
 
-fetch("produtos.json", {cache:"no-store"}).then(r => r.json()).then(d => { produtos = d; chips(); desenhar(); })
+fetch("https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/fila/produtos_site.json", {cache:"no-store"}).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(() => fetch("produtos.json", {cache:"no-store"}).then(r => r.json())).then(d => { produtos = d; chips(); desenhar(); })
   .catch(() => { $("grade").replaceChildren(); $("vazio").classList.remove("oculto"); });
 $("q").addEventListener("input", () => { mostrando = POR_PAGINA; desenhar(); });
 $("x").onclick = () => { $("q").value = ""; mostrando = POR_PAGINA; desenhar(); $("q").focus(); };

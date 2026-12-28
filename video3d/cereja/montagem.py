@@ -64,8 +64,8 @@ def quadro(im, f):
     t = f / FPS
     q = im.convert("RGBA")
     if t < 1.68:  # já inteiro no quadro 0: é a capa e o gancho
-        cola(q, G1, W / 2, 205)
-        cola(q, G2, W / 2, 338, 1 + .06 * max(0, 1 - t / .25))
+        cola(q, G1, W / 2, 310)
+        cola(q, G2, W / 2, 443, 1 + .06 * max(0, 1 - t / .25))
     if 1.74 <= t < 2.7:
         cola(q, G3, W / 2 + 60, 290, pula(t - 1.74), min(1, (2.7 - t) / .2))
     if t >= 9.5:

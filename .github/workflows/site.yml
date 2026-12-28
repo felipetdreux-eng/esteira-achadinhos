@@ -29,26 +29,4 @@ jobs:
             git commit -m "Vitrine: produtos do site"
             for i in 1 2 3 4 5 6; do git pull -q --rebase && git push && break; sleep 5; done
           fi
-      - name: Checar token
-        id: t
-        env:
-          T: ${{ secrets.PAGES_TOKEN }}
-        run: |
-          if [ -z "$T" ]; then echo "::warning::Segredo PAGES_TOKEN não existe: o site não foi atualizado."; echo "ok=nao" >> "$GITHUB_OUTPUT"; else echo "ok=sim" >> "$GITHUB_OUTPUT"; fi
-      - if: steps.t.outputs.ok == 'sim'
-        id: co
-        continue-on-error: true
-        uses: actions/checkout@v4
-        with:
-          repository: achadinhosdiarios/achadinhosdiarios.github.io
-          token: ${{ secrets.PAGES_TOKEN }}
-          path: site_repo
-      - if: steps.t.outputs.ok == 'sim' && steps.co.outcome == 'success'
-        continue-on-error: true
-        run: |
-          python3 sync_site.py fila/site.json site_repo/produtos.json
-          cd site_repo
-          git config user.name "esteira-bot"
-          git config user.email "esteira-bot@users.noreply.github.com"
-          git add produtos.json
-          git diff --cached --quiet || (git commit -m "Vitrine: atualiza produtos" && git push)
+      # O site público lê fila/produtos_site.json direto deste repo; não precisa gravar no repo dele.

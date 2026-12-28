@@ -13,7 +13,7 @@ o workflow **Postador (Instagram)** roda 4x por dia (9h, 12h, 15h, 18h) e posta 
 - Falhou 2 vezes no mesmo vídeo: para e mostra em `fila/postagem_erros.json`.
 
 ## O que o Felipe precisa fazer (uma vez)
-1. App da Meta (developers.facebook.com): produto "Instagram", login do Instagram, conta @achadinhos.diariosshein como testadora. Gerar o token da conta.
+1. App da Meta (developers.facebook.com): produto "Instagram", login do Instagram, conta @achadinhos.shein.do.dia como testadora. Gerar o token da conta.
 2. Segredos do GitHub no repo esteira-achadinhos: `IG_TOKEN` (token), `IG_USER_ID` (id numérico da conta), `PAGES_TOKEN` (token do GitHub com permissão de escrever nos repos `achadinhosdiarios.github.io` e `midia`).
 3. Criar o repo público `achadinhosdiarios/midia` e ligar o GitHub Pages (main, raiz). É a pasta temporária de vídeo: o Instagram só aceita vídeo por link público, e ela é apagada depois de cada post.
 4. O token do Instagram vale 60 dias. Renovar antes.
