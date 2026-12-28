@@ -29,7 +29,7 @@
   "link": "https://onelink.shein.com/64/6bpfq4bg0weo?ismg_ol=8rIIVRi10P0_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T13:03:59.318301-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": true
  },
  {
@@ -62,8 +62,8 @@
   "link": "https://onelink.shein.com/64/6bpfqe6lmkvj?ismg_ol=8ioI1BGRacU_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T10:07:04.089291-03:00",
-  "ativa": true,
-  "semana": true
+  "ativa": false,
+  "semana": false
  },
  {
   "id": "436539a7-214d-815b-8748-ca9e87585e35",
@@ -150,8 +150,8 @@
   "link": "https://onelink.shein.com/64/6bpm31vjhe0a?ismg_ol=8txB4RVHks2_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T21:01:53.690484-03:00",
-  "ativa": true,
-  "semana": true
+  "ativa": false,
+  "semana": false
  },
  {
   "id": "437539a7-214d-81fa-89c6-f4a4171f655a",
@@ -162,7 +162,7 @@
   "data": "2026-12-27",
   "em": "2026-12-27T20:05:00.031421-03:00",
   "ativa": true,
-  "semana": false
+  "semana": true
  },
  {
   "id": "c7e759fd-d579-48ac-9466-c6c78b562377",
@@ -195,7 +195,7 @@
   "data": "2026-12-27",
   "em": "2026-12-27T17:03:56.964603-03:00",
   "ativa": true,
-  "semana": false
+  "semana": true
  },
  {
   "id": "437539a7-214d-81bb-b885-c2cdeca64bbc",
@@ -1272,7 +1272,7 @@
   "link": "https://onelink.shein.com/64/6bps0qx1pfkz?ismg_ol=AqVe2eitoyr_01_KOC-C",
   "data": "2026-12-20",
   "em": "2026-12-22T19:01:54.314155-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": false
  },
  {
@@ -1305,7 +1305,7 @@
   "link": "https://onelink.shein.com/64/6bprztdir3ff?ismg_ol=0LLdWtiyhMV_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-22T15:03:45.032312-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": false
  },
  {
@@ -1338,7 +1338,7 @@
   "link": "https://onelink.shein.com/64/6bpm5yg6iej9?ismg_ol=4WjBIIde5Pc_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-22T13:40:50-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": false
  },
  {
@@ -1382,7 +1382,7 @@
   "link": "https://onelink.shein.com/64/6bpm5cqu93jp?ismg_ol=I31fg9AZuce_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T11:07:19.841920-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": false
  },
  {
@@ -1393,7 +1393,7 @@
   "link": "https://onelink.shein.com/64/6bpm3zf2fq4u?ismg_ol=AqqGuOlFsFC_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T10:07:02.111550-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": false
  },
  {
@@ -1459,7 +1459,7 @@
   "link": "https://onelink.shein.com/64/6bpxuxoknuxu?ismg_ol=KXo2SzHMQ2z_01_KOC-C",
   "data": "2026-12-13",
   "em": "2026-12-19T01:01:37.537045-03:00",
-  "ativa": true,
+  "ativa": false,
   "semana": false
  },
  {
