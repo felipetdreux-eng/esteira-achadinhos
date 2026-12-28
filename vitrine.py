@@ -31,7 +31,7 @@ def main():
             continue
         data = (atual.get(id_) or {}).get("data") or dt.datetime.fromisoformat(v["em"]).astimezone(BRT).date().isoformat()
         rows[id_] = {"id": id_, "titulo": v.get("titulo") or p.get("titulo", ""), "esteira": p.get("esteira", ""),
-                     "imagem": img, "afiliado": link, "data": data}
+                     "imagem": img, "afiliado": link, "data": data, "em": v["em"]}
     novo = sorted(rows.values(), key=lambda r: r["data"], reverse=True)
     if novo != list(ler("site.json", [])):
         (F / "site.json").write_text(json.dumps(novo, ensure_ascii=False, indent=1), encoding="utf-8")

@@ -13,6 +13,7 @@ from urllib.parse import urlparse
 CAT = {"Casa e cozinha": "Casa", "Casa e cama": "Casa",
        "Beleza e cabelo": "Beleza e moda", "Moda e acessórios": "Beleza e moda"}
 MAX_SEMANA = 12
+TOPO_NOVOS = 3  # os últimos vídeos postados abrem a página, pagando comissão ou não
 
 
 def host_ok(url, sufixo):
@@ -23,6 +24,16 @@ def host_ok(url, sufixo):
 def paga(p):
     """Link de afiliado (onelink) rende comissão; link comum da loja não."""
     return host_ok(p.get("link"), "onelink.shein.com")
+
+
+def sem_repetir(lista):
+    """Mesmo produto postado de novo (ex.: versão 3D) fica num card só, o mais novo, com o link que paga."""
+    por_foto = {}
+    for p in lista:
+        v = por_foto.setdefault(p["imagem"], p)
+        if v is not p and paga(p) and not paga(v):
+            v["link"] = p["link"]
+    return list(por_foto.values())
 
 
 def categoria(r):
@@ -40,14 +51,14 @@ def montar(rows, atual, hoje):
             continue
         data = antigos.get(r["id"], {}).get("data") or r.get("data") or hoje.isoformat()
         novos.append({"id": r["id"], "titulo": r["titulo"].strip()[:80], "categoria": categoria(r),
-                      "imagem": r["imagem"], "link": r["afiliado"], "data": data})
+                      "imagem": r["imagem"], "link": r["afiliado"], "data": data, "em": r.get("em") or data})
     ids = {p["id"] for p in novos}
     novos += [p for p in atual if p.get("id") not in ids]  # não apaga produto antigo da vitrine
-    # no mesmo dia, quem paga comissão vem primeiro
-    novos.sort(key=lambda p: (p["data"], paga(p)), reverse=True)
+    novos.sort(key=lambda p: p.get("em") or p["data"], reverse=True)  # último vídeo postado em primeiro
+    novos = sem_repetir(novos)
     corte = (hoje - dt.timedelta(days=7)).isoformat()
     recentes = [p for p in novos if p["data"] >= corte]
-    recentes.sort(key=paga, reverse=True)  # estável: mantém os mais novos na frente
+    recentes = recentes[:TOPO_NOVOS] + sorted(recentes[TOPO_NOVOS:], key=paga, reverse=True)
     destaque = {p["id"] for p in recentes[:MAX_SEMANA]}
     for p in novos:
         p["semana"] = p["id"] in destaque

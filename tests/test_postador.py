@@ -160,3 +160,12 @@ class Site(unittest.TestCase):
         self.assertEqual(novos[0]["categoria"], "Casa")
         self.assertTrue(novos[0]["semana"])
         self.assertEqual(novos[0]["data"], "2026-12-14")
+
+    def test_repetido_vira_um_card(self):
+        import datetime as dt, sync_site
+        b = {"titulo": "Pote", "imagem": "https://img.ltwebstatic.com/a.avif"}
+        rows = [dict(b, id="v", data="2026-12-10", em="2026-12-10T09:00:00-03:00", afiliado="https://onelink.shein.com/64/abc"),
+                dict(b, id="n", data="2026-12-14", em="2026-12-14T19:00:00-03:00", afiliado="https://br.shein.com/x-p-1.html")]
+        novos = sync_site.montar(rows, [], dt.date(2026, 12, 14))
+        self.assertEqual([p["id"] for p in novos], ["n"])
+        self.assertIn("onelink", novos[0]["link"])
