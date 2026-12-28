@@ -1,0 +1,35 @@
+{
+  "a61db033-37ad-4ebb-b2fc-dbf78f5fa407": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "problema",
+    "obs": "Faltou mostrar o produto sendo usado no cabelo; Poucas variações de fotos reais de uso | Gancho sugerido: Proteja sua escova no banho com essa touca",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/touca-de-banho-impermeavel-estampada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/touca-de-banho-impermeavel-estampada.mp4"
+  },
+  "437539a7-214d-81a6-af70-e68d77d82392": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Faltou demonstração do produto sendo usado no cabelo; Faltou variedade suficiente de fotos reais de uso | Gancho sugerido: Ondas perfeitas em segundos com esse pente",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/pente-de-ondulacao-multifuncional-pra-cacheado-e-l.mp4"
+  },
+  "cc3cdffa-3662-42d0-8e7d-3e3c79c46803": {
+    "etapa": "Reprovado",
+    "fotos": 2,
+    "formato": "A",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Faltam imagens mostrando o produto sendo usado no cabelo.; Poucas fotos diferentes exibidas durante o vídeo.; Gancho fraco focado apenas em descrever o produto em vez de gerar curiosidade ou dor real. | Gancho sugerido: Cansada da franja caindo no olho o dia todo?",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/kit-presilhas-de-flor-com-borda-dourada.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/kit-presilhas-de-flor-com-borda-dourada.mp4"
+  }
+}
