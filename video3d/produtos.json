@@ -208,5 +208,15 @@
   "status": "livre",
   "porque": "comissão ativa até R$ 3,99",
   "ideia": "mesa posta montando sozinha"
+ },
+ {
+  "slug": "fivela-sonnet",
+  "id": "e0f71c10-4f39-538a-adb4-bcccbb9c3b77",
+  "titulo": "Clipe que ajusta a cintura da calça sem costura (kit)",
+  "status": "fazendo",
+  "quem": "Teste Sonnet",
+  "em": "2030-01-01T00:00-03:00",
+  "porque": "teste de modelo",
+  "ideia": ""
  }
 ]
