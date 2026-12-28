@@ -1,0 +1,35 @@
+{
+  "360ebea9-b977-4142-a0b4-2929a6ca8135": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "outro",
+    "obs": "Uso repetido de fotos idênticas ao longo do vídeo.; Falta demonstração do produto sendo usado no cabelo.; Gancho fraco, descreve a ação em vez de gerar curiosidade ou dor. | Gancho sugerido: O truque pra prender a franja em 3 segundos!",
+    "motivo": "Qualidade: IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/tiara-com-presilhas-que-segura-a-franja.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/tiara-com-presilhas-que-segura-a-franja.mp4"
+  },
+  "584e1cba-a2d2-4379-b441-009f5a9d5669": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "A primeira e a segunda foto são exatamente iguais, repetidas na sequência inicial.; Faltam mais fotos e variação de ângulos para demonstrar bem o produto.; Gancho genérico focado apenas no produto sem criar dor ou curiosidade forte. | Gancho sugerido: O óculos estilo Y2K que tá todo mundo usando.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/oculos-feminino-fininho-estilo-y2k.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/oculos-feminino-fininho-estilo-y2k.mp4"
+  },
+  "437539a7-214d-81ee-89e2-db13109956ac": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "B",
+    "nota": 5,
+    "gancho_tipo": "resultado",
+    "obs": "Usa apenas fotos de catálogo sem nenhuma demonstração real do produto sendo usado.; Falta de fotos mostrando o uso prático (como dobrar ou guardar na bolsa).; Falta de variedade dinâmica nas imagens reais. | Gancho sugerido: Essa sombrinha compacta cabe em qualquer bolsa!",
+    "motivo": "Qualidade: IA eliminatório: 2. Sem foto real do produto.; IA: nota 5 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002148-t2/sombrinha-compacta-que-cabe-na-bolsa-com-protecao-.mp4"
+  }
+}
