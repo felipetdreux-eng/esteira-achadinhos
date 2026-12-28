@@ -660,11 +660,11 @@ class Filme:
             for to in (1.65, 2.98):
                 q = (t - to - .11 * lin - .05 * col) / .52
                 if 0 < q < 1:
-                    z += 2.6 * q * (1 - q)
+                    z += .9 * q * (1 - q)
                     gi += math.tau * suave(q)
             ab = .06 * math.exp(-max(0, d) * 6) * abs(math.cos(d * 20)) if d > 0 else 0
             c.abre(round(ab, 5))
-            e = .86
+            e = .82
             y = (1.5 - lin) * .95
             c.r.scale = (e,) * 3
             R = Quaternion((0, 1, 0), gi) @ Quaternion((1, 0, 0), -math.pi / 2)
