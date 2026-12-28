@@ -22,11 +22,12 @@ class T(unittest.TestCase):
         self.ped = {"id": "a", "titulo": "Kit porta temperos", "roteiro": ROT}
         self.apr = [{"id": "a", "origem": "felipe"}]
         self.afi = {i: "https://onelink.shein.com/64/" + i for i in "ab"}
+        self.com = {"a": {"valor": 2.4}, "b": {"valor": 1.0}}
         self.salvar()
 
     def salvar(self):
         (self.d / "cfg.json").write_text(json.dumps(self.cfg))
-        for nome, v in {"pedidos": [self.ped], "resultados": {"a": self.res}, "aprovados": self.apr, "afiliados": self.afi}.items():
+        for nome, v in {"pedidos": [self.ped], "resultados": {"a": self.res}, "aprovados": self.apr, "afiliados": self.afi, "comissao": self.com}.items():
             (self.d / f"{nome}.json").write_text(json.dumps(v))
 
     def rodar(self):
@@ -136,6 +137,12 @@ class T(unittest.TestCase):
         self.afi = {"a": "https://br.shein.com/x-p-1.html"}
         self.assertEqual(self.rodar(), "nenhum")
         self.afi = {}
+        self.assertEqual(self.rodar(), "nenhum")
+
+    def test_comissao_encerrada_nao_posta(self):
+        self.com = {"a": {"valor": 0}}
+        self.assertEqual(self.rodar(), "nenhum")
+        self.com = {}
         self.assertEqual(self.rodar(), "nenhum")
 
     def test_ja_postado(self):

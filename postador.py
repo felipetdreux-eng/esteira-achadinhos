@@ -153,6 +153,8 @@ def avaliar(item, cfg, ctx):
         p.append("a Qualidade não aprovou este vídeo")
     if not str(ctx.get("afiliados", {}).get(id_) or "").startswith("https://onelink.shein.com/"):
         p.append("sem link de comissão (regra do Felipe, 28/12): não posta")
+    elif not (ctx.get("comissao", {}).get(id_) or {}).get("valor"):
+        p.append("comissão encerrada ou não conferida na Shein (fila/comissao.json): não posta")
     if item.get("a_partir"):  # hora marcada (com fuso): antes dela o vídeo espera na fila
         try:
             cedo = agora() < dt.datetime.fromisoformat(item["a_partir"])
@@ -321,6 +323,7 @@ def rodar(seco=False, forcar=False):
     ctx = {"pedidos": pedidos, "resultados": ler(FILA / "resultados.json", {}),
            "erros": ler(FILA / "postagem_erros.json", {}),
            "afiliados": ler(FILA / "afiliados.json", {}),
+           "comissao": ler(FILA / "comissao.json", {}),
            "treino": treino(ler(FILA / "decisoes.json", {}), cfg)}
     postados = ler(FILA / "postados.json", {})
     fila = [a for a in ler(FILA / "aprovados.json", []) if a.get("id") not in postados]

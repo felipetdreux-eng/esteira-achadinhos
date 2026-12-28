@@ -44,11 +44,15 @@ def main():
     if af.get(origem):
         af[novo] = af[origem]
         gravar("afiliados.json", af)
+    com = ler("comissao.json")
+    if com.get(origem):
+        com[novo] = com[origem]
+        gravar("comissao.json", com)
     gravar("pedidos.json", ped), gravar("resultados.json", res), gravar("aprovados.json", apr)
     if ok:
         import postador
         motivos = postador.avaliar(apr[[a["id"] for a in apr].index(novo)], ler("../config/postagem.json"),
-                                   {"pedidos": {p["id"]: p}, "resultados": res, "erros": {}, "afiliados": ler("afiliados.json")})
+                                   {"pedidos": {p["id"]: p}, "resultados": res, "erros": {}, "afiliados": ler("afiliados.json"), "comissao": ler("comissao.json")})
         print("travas:", motivos or "nenhuma, pode postar")
     print(novo, "aprovado" if ok else "esperando aprovação")
 

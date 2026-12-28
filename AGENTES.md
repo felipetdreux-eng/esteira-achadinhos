@@ -119,4 +119,4 @@ Estado atual: postagem de hora em hora (20 horários, teto 20/dia, config/postag
 - Linhas Reprovado com motivo "Erro na esteira" (timeout de rede) não são vídeo ruim: a PONTE volta a linha pra "Gerando voz" e remove o id de fila/resultados.json.
 
 ## Regra do Felipe (28/12/2026)
-Nunca postar vídeo de produto sem link de comissão (onelink da Shein) em fila/afiliados.json. O postador.py trava sozinho.
+Nunca postar vídeo de produto sem link de comissão (onelink da Shein) em fila/afiliados.json E comissão ativa em fila/comissao.json (na Shein, "Comm Ended" = R$ 0,00 = não posta). O postador.py trava sozinho.
