@@ -454,11 +454,11 @@ class Filme:
         k = suave(t / 1.5)
         s.mira(-24 + 14 * k, 34 - 6 * k, 6.5, c + Vector((-.32, -.12, -.12)), 60, 0, .3)
 
-    def par(s, t, cai=True):
+    def par(s, t, cai=True, abre=(0, 0)):
         yb = .75
         s.copo.hide_render = False
         s.copo.location = (0, yb, 0)
-        for e, c, sg, t0 in ((s.e1, s.c1, -1, .05), (s.e2, s.c2, 1, .32)):
+        for e, c, sg, t0 in ((s.e1, s.c1, -1, -.10), (s.e2, s.c2, 1, .20)):
             e.mostra(True)
             c.mostra(True)
             u = (t - t0) / .36
@@ -468,7 +468,7 @@ class Filme:
             pe = Vector((-.10 * sg, yb + .12 * sg, .30 + h))
             topo = pe + q @ Vector((0, 0, 3.74))
             e.poe(topo, q)
-            c.poe(topo + q @ Vector((0, 0, .02)), q @ (Quaternion((0, 0, 1), math.pi) if False else Quaternion()),
+            c.poe(topo + q @ Vector((0, 0, .02)), q, abre=abre[0 if sg < 0 else 1],
                   balanco=.10 * math.exp(-max(0, u - 1) * 1.5) * math.sin(u * 7) if cai and u > 0 else 0)
 
     def tomadaD(s, t):
@@ -477,7 +477,11 @@ class Filme:
         s.mira(-20 + 26 * k, 14 - 5 * k, 11.6 - 1.4 * k, (-.36, .75, 2.10 + .45 * k), 60, 0, .2)
 
     def tomadaE(s, t):
-        s.par(9, False)
+        ab = []
+        for a in (2.0, 2.45):
+            u = t - a
+            ab.append(30 * (suave(u / .2) if u < .32 else 1 - clamp((u - .32) / .07) ** 2) if 0 <= u < .4 else 0)
+        s.par(9, False, ab)
         c = t + .5
         q_ = clamp(c * FPS, 0, len(s.traj) - 1)
         a = int(q_)
@@ -488,7 +492,7 @@ class Filme:
             p["o"].location = (x[0], x[1] - 1.5, x[2] - .12)
             p["o"].rotation_quaternion = Quaternion(p["eixo"], p["giro"] * max(0, x[2] - .6)) @ p["q"]
         k = sai(t / 4, 1.4)
-        s.mira(24 - 40 * k, 13 - 2 * k, 12.6 - 1.0 * k, (-.20, .2, 1.80), 58, 0, .5)
+        s.mira(24 - 40 * k, 13 - 2 * k, 13.6 - 1.0 * k, (-.18, .2, 2.50), 58, 0, .5)
 
 
 if __name__ == "__main__":
