@@ -28,3 +28,10 @@ Só garimpar se aprovados-não-postados < 12.
 - 26/12 noite: vídeo 3D (Blender) mora em video3d/<produto>/ (cena.py, rotulos.py, montagem.py); render pelo workflow "Render 3D" (16 máquinas, ~50 min). Formato "3D" em resultados.json: comparar views com A e B.
 - Reserva (27/12): ainda há uns 60 produtos nota 5 a 6 da esteira velha (formato "-" em resultados.json) pra refazer se a Shein seguir no CAPTCHA; passa cerca de metade.
 - 27/12 13h: lote 2 da reserva refeito (9 de 28 passaram). Sobram uns 19 de beleza nota 5 a 6; casa acabou.
+
+## Escolha de produto pros 3D (28/12, pedido do Felipe: só produto em alta)
+- Fonte: painel de afiliado da Shein > Mais vendidos (m.shein.com/br/affiliate/product-ranking), aba Casa e Decoração. Ficha e fotos: m.shein.com/br/affiliate/product/<código>.
+- Comissão tem dois valores: "New" (cliente novo, uns 20% + R$ 30 de bônus) e "Ret." (cliente antigo, uns 2%). fila/comissao.json guarda o "New".
+- Próximos: bolsa impermeável de praia 507078183; fivela ajustável de cintura 225285219; suporte de cintos e bolsas; expositor de colares; escova pra limpar ventilador; borrifador de azeite 442811623.
+- Produto novo não tem voz: gerar com pipeline.tts_melhor. Cereja foi recusada (sem apelo).
+- Nunca cortar a voz no meio de frase; só tirar frase inteira.
