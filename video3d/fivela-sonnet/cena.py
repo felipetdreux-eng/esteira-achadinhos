@@ -478,7 +478,7 @@ class Filme:
         rnd = random.Random(5)
         for i, c in enumerate(s.kit):
             col, lin = i % 4, i // 4
-            x, z = (col - 1.5) * 1.12, 5.35 - 1.85 * lin
+            x, z = (col - 1.5) * 1.12, 5.55 - 1.68 * lin
             t0 = .10 + .085 * i
             d = t - t0
             de = Vector((0, 0, -5.5 - rnd.uniform(0, .6)))
@@ -491,7 +491,7 @@ class Filme:
             onda = t - (2.15 + .09 * (col + lin))
             giro += math.tau * suave(onda / .65)
             p.z += .09 * math.sin(t * 3.4 - col * .8 - lin) * clamp(d)
-            s.poe(c, p, 1.48, giro, 0, pino=.55, sq=sq)
+            s.poe(c, p, 1.36, giro, 0, pino=.55, sq=sq)
         k = t / 4.1
         s.mira(-8 + 16 * suave(k), 5, 17.6 - 1.6 * k, (0, 0, 3.55), 0, .1, 2.0)
 
