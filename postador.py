@@ -30,6 +30,9 @@ CFG_ARQ = Path(os.getenv("CONFIG_POSTAGEM", RAIZ / "config" / "postagem.json"))
 BRT = dt.timezone(dt.timedelta(hours=-3))
 API = os.getenv("IG_API_VERSION", "v25.0")
 GRAPH = "https://graph.instagram.com"
+# vídeo 3D mora no próprio repo e só entra com a aprovação do Felipe (não tem nota da IA)
+VIDEO_3D_RE = re.compile(r"^https://raw\.githubusercontent\.com/felipetdreux-eng/esteira-achadinhos/main/"
+                         r"video3d/prontos/([\w-]+\.mp4)$")
 VIDEO_RE = re.compile(r"^https://github\.com/([\w.-]+/[\w.-]+)/releases/download/([^/]+)/([^/]+\.mp4)$")
 
 
@@ -154,7 +157,8 @@ def avaliar(item, cfg, ctx):
         p.append("revisão por IA não rodou de verdade")
     elif nota < cfg.get("nota_minima", 8):
         p.append(f"nota {nota} abaixo de {cfg.get('nota_minima', 8)}")
-    if not VIDEO_RE.match(res.get("video") or ""):
+    if not VIDEO_RE.match(res.get("video") or "") and not (
+            origem == "felipe" and VIDEO_3D_RE.match(res.get("video") or "")):
         p.append("link do vídeo inválido (não é uma Release do GitHub)")
     cap = legenda(ped.get("titulo", ""), ped.get("roteiro", ""), cfg, item.get("legenda", ""))
     if PRECO_RE.search(cap) or PRECO_RE.search(ped.get("roteiro", "")):
@@ -252,15 +256,22 @@ def publicar_no_instagram(item, ped, res, cfg):
     cap = legenda(ped["titulo"], ped["roteiro"], cfg, item.get("legenda", ""))
     if os.getenv("FAKE_IG"):
         return "fake-" + item["id"][:8], "https://instagram.com/reel/fake/"
-    repo_video, tag, nome = VIDEO_RE.match(res["video"]).groups()
+    m3d = VIDEO_3D_RE.match(res["video"])
+    if m3d:
+        repo_video, tag, nome = None, None, m3d.group(1)
+    else:
+        repo_video, tag, nome = VIDEO_RE.match(res["video"]).groups()
     midia = os.environ["MIDIA_REPO"]
     token_midia = os.environ["PAGES_TOKEN"]
     dono, nome_repo = midia.split("/")
     hook = os.getenv("MAKE_WEBHOOK_URL")
     ig_id = None if hook else os.environ["IG_USER_ID"]
     with tempfile.TemporaryDirectory() as t:
-        subprocess.run(["gh", "release", "download", tag, "--repo", repo_video, "--pattern", nome,
-                        "--dir", t], check=True)
+        if m3d:
+            shutil.copy(Path(__file__).parent / "video3d" / "prontos" / nome, Path(t) / nome)
+        else:
+            subprocess.run(["gh", "release", "download", tag, "--repo", repo_video, "--pattern", nome,
+                            "--dir", t], check=True)
         try:
             trocar_midia(midia, token_midia, Path(t) / nome)
             url = f"https://{dono}.github.io/{nome_repo}/{nome}"

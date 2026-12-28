@@ -110,6 +110,19 @@ class T(unittest.TestCase):
         self.res["video"] = "https://evil.example/x.mp4"
         self.assertEqual(self.rodar(), "nenhum")
 
+    def test_video_3d_so_com_ok_do_felipe(self):
+        base = "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/"
+        self.res["video"] = base + "x-3d.mp4"
+        self.res.pop("nota")
+        self.assertEqual(self.rodar(), "postou")
+        (self.d / "postados.json").unlink()
+        self.res["nota"] = 10
+        self.apr[0]["origem"] = "auto"
+        self.assertEqual(self.rodar(), "nenhum")
+        self.apr[0]["origem"] = "felipe"
+        self.res["video"] = base + "../x.mp4"
+        self.assertEqual(self.rodar(), "nenhum")
+
     def test_ja_postado(self):
         (self.d / "postados.json").write_text(json.dumps({"a": {"em": "2026-12-10T10:00:00-03:00"}}))
         self.assertEqual(self.rodar(), "vazio")
