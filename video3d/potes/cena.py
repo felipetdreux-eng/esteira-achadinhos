@@ -804,7 +804,7 @@ def main():
     prepara(a.escala, a.spp, a.saida)
     sc = bpy.context.scene
     moveis = [o for o in bpy.data.objects if o.type in {"MESH", "EMPTY", "CAMERA"} and o.name != "fundo" and not o.name.startswith("agua")]
-    limites = {round(t * FPS) for _, t in CORTES}
+    limites = {math.ceil(t * FPS - 1e-6) for _, t in CORTES}  # primeiro quadro de cada cena
     for f in fs:
         if f >= TOTAL:
             continue
