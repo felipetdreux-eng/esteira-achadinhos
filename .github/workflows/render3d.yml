@@ -36,12 +36,28 @@ jobs:
         run: |
           cd "video3d/$CENA"
           TOTAL=$(python3 -c "import re;print(re.search(r'TOTAL = .*?(\d+)$', open('cena.py').read(), re.M).group(1))")
-          INI=$((TOTAL * PARTE / 16)); FIM=$((TOTAL * (PARTE + 1) / 16 - 1))
-          python3 cena.py --frames "$INI-$FIM" --saida q --escala "$ESCALA" --spp "$SPP" | grep -E "quadro|Error|line"
-          N=$(ls q/*.png | wc -l); test "$N" -eq $((FIM - INI + 1))
-          mkdir s; ffmpeg -y -loglevel error -framerate 30 -start_number "$INI" -i q/%04d.png -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p "s/$(printf %02d "$PARTE").mp4"
+          # quadros intercalados: cena pesada fica dividida igual entre as 16 máquinas (antes uma levava 13 min e outra 72)
+          LISTA=$(seq -s, "$PARTE" 16 $((TOTAL - 1)))
+          python3 cena.py --frames "$LISTA" --saida q --escala "$ESCALA" --spp "$SPP" | grep -E "quadro|Error|line"
+          N=$(ls q/*.png | wc -l); test "$N" -eq "$(echo "$LISTA" | tr ',' '\n' | wc -l)"
       - uses: actions/upload-artifact@v4
         with:
           name: parte-${{ matrix.parte }}
-          path: video3d/${{ inputs.cena }}/s
-          retention-days: 7
+          path: video3d/${{ inputs.cena }}/q/*.png
+          compression-level: 0
+          retention-days: 1
+  junta:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "parte-*", path: q, merge-multiple: true}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          TOTAL=$(python3 -c "import re;print(re.search(r'TOTAL = .*?(\d+)$', open('video3d/${{ inputs.cena }}/cena.py').read(), re.M).group(1))")
+          test "$(ls q/*.png | wc -l)" -eq "$TOTAL"
+          mkdir s; ffmpeg -y -loglevel error -framerate 30 -start_number 0 -i q/%04d.png -c:v libx264 -preset slow -crf 11 -pix_fmt yuv420p s/final.mp4
+      - uses: actions/upload-artifact@v4
+        with: {name: final, path: s, retention-days: 7}

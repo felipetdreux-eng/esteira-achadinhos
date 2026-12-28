@@ -238,7 +238,8 @@ def espera(slug, limite=560):
     d = TMP / slug / "final"
     sh("rm", "-rf", d)
     d.mkdir(parents=True)
-    for a in json.loads(api(f"actions/runs/{run}/artifacts?per_page=50"))["artifacts"]:
+    arts = json.loads(api(f"actions/runs/{run}/artifacts?per_page=50"))["artifacts"]
+    for a in [x for x in arts if x["name"] == "final"] or arts:
         z = d / f"{a['name']}.zip"
         z.write_bytes(api(f"actions/artifacts/{a['id']}/zip"))
         sh("unzip", "-qo", z, "-d", d)
