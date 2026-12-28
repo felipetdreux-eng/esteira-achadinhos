@@ -223,5 +223,29 @@
   "em": "2030-01-01T00:00-03:00",
   "porque": "teste de modelo",
   "ideia": ""
+ },
+ {
+  "slug": "tiara-cachos",
+  "id": "437539a7-214d-815e-8d11-e16c5ddbb9e2",
+  "titulo": "Tiara enroladora de cabelo sem calor com fita de seda",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 5,74",
+  "ideia": "mecha enrola na tiara de cetim, solta e cai em cacho; só o cabelo numa cabeça de manequim sem rosto"
+ },
+ {
+  "slug": "necessaire",
+  "id": "437539a7-214d-81d7-864b-c856937e8472",
+  "titulo": "Necessaire transparente de cosméticos com zíper",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 5,44",
+  "ideia": "itens caem dentro, zíper fecha, tudo visível"
+ },
+ {
+  "slug": "pente-oleo",
+  "id": "437539a7-214d-8138-a3f7-e1a9c619f730",
+  "titulo": "Pente aplicador de óleo para cabelo",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 4,40",
+  "ideia": "corte transversal: óleo desce pelos dentes até a raiz"
  }
 ]
