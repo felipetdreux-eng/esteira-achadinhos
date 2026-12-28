@@ -1,5 +1,16 @@
 [
  {
+  "id": "8e3cdc44-52be-5187-b6b8-490977fa3e91",
+  "titulo": "Bolsa impermeável de praia pra celular",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/17/51/1781673614dff547f24788fcca3c5b43908c393458.jpg",
+  "link": "https://onelink.shein.com/65/6coslbwiiloj?ismg_ol=G9oepSyBRcO_01_KOC-C",
+  "data": "2026-12-28",
+  "em": "2026-12-28T20:03:49.086864-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "aa6720de-97c5-5ac1-8d78-7e89fe5ce664",
   "titulo": "Prateleira de metal ajustável pra armário",
   "categoria": "Casa",
@@ -30,7 +41,7 @@
   "data": "2026-12-28",
   "em": "2026-12-28T12:04:00.411014-03:00",
   "ativa": false,
-  "semana": true
+  "semana": false
  },
  {
   "id": "437539a7-214d-8180-abcb-f8bdb5a17051",
