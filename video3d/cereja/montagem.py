@@ -13,6 +13,7 @@ base, voz, saida = sys.argv[1:4]
 FONTE = str(RAIZ / "fontes" / "Poppins-Bold.ttf")
 AMARELO, BRANCO, PRETO = (255, 225, 77), (255, 255, 255), (12, 20, 24)
 CORTE_VOZ, ENTRA_VOZ = 0.0, 0.32
+COR = ""  # filtro de cor extra do ffmpeg
 D = ENTRA_VOZ - CORTE_VOZ
 
 LEG = [("Capa de escova", 0, 1.04, 0), ("que protege", 1.42, 1.94, 0), ("contra poeira", 1.94, 2.68, 1), ("Capinha", 2.68, 3.26, 0),
@@ -165,7 +166,7 @@ def main():
         w.setnchannels(1), w.setsampwidth(2), w.setframerate(SR)
         w.writeframes((np.clip(fx, -1, 1) * 30000).astype("<i2").tobytes())
     le = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-i", base, "-vf",
-                           f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.35", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
+                           f"scale={W}:{H}:flags=lanczos,unsharp=5:5:0.35{COR}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
                           stdout=subprocess.PIPE)
     som = (f"[1:a]atrim=start={CORTE_VOZ},asetpts=PTS-STARTPTS,afade=t=in:d=0.02,aresample=44100,loudnorm=I=-15:TP=-1.5,"
            f"aresample=44100,adelay={int(ENTRA_VOZ * 1000)}:all=1,apad,asplit=2[v][sc];"

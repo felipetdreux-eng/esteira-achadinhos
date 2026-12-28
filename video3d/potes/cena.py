@@ -803,7 +803,7 @@ def main():
     filme = Filme()
     prepara(a.escala, a.spp, a.saida)
     sc = bpy.context.scene
-    moveis = [o for o in bpy.data.objects if o.type in {"MESH", "EMPTY", "CAMERA"} and o.name not in ("fundo", "agua")]
+    moveis = [o for o in bpy.data.objects if o.type in {"MESH", "EMPTY", "CAMERA"} and o.name != "fundo" and not o.name.startswith("agua")]
     limites = {round(t * FPS) for _, t in CORTES}
     for f in fs:
         if f >= TOTAL:
