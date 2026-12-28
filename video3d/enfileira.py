@@ -48,7 +48,7 @@ def main():
     if ok:
         import postador
         motivos = postador.avaliar(apr[[a["id"] for a in apr].index(novo)], ler("../config/postagem.json"),
-                                   {"pedidos": {p["id"]: p}, "resultados": res, "erros": {}})
+                                   {"pedidos": {p["id"]: p}, "resultados": res, "erros": {}, "afiliados": ler("afiliados.json")})
         print("travas:", motivos or "nenhuma, pode postar")
     print(novo, "aprovado" if ok else "esperando aprovação")
 

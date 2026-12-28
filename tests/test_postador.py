@@ -21,11 +21,12 @@ class T(unittest.TestCase):
         self.res = {"etapa": "Revisão Felipe", "nota": 8.5, "obs": "ok", "video": VID}
         self.ped = {"id": "a", "titulo": "Kit porta temperos", "roteiro": ROT}
         self.apr = [{"id": "a", "origem": "felipe"}]
+        self.afi = {i: "https://onelink.shein.com/64/" + i for i in "ab"}
         self.salvar()
 
     def salvar(self):
         (self.d / "cfg.json").write_text(json.dumps(self.cfg))
-        for nome, v in {"pedidos": [self.ped], "resultados": {"a": self.res}, "aprovados": self.apr}.items():
+        for nome, v in {"pedidos": [self.ped], "resultados": {"a": self.res}, "aprovados": self.apr, "afiliados": self.afi}.items():
             (self.d / f"{nome}.json").write_text(json.dumps(v))
 
     def rodar(self):
@@ -130,6 +131,12 @@ class T(unittest.TestCase):
         self.assertEqual(self.rodar(), "nenhum")
         self.apr[0]["a_partir"] = "2020-01-01T12:00:00-03:00"
         self.assertEqual(self.rodar(), "postou")
+
+    def test_sem_comissao_nao_posta(self):
+        self.afi = {"a": "https://br.shein.com/x-p-1.html"}
+        self.assertEqual(self.rodar(), "nenhum")
+        self.afi = {}
+        self.assertEqual(self.rodar(), "nenhum")
 
     def test_ja_postado(self):
         (self.d / "postados.json").write_text(json.dumps({"a": {"em": "2026-12-10T10:00:00-03:00"}}))
