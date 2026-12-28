@@ -8,7 +8,7 @@ flowchart LR
   B --> C["Roteirista Gemini<br/>roteiro pronto: 0"]
   C --> D["Voz + vídeo + Qualidade"]
   D -->|nota 8 ou mais| E["Postador<br/>postados: 165"]
-  D -->|abaixo de 8| F["Refaz com gancho novo<br/>abaixo da nota: 15"]
+  D -->|abaixo de 8| F["Refaz com gancho novo<br/>abaixo da nota: 16"]
   D -->|sem foto| G["Parado: 104"]
   D -->|erro de voz ou rede| H["2ª chance: 1"]
   F --> D
