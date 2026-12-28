@@ -16,6 +16,10 @@ def ler(nome, vazio):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else vazio
 
 
+def host_paga(link):
+    return str(link or "").startswith("https://onelink.shein.com/")
+
+
 def main():
     pos, ped = ler("postados.json", {}), {p["id"]: p for p in ler("pedidos.json", [])}
     prod = {p["id"]: p for p in ler("produtos.json", [])}
@@ -32,6 +36,9 @@ def main():
         data = (atual.get(id_) or {}).get("data") or dt.datetime.fromisoformat(v["em"]).astimezone(BRT).date().isoformat()
         rows[id_] = {"id": id_, "titulo": v.get("titulo") or p.get("titulo", ""), "esteira": p.get("esteira", ""),
                      "imagem": img, "afiliado": link, "data": data, "em": v["em"]}
+    com = ler("comissao.json", {})
+    for id_, r in rows.items():  # comissão encerrada não vai pro destaque
+        r["ativa"] = bool(com[id_].get("valor")) if id_ in com else host_paga(r.get("afiliado"))
     novo = sorted(rows.values(), key=lambda r: r["data"], reverse=True)
     if novo != list(ler("site.json", [])):
         (F / "site.json").write_text(json.dumps(novo, ensure_ascii=False, indent=1), encoding="utf-8")

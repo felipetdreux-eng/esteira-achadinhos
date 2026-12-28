@@ -7,6 +7,7 @@
   "link": "https://onelink.shein.com/64/6bpfq4bg0weo?ismg_ol=8rIIVRi10P0_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T13:03:59.318301-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -17,6 +18,7 @@
   "link": "https://br.shein.com/Kit-Of-3-Refrigerator-Organizer-Jars-Food-Organizer-Vegetable-Kitchen-Organizer-p-136408525.html",
   "data": "2026-12-28",
   "em": "2026-12-28T12:04:00.411014-03:00",
+  "ativa": false,
   "semana": true
  },
  {
@@ -27,6 +29,7 @@
   "link": "https://onelink.shein.com/64/6bprxwbftvkq?ismg_ol=1pksJkuHsCo_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T11:04:04.893765-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -37,6 +40,7 @@
   "link": "https://onelink.shein.com/64/6bpfqe6lmkvj?ismg_ol=8ioI1BGRacU_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T10:07:04.089291-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -47,6 +51,7 @@
   "link": "https://onelink.shein.com/64/6bpfik16gmit?ismg_ol=59hI7byZ6px_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T09:04:38.932225-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -54,9 +59,10 @@
   "titulo": "Kit 2 prateleiras adesivas pra banheiro",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2025/01/14/4a/1736791955b3ded7c8ac6e9c82cd261a62df1d300e_square.jpg",
-  "link": "https://br.shein.com/KIT-2-Adhesive-Metal-Wall-Mount-Shampoo-Organizer-Bathroom-Shelf-Aluminum-Multipurpose-p-53965919.html",
+  "link": "https://onelink.shein.com/65/6cog3axqa0p8?ismg_ol=KQMShuyYBsT_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T08:03:53.309707-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -64,20 +70,22 @@
   "titulo": "Kit 5 faixas de cabelo antiderrapantes",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/11/04/da/1793755577ce918dd8c10ae39e02191cb0fb34f646.webp",
-  "link": "https://br.shein.com/5pcs-Women-s-Bohemian-Style-Non-Slip-Headbands-Suitable-For-Yoga-Running-Workout-And-Face-Washing-Soft-Comfortable-Sweat-Absorbent-Elastic-Headbands-Solid-Color-Casual-Headbands-Suitable-For-All-Seasons-Women-s-Hair-Accessories-Black-Grey-Pink-White-Navy-Blue-Holiday-Winter-Outfit-Christmas-p-437864859.html",
+  "link": "https://onelink.shein.com/65/6cog3oqy2ej1?ismg_ol=Ek4oqOyrEyi_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T07:04:41.061484-03:00",
-  "semana": false
+  "ativa": true,
+  "semana": true
  },
  {
   "id": "988c8985-c434-4629-8a3d-f46616a925f6",
   "titulo": "Garra de cabelo grande com strass 10 cm",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/19/a9/17924185957fea3914d32fd51cc4c59c7efd88ceec.webp",
-  "link": "https://br.shein.com/1pc-Women-s-10cm-3-94in-White-Rhinestone-Diamond-Large-Lightweight-Plastic-Hair-Claw-Clip-Fashionable-Versatile-Elegant-Minimalist-Solid-Color-Hair-Accessory-For-Daily-Wear-Outings-Casual-Party-Commute-Beach-Vacation-Ponytail-Updo-Washing-Face-Bathing-Makeup-Outfit-Matching-Hair-Clip-p-579198325.html",
+  "link": "https://onelink.shein.com/65/6cog40l55hc6?ismg_ol=EpAV83lfFB9_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T06:03:48.584281-03:00",
-  "semana": false
+  "ativa": true,
+  "semana": true
  },
  {
   "id": "437539a7-214d-815e-8d11-e16c5ddbb9e2",
@@ -87,6 +95,7 @@
   "link": "https://onelink.shein.com/64/6bpxtefphmb4?ismg_ol=9RGolNgpLe1_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T01:03:53.656307-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -97,6 +106,7 @@
   "link": "https://onelink.shein.com/64/6bpfixueb48p?ismg_ol=KxZAwIWQpLo_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T00:01:35.878938-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -104,10 +114,11 @@
   "titulo": "Prateleira de metal ajustável pra armário",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/pi/2026/12/05/7e/1796454037384f0610f7958c66e26b09bc53352876.jpg",
-  "link": "https://br.shein.com/Adjustable-Metal-Storage-Rack-Expandable-Closet-Organizer-Shelf-For-Wardrobe-Cabinet-p-587783292.html",
+  "link": "https://onelink.shein.com/65/6cog4eecnbwg?ismg_ol=LEZNKkVt9Tq_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T23:04:44.348707-03:00",
-  "semana": false
+  "ativa": true,
+  "semana": true
  },
  {
   "id": "437539a7-214d-819e-9b00-f1fb3c82fba3",
@@ -117,6 +128,7 @@
   "link": "https://onelink.shein.com/64/6bpfj1sgj889?ismg_ol=LviGo6AcyaW_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T22:03:53.295161-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -127,6 +139,7 @@
   "link": "https://onelink.shein.com/64/6bpm31vjhe0a?ismg_ol=8txB4RVHks2_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T21:01:53.690484-03:00",
+  "ativa": true,
   "semana": true
  },
  {
@@ -137,16 +150,18 @@
   "link": "https://onelink.shein.com/64/6bpfosypczls?ismg_ol=0T9YvWHsrki_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T20:05:00.031421-03:00",
-  "semana": true
+  "ativa": true,
+  "semana": false
  },
  {
   "id": "c7e759fd-d579-48ac-9466-c6c78b562377",
   "titulo": "Colher balança digital de cozinha",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/27/5a/1769453805c56af71568164a9631f6642ef807707a_square.jpg",
-  "link": "https://br.shein.com/Set-Of-2-Digital-Measuring-Spoons-0-1g-500g-Precision-Scale-With-Illuminated-LCD-Display-Kitchen-And-Diet-p-389215454.html",
+  "link": "https://onelink.shein.com/65/6cog4o9i7ltt?ismg_ol=FMEkOl3wNSM_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T19:03:57.153835-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -157,16 +172,18 @@
   "link": "https://onelink.shein.com/64/6bpfnbov9efp?ismg_ol=CQaWf3D2YfM_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T18:04:30.840333-03:00",
-  "semana": true
+  "ativa": true,
+  "semana": false
  },
  {
   "id": "1c9765f8-d500-4dbc-866a-8677dfdaad91",
   "titulo": "Tapete de banheiro de patinho antiderrapante",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/30/a2/179076939770182d206316a21fd3ff3a1f68fd3cdc_square.jpg",
-  "link": "https://br.shein.com/1pc-Oval-Duck-And-Striped-Pattern-Design-Microfiber-Bath-Rug-Non-Slip-Soft-Bathroom-Mat-Water-Absorbent-Doormat-Machine-Washable-Low-Pile-TPR-Backing-Knit-Fabric-For-Bedroom-Kitchen-Entryway-Indoor-Use-Home-Decor-Perfect-New-House-Gift-p-571521568.html",
+  "link": "https://onelink.shein.com/65/6cog522qaivg?ismg_ol=Kks4PBQzrcX_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T17:03:56.964603-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -177,16 +194,18 @@
   "link": "https://onelink.shein.com/64/6bpfnvf6g21x?ismg_ol=CvzGjpAGwb1_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T16:03:46.018679-03:00",
-  "semana": true
+  "ativa": true,
+  "semana": false
  },
  {
   "id": "7b36fabc-adc1-48d1-a638-220b7e97368a",
   "titulo": "Kit 3 pares de brincos de pérola",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/09/05/d6/1757035110d752a218613e2b8e14f648ea4dcd3986.webp",
-  "link": "https://br.shein.com/3-Pairs-Elegant-Minimalist-Faux-Pearl-Stud-Earrings-Set-For-Women-s-Daily-Wedding-And-Party-Wear-p-174621643.html",
+  "link": "https://onelink.shein.com/65/6cog5jtzw9ot?ismg_ol=HnFAdxcaBI8_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T15:04:18.154367-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -194,9 +213,10 @@
   "titulo": "Organizador dobrável de gaveta com 24 divisórias",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/11/15/b8/1763136103dc80cc1b7f1d956258a354a3b02d137d.webp",
-  "link": "https://br.shein.com/Foldable-Organizer-With-24-Compartments-For-Socks-Underwear-Panties-Lingerie-Closets-Drawers-Bedroom-Decor-p-298569396.html",
+  "link": "https://onelink.shein.com/65/6cog5xn7sv7z?ismg_ol=8eBTwJdjGhw_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T14:04:07.703357-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -204,9 +224,10 @@
   "titulo": "Escova de silicone pra vaso sanitário com suporte",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/10/24/31/1761308283d20208277da334aab2f569f9bd73a280.webp",
-  "link": "https://br.shein.com/2-In-1-Silicone-Toilet-Brush-Toilet-Base-High-Efficiency-p-270285228.html",
+  "link": "https://onelink.shein.com/65/6cog6bgfh1cj?ismg_ol=CXTtPXVbVLl_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T13:03:40.924349-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -214,9 +235,10 @@
   "titulo": "Tábua de corte de metal",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/08/17/a6/17869634409c3adff6a6e9a3c701b9a8a21f171853.webp",
-  "link": "https://br.shein.com/3pcs-1pc-Titanium-Alloy-Cutting-Board-Titanium-Alloy-Kitchen-Cutting-Board-304-Stainless-Steel-Cutting-Board-Suitable-For-Meat-Fruits-And-Vegetables-p-398083469.html",
+  "link": "https://onelink.shein.com/65/6cog6nam9kww?ismg_ol=9HtlGxYWfhZ_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T12:03:50.288450-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -224,9 +246,10 @@
   "titulo": "Kit 3 peneiras de inox",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/13/9a/17235399819b69f464ad7c67e7faed06ecfcda16a2.webp",
-  "link": "https://br.shein.com/3-PCS-Stainless-Steel-Kitchen-Strainer-Sieve-3-Sizes-Promotion-p-42995544.html",
+  "link": "https://onelink.shein.com/65/6cog751wklxi?ismg_ol=LSlouVn39oC_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T11:03:48.553354-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -234,9 +257,10 @@
   "titulo": "Tornozeleira dourada de corrente dupla",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/12/15/81/1765788726de11c314a11a09aef894b4886f815578.webp",
-  "link": "https://br.shein.com/1pc-Minimalist-Versatile-Gold-Double-Layer-Chain-Anklet-Suitable-For-Beach-Vacation-And-Any-Occasion-Also-Can-Be-A-Gift-For-Women-Random-Bead-Quantity-p-328508333.html",
+  "link": "https://onelink.shein.com/65/6cog7ku52as3?ismg_ol=7Hfif50lYfz_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T10:02:38.700694-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -244,9 +268,10 @@
   "titulo": "Colar com pingente de laço",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/31/6c/17251077604fda5f184651cd3119b62959decf1c92.jpg",
-  "link": "https://br.shein.com/1pc-Simple-Bow-Decor-Pendant-Necklace-Suitable-For-Daily-Wear-Women-Valentines-p-42046932.html",
+  "link": "https://onelink.shein.com/65/6cog82lfhjio?ismg_ol=CwpsNWnzNcq_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T09:04:35.605860-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -257,6 +282,7 @@
   "link": "https://onelink.shein.com/64/6bpm4r1i0hsz?ismg_ol=0PELLTOM3M5_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T08:03:59.878088-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -267,6 +293,7 @@
   "link": "https://onelink.shein.com/64/6bpfp6rx3yuj?ismg_ol=GEPuMpMQ3je_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T07:04:07.965540-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -277,6 +304,7 @@
   "link": "https://onelink.shein.com/64/6bpm4wylbyfg?ismg_ol=FzKfNn1f4Sw_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T06:04:12.484925-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -287,6 +315,7 @@
   "link": "https://onelink.shein.com/64/6bpfp0utt7k1?ismg_ol=LvX88US5eyH_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T01:03:52.046914-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -297,6 +326,7 @@
   "link": "https://onelink.shein.com/64/6bpfof5hklqz?ismg_ol=3vDPWS4K8iT_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T00:03:53.360886-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -307,6 +337,7 @@
   "link": "https://onelink.shein.com/64/6bpfjbnm23j1?ismg_ol=CF5QybrCXpF_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T23:03:55.082842-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -317,6 +348,7 @@
   "link": "https://br.shein.com/New-Upgraded-Hollow-Curly-Hair-Comb-Featuring-Special-Brush-Head-And-Structural-Design-Suitable-For-Various-Hairstyles-Reduces-Hair-Loss-Pulling-And-Split-Ends-Unisex-Convenient-And-Easy-Styling-p-519892609.html",
   "data": "2026-12-26",
   "em": "2026-12-26T22:03:46.846938-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -327,6 +359,7 @@
   "link": "https://onelink.shein.com/64/6bpfie434gnc?ismg_ol=G7rTz17UmwR_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T21:03:59.659515-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -334,9 +367,10 @@
   "titulo": "Mini escova de cabelo em formato de ovo",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/08/58/1723108050db44cd2c783157dc7959f95b1ec05c1a.webp",
-  "link": "https://br.shein.com/1pc-Mini-Egg-Shaped-Hair-Comb-Portable-Scalp-Massage-Brush-Curl-Friendly-Soft-Cushion-Base-Gentle-Hair-Detangling-Compact-Lightweight-Travel-Styling-Comb-Men-And-Teenagers-Works-For-All-Hair-Types-Including-Curly-Hair-Brush-Curly-Hair-Tools-Hair-Styling-Tools-Hair-Accessories-Barber-Equipment-Travel-Hair-Products-Travel-Essential-p-40473469.html",
+  "link": "https://onelink.shein.com/65/6cog9621g3tb?ismg_ol=JBY7UitsPPm_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T20:03:58.658701-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -344,9 +378,10 @@
   "titulo": "Mini presilhas coloridas de margarida",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2025/03/04/3c/174106005066b59c81704227c537de55eb7603e849.webp",
-  "link": "https://br.shein.com/30-50-100pcs-Women-s-Colorful-Daisy-Flower-Mini-Hair-Claws-Claw-Clips-Ponytail-Holders-Hair-Pins-Hair-Accessories-p-60304092.html",
+  "link": "https://onelink.shein.com/65/6cog9hw807ww?ismg_ol=589z5YHueW1_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T19:04:20.060397-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -354,9 +389,10 @@
   "titulo": "Colar fininho com bolinhas coloridas",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/12/c0/1747033626f9d6c68486251f49c1eeea4e7e644227.webp",
-  "link": "https://br.shein.com/Dopamine-Colorful-Necklace-For-Women-High-End-Niche-Collarbone-Chain-p-78087843.html",
+  "link": "https://onelink.shein.com/65/6cog9rrdz8to?ismg_ol=0E680OnxKLx_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T18:03:39.115517-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -364,9 +400,10 @@
   "titulo": "Organizador de gaveta com divisórias pra roupa íntima",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/09/3c/17467622742aaafd78e62679a92acd604800ce47ef.webp",
-  "link": "https://br.shein.com/1-3-5-Pcs-Lingerie-Organizer-Boxes-Foldable-Underwear-Storage-Dividers-Closet-Bra-Drawer-Organizer-p-65950575.html",
+  "link": "https://onelink.shein.com/65/6coga3lkd1ex?ismg_ol=CQ43iLa5Nez_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T17:04:32.328899-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -374,9 +411,10 @@
   "titulo": "Colar de 3 camadas com coração",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/07/11/57/17837363837b28f23232583cce3852d93fdb3433a3.webp",
-  "link": "https://br.shein.com/3-Layer-Necklace-Set-Minimalist-Heart-Shaped-Faux-Pearl-Necklace-For-Women-Suitable-For-Dates-Gatherings-Vacations-Everyday-Wear-Holiday-Gifts-p-41135375.html",
+  "link": "https://onelink.shein.com/65/6cogadgq758i?ismg_ol=EWaNrtwmynh_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T16:03:37.953338-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -384,9 +422,10 @@
   "titulo": "Escova massageadora de couro cabeludo",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_pi/2022/07/28/1658986297476fdaa3429c04b6234fc53b70b8119c.webp",
-  "link": "https://br.shein.com/SHEIN-BASIC-LIVING-Valentine-s-Day-Color-Block-Shampoo-Massage-Brush-p-9480862.html",
+  "link": "https://onelink.shein.com/65/6cogapawvh1i?ismg_ol=KLiR3zcCHqM_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T15:03:52.314949-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -394,9 +433,10 @@
   "titulo": "Escorredor dobrável 3 em 1 com tábua",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/08/27/65/17562993024d629b888b215370478a68884f2448e8.webp",
-  "link": "https://br.shein.com/3-In-1-Multifunctional-Silicone-Folding-Retractable-Food-Basket-Drainer-And-Board-Kitchen-p-165455914.html",
+  "link": "https://onelink.shein.com/65/6cogb3449t85?ismg_ol=Hh1kaDZD1Pm_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T14:03:58.694950-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -404,9 +444,10 @@
   "titulo": "Descascador 2 em 1 de aço inox que corta em tirinhas",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_pi/2020/05/27/15905532349e7d992724ca2001cf447da3fc43a1bc.webp",
-  "link": "https://br.shein.com/1pc-2-In-1-Fruit-Parer-Stainless-Steel-Grater-Stainless-Steel-Peeler-p-1251152.html",
+  "link": "https://onelink.shein.com/65/6cogddzf4buy?ismg_ol=BE99bJhARaD_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T13:03:42.634032-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -414,9 +455,10 @@
   "titulo": "Esponja de maquiagem em formato de manga",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/31/68/1769799559357f945d47a434f930b70499801ecf23.webp",
-  "link": "https://br.shein.com/Kit-Of-12-Makeup-Sponges-Sleeve-Shape-Soft-Touch-Even-Application-For-Foundation-Concealer-And-Powder-p-392613800.html",
+  "link": "https://onelink.shein.com/65/6cog21k13ibz?ismg_ol=1rkkt5b00lw_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T12:03:51.059578-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -424,9 +466,10 @@
   "titulo": "Garra de cabelo francesa de 13 cm",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/18/36/17239726480029073ec8b70897f8bc4ec4450f2100.webp",
-  "link": "https://br.shein.com/5PCS-3PCS-2PCS-1pc-Large-13CM-Hair-Claw-Clip-For-Women-French-Vintage-Style-Hair-Claw-For-Back-Of-Head-Updo-2026-New-Design-p-41043246.html",
+  "link": "https://onelink.shein.com/65/6cogdptlog0j?ismg_ol=EvXMReNNBoJ_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T11:01:30.093933-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -434,9 +477,10 @@
   "titulo": "Bolsa balde de palha com cordão",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/12/7e/17732949447bc2542b10f97d6ae41bfb423799afc1.webp",
-  "link": "https://br.shein.com/1pc-Drawstring-Straw-Bucket-Bag-With-Chain-Metal-Pearl-Decor-Shoulder-Crossbody-Lipstick-Pouch-For-Vacation-Beach-Boho-p-426308802.html",
+  "link": "https://onelink.shein.com/65/6coge5luyxhh?ismg_ol=IxyXqiUTsGA_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T10:04:33.047041-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -444,9 +488,10 @@
   "titulo": "Capa de escova de dente transparente com cereja",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/30/cd/1782795796bf8cf2da3389b9a031130c93820be7ce.webp",
-  "link": "https://br.shein.com/4pcs-Cherry-Pattern-Toothbrush-Holder-Transparent-Dust-Proof-Toothbrush-Cover-Bathroom-Accessories-Perfect-For-Women-And-Girls-Travel-Toothbrush-Protection-Cute-For-Home-And-Travel-Family-Gift-Back-To-School-Season-Back-To-School-Gift-1-2pcs-p-520569872.html",
+  "link": "https://onelink.shein.com/65/6cog2v5hrmkq?ismg_ol=HPBEfcQDvLx_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T09:04:31.457867-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -454,9 +499,10 @@
   "titulo": "Bolsa de palha grande bege pra praia",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/04/11/29/174437113189825fb0fdfbfc9f74c75f5555e3e2f5.webp",
-  "link": "https://br.shein.com/Large-Straw-Bag-Premium-Beach-And-Pool-Bag-p-67151123.html",
+  "link": "https://onelink.shein.com/65/6cogehg1dffw?ismg_ol=B9zH1lOVhuL_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T08:03:57.962271-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -464,9 +510,10 @@
   "titulo": "Caixa organizadora de cabos com divisórias",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/11/24/9a/17954990592454cbb9edaabeb5de1948ed2bc8f7f9.webp",
-  "link": "https://br.shein.com/1pc-11-22-Slot-USB-Cable-Storage-Box-Desktop-Drawer-Cable-Organizer-Suitable-For-Home-And-Office-p-553695827.html",
+  "link": "https://onelink.shein.com/65/6cogev99gchb?ismg_ol=3rFWV114O25_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T07:04:15.112235-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -474,9 +521,10 @@
   "titulo": "Colar de pérolas de duas voltas",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/07/19/46/17529342447c3e12dd0cea22a6f24cfb29b0daf504_square.jpg",
-  "link": "https://br.shein.com/Pearl-Necklace-2-Double-Strands-p-131641342.html",
+  "link": "https://onelink.shein.com/65/6cogf73fpxep?ismg_ol=4cw2ZjfDw3G_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T06:03:50.955700-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -484,9 +532,10 @@
   "titulo": "Carteira feminina compacta com porta-moedas",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/05/03/f2/17462745155289fdb50e19d2e4cf849f2eb4cd505e.jpg",
-  "link": "https://br.shein.com/European-American-Style-Lychee-Texture-Minimalist-Women-s-Wallet-High-Quality-Elegant-Bifold-Multi-Card-Slots-Zipper-Coin-Purse-For-Women-Wallet-Mini-Wallet-Purse-Wallet-Small-Wallet-Wallet-Men-Wallet-Leather-Cute-Wallet-p-72611829.html",
+  "link": "https://onelink.shein.com/65/6cogfmvp143x?ismg_ol=0rpAAMnwNXj_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T01:03:53.307726-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -494,9 +543,10 @@
   "titulo": "Porta-temperos magnético de geladeira 6 potes",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/03/13/f2/1710342031d055667e06ab68e544437bed70580b07_square.jpg",
-  "link": "https://br.shein.com/Magnetic-Stainless-Steel-Spice-And-Condiment-Holder-With-6-Jars-And-Fridge-Magnet-p-47413521.html",
+  "link": "https://onelink.shein.com/65/6cogfypvaozs?ismg_ol=AiePGvQsZfv_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T00:01:30.548629-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -504,9 +554,10 @@
   "titulo": "Kit 3 grampos franceses em U pra coque",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/07/29/a8/178529011450aff252479457546c191cb7662ba4b3.webp",
-  "link": "https://br.shein.com/3pcs-Women-s-French-Hair-Clips-French-Hair-Clips-Suitable-For-Thick-Hair-U-Shaped-Hair-Clips-Metal-Hair-Clips-Suitable-For-All-Hair-Types-Hair-Pins-French-Twist-Hair-Clips-Hair-Forks-Easily-Create-Elegant-Updos-These-Slender-And-Elegant-French-Hair-Clips-Help-You-Easily-Master-The-Art-Of-Quickly-Creating-Fashionable-Updos-Women-s-Hair-Accessories-Hair-Accessories-Hair-Styling-Tools-Curly-Hair-Accessories-p-542447696.html",
+  "link": "https://onelink.shein.com/65/6coggcj37aj3?ismg_ol=4f9Wbt33XtJ_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T23:04:43.266415-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -514,9 +565,10 @@
   "titulo": "Presilha de flor de cristal pra penteado",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/13/64/177338971490e4fa29e15006b3704ebacc3d0d5fec.jpg",
-  "link": "https://br.shein.com/Elegant-Crystal-Flower-Hair-Clip-Bridal-Wedding-Party-Hair-Accessory-Summer-Holiday-Travel-Accessories-For-Women-p-421328083.html",
+  "link": "https://onelink.shein.com/65/6coggsbbzimi?ismg_ol=B4T9bR0mire_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T22:03:56.423997-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -524,9 +576,10 @@
   "titulo": "Colar de bolinhas em aço banhado a ouro 18K",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/06/09/56/178097365394ddd08ad788619e7f7abbc0ea1dbf3a.jpg",
-  "link": "https://br.shein.com/18K-Gold-Plated-Stainless-Steel-1pc-Bead-Necklace-Suitable-For-Daily-Wear-And-Holiday-Gift-Gifts-For-Friends-p-120768579.html",
+  "link": "https://onelink.shein.com/65/6cogh64jw45r?ismg_ol=LnFI6APH18A_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T21:04:00.716873-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -534,9 +587,10 @@
   "titulo": "Mini bolsa com corrente",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/08/25/8b/17245980372e7be4af4577109b1daf08909172ec45.webp",
-  "link": "https://br.shein.com/Juzia-Bags-Mini-Bag-p-41503592.html",
+  "link": "https://onelink.shein.com/65/6coghlwsoc99?ismg_ol=6aC9huGgkw1_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T20:04:03.077199-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -544,9 +598,10 @@
   "titulo": "Kit 2 cachepôs trançados marrons",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/18/5f/177377044862ef36ec3a3186f2d936040d2ed5b0bc.webp",
-  "link": "https://br.shein.com/Set-Of-2-Brown-Woven-Wicker-Cachepot-Vases-p-423955767.html",
+  "link": "https://onelink.shein.com/65/6coghzq0gq2u?ismg_ol=3JLDjO8haoS_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T19:03:51.584816-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -554,9 +609,10 @@
   "titulo": "Moedor de alho manual com cortador",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/05/05/ba/17779426656a0bfcd47ce535b60d023c1fe1a7da1b.jpg",
-  "link": "https://br.shein.com/1pc-Manual-Garlic-Press-And-Grinder-Multifunctional-Kitchen-Tool-Can-Be-Used-For-Chopping-Slicing-And-Grinding-Suitable-For-Home-Restaurant-Outdoor-And-Food-Truck-Use-Portable-Handheld-Design-Plastic-And-Garlic-Clove-Grinder-Kitchen-Supplies-Cooking-Supplies-Travel-And-Outdoor-Essentials-Easy-To-Carry-Home-Decor-Back-To-School-Season-Women-s-Gift-Men-s-Gift-p-459972584.html",
+  "link": "https://onelink.shein.com/65/6cog2hc9perx?ismg_ol=DAiJ20qu6Qw_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T18:03:42.669310-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -564,9 +620,10 @@
   "titulo": "Garra de cabelo grande pra coque",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/06/06/b8/1749223520f70be765cf68eecef87978f11f5e770e.jpg",
-  "link": "https://br.shein.com/1pc-Simple-Hair-Claw-Hair-Accessory-Large-Size-Elegant-Hair-Clamp-Suitable-For-Bun-Hairstyle-Daily-Party-Travel-Wear-For-Women-Spring-Summer-Gift-Hair-Accessories-Fashion-Hair-Clips-Women-Claw-Clip-Fall-Winter-For-Vacation-Outfits-Woman-Beach-Holiday-Essential-p-96842109.html",
+  "link": "https://onelink.shein.com/65/6cogifi9r7kb?ismg_ol=9RNkUrSKo6b_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T17:03:58.057998-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -574,9 +631,10 @@
   "titulo": "Porta-joias de tecido bordado pra viagem",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/06/22/76/17821246890bbbd282966cb6b02f1e86b73d2b1c08_square.png",
-  "link": "https://br.shein.com/1pc-Embroidered-Jewelry-Storage-Bag-Portable-Large-Capacity-Fabric-Pouch-Anti-Oxidation-And-Discoloration-Suitable-For-Storing-Gold-And-Silver-Jewelry-Multi-Layer-Design-With-Smart-Compartments-p-487667731.html",
+  "link": "https://onelink.shein.com/65/6cogjqv02hak?ismg_ol=DJsiOs9oKbE_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T16:03:49.045130-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -587,6 +645,7 @@
   "link": "https://br.shein.com/5-Liter-Plastic-Watering-Can-With-Removable-Shower-Nozzle-Metasul-Handle-Garden-Plants-Gardening-Yard-p-462568705.html",
   "data": "2026-12-25",
   "em": "2026-12-25T15:03:52.631212-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -594,9 +653,10 @@
   "titulo": "Relógio feminino retrô com pulseira de couro sintético",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/30/8e/17907457886ad3615f22b5023da7d0949c7f5a2a5e.jpg",
-  "link": "https://br.shein.com/1pc-Women-s-PU-Leather-Strap-Watch-Round-Dial-With-Numeric-Display-Retro-British-Style-Niche-Luxury-Quartz-Watch-Suitable-For-Holidays-Parties-Weddings-Back-To-School-Christmas-Thanksgiving-Halloween-Easter-And-Other-Occasions-Best-Gift-For-Women-p-449165853.html",
+  "link": "https://onelink.shein.com/65/6cohdg9r4804?ismg_ol=7OCrMHotQ9p_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T14:03:51.555446-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -604,9 +664,10 @@
   "titulo": "Prateleira ajustável pra debaixo da pia",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/03/a9/1772508918f45ec831aa36146493c703616b2fac8a.webp",
-  "link": "https://br.shein.com/1pc-Set-Under-Sink-Organizer-Rack-With-Adjustable-Extension-Can-Avoid-Pipes-Create-Tidy-And-Organized-Kitchen-Storage-Installation-Video-Available-On-Homepage-p-416390322.html",
+  "link": "https://onelink.shein.com/65/6cohdu2zanik?ismg_ol=HsOTmgqMNfZ_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T13:04:09.524924-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -614,9 +675,10 @@
   "titulo": "Mini fouet de inox com cabo de madeira",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/09/19/21/172675472707990aa3941cc9ab5baeafeb317efb6d_square.jpg",
-  "link": "https://br.shein.com/1pc-3pcs-6pcs-Solid-Wood-Handle-Egg-Beater-Mini-Stainless-Steel-Kitchen-Whisk-Milk-Frother-For-Mixing-Stirring-Whipping-Or-Beating-7-9-Inches-p-43931212.html",
+  "link": "https://onelink.shein.com/65/6cohe3y4l3dl?ismg_ol=0Adf2I4eW7A_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T12:03:45.325070-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -624,9 +686,10 @@
   "titulo": "Kit 6 anéis fininhos torcidos",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2023/08/07/8c/16913944993b1da9e1429b26c3d188ab0fb4a26f82.jpg",
-  "link": "https://br.shein.com/6pcs-Set-Simple-European-And-American-Style-Twisted-Double-Layer-Personalized-Luxury-Women-s-Daily-Wear-Ring-p-21108533.html",
+  "link": "https://onelink.shein.com/65/6cohefsbjyf5?ismg_ol=GTzQHnuOxyb_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T11:04:15.963866-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -634,9 +697,10 @@
   "titulo": "Saboneteira de viagem com tampa que não vaza",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/27/4e/177454772870f6afe160e0d6966eed68509909ce53_square.jpg",
-  "link": "https://br.shein.com/Portable-Travel-Soap-Dish-With-Sealed-Drain-And-Leak-Proof-Lid-p-431822587.html",
+  "link": "https://onelink.shein.com/65/6cohermi8acb?ismg_ol=GPDIPyJw1zT_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T10:04:38.725504-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -644,9 +708,10 @@
   "titulo": "Colar delicado de gota",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/05/19/89/1779171725b541651a5f7c3cf686a906d2236617d3.jpg",
-  "link": "https://br.shein.com/1pc-Water-Drop-Pendant-Necklace-Minimalist-Luxury-Design-Elegant-Delicate-Clavicle-Chain-Suitable-For-Daily-Wear-Dates-Parties-p-475305007.html",
+  "link": "https://onelink.shein.com/65/6cohf5fpq4x8?ismg_ol=7oKYdpHjj9Y_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T09:04:21.877674-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -654,9 +719,10 @@
   "titulo": "Bolsa térmica grande pra marmita e praia",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/images3_spmp/2024/07/15/60/172105175853020a45d18383eae9975e9bbd7b7d67.webp",
-  "link": "https://br.shein.com/Large-Fitness-Picnic-Portable-Thermal-Bag-For-Snacks-Foldable-Lunch-Box-Adjustable-Strap-p-40476008.html",
+  "link": "https://onelink.shein.com/65/6cohfh9wegsc?ismg_ol=6XZMMp7Lv3V_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T08:04:17.900009-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -664,9 +730,10 @@
   "titulo": "Bandana de cetim estampada pra praia",
   "categoria": "Beleza e moda",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/05/17/34/177894756963b9ee65a19263211da2452b32c9b7ed.jpg",
-  "link": "https://br.shein.com/1pc-Women-s-Purple-Ginkgo-Leaf-Print-Square-Silk-Bandana-Scarf-Headbands-Soft-Satin-Versatile-Spring-Summer-Beach-Holiday-Headscarf-p-474987454.html",
+  "link": "https://onelink.shein.com/65/6cohfr51uixo?ismg_ol=IBZUEMVsoEN_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T07:03:59.059034-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -674,9 +741,10 @@
   "titulo": "Saboneteira de parede que escorre a água",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/09/06/38/1788625462959919bde2bcc4a7b698f0f44e144668_square.jpg",
-  "link": "https://br.shein.com/Soap-Dishes-Soap-Racks-p-564151371.html",
+  "link": "https://onelink.shein.com/65/6cohg4ya1np1?ismg_ol=9ZGZI1chiW5_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T06:04:09.302415-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -684,9 +752,10 @@
   "titulo": "Porta-copos de silicone flor de cerejeira",
   "categoria": "Casa",
   "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/04/16/f7/1744775987ebec284b468ebe7711cba42095f2f497.webp",
-  "link": "https://br.shein.com/1-2-4pcs-Cherry-Blossom-Silicone-Cup-Coasters-PVC-Table-Mats-Heat-Insulation-Pads-Bowl-Pads-p-39261229.html",
+  "link": "https://onelink.shein.com/65/6cohggsgb8n8?ismg_ol=0UmamxkEUM1_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T01:03:53.105693-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -697,6 +766,7 @@
   "link": "https://br.shein.com/Set-Of-3-Glass-Cruet-Sets-500ml-Cork-Pourer-Vinegar-Olive-Oil-Oil-p-216553564.html",
   "data": "2026-12-25",
   "em": "2026-12-25T00:03:52.021689-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -707,6 +777,7 @@
   "link": "https://br.shein.com/1-2-4pcs-Fabric-Festival-Table-Mats-Suitable-For-Wedding-Party-Table-Decoration-PVC-Foil-Placemats-Simple-Fashionable-Coffee-Coasters-Anti-Slip-Heat-Insulation-Pads-For-Wedding-Holiday-Celebration-Picnic-Birthday-Party-Table-Setting-Placemats-p-72615893.html",
   "data": "2026-12-24",
   "em": "2026-12-24T23:03:52.776064-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -717,6 +788,7 @@
   "link": "https://br.shein.com/Bathroom-Laundry-Mats-p-561519090.html",
   "data": "2026-12-24",
   "em": "2026-12-24T22:03:50.971079-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -727,6 +799,7 @@
   "link": "https://br.shein.com/1-Pair-Fashionable-Minimalist-Hollow-Metal-Flower-Stud-Earrings-Elegant-Earrings-Suitable-For-Women-s-Daily-Wear-Parties-Dates-And-Formal-Events-p-408897252.html",
   "data": "2026-12-24",
   "em": "2026-12-24T21:03:54.870641-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -737,6 +810,7 @@
   "link": "https://br.shein.com/2-Tier-Diamond-Acrylic-Makeup-Organizer-Shelf-Desktop-Multi-Purpose-Stand-p-584768731.html",
   "data": "2026-12-24",
   "em": "2026-12-24T20:03:42.410187-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -747,6 +821,7 @@
   "link": "https://br.shein.com/2pcs-New-Women-s-Fashion-Glasses-Small-Oval-Frame-Y2K-Personalized-Ins-Style-Retro-Bohemian-Minimalist-Casual-Plastic-Glasses-Unisex-Glasses-High-End-Clothing-Accessory-Glasses-Street-Style-Decorative-Glasses-Perfect-For-Daily-Outings-Workplace-Commuting-Beach-Vacation-Friends-Gathering-Student-Back-To-School-Season-Best-Gift-Choice-p-285200149.html",
   "data": "2026-12-24",
   "em": "2026-12-24T19:03:58.251692-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -757,6 +832,7 @@
   "link": "https://br.shein.com/1PC-Heat-Resistant-Silicone-Anti-Scald-Oven-Gloves-For-Microwave-Baking-Kitchen-Home-p-47487171.html",
   "data": "2026-12-24",
   "em": "2026-12-24T18:03:51.405743-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -767,6 +843,7 @@
   "link": "https://br.shein.com/1pc-Vintage-Hollow-Brim-Wide-Brim-Straw-Hat-Suitable-For-Spring-Summer-Outdoor-Travel-Vacation-Beach-Handwoven-Breathable-UV-Protection-Western-Cowboy-Panama-Straw-Hat-For-Men-And-Women-p-423606210.html",
   "data": "2026-12-24",
   "em": "2026-12-24T17:04:02.241218-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -777,6 +854,7 @@
   "link": "https://br.shein.com/1-2-3-4pcs-Women-s-Quick-Dry-Absorbent-Microfiber-Hair-Towel-Coral-Fleece-Bathroom-Headwrap-Home-Bathroom-Decor-Hair-Cap-p-420180800.html",
   "data": "2026-12-24",
   "em": "2026-12-24T16:04:39.889211-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -787,6 +865,7 @@
   "link": "https://br.shein.com/Multineos-Comercial-Large-Capacity-Straw-Bag-Casual-Holiday-Beach-Portable-New-Fashion-Woven-Shoulder-Bag-p-46093171.html",
   "data": "2026-12-24",
   "em": "2026-12-24T15:04:21.156640-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -797,6 +876,7 @@
   "link": "https://br.shein.com/Kit-10-Large-Spice-Rack-220ml-With-Reinforced-Double-Dosing-Lid-For-Coarse-Salt-Spices-Seasonings-Organizes-Kitchen-Countertop-Cabinet-Table-Labels-p-43319956.html",
   "data": "2026-12-24",
   "em": "2026-12-24T14:03:47.194874-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -807,6 +887,7 @@
   "link": "https://br.shein.com/6pcs-Women-s-Silk-Headbands-Black-White-Brown-Fashionable-Versatile-Thick-Scrunchie-Headbands-Suitable-For-Bathing-Washing-Face-Matching-Clothes-p-34180048.html",
   "data": "2026-12-24",
   "em": "2026-12-24T13:04:04.005970-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -817,6 +898,7 @@
   "link": "https://br.shein.com/SONGMICS-HOME-Cotton-Clothes-Organizer-Basket-With-Handles-Children-s-Toy-Basket-60L-White-And-Brown-p-396617262.html",
   "data": "2026-12-24",
   "em": "2026-12-24T12:03:56.233941-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -827,6 +909,7 @@
   "link": "https://br.shein.com/Kit-Of-4-2-3-1-Hangers-With-7-Compartments-For-Pants-Towels-Scarves-Clothes-Organizer-Reinforced-Stainless-Steel-Durable-p-420210035.html",
   "data": "2026-12-24",
   "em": "2026-12-24T11:03:50.974749-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -837,6 +920,7 @@
   "link": "https://br.shein.com/10-6-4-1pc-LED-Glowing-Hair-Scrunchies-Women-s-LED-Glowing-Hair-Ties-Multicolor-Glowing-Hair-Bands-Multi-Color-Glowing-Yarn-Hair-Bands-With-Multiple-Lighting-Modes-Suitable-For-Parties-Concerts-Festivals-Neon-Parties-Christmas-Decorations-Neon-Party-Accessories-LED-Glowing-Headbands-Women-s-Satin-Elastic-Hair-Bands-Christmas-Glowing-Party-Supplies-Halloween-Decorations-p-425332972.html",
   "data": "2026-12-24",
   "em": "2026-12-24T10:03:48.310744-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -847,6 +931,7 @@
   "link": "https://br.shein.com/Multipurpose-Folding-Bamboo-Basket-With-Lining-Lid-And-Two-Compartments-p-409138919.html",
   "data": "2026-12-24",
   "em": "2026-12-24T09:03:54.094106-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -857,6 +942,7 @@
   "link": "https://br.shein.com/2-Tier-Dish-Drying-Rack-Set-Large-Metal-Bowl-Plate-Drainer-With-Glass-Cup-Holder-Utensil-Rack-And-Extra-Drainage-System-Kitchen-Efficient-Drying-Storage-Accessory-p-577843498.html",
   "data": "2026-12-24",
   "em": "2026-12-24T08:04:13.015604-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -867,6 +953,7 @@
   "link": "https://br.shein.com/1-2-3PCS-Smiling-Face-Toothprint-Pattern-Portable-Toothbrush-Holder-Set-Suitable-For-Home-And-Travel-Use-Cute-Toothbrush-Holder-Storage-Clip-Suitable-For-School-Home-And-Travel-Best-Gift-For-Family-And-Friends-Portable-Design-Convenient-To-Carry-Dust-Proof-Toothbrush-Head-Cover-Suitable-For-Travel-Best-Choice-For-Couples-Friends-Family-Teachers-Travel-Enthusiasts-Essential-Home-Item-p-437711897.html",
   "data": "2026-12-24",
   "em": "2026-12-24T07:04:02.680305-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -877,6 +964,7 @@
   "link": "https://br.shein.com/Travel-Toothbrush-Case-p-34756093.html",
   "data": "2026-12-24",
   "em": "2026-12-24T06:03:48.931799-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -887,6 +975,7 @@
   "link": "https://br.shein.com/20Pcs-Reusable-White-Self-Adhesive-Nylon-Cable-Clips-Strong-Sticky-Backing-Tape-Cord-Organizer-Straps-For-Wire-Management-Perfect-Home-Office-Car-Workshop-Storage-Solutions-To-Keep-Cables-Neat-And-Tidy-p-217450296.html",
   "data": "2026-12-24",
   "em": "2026-12-24T01:04:12.663526-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -897,6 +986,7 @@
   "link": "https://br.shein.com/Rotating-Spice-Rack-With-9-Glass-Jars-Black-Color-p-485527408.html",
   "data": "2026-12-24",
   "em": "2026-12-24T00:03:50.480883-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -907,6 +997,7 @@
   "link": "https://br.shein.com/Street-Style-6pcs-Set-Metal-Wavy-Black-Headbands-Unisex-Casual-Hair-Accessories-Non-Slip-Bangs-Hair-Clips-For-Sports-Gold-Hair-Accessories-Headbands-Hair-Ties-Hair-Bands-p-36832141.html",
   "data": "2026-12-23",
   "em": "2026-12-23T23:01:43.418959-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -917,6 +1008,7 @@
   "link": "https://br.shein.com/4pcs-Large-Women-Bow-Hair-Clips-Autumn-Satin-Ribbon-French-Long-Tail-Bow-Hair-Clips-Elegant-Hair-Accessories-Suitable-For-Thick-And-Thin-Hair-p-225550596.html",
   "data": "2026-12-23",
   "em": "2026-12-23T22:04:47.706766-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -927,6 +1019,7 @@
   "link": "https://br.shein.com/1pc-Portable-Aluminum-Multi-Function-Citrus-Juicer-Efficient-Manual-Lemon-Squeezer-Easy-Squeeze-Design-Non-Slip-Handle-Effortlessly-Squeeze-Citrus-Fruits-No-Electricity-Needed-Space-Saving-Kitchen-Tool-For-Fresh-Juice-Lovers-p-135448830.html",
   "data": "2026-12-23",
   "em": "2026-12-23T21:04:02.753796-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -937,6 +1030,7 @@
   "link": "https://br.shein.com/Luxury-Acrylic-Jewelry-Box-With-3-Layers-Earring-And-Ring-Compartment-Jewelry-Storage-Box-p-316922350.html",
   "data": "2026-12-23",
   "em": "2026-12-23T20:04:16.647079-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -947,6 +1041,7 @@
   "link": "https://br.shein.com/Expandable-Shoe-Rack-Multi-Functional-Space-Saving-Shoe-Organizer-Shelf-Wardrobe-Partition-Organizer-Rack-Double-Deck-Desktop-Storage-Rack-Kitchen-Bowl-Dish-Cup-Cutlery-Draining-Rack-p-153625846.html",
   "data": "2026-12-23",
   "em": "2026-12-23T19:03:56.213577-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -957,6 +1052,7 @@
   "link": "https://br.shein.com/Metal-Sponge-Holder-Faucet-Holder-Soap-Drain-Towel-Shelf-Organizer-Accessories-p-156071186.html",
   "data": "2026-12-23",
   "em": "2026-12-23T18:03:48.022991-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -967,6 +1063,7 @@
   "link": "https://br.shein.com/2Pcs-Elegant-Gold-Metal-Wavy-Headbands-For-Women-Minimalist-Thin-Curved-Geometric-Hairband-Chic-Zigzag-Hair-Hoop-Fashion-Hair-Accessories-p-52534810.html",
   "data": "2026-12-23",
   "em": "2026-12-23T17:03:48.979113-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -977,6 +1074,7 @@
   "link": "https://br.shein.com/Fresh-Keeping-Lids-p-36223229.html",
   "data": "2026-12-23",
   "em": "2026-12-23T16:03:48.293275-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -987,6 +1085,7 @@
   "link": "https://br.shein.com/1-3pcs-Women-s-Solid-Color-High-Crown-Wavy-Zigzag-Headband-Non-Slip-Multifunctional-Hair-Accessory-Suitable-For-Daily-Face-Washing-Skincare-Yoga-Fitness-Outdoor-Travel-Used-To-Fix-Loose-Hair-Minimalist-Versatile-Design-Enhances-Hair-Crown-Styling-Perfect-Gift-For-Valentine-s-Day-Graduation-Season-New-Year-Holiday-Exquisite-Fashionable-Hair-Decoration-p-570441617.html",
   "data": "2026-12-23",
   "em": "2026-12-23T15:03:53.626127-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -997,6 +1096,7 @@
   "link": "https://br.shein.com/1pc-Sweet-Pink-Faux-Lily-Flower-Hair-Clip-Girly-Side-Hairpin-Ideal-For-Photo-Shooting-And-Costume-Elegant-Lady-Accessory-Travel-Birthday-Claw-Clips-p-460610735.html",
   "data": "2026-12-23",
   "em": "2026-12-23T14:03:48.086810-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1007,6 +1107,7 @@
   "link": "https://br.shein.com/1-Double-Sided-Satin-Cap-In-Various-Colors-p-191550067.html",
   "data": "2026-12-23",
   "em": "2026-12-23T13:03:53.296186-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1017,6 +1118,7 @@
   "link": "https://br.shein.com/3-1pc-Crevice-Cleaning-Brush-Set-Hard-Bristle-Cleaning-Supplies-For-Kitchen-Bathroom-Corner-Grout-Sink-Cup-Teapot-Bottle-Blender-p-66261539.html",
   "data": "2026-12-23",
   "em": "2026-12-23T12:04:00.487370-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1027,6 +1129,7 @@
   "link": "https://br.shein.com/Silicone-Brush-Cleaning-Mat-With-Suction-Cup-Random-Color-p-348780736.html",
   "data": "2026-12-23",
   "em": "2026-12-23T11:02:04.845536-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1037,6 +1140,7 @@
   "link": "https://br.shein.com/Kit-Of-24-Satin-Hair-Ties-Hair-Elastics-Anti-Frizz-Scrunchies-For-Straight-And-Curly-Hair-p-452503459.html",
   "data": "2026-12-23",
   "em": "2026-12-23T10:04:48.282330-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1047,6 +1151,7 @@
   "link": "https://br.shein.com/3-8-10pcs-Stackable-Refrigerator-Storage-Bins-Transparent-Plastic-Multi-Function-Storage-Containers-For-Storing-Fruits-Vegetables-Snacks-Space-Saving-Kitchen-Organizer-Reusable-Food-Storage-Boxes-p-558405865.html",
   "data": "2026-12-23",
   "em": "2026-12-23T09:03:52.276181-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1057,6 +1162,7 @@
   "link": "https://br.shein.com/Stainless-Spatula-Cutting-Pasta-And-Vegetables-With-Ruler-p-80396441.html",
   "data": "2026-12-23",
   "em": "2026-12-23T08:03:43.034425-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1067,6 +1173,7 @@
   "link": "https://br.shein.com/Shampoo-Holder-Kit-Corner-Support-Adhesive-Wall-Mount-Bathroom-Shelf-Soap-Organizer-For-Kitchen-And-Bathroom-p-280295217.html",
   "data": "2026-12-23",
   "em": "2026-12-23T07:03:56.363612-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1077,6 +1184,7 @@
   "link": "https://br.shein.com/Cooking-Sets-p-552677569.html",
   "data": "2026-12-23",
   "em": "2026-12-23T06:03:56.750583-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1087,6 +1195,7 @@
   "link": "https://br.shein.com/1pc-2pcs-5-Layers-Stainless-Steel-Kitchen-Scissors-Ideal-For-Chopping-Onions-Vegetables-Herbs-And-Spices-Must-Have-Cooking-Tool-p-66736725.html",
   "data": "2026-12-23",
   "em": "2026-12-23T01:02:01.669732-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1097,6 +1206,7 @@
   "link": "https://br.shein.com/Macaron-Color-Air-Cushion-Mini-Hair-Brush-Scalp-Massage-Brush-With-Handle-Volumizing-Styling-Accessory-Suitable-For-All-Hair-Types-Portable-Suitable-For-Home-And-Travel-Use-Colorful-Mini-Soft-Nylon-Bristle-Hair-Brush-Portable-Travel-Dry-And-Wet-Dual-Use-Air-Cushion-Hair-Brush-Suitable-For-Daily-Travel-And-Outdoor-Use-Travel-Essential-Back-To-School-Supplies-Holiday-Camping-Essential-Vacation-Accessory-Summer-Supplies-p-519204983.html",
   "data": "2026-12-23",
   "em": "2026-12-23T00:04:49.825582-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1107,6 +1217,7 @@
   "link": "https://br.shein.com/Divider-Underwear-Storage-Box-Foldable-Fabric-Organizer-Basket-With-Reinforced-Handle-PP-Board-Supported-Clothes-Storage-Bin-For-Closet-Bedroom-Dorm-Desktop-Large-Capacity-Collapsible-Home-Storage-Container-For-Socks-Pants-Sweaters-Undergarments-p-589223040.html",
   "data": "2026-12-22",
   "em": "2026-12-22T23:03:57.521107-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1117,6 +1228,7 @@
   "link": "https://br.shein.com/Multi-Layer-Desktop-Storage-Rack-Space-Saving-Countertop-Snack-Drink-Organizer-Stable-Desktop-Shelf-Holder-For-Mugs-Sundries-Cosmetics-Seasoning-Bottles-Kitchen-Office-Desk-Storage-Organizer-Portable-Home-Decor-Storage-Holder-p-589680941.html",
   "data": "2026-12-22",
   "em": "2026-12-22T22:03:52.994296-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1127,6 +1239,7 @@
   "link": "https://br.shein.com/Brown-Hollow-Mesh-Knit-Bohemian-Shoulder-Bag-Large-Water-Drop-Shaped-Hollow-Woven-Tote-Bag-With-Slim-Integrated-Long-Handle-p-588370204.html",
   "data": "2026-12-22",
   "em": "2026-12-22T21:04:11.926047-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1137,6 +1250,7 @@
   "link": "https://br.shein.com/Set-Of-3-Airtight-Storage-Containers-For-Refrigerator-(850ml,-1750ml,-3300ml)-With-Locking-Lids-And-Removable-Draining-Basket,-,-For-Fruits,-Vegetables,-And-Salads.-p-502117665.html",
   "data": "2026-12-22",
   "em": "2026-12-22T20:03:42.264899-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1147,6 +1261,7 @@
   "link": "https://onelink.shein.com/64/6bps0qx1pfkz?ismg_ol=AqVe2eitoyr_01_KOC-C",
   "data": "2026-12-20",
   "em": "2026-12-22T19:01:54.314155-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1157,6 +1272,7 @@
   "link": "https://onelink.shein.com/64/6bprzzam4nwp?ismg_ol=31JFRbXxEML_01_KOC-C",
   "data": "2026-12-20",
   "em": "2026-12-22T18:05:01.801608-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1167,6 +1283,7 @@
   "link": "https://onelink.shein.com/64/6bprzbm8pwe5?ismg_ol=KR2KuFiGCcl_01_KOC-C",
   "data": "2026-12-20",
   "em": "2026-12-22T17:03:49.980437-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1177,6 +1294,7 @@
   "link": "https://onelink.shein.com/64/6bprztdir3ff?ismg_ol=0LLdWtiyhMV_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-22T15:03:45.032312-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1187,6 +1305,7 @@
   "link": "https://onelink.shein.com/64/6bprzngfexhz?ismg_ol=CH9xrvRhq3u_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-22T14:04:32.598159-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1197,6 +1316,7 @@
   "link": "https://onelink.shein.com/64/6bprzhjc2rlc?ismg_ol=G5kxqssv24z_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-22T13:51:21.949231-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1207,6 +1327,7 @@
   "link": "https://onelink.shein.com/64/6bpm5yg6iej9?ismg_ol=4WjBIIde5Pc_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-22T13:40:50-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1217,6 +1338,7 @@
   "link": "https://onelink.shein.com/64/6bpry66le5gy?ismg_ol=G1R04YCK4hh_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T14:07:21.097026-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1227,6 +1349,7 @@
   "link": "https://onelink.shein.com/64/6bpryrvxlclu?ismg_ol=6nabezgHmfL_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T13:07:01.207870-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1237,6 +1360,7 @@
   "link": "https://onelink.shein.com/64/6bpm5inxkk5p?ismg_ol=22laezvpQrb_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T12:07:39.544289-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1247,6 +1371,7 @@
   "link": "https://onelink.shein.com/64/6bpm5cqu93jp?ismg_ol=I31fg9AZuce_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T11:07:19.841920-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1257,6 +1382,7 @@
   "link": "https://onelink.shein.com/64/6bpm3zf2fq4u?ismg_ol=AqqGuOlFsFC_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T10:07:02.111550-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1267,6 +1393,7 @@
   "link": "https://onelink.shein.com/64/6bpm4l4enmm1?ismg_ol=0YiVNqJKk0Q_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T09:07:16.679502-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1277,6 +1404,7 @@
   "link": "https://onelink.shein.com/64/6bpm4b992nez?ismg_ol=96oeaTrAOlA_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T08:07:17.238914-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1287,6 +1415,7 @@
   "link": "https://onelink.shein.com/64/6bprxqechpnt?ismg_ol=0BvrWxIjVEL_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T06:07:12.748955-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1297,6 +1426,7 @@
   "link": "https://onelink.shein.com/64/6bpm45c5slcp?ismg_ol=GDdvCaeLu3U_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T01:27:29.809542-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1307,6 +1437,7 @@
   "link": "https://onelink.shein.com/64/6bpxv7jq84s0?ismg_ol=1UOLRkYkTRW_01_KOC-C",
   "data": "2026-12-13",
   "em": "2026-12-19T01:14:36.802974-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1317,6 +1448,7 @@
   "link": "https://onelink.shein.com/64/6bpxuxoknuxu?ismg_ol=KXo2SzHMQ2z_01_KOC-C",
   "data": "2026-12-13",
   "em": "2026-12-19T01:01:37.537045-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1327,6 +1459,7 @@
   "link": "https://onelink.shein.com/64/6bpfhuds20q6?ismg_ol=7z5ofIwB11r_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19T00:09:02.860102-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1337,6 +1470,7 @@
   "link": "https://onelink.shein.com/64/6bpfhybu8q4t?ismg_ol=GDxgqkwkhNU_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1347,6 +1481,7 @@
   "link": "https://onelink.shein.com/64/6bpfi48xk6rd?ismg_ol=2Rnu3MNMGkr_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1357,6 +1492,7 @@
   "link": "https://onelink.shein.com/64/6bprxkh9456w?ismg_ol=8REt0x3oxm3_01_KOC-C",
   "data": "2026-12-19",
   "em": "2026-12-19",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1367,6 +1503,7 @@
   "link": "https://br.shein.com/Rotating-Kitchen-Organizer-For-Knives-And-Utensils-37cm-p-482539110.html",
   "data": "2026-12-19",
   "em": "2026-12-19",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1377,6 +1514,7 @@
   "link": "https://onelink.shein.com/64/6bpfhogonqzw?ismg_ol=EWji53vryA0_01_KOC-C",
   "data": "2026-12-18",
   "em": "2026-12-18T23:41:43.025230-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1387,6 +1525,7 @@
   "link": "https://onelink.shein.com/64/6bpfhkimh1ko?ismg_ol=4Yq4u9GApZR_01_KOC-C",
   "data": "2026-12-18",
   "em": "2026-12-18T00:45:07.994561-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1397,6 +1536,7 @@
   "link": "https://onelink.shein.com/64/6bpfhgkk88at?ismg_ol=IqqplXazc8q_01_KOC-C",
   "data": "2026-12-17",
   "em": "2026-12-17T23:01:36.391153-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1407,6 +1547,7 @@
   "link": "https://onelink.shein.com/64/6bpfhangvd4l?ismg_ol=3MLAZK4So3W_01_KOC-C",
   "data": "2026-12-17",
   "em": "2026-12-17T22:46:37.002092-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1417,6 +1558,7 @@
   "link": "https://onelink.shein.com/64/6bpfh6pepd00?ismg_ol=FHQJ6ryoCgk_01_KOC-C",
   "data": "2026-12-17",
   "em": "2026-12-17T22:31:43.920106-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1427,6 +1569,7 @@
   "link": "https://onelink.shein.com/64/6bpfh0sbd74q?ismg_ol=6TwcB1EFwXt_01_KOC-C",
   "data": "2026-12-17",
   "em": "2026-12-17T22:16:50.833679-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1437,6 +1580,7 @@
   "link": "https://br.shein.com/Stainless-Steel-18K-Gold-Plated-French-Style-Gentle-White-Oil-Drip-Flower-Butterfly-Open-Ring-2pcs-Set-Luxury-Gold-Trimmed-Adjustable-Stackable-Rings-Niche-Accessory-p-508855983.html",
   "data": "2026-12-13",
   "em": "2026-12-17T22:01:45.226255-03:00",
+  "ativa": false,
   "semana": false
  },
  {
@@ -1447,6 +1591,7 @@
   "link": "https://onelink.shein.com/64/6bpfgsw6wz6q?ismg_ol=6J5CZTEXZpF_01_KOC-C",
   "data": "2026-12-17",
   "em": "2026-12-17T19:22:14.710225-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1457,6 +1602,7 @@
   "link": "https://onelink.shein.com/64/6bpfgmz3ktaq?ismg_ol=H89JOxH8KFT_01_KOC-C",
   "data": "2026-12-17",
   "em": "2026-12-17T19:07:15.709920-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1467,6 +1613,7 @@
   "link": "https://onelink.shein.com/64/6bpfgj11algl?ismg_ol=F1AeHHC06wf_01_KOC-C",
   "data": "2026-12-16",
   "em": "2026-12-16T15:07:01.907610-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1477,6 +1624,7 @@
   "link": "https://onelink.shein.com/64/6bpfgd3xz4uv?ismg_ol=JMDZ5xGOk4r_01_KOC-C",
   "data": "2026-12-16",
   "em": "2026-12-16T14:07:32.418377-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1487,6 +1635,7 @@
   "link": "https://onelink.shein.com/64/6bpfg95vrq5i?ismg_ol=GK7a1zBZ7M5_01_KOC-C",
   "data": "2026-12-16",
   "em": "2026-12-16T08:07:38.907578-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1497,6 +1646,7 @@
   "link": "https://onelink.shein.com/64/6bpfg38sg9jr?ismg_ol=LuhmuNCATg3_01_KOC-C",
   "data": "2026-12-15",
   "em": "2026-12-15T16:07:33.356597-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1507,6 +1657,7 @@
   "link": "https://onelink.shein.com/64/6bpffzaq85km?ismg_ol=F9HZo9PbvKh_01_KOC-C",
   "data": "2026-12-15",
   "em": "2026-12-15T15:07:36.920475-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1517,6 +1668,7 @@
   "link": "https://onelink.shein.com/64/6bpffvcnzcav?ismg_ol=0KNx3d5nGQx_01_KOC-C",
   "data": "2026-12-15",
   "em": "2026-12-15T13:20:13.096587-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1527,6 +1679,7 @@
   "link": "https://onelink.shein.com/64/6bpffpfknvpn?ismg_ol=9evzoxqaUvv_01_KOC-C",
   "data": "2026-12-15",
   "em": "2026-12-15T13:07:32.897137-03:00",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1537,6 +1690,7 @@
   "link": "https://onelink.shein.com/64/6bpfffkf278l?ismg_ol=5gO1wtpCUEM_01_KOC-C",
   "data": "2026-12-15",
   "em": "2026-12-15",
+  "ativa": true,
   "semana": false
  },
  {
@@ -1547,6 +1701,7 @@
   "link": "https://onelink.shein.com/64/6bpffjihbpsp?ismg_ol=8jEUZqr0UFZ_01_KOC-C",
   "data": "2026-12-15",
   "em": "2026-12-15",
+  "ativa": true,
   "semana": false
  },
  {

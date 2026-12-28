@@ -22,8 +22,8 @@ def host_ok(url, sufixo):
 
 
 def paga(p):
-    """Link de afiliado (onelink) rende comissão; link comum da loja não."""
-    return host_ok(p.get("link"), "onelink.shein.com")
+    """Link de afiliado (onelink) com comissão ativa. "ativa" vem de fila/comissao.json."""
+    return host_ok(p.get("link"), "onelink.shein.com") and p.get("ativa", True)
 
 
 def sem_repetir(lista):
@@ -51,7 +51,7 @@ def montar(rows, atual, hoje):
             continue
         data = antigos.get(r["id"], {}).get("data") or r.get("data") or hoje.isoformat()
         novos.append({"id": r["id"], "titulo": r["titulo"].strip()[:80], "categoria": categoria(r),
-                      "imagem": r["imagem"], "link": r["afiliado"], "data": data, "em": r.get("em") or data})
+                      "imagem": r["imagem"], "link": r["afiliado"], "data": data, "em": r.get("em") or data, "ativa": r.get("ativa", True)})
     ids = {p["id"] for p in novos}
     novos += [p for p in atual if p.get("id") not in ids]  # não apaga produto antigo da vitrine
     novos.sort(key=lambda p: p.get("em") or p["data"], reverse=True)  # último vídeo postado em primeiro
