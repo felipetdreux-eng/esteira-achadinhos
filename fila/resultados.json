@@ -2728,5 +2728,38 @@
     "motivo": "Qualidade: IA: nota 5 abaixo de 7",
     "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/kit-presilhas-de-flor-com-borda-dourada.m4a",
     "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002210-t5/kit-presilhas-de-flor-com-borda-dourada.mp4"
+  },
+  "b0f6dc27-6e1c-4e76-9031-1383a8b11e22": {
+    "etapa": "Reprovado",
+    "fotos": 1,
+    "formato": "B",
+    "nota": 4,
+    "gancho_tipo": "resultado",
+    "obs": "Falta de demonstração real do produto sendo usado na orelha.; Uso repetido da mesma imagem estática do kit inteiro em quase todos os quadros.; Falta de variedade de fotos e ângulos mostrando o uso. | Gancho sugerido: Mude de visual todo dia com este kit de brincos",
+    "motivo": "Qualidade: IA: nota 4 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002916-t0/kit-brincos-dourados-variados.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-002916-t0/kit-brincos-dourados-variados.mp4"
+  },
+  "584e1cba-a2d2-4379-b441-009f5a9d5669": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "A primeira e a segunda foto são exatamente a mesma imagem repetida.; Poucas opções de variação de fotos reais de uso.; Gancho genérico que apenas descreve o produto. | Gancho sugerido: O óculos estilo Y2K que deixa qualquer look estiloso.",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-003118-t1/oculos-feminino-fininho-estilo-y2k.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-003118-t1/oculos-feminino-fininho-estilo-y2k.mp4"
+  },
+  "b1355685-dfb9-4705-a948-33ccb39ab176": {
+    "etapa": "Reprovado",
+    "fotos": 4,
+    "formato": "A",
+    "nota": 6,
+    "gancho_tipo": "outro",
+    "obs": "As fotos 1 e 2 são praticamente idênticas mudando apenas a cor da caixa, o que quebra a regra de variação dinâmica.; O gancho foi uma ordem direta em vez de apontar dor ou curiosidade específica.; Faltou mostrar mais ângulos de uso real nas imagens. | Gancho sugerido: Chega de perder seus brincos e colares na gaveta!",
+    "motivo": "Qualidade: IA: nota 6 abaixo de 7",
+    "audio": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-003048-t2/caixa-de-joias-grande-com-3-camadas.m4a",
+    "video": "https://github.com/felipetdreux-eng/esteira-achadinhos/releases/download/videos-20261228-003048-t2/caixa-de-joias-grande-com-3-camadas.mp4"
   }
 }
