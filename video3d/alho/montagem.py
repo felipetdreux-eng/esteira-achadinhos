@@ -22,7 +22,7 @@ BATE = .62
 def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
-    if t < BATE + .02 or .95 < t < 2.0:
+    if t < BATE or .95 < t < 2.0:
         cola(q, G1, W / 2, 285)
         cola(q, G2, W / 2, 415, 1 + .05 * max(0, 1 - t / .2))
     if BATE <= t < .95:
