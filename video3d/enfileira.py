@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Põe um vídeo 3D pronto na fila de postagem.
 
-Uso: python video3d/enfileira.py <arquivo sem extensão em video3d/prontos> <id do produto original> legenda.txt "Gancho" [--aprovado]
+Uso: python video3d/enfileira.py <arquivo sem extensão em video3d/prontos> <id do produto original> legenda.txt "Gancho" [--aprovado] [--em 2026-12-29T19:00:00-03:00]
 Sem --aprovado o vídeo fica registrado, mas não posta. Só use --aprovado depois que o Felipe viu e liberou.
 O id novo é sempre o mesmo pro mesmo arquivo: rodar de novo não duplica."""
 import json
@@ -25,8 +25,10 @@ def gravar(n, o):
 
 
 def main():
-    ok = "--aprovado" in sys.argv
-    nome, origem, leg, gancho = [a for a in sys.argv[1:] if a != "--aprovado"]
+    args = sys.argv[1:]
+    ok = "--aprovado" in args
+    em = args.pop(args.index("--em") + 1) if "--em" in args else None
+    nome, origem, leg, gancho = [a for a in args if a not in ("--aprovado", "--em")]
     assert (RAIZ / "video3d/prontos" / f"{nome}.mp4").exists(), "vídeo não está em video3d/prontos"
     legenda = Path(leg).read_text(encoding="utf-8").strip()
     ped, res, apr = ler("pedidos.json"), ler("resultados.json"), ler("aprovados.json")
@@ -37,7 +39,7 @@ def main():
     res[novo] = {"etapa": "Revisão Felipe" if ok else "Esperando o Felipe", "formato": "3D", "obs": "Vídeo 3D: sem nota da IA",
                  "audio": RAW + nome + ".m4a", "video": RAW + nome + ".mp4"}
     if ok and not any(a["id"] == novo for a in apr):
-        apr.append({"id": novo, "origem": "felipe", "legenda": legenda})
+        apr.append({"id": novo, "origem": "felipe", "legenda": legenda, **({"a_partir": em} if em else {})})
     af = ler("afiliados.json")
     if af.get(origem):
         af[novo] = af[origem]

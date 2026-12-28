@@ -151,6 +151,13 @@ def avaliar(item, cfg, ctx):
     nota = res.get("nota")
     if res.get("etapa") != "Revisão Felipe":
         p.append("a Qualidade não aprovou este vídeo")
+    if item.get("a_partir"):  # hora marcada (com fuso): antes dela o vídeo espera na fila
+        try:
+            cedo = agora() < dt.datetime.fromisoformat(item["a_partir"])
+        except (TypeError, ValueError):
+            cedo = True
+        if cedo:
+            p.append(f"marcado pra {item['a_partir']}")
     if origem == "felipe":
         pass  # o Felipe viu o vídeo e aprovou: vale mais que a nota da IA
     elif not isinstance(nota, (int, float)) or "indisponível" in (res.get("obs") or "").lower():

@@ -123,6 +123,14 @@ class T(unittest.TestCase):
         self.res["video"] = base + "../x.mp4"
         self.assertEqual(self.rodar(), "nenhum")
 
+    def test_hora_marcada(self):
+        self.apr[0]["a_partir"] = "2999-01-01T12:00:00-03:00"
+        self.assertEqual(self.rodar(), "nenhum")
+        self.apr[0]["a_partir"] = "sem hora"
+        self.assertEqual(self.rodar(), "nenhum")
+        self.apr[0]["a_partir"] = "2020-01-01T12:00:00-03:00"
+        self.assertEqual(self.rodar(), "postou")
+
     def test_ja_postado(self):
         (self.d / "postados.json").write_text(json.dumps({"a": {"em": "2026-12-10T10:00:00-03:00"}}))
         self.assertEqual(self.rodar(), "vazio")
