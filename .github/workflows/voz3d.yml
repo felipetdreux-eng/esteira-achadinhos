@@ -1,0 +1,72 @@
+name: Voz 3D
+
+# Gera a voz dos vídeos 3D novos (video3d/vozes.json). Só voz: não faz vídeo nem posta.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["video3d/vozes.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voz3d
+  cancel-in-progress: false
+
+jobs:
+  voz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ffmpeg e fonte
+        run: (command -v ffmpeg >/dev/null && fc-list | grep -qi dejavu) || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core)
+      - run: pip install -q requests numpy pillow piper-tts
+      - run: pip install -q faster-whisper || true  # tempo das palavras na legenda; sem ele usa estimativa
+      - name: Modelo do Whisper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: faster-whisper-base-small
+      - name: Voz reserva (Piper pt-BR)
+        uses: actions/cache@v4
+        with:
+          path: ~/piper
+          key: piper-pt_BR-faber-medium
+      - name: Baixar voz reserva
+        run: |
+          mkdir -p ~/piper && cd ~/piper
+          for f in pt_BR-faber-medium.onnx pt_BR-faber-medium.onnx.json; do
+            [ -s "$f" ] || curl -sfL -o "$f" "https://huggingface.co/rhasspy/piper-voices/resolve/main/pt/pt_BR/faber/medium/$f" || true
+          done
+      - name: Rodar trabalhador
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OR_MODELS: google/gemma-4-31b-it:free,nvidia/nemotron-3.5-super-vl:free,z-ai/glm-5.3:free,google/gemma-4-26b-a4b-it:free
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          VOICE: ${{ vars.VOICE || 'Fenrir' }}
+        run: python video3d/voz.py
+      - name: Salvar
+        if: always()
+        run: |
+          git config user.name "esteira-bot"
+          git config user.email "esteira-bot@users.noreply.github.com"
+          git add video3d/vozes
+          git diff --cached --quiet && exit 0
+          git commit -qm "Voz 3D"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep 5; done
+          exit 1
