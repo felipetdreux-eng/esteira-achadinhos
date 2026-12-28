@@ -63,3 +63,6 @@ Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustr
 
 ## Proibido
 Postar por fora da fila, mexer em `config/postagem.json`, pôr nota, preço, segredos, contornar captcha ou login, mexer no produto de outro agente. A trava de comissão do `postador.py` não pode ser afrouxada.
+
+## Aprendizados
+- Vidro e plástico transparente na cena inteira (bolsa) renderizam em ~42 min, contra ~28 do resto: use só onde o produto pede.
