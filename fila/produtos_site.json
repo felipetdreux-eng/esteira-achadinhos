@@ -27,6 +27,15 @@
   "semana": true
  },
  {
+  "id": "8b62fdbf-a523-46a8-a681-afce07d679df",
+  "titulo": "Kit 5 faixas de cabelo antiderrapantes",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/11/04/da/1793755577ce918dd8c10ae39e02191cb0fb34f646.webp",
+  "link": "https://br.shein.com/5pcs-Women-s-Bohemian-Style-Non-Slip-Headbands-Suitable-For-Yoga-Running-Workout-And-Face-Washing-Soft-Comfortable-Sweat-Absorbent-Elastic-Headbands-Solid-Color-Casual-Headbands-Suitable-For-All-Seasons-Women-s-Hair-Accessories-Black-Grey-Pink-White-Navy-Blue-Holiday-Winter-Outfit-Christmas-p-437864859.html",
+  "data": "2026-12-28",
+  "semana": true
+ },
+ {
   "id": "437539a7-214d-8133-bbf1-d2d56823bb0e",
   "titulo": "Carrinho giratório 360° com prateleiras ajustáveis",
   "categoria": "Casa",
@@ -105,7 +114,7 @@
   "imagem": "https://img.ltwebstatic.com/v4/p/spmp/2026/08/17/a6/17869634409c3adff6a6e9a3c701b9a8a21f171853.webp",
   "link": "https://br.shein.com/3pcs-1pc-Titanium-Alloy-Cutting-Board-Titanium-Alloy-Kitchen-Cutting-Board-304-Stainless-Steel-Cutting-Board-Suitable-For-Meat-Fruits-And-Vegetables-p-398083469.html",
   "data": "2026-12-27",
-  "semana": true
+  "semana": false
  },
  {
   "id": "b0b3c54d-8283-4261-b9c1-a51b65a2c176",
