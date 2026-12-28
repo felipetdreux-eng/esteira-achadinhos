@@ -1,5 +1,5 @@
-"""Monta o vídeo da esponja manga. Uso: montagem.py base.mp4 voz.m4a saida.mp4 [quadros]. Reusa ../cereja/montagem.py."""
-Depois de montar, cortar os 7 primeiros quadros (o título tapava a esponja na capa).
+"""Monta o vídeo da esponja manga. Uso: montagem.py base.mp4 voz.m4a saida.mp4 [quadros]. Reusa ../cereja/montagem.py.
+Depois de montar, cortar os 7 primeiros quadros: o título tapava a esponja na capa."""
 import importlib.util
 from pathlib import Path
 
