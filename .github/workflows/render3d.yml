@@ -1,4 +1,5 @@
 name: Render 3D
+run-name: Render ${{ inputs.cena }} ${{ inputs.escala }}
 on:
   workflow_dispatch:
     inputs:
