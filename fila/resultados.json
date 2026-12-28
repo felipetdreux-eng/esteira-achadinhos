@@ -2796,5 +2796,12 @@
     "obs": "Vídeo 3D: sem nota da IA",
     "audio": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/prateleira-metal-3d.m4a",
     "video": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/prateleira-metal-3d.mp4"
+  },
+  "8e3cdc44-52be-5187-b6b8-490977fa3e91": {
+    "etapa": "Revisão Felipe",
+    "formato": "3D",
+    "obs": "Vídeo 3D: sem nota da IA",
+    "audio": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/bolsa-3d.m4a",
+    "video": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/bolsa-3d.mp4"
   }
 }
