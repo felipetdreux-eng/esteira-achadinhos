@@ -15,7 +15,7 @@ LEG = [("Ainda pega", 0, .68, 0), ("panela quente", .68, 1.34, 1), ("com pano", 
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Pegando panela", 90, BR, caixa=PR), texto("com pano de prato?", 82, PR, caixa=AM)
 PA = texto("PÁ!", 150, AM, 14)
-SEL = [(texto(x, 82, PR, caixa=AM), a, b, y) for x, a, b, y in (("relevo na palma", 4.55, 5.55, 215), ("não sai do lugar", 5.98, 6.75, 330), ("punho comprido", 7.10, 8.05, 300))]
+SEL = [(texto(x, 82, PR, caixa=AM), a, b, y) for x, a, b, y in (("relevo na palma", 4.55, 5.55, 240), ("não sai do lugar", 5.98, 6.68, 330))]
 C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
 TB, TG, TC, TD, TE, TF = 2.6, 4.0, 5.6, 6.8, 8.1, 9.3
 
@@ -25,20 +25,20 @@ def quadro(im, f):
     q = im.convert("RGBA")
     if t < .46 or .86 < t < 1.60:
         a = min(1, (1.60 - t) / .08)
-        cola(q, G1, W / 2, 225, 1, a)
-        cola(q, G2, W / 2, 375, 1 + .05 * max(0, 1 - t / .2), a)
+        cola(q, G1, W / 2, 200, 1, a)
+        cola(q, G2, W / 2, 345, 1 + .05 * max(0, 1 - t / .2), a)
     if .46 <= t < .86:
         cola(q, PA, W / 2, 330, pula(t - .46), min(1, (.86 - t) / .06))
     for g, a, b, y in SEL:
         if a <= t < b:
             cola(q, g, W / 2, y, pula(t - a), min(1, (b - t) / .08))
-    if t >= TF + .15:
-        a = t - TF - .15
+    if t >= TF + .42:
+        a = t - TF - .42
         cola(q, C1, W / 2, 265, pula(a) * (1 + .025 * np.sin(a * 6)))
         cola(q, AV, W / 2, 1610, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1610 if TG <= t < TC else 1500, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1600 if TB <= t < TC else 320 if TD - .1 <= t < TE else 1500, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
