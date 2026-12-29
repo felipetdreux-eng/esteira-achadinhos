@@ -66,3 +66,4 @@ Postar por fora da fila, mexer em `config/postagem.json`, pôr nota, preço, seg
 
 ## Aprendizados
 - Vidro e plástico transparente na cena inteira (bolsa) renderizam em ~42 min, contra ~28 do resto: use só onde o produto pede.
+- Borrifador (fundo berinjela `(.036, .008, .085)`): `Nevoa` faz spray (gotinhas numa malha só + fumaça em plaquinhas; exige `transparent_max_bounces = 256`, senão a fumaça fica preta), `Frasco.enche` deixa o líquido sempre na horizontal com o frasco inclinado, `Fio` faz o fio e a poça; névoa grande perto da câmera pesa: render de ~70 min.
