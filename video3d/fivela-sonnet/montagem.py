@@ -32,7 +32,7 @@ def quadro(im, f):
     if 8.76 <= t < 9.9:
         cola(q, G4, W / 2, 380, pula(t - 8.76))
     if t >= 9.95:
-        cola(q, C1, W / 2, 300, pula(t - 9.95) * (1 + .025 * np.sin((t - 9.95) * 6)))
+        cola(q, C1, W / 2, 240, pula(t - 9.95) * (1 + .025 * np.sin((t - 9.95) * 6)))
         cola(q, AV, W / 2, 1590, 1, min(1, (t - 9.95) / .4))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
