@@ -2859,5 +2859,12 @@
     "obs": "Vídeo 3D: sem nota da IA",
     "audio": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/prateleira-bancada-3d.m4a",
     "video": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/prateleira-bancada-3d.mp4"
+  },
+  "0f0da05f-eb63-5895-9801-f334c930f2c1": {
+    "etapa": "Revisão Felipe",
+    "formato": "3D",
+    "obs": "Vídeo 3D: sem nota da IA",
+    "audio": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/tampas-elasticas-3d.m4a",
+    "video": "https://raw.githubusercontent.com/felipetdreux-eng/esteira-achadinhos/main/video3d/prontos/tampas-elasticas-3d.mp4"
   }
 }
