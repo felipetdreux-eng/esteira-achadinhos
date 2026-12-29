@@ -80,11 +80,12 @@
   "slug": "organizador-pia",
   "id": "437539a7-214d-813e-8a94-d270c5c200ca",
   "titulo": "Organizador de pia anti-ferrugem com barra de toalha e bandeja",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 8,0",
   "ideia": "esponja, sabão e pano: a água escorre pra bandeja",
   "quem": "Fábrica 29/12 09h52",
-  "em": "2026-12-29T09:51-03:00"
+  "em": "2026-12-29T09:51-03:00",
+  "postar_em": "2026-12-30T09:00:00-03:00"
  },
  {
   "slug": "prateleira-bancada",
