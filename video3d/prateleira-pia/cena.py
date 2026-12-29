@@ -297,7 +297,7 @@ class Filme:
             s.poe_item(it, Vector((x, y + yy, CHAO + z)), g, e, pulo, am, -.25 * pulo)
         k = suave(t / 2.3)
         tr = .05 * math.exp(-d * 10) * math.sin(d * 85) if t >= h1 else 0
-        s.mira(-17 + 13 * k, 12 - 3 * k, 14.2 - .9 * k, (.42 * (1 - k), 0, 1.98 - .06 * k + tr), 62)
+        s.mira(-17 + 13 * k, 12 - 3 * k, 14.9 - 1.6 * k, (.52 * (1 - k), 0, 1.98 - .06 * k + tr), 62)
 
     def largB(s, t):
         return 2.02 + (LARG - 2.02) * B.mola(max(0, t - .10) * 1.7, 5.5, 1.1)
