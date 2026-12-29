@@ -1,6 +1,6 @@
 # Receita do vídeo 3D (leia inteira antes de começar)
 
-Um vídeo por agente. Reel vertical de 11 a 14 s, 30 fps, feito em Blender pelo Python (`bpy`), com cara de propaganda.
+Um vídeo por agente. Reel vertical de 8 a 12 s, 30 fps, feito em Blender pelo Python (`bpy`), com cara de propaganda.
 O Felipe aprovou este padrão: kit de potes, moedor de alho, debulhador de milho, prateleira. Mantenha o nível deles.
 
 ## Preparar
@@ -13,8 +13,8 @@ O Felipe aprovou este padrão: kit de potes, moedor de alho, debulhador de milho
 2. Bole a história em 4 ou 5 cenas ANTES de modelar:
    - Cena A (0 a ~2,5 s): o problema ou o choque. O quadro 0 é a capa: produto visível, ação começando, título limpo por cima do fundo.
    - Meio: o produto funcionando de um jeito gostoso de ver (cair, encaixar, cortar, esticar, encher, pular). Um detalhe de perto.
-   - Final: o produto pronto, em uso ou em várias unidades, com movimento até o último quadro.
-3. `voz <slug> "<texto>"`: 28 a 38 palavras, português do Brasil falado, frases curtas. Começa pela dor ou pelo choque, diz o que o produto faz, e termina SEMPRE com "O link tá na bio. Segue a página, que todo dia tem achado novo." Só fato que as fotos ou o título provam. Nada de preço, "barato", promessa de saúde, marca.
+   - Final: o produto pronto, em uso ou em várias unidades, com movimento até o último quadro. O último quadro volta pro clima do primeiro (mesma câmera e fundo), pra emendar quando o vídeo repete.
+3. `voz <slug> "<texto>"`: 22 a 32 palavras, português do Brasil falado, frases curtas. Começa pela dor ou pelo choque, diz o que o produto faz, e termina com UMA frase curta (até 7 palavras, até 1,8 s) que dê vontade de mandar pra alguém daquele produto: "Manda pra quem vive perdendo tampa." NÃO fale "link na bio" nem "segue a página": isso comia 3,5 s, uns 30% do vídeo, e derruba a retenção. O link fica só escrito na tela e na legenda. Só fato que as fotos ou o título provam. Nada de preço, "barato", promessa de saúde, marca.
 4. Modele `video3d/<slug>/cena.py`, com os cortes casados com os tempos da voz (some 0,32 s).
 5. `testa <slug> 0,12,...` com uns 16 a 20 quadros (começo, meio e fim de cada cena). OLHE a grade. Corrija e repita até ficar bom (normal: 2 a 4 voltas).
 6. Escreva `montagem.py` e `legenda.txt`.
@@ -33,6 +33,13 @@ Se o produto não rende (foto ruim, forma impossível), `solta <slug> "motivo"` 
 - Malha que muda de forma por quadro precisa ter nome começando com `agua` (fica fora do borrão de movimento).
 - Objeto que gira usa `rotation_mode = "QUATERNION"`.
 
+## Feito pra ser recomendado (29/12)
+O Instagram mede, nesta ordem de peso pra quem não segue: tempo assistido, envios por DM e curtidas por alcance.
+- Segundo 0: o problema já ACONTECENDO, nada de produto parado. O resultado aparece até 2,5 s.
+- Algo novo na tela a cada 1,5 a 2 s (corte, impacto, revelação). O momento mais gostoso fica no meio, não no fim.
+- Gancho fala da situação da pessoa ("Abriu o armário e a tampa caiu?"), não do produto ("Suporte de tampas").
+- Cada vídeo tem uma cara própria: não repita cor de fundo, abertura nem jeito de terminar dos 5 últimos da fila.
+
 ## Visual
 - Fundo liso infinito de UMA cor forte que contraste com o produto. O render clareia muito: use cor escura no código. Já usadas: petróleo, menta, violeta, azul, vermelho, verde-floresta, ciano. Varie. Evite laranja e amarelo claros (lavam) e verde vivo (vira chroma key).
 - Cor do produto igual à da foto. Se ficar neon ou lavada, escureça o valor.
@@ -49,7 +56,7 @@ Se o produto não rende (foto ruim, forma impossível), `solta <slug> "motivo"` 
 - NUNCA corte a voz no meio de frase. Se passar do tempo, refaça o texto.
 
 ## Legenda (`legenda.txt`)
-Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustrativa do produto.", "Link de afiliado na bio.", "Segue a página: todo dia tem achado novo.", e 5 hashtags com #achadinhos #shein ... #publi. Sem preço.
+Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustrativa do produto.", "Link de afiliado na bio.", uma pergunta fácil de responder sobre o problema, "Segue a página: todo dia tem achado novo.", e 5 hashtags com #achadinhos #shein ... #publi. Sem preço.
 
 ## Lista de qualidade (tudo "sim" antes de entregar)
 1. Dá pra reconhecer o produto da foto em qualquer quadro?
@@ -60,6 +67,8 @@ Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustr
 6. Tem pelo menos um momento muito satisfatório?
 7. A fala é verdade pelo que a foto mostra?
 8. A conta de quadros deu OK?
+9. O problema acontece no segundo 0 e o resultado aparece até 2,5 s?
+10. A última fala tem até 1,8 s e dá vontade de mandar pra alguém?
 
 ## Proibido
 Postar por fora da fila, mexer em `config/postagem.json`, pôr nota, preço, segredos, contornar captcha ou login, mexer no produto de outro agente. A trava de comissão do `postador.py` não pode ser afrouxada.
