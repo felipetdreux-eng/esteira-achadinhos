@@ -1,5 +1,16 @@
 [
  {
+  "id": "e2c0d392-727f-5af8-aa97-d2b579d34555",
+  "titulo": "Debulhador de milho em aço inox",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/11/11/4f/179436660822531a7f6a371cbeb0b3698cec28a16e_square.jpg",
+  "link": "https://onelink.shein.com/64/6bpm64d9t5vm?ismg_ol=9LjMHCUA2uw_01_KOC-C",
+  "data": "2026-12-29",
+  "em": "2026-12-29T12:04:06.292153-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "c5686eb8-2d23-58ab-a6fb-c66ac0ca4014",
   "titulo": "Prateleira ajustável pra debaixo da pia",
   "categoria": "Casa",
@@ -184,7 +195,7 @@
   "data": "2026-12-27",
   "em": "2026-12-27T20:05:00.031421-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "c7e759fd-d579-48ac-9466-c6c78b562377",
