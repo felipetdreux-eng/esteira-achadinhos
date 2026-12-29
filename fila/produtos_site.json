@@ -1,5 +1,16 @@
 [
  {
+  "id": "c5686eb8-2d23-58ab-a6fb-c66ac0ca4014",
+  "titulo": "Prateleira ajustável pra debaixo da pia",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/03/a9/1772508918f45ec831aa36146493c703616b2fac8a.webp",
+  "link": "https://onelink.shein.com/65/6cohdu2zanik?ismg_ol=HsOTmgqMNfZ_01_KOC-C",
+  "data": "2026-12-29",
+  "em": "2026-12-29T09:03:55.534218-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "d7d34592-0836-53a8-b40b-406ca81dbdaf",
   "titulo": "Borrifador de azeite 2 em 1 de vidro",
   "categoria": "Casa",
@@ -206,7 +217,7 @@
   "data": "2026-12-27",
   "em": "2026-12-27T17:03:56.964603-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "437539a7-214d-81bb-b885-c2cdeca64bbc",
@@ -678,17 +689,6 @@
   "link": "https://onelink.shein.com/65/6cohdg9r4804?ismg_ol=7OCrMHotQ9p_01_KOC-C",
   "data": "2026-12-25",
   "em": "2026-12-25T14:03:51.555446-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "4e80a1e6-3d1e-40b3-8de3-cd6d5224ec3e",
-  "titulo": "Prateleira ajustável pra debaixo da pia",
-  "categoria": "Casa",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/03/a9/1772508918f45ec831aa36146493c703616b2fac8a.webp",
-  "link": "https://onelink.shein.com/65/6cohdu2zanik?ismg_ol=HsOTmgqMNfZ_01_KOC-C",
-  "data": "2026-12-25",
-  "em": "2026-12-25T13:04:09.524924-03:00",
   "ativa": true,
   "semana": false
  },
