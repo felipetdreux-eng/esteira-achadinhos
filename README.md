@@ -7,7 +7,7 @@ flowchart LR
   A[Garimpo] --> B["Fila: 0<br/>esperando roteiro"]
   B --> C["Roteirista Gemini<br/>roteiro pronto: 0"]
   C --> D["Voz + vídeo + Qualidade"]
-  D -->|nota 8 ou mais| E["Postador<br/>postados: 170"]
+  D -->|nota 8 ou mais| E["Postador<br/>postados: 171"]
   D -->|abaixo de 8| F["Refaz com gancho novo<br/>abaixo da nota: 20"]
   D -->|sem foto| G["Parado: 104"]
   D -->|erro de voz ou rede| H["2ª chance: 1"]
