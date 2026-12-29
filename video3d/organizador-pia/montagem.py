@@ -14,7 +14,7 @@ LEG = [("A esponja", 0, .76, 0), ("vive nadando", .76, 1.64, 1), ("na pia?", 1.6
        ("e tem barra", 7.72, 8.42, 0), ("pro pano", 8.42, 9.02, 1), ("Manda pra quem", 9.12, 9.80, 0), ("afoga a esponja!", 9.80, 11.2, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Tua esponja mora", 84, BR, caixa=PR), texto("na água suja?", 92, PR, caixa=AM)
-G3, G4, G5 = (texto(x, 88, PR, caixa=AM) for x in ("escorre sozinha", "bandeja inclinada", "barra pro pano"))
+G3, G5 = (texto(x, 88, PR, caixa=AM) for x in ("escorre sozinha", "barra pro pano"))
 C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
 TB, TF, TC, TD, TE = 2.6, 4.4, 6.2, 8.0, 9.4
 TI, TJ, TL = .13, 1.42, 2.02
@@ -27,7 +27,7 @@ def quadro(im, f):
     if t < TJ + .02:                               # sai da frente do salto
         cola(q, G1, W / 2, 285)
         cola(q, G2, W / 2, 437, 1 + .05 * max(0, 1 - t / .2))
-    for g, a, b in ((G3, TB + .12, TF - .1), (G4, TF + .12, TC - .1), (G5, TD + .58, TE - .06)):
+    for g, a, b in ((G3, TB + .12, TF - .1), (G5, TD + .58, TE - .06)):
         if a <= t < b:
             cola(q, g, W / 2, 290, pula(t - a), min(1, (b - t) / .12))
     if t >= TE + .1:
@@ -36,7 +36,7 @@ def quadro(im, f):
         cola(q, AV, W / 2, 1600, 1, min(1, a / .4))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1490, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1585 if TB <= t < TE else 1490, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
