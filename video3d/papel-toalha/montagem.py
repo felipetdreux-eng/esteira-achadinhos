@@ -23,9 +23,10 @@ BATE, CAI = .42, .42 + .52 + .433             # rolo na caneca; rolo no suporte
 def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
-    if t < 2.45:
-        cola(q, G1, W / 2, 205)
-        cola(q, G2, W / 2, 357, 1 + .05 * max(0, 1 - t / .2))
+    if t < .70 or CAI + .04 <= t < 2.5:           # sai da frente do salto do rolo
+        e = 1 if t < 1 else pula(t - CAI - .04)
+        cola(q, G1, W / 2, 205, e)
+        cola(q, G2, W / 2, 357, e * (1 + .05 * max(0, 1 - t / .2)))
     for g, a, b, y in ((G3, TB + 1.05, TC - .05, 290), (G4, TC + .45, TC + 1.5, 220), (G5, TD + .25, TE - .1, 290)):
         if a <= t < b:
             cola(q, g, W / 2, y, pula(t - a), min(1, (b - t) / .12))
@@ -35,7 +36,7 @@ def quadro(im, f):
         cola(q, AV, W / 2, 1600, 1, min(1, a / .4))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1490, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1580 if t < TB else 1490, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
