@@ -35,11 +35,12 @@
   "slug": "prateleira-pia",
   "id": "4e80a1e6-3d1e-40b3-8de3-cd6d5224ec3e",
   "titulo": "Prateleira ajustável pra debaixo da pia",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 22,38",
   "ideia": "desvia do cano: placas removíveis em volta do sifão; bagunça vira dois andares",
   "quem": "Fábrica 28/12 21h50",
-  "em": "2026-12-28T21:51-03:00"
+  "em": "2026-12-28T21:51-03:00",
+  "postar_em": "2026-12-29T09:00:00-03:00"
  },
  {
   "slug": "suporte-tampas",
