@@ -23,13 +23,13 @@ def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
     if t < 2.2:
-        cola(q, G1, W / 2, 262)
-        cola(q, G2, W / 2, 388, 1 + .05 * max(0, 1 - t / .2))
+        cola(q, G1, W / 2, 212)
+        cola(q, G2, W / 2, 368, 1 + .05 * max(0, 1 - t / .2))
     for g, a, b in ((G3, TB + .1, TC - .05), (G4, 4.85, TD - .05), (G5, TD + .1, 7.55)):
         if a <= t < b:
-            cola(q, g, W / 2, 330, pula(t - a), min(1, (b - t) / .12))
+            cola(q, g, W / 2, 262, pula(t - a), min(1, (b - t) / .12))
     if t >= 7.7:
-        cola(q, C1, W / 2, 330, pula(t - 7.7) * (1 + .025 * np.sin((t - 7.7) * 6)))
+        cola(q, C1, W / 2, 290, pula(t - 7.7) * (1 + .025 * np.sin((t - 7.7) * 6)))
         cola(q, AV, W / 2, 1600, 1, min(1, (t - 7.7) / .4))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
