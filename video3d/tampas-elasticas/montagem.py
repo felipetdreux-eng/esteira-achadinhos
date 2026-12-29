@@ -32,15 +32,16 @@ def quadro(im, f):
         if a <= t < b:
             cola(q, g, W / 2, 330, pula(t - a), min(1, (b - t) / .08))
     for i, e in enumerate(ESTALOS[:2]):
-        if e <= t < e + .55:
-            cola(q, PLOC, W / 2, 340 if i == 0 else 380, pula(t - e), min(1, (e + .55 - t) / .12))
+        fim = e + (.30, .55)[i]
+        if e <= t < fim:
+            cola(q, PLOC, W / 2, 340 if i == 0 else 380, pula(t - e), min(1, (fim - t) / .08))
     if t >= TE + .1:
         a = t - TE - .1
         cola(q, C1, W / 2, 265, pula(a) * (1 + .025 * np.sin(a * 6)))
-        cola(q, AV, W / 2, 1610, 1, min(1, a / .3))
+        cola(q, AV, W / 2, 1680, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1520, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1590 if t < TB or t >= TE else 1500, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
