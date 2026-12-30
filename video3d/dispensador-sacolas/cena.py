@@ -16,15 +16,15 @@ B, K, G = H.B, H.K, H.G
 clamp, suave, sai, mat, obj, vazio, poe_malha = B.clamp, B.suave, B.sai, B.mat, B.obj, K.vazio, K.poe_malha
 
 FPS = 30
-TOTAL = 351
-CORTES = [("A", 0.0), ("B", 3.0), ("C", 4.8), ("D", 5.8), ("E", 7.6), ("F", 9.4)]
+TOTAL = 315
+CORTES = [("A", 0.0), ("B", 2.7), ("C", 3.7), ("D", 4.5), ("E", 6.3), ("F", 8.1)]
 V3 = Vector
 QX, QY, QZ = (lambda a: Quaternion((1, 0, 0), a)), (lambda a: Quaternion((0, 1, 0), a)), (lambda a: Quaternion((0, 0, 1), a))
 RT, AT, ZF, RF = .53, 3.1, -.34, .150          # raio, altura do tubo, furo de baixo
 ALCA = .86                                      # altura da alça acima da borda
 PAREDE = .66
 c_ = lambda r, z: (2 * r, 2 * r, r, z)
-CORES = dict(branca=(.80, .80, .79), estampa=(.80, .80, .79), vermelha=(.62, .018, .016), azul=(.010, .13, .50), verde=(.020, .30, .10), amarela=(.80, .42, .012), lilas=(.30, .13, .52))
+CORES = dict(branca=(.80, .80, .79), estampa=(.80, .80, .79), vermelha=(.62, .018, .016), azul=(.72, .16, .008), verde=(.020, .30, .10), amarela=(.80, .42, .012), lilas=(.30, .13, .52))
 
 
 # ---------------------------------------------------------------- materiais
@@ -236,6 +236,7 @@ D = np.load(AQUI / "sacolas.npz")
 QUAD, UVS = D["f"], D["uv"]
 PUXA = [D[f"puxa{i}"].astype(np.float32) / 6000 for i in (0, 1)]
 MAE, IDEAL = D["mae"].astype(np.float32) / 6000, D["ideal"].astype(np.float32) / 6000
+SOLTA = [D[f"solta{i}"].astype(np.float32) / 6000 for i in range(4)]
 BOLA = [D[f"bola{i}"].astype(np.float32) / 6000 for i in range(6)]
 
 
@@ -277,10 +278,10 @@ class Sacola:
 def estudio():
     B.estudio()
     nt = bpy.data.materials["fundo"].node_tree.nodes["Principled BSDF"].inputs
-    nt["Base Color"].default_value = (.270, .040, .052, 1)
+    nt["Base Color"].default_value = (.040, .150, .300, 1)
     nt["Roughness"].default_value = .55
     w = bpy.context.scene.world.node_tree.nodes["Background"].inputs
-    w[0].default_value, w[1].default_value = (1, .92, .90, 1), .50
+    w[0].default_value, w[1].default_value = (.92, .96, 1, 1), .55
     l = bpy.data.lights
     l["halo"].energy = 0
     l["contra"].color, l["lado"].color = (1, .95, .92), (1, .97, .95)
@@ -311,9 +312,9 @@ class Filme:
             o = bpy.data.objects.new("bola", malha_sacola("bola", BOLA[i % 6], M[SEQ[i]]))
             bpy.context.collection.objects.link(o)
             o.rotation_mode = "QUATERNION"
-            s.b.append(dict(o=o, z=.24 + (AT - .62) * i / (NB - 1), q=QZ(rnd.uniform(0, 6)) @ QX(rnd.choice((0, math.pi)) + rnd.uniform(-.12, .12)),
+            s.b.append(dict(o=o, no=o.data, livre=malha_sacola("bolal", SOLTA[i % 4], M[SEQ[i]]), z=.24 + (AT - .62) * i / (NB - 1), q=QZ(rnd.uniform(0, 6)) @ QX(rnd.choice((0, math.pi)) + rnd.uniform(-.12, .12)),
                             e=V3((rnd.gauss(0, 1), rnd.gauss(0, 1), rnd.gauss(0, 1))).normalized(), w=rnd.uniform(5, 11) * rnd.choice((-1, 1)), d=rnd.uniform(-1, 1), a=rnd.uniform(-.4, .4)))
-        s.mae = Sacola(M, "branca")
+        s.mae = Sacola(M, "estampa")
         s.s = [Sacola(M, c) for c in ("vermelha", "estampa", "azul", "amarela", "verde", "branca", "lilas")]
         s.tudo = [*s.t.pecas(), *[o for o in s.g.children_recursive if o.type == "MESH"], *[b["o"] for b in s.b], s.mae.o, *[x.o for x in s.s]]
 
@@ -351,15 +352,26 @@ class Filme:
         """Sacola i no lugar dela dentro do tubo."""
         b = s.b[i]
         b["o"].hide_render = False
+        b["o"].data = b["no"]
         b["o"].location, b["o"].rotation_quaternion = w((0, 0, b["z"] + sobe)), q @ b["q"]
         b["o"].scale = (.985 * esc,) * 3
+
+    LUG = ((-.28, -.05, .08), (.30, -.08, .04), (.02, -.30, .12), (-.05, .24, .22), (.06, -.04, .48), (-.34, .22, .36), (.36, .18, .34))
+
+    def espia(s, i, t, d, base):
+        """Sacolas transbordando da boca da sacola das sacolas."""
+        b, n = s.b[i], len(s.LUG)
+        v = .035 * math.sin(t * 40 + i * 2)
+        b["o"].hide_render, b["o"].data = False, b["livre"]
+        b["o"].location = base + V3((.0, .0, 1.62)) + V3(s.LUG[n - 1 - i]) + V3((v, 0, .3 * abs(v) + .5 * clamp(1 + d / .12)))
+        b["o"].rotation_quaternion, b["o"].scale = b["q"], (.74,) * 3
 
     # ---- A
     def tomadaA(s, t):
         """A sacola das sacolas estoura e o puxa-saco engole uma por uma."""
-        G0, P1, VOO = .10, .092, .50               # primeira sai, intervalo, duração do voo
+        G0, P1, VOO = .06, .082, .48               # primeira sai, intervalo, duração do voo
         cheg = [G0 + P1 * i + VOO for i in range(NB)]
-        tf = 2.52                                  # a mãe entra
+        tf = 2.28                                  # a mãe entra
         bj, ang = [], 0
         for i, c in enumerate(cheg + [tf]):
             d = t - c
@@ -373,28 +385,24 @@ class Filme:
         for i, b in enumerate(s.b):
             d = t - (G0 + P1 * i)
             if d < 0:                              # espiando na boca da sacola
-                if i < 5:
-                    lug = ((-.30, .0, .10), (.28, -.10, .06), (.0, -.22, .16), (-.02, .20, .26), (.05, -.05, .42))[4 - i]
-                    v = .035 * math.sin(t * 40 + i * 2)
-                    b["o"].hide_render = False
-                    b["o"].location = boca + V3(lug) + V3((v, 0, .3 * abs(v) + .5 * clamp(1 + d / .12)))
-                    b["o"].rotation_quaternion, b["o"].scale = b["q"], (.62,) * 3
+                if i < len(s.LUG):
+                    s.espia(i, t, d, MAEP)
                 continue
             u = d / VOO
-            alto = V3((0, -.10, ZA + AT + 1.0))
+            alto = V3((0, -.10, ZA + AT + .85))
             if u < 1:
-                b["o"].hide_render = False
-                p0 = boca + V3((.25 * b["d"], -.1, .35))
+                b["o"].hide_render, b["o"].data = False, b["livre"]
+                p0 = (MAEP + V3((0, 0, 2.12)) + V3(s.LUG[len(s.LUG) - 1 - i])) if i < len(s.LUG) else boca + V3((.25 * b["d"], -.1, .35))
                 if u < .72:                        # arco até em cima da boca do tubo
                     k = u / .72
-                    c1 = V3((-1.35 + .35 * b["d"], -.75 + .5 * b["a"], ZA + AT + 1.55 + .3 * b["d"]))
+                    c1 = V3((-1.35 + .35 * b["d"], -.75 + .5 * b["a"], ZA + AT + 1.12 + .2 * b["d"]))
                     p = p0 * (1 - k) ** 2 + c1 * 2 * k * (1 - k) + alto * k * k
                 else:
                     k = (u - .72) / .28
                     p = alto.lerp(w((0, 0, AT + .1)), k ** 1.5)
                 b["o"].location = p
                 b["o"].rotation_quaternion = Quaternion(b["e"], b["w"] * (1 - u)) @ b["q"]
-                b["o"].scale = (.62 + .24 * clamp(u * 2.5),) * 3
+                b["o"].scale = (.74 + .16 * clamp(u * 2.5),) * 3
             else:
                 dd = d - VOO
                 z = max(b["z"], AT + .1 - 5.5 * dd - 6 * dd * dd)
@@ -418,10 +426,10 @@ class Filme:
             s.mae.poe(MAE, 46, p + r @ V3((0, 0, -.25)), r, .95)
         if t >= tf + .25:
             s.mae.poe(MAE, 46, w((0, 0, AT - .27)) + q @ V3((0, 0, -.25)), q, .95)
-        k = suave(t / 3.0)
+        k = suave(t / 2.7)
         d = t - tf
         tr = .04 * math.exp(-d * 9) * math.sin(d * 70) if d > 0 else 0
-        s.mira(-13 + 17 * k, 5 + 2 * k, 15.6 - 1.9 * k, (-.46 + .36 * k, 0, 2.30 + .22 * k + tr), 62, 1.5 - 1.5 * k)
+        s.mira(-13 + 17 * k, 5 + 2 * k, 15.0 - 1.4 * k, (-.46 + .36 * k, 0, 2.50 + .08 * k + tr), 62, 1.5 - 1.5 * k)
 
     def cheio(s, w, q, n=NB, sobe=0.0):
         for i in range(n):
@@ -430,7 +438,7 @@ class Filme:
     # ---- B
     def tomadaB(s, t):
         """Voa cheio e engancha: balança com peso."""
-        ti = .34
+        ti = .26
         d = t - ti
         z = ZA
         if d < 0:
@@ -443,7 +451,7 @@ class Filme:
             bj = [(.5, .035 * math.exp(-d * 6) * math.cos(d * 24), .6)]
         w, q = s.pendura(z, ang, giro=-.9 * math.exp(-t * 2.2), bojos=bj, solto=solto)
         s.cheio(w, q)
-        k = suave(t / 1.8)
+        k = suave(t / 1.0)
         tr = .04 * math.exp(-d * 9) * math.sin(d * 75) if d > 0 else 0
         s.mira(20 - 26 * k, 1 + 6 * k, 13.6 - 1.0 * k, (0, 0, z + 1.95 + tr), 62, -4 + 4 * k)
 
@@ -452,7 +460,7 @@ class Filme:
         """De cima, de perto: duas entram pela boca."""
         z = 1.2
         bj, ang = [], 0
-        tc = (.24, .62)
+        tc = (.16, .46)
         for c in tc:
             d = t - c
             if d > 0:
@@ -462,28 +470,27 @@ class Filme:
         s.cheio(w, q, NB - 3, -.12)
         for c, i in zip(tc, (NB - 3, NB - 2)):
             b, d = s.b[i], t - c
-            if d < -.30:
-                continue
-            b["o"].hide_render = False
+            b["o"].hide_render, b["o"].data = d < -.30, b["livre"] if d < 0 else b["no"]
             topo = AT - (.62 if i == NB - 3 else .34)
             if d < 0:
-                zz = AT + .1 + 2.6 * (-d / .30) ** .8 * 1.0
+                zz = AT + .1 + 2.6 * (max(0, -d) / .30) ** .8
                 ro = Quaternion(b["e"], b["w"] * -d * 1.2) @ b["q"]
                 am = .86
             else:
                 zz = max(topo, AT + .1 - 6 * d) + .05 * math.exp(-d * 8) * math.sin(d * 30)
                 ro, am = q @ b["q"], .86 + .125 * clamp(d / .1)
             b["o"].location, b["o"].rotation_quaternion, b["o"].scale = w((0, -.03 if d < 0 else 0, zz)), ro, (am,) * 3
-        k = suave(t / 1.0)
+        k = suave(t / .8)
         s.mira(-18 + 14 * k, 31 - 6 * k, 7.6 - .5 * k, (0, 0, z + AT - .10), 62, 3 - 3 * k, .5, 2.0)
 
     # ---- D
-    def sai_uma(s, sac, X, d, z, q0=QZ(0), vel=30.0, vai=(0, 0, 0), espera=.55):
+    def sai_uma(s, sac, X, d, z, w, q0=QZ(0), vel=30.0, vai=(0, 0, 0), espera=.50):
         """d = tempo desde que começou a puxar. Depois de aberta, vai embora flutuando."""
-        if d < 0:
+        if d < 0:                                  # escondida, mas já no lugar: senão o borrão sai riscado
+            sac.r.location, sac.r.rotation_quaternion = V3((0, 0, z)).lerp(w((0, 0, -.15)) + V3((0, 0, .15)), 1), q0
             return
         e = max(0, d - espera)
-        loc = V3((0, 0, z)) + V3(vai) * (e * e * 3.2 + e * .3)
+        loc = V3((0, 0, z)).lerp(w((0, 0, -.15)) + V3((0, 0, .15)), 1 - suave((d - .25) / .2)) + V3(vai) * (e * e * 6 + e * 1.1)
         ro = QZ(.5 * e * (1 if vai[0] > 0 else -1)) @ QY(.35 * clamp(e * 3) * (-1 if vai[0] > 0 else 1) * .6)
         # gira em volta do meio da sacola
         c = V3((0, 0, -2.4))
@@ -509,7 +516,7 @@ class Filme:
         w, q = s.pendura(z, ang * .5, rf=rf, zf=zf)
         s.cheio(w, q)
         for k, (sac, X, vai, g) in enumerate(((s.s[0], 0, (-1.6, -.5, -.6), .3), (s.s[1], 1, (1.6, -.5, -.4), 0.0), (s.s[2], 0, (-1.4, -.4, -.5), 2.6))):
-            s.sai_uma(sac, PUXA[X], ds[k], z, QZ(g), vai=vai)
+            s.sai_uma(sac, PUXA[X], ds[k], z, w, QZ(g), vai=vai)
         k = suave(t / 1.8)
         tr = sum(.03 * math.exp(-(d - .42) * 10) * math.sin((d - .42) * 80) for d in ds if d > .42)
         s.mira(-12 + 20 * k, 4 - 3 * k, 12.6 - .5 * k, (0, 0, z - 1.35 + tr), 62, -2 + 3 * k, .4, 2.4)
@@ -519,7 +526,7 @@ class Filme:
 
     def tomadaE(s, t):
         """A tela mostra o nível descendo a cada puxada."""
-        z = 2.7
+        z = 4.6
         tira = 3
         cai = sum(tira * suave((t - a - .10) / .26) for a in s.TE)
         ds = [t - a for a in s.TE]
@@ -532,25 +539,44 @@ class Filme:
                 continue
             s.dentro(i, w, q, -cai * dz)
         for k, sac in enumerate((s.s[3], s.s[5], s.s[4], s.s[0])):
-            s.sai_uma(sac, PUXA[k % 2], ds[k], z, QZ(k * 1.3), vel=36, vai=((-1) ** k * 1.5, -.3, -1.8), espera=.40)
+            s.sai_uma(sac, PUXA[k % 2], ds[k], z, w, QZ(k * 1.3), vel=36, vai=((-1) ** k * 1.5, -.3, -1.8), espera=.36)
         k = suave(t / 1.8)
-        s.mira(14 - 20 * k, 5 - 2 * k, 12.4 - .8 * k, (0, 0, z + 1.35), 62, 0, .5, 2.4)
+        s.mira(14 - 20 * k, 5 - 2 * k, 13.4 - .6 * k, (0, 0, z + .75), 62, 0, .5, 2.4)
 
     # ---- F
     def tomadaF(s, t):
-        """Esvazia em festa; no fim a sacola das sacolas cai no lugar do quadro 0."""
+        """As últimas abrem e sobem que nem balão; a sacola das sacolas cai de novo no lugar do quadro 0."""
         T = (TOTAL - CORTES[-1][1] * FPS) / FPS
-        tt = [.0, .26, .52, .78, 1.04]
+        tt = (.0, .26, .52, .78)
         ds = [t - a for a in tt]
         rf, zf, ang = s.furo(ds, ZA)
-        w, q = s.pendura(ZA, ang * 1.6 * clamp((T - t) / .4), rf=rf, zf=zf)
+        z = ZA + 3.3 * (1 - suave((t - 1.25) / (T - 1.25)))
+        w, q = s.pendura(z, ang * 1.8 * clamp((T - t) / .4), rf=rf, zf=zf)
         dz = (AT - .62) / (NB - 1)
-        cai = 11 + 6 * clamp(t / 1.1)
-        for i in range(NB):
-            alt = s.b[i]["z"] - cai * dz
-            if alt > .06:
-                s.dentro(i, w, q, -cai * dz)
-        s.mira(4 - 17 * suave(t / T), 7 - 2 * suave(t / T), 13.7 + 1.9 * suave(t / T), (-.10 - .36 * suave(t / T), 0, 2.52 - .22 * suave(t / T)), 62, 1.5 * suave(t / T))
+        for i in range(12, NB):                    # as quatro últimas descem
+            alt = .24 + (i - 12) * dz * 1.3 - sum(dz * 1.6 * suave((t - a - .05) / .25) for a in tt)
+            if alt > .05:
+                s.dentro(i, w, q, alt - s.b[i]["z"])
+        for k, (d, sac) in enumerate(zip(ds, (s.s[1], s.s[0], s.s[4], s.s[3]))):
+            if d < 0:
+                sac.r.location, sac.r.rotation_quaternion = w((0, 0, 0)), QZ((0, .3, 1.3, 2.6)[k])
+                continue
+            e = max(0, d - .38)
+            l = -(-1) ** k
+            sobe = e * 1.0 + 7.0 * e * e
+            c = V3((0, 0, -2.4))
+            ro = QZ(l * .8 * e) @ QY(-l * .22 * math.sin(clamp(e * 2.4) * math.pi / 2))
+            if d < 1.6:
+                sac.poe(PUXA[k % 2], d * 36, V3((l * 1.80 * sai(e / .34, 2), -.75 * sai(e / .34, 2), z + sobe)) + (w((0, 0, -.15)) + V3((0, 0, .15 - z))) * (1 - suave((d - .25) / .2)) + c - (ro @ c), ro @ QZ((0, .3, 1.3, 2.6)[k]))
+        d = t - T
+        if d > -.42:
+            base = MAEP + V3((0, 0, 15 * d * d - 1.2 * d))
+            s.mae.poe(MAE, 0, base)
+            for i in range(len(s.LUG)):
+                s.espia(i, 0, -.3, base)
+                s.b[i]["o"].location.z += .10 * clamp(-d * 5) * (1 + i * .3)
+        k, k2 = suave((t - .3) / (T - .3)), z - ZA
+        s.mira(6 - 19 * k, 3 + 2 * k, 14.2 + .8 * k, (-.46 * k, 0, 2.30 + .20 * k + k2 - .9 * (k2 / 3.3)), 62, 1.5 * k)
 
 
 if __name__ == "__main__":

@@ -169,7 +169,17 @@ def cilindro(R, z0, z1):
     return lim
 
 
-def amassa(sem, R=.49, h=.50, n=70):
+def esfera(R, sem):
+    g = np.random.default_rng(sem + 50)
+    k, f, a = g.normal(0, 5, (3, 3)), g.uniform(0, 6, 3), g.uniform(.04, .09, 3)
+    def lim(p, _):
+        r = np.linalg.norm(p, axis=1)
+        Rr = R * (1 + (np.sin(p @ k.T + f) * a).sum(1))
+        p *= np.where(r > Rr, Rr / np.maximum(r, 1e-6), 1)[:, None]
+    return lim
+
+
+def amassa(sem, R=.49, h=.50, n=70, bola=False):
     """Sacola aberta vira bolinho dentro do tubo."""
     g = np.random.default_rng(sem)
     p = P0 - P0[USA].mean(0)
@@ -187,7 +197,7 @@ def amassa(sem, R=.49, h=.50, n=70):
         u = min(1, (i + 1) / (n - 15))
         u = u * u * (3 - 2 * u)
         Rr, zz = r0 + (R - r0) * u, r0 + (h / 2 - r0) * u
-        S.passo(limite=cilindro(Rr, -zz, zz), freio=.95, esp=.034)
+        S.passo(limite=esfera(r0 + (.45 - r0) * u, sem) if bola else cilindro(Rr, -zz, zz), freio=.95, esp=.034)
     return S.p
 
 
@@ -263,8 +273,11 @@ def mae(ID, sem=3, nq=46):
     g = np.random.default_rng(sem)
     esc = 1.18
     S = Sim(ID + [0, 0, .03], sem)
-    c = np.array([(x * .50 + g.uniform(-.05, .05), y * .20 + g.uniform(-.04, .04), .34 + .42 * k + g.uniform(-.04, .04)) for k in range(4) for x, y in ((-1, .5), (0, -.8), (1, .5), (0, .9))])
-    rb = g.uniform(.26, .36, len(c))
+    S.p[:, 2] = np.maximum(S.p[:, 2], .03)
+    c = np.array([(x * .33 + g.uniform(-.05, .05), y * .30 + g.uniform(-.04, .04), .33 + .38 * k + g.uniform(-.04, .04)) for k in range(3) for x, y in ((-1, .1), (.15, -1), (1, .1), (0, 1))])
+    rb = g.uniform(.29, .35, len(c))
+    c[:4, 2], rb[:4] = .46, .25
+    c[:4, :2] *= .8
     def lim_(e, topo=9., Rm=9.):
         def lim(q, _):
             for ce, r in zip(c, rb * e):
@@ -280,14 +293,14 @@ def mae(ID, sem=3, nq=46):
                 q[:, :2] *= np.where(r > Rm, Rm / np.maximum(r, 1e-6), 1)[:, None]
         return lim
     for i in range(60):
-        S.passo(limite=lim_(min(1, (i + 1) / 40)), forca=lambda p: (ID - p) * 40, grav=5.0, press=150, freio=.95, esp=.026)
+        S.passo(limite=lim_(min(1, (i + 1) / 40), Rm=1.0), forca=lambda p: (ID - p) * np.where(P0[:, 2] > .45, 60, 14)[:, None], grav=5.0, press=60, freio=.95, esp=.026)
     out = [S.p.copy()]
     for i in range(nq):
         t = i / 30
         e = 1 - min(1, max(0, (t - .15) / .75)) * .9
         u = min(1, max(0, (t - .90) / .55))
         u = u * u * (3 - 2 * u)
-        S.passo(limite=lim_(e, 2.7 + (.52 - 2.7) * u if u else 9., 1.35 + (.48 - 1.35) * u if u else 9.), grav=9.0, press=150 * e * e, forca=lambda p: (ID * [1, 1, .4 + .6 * e] - p) * 40 * e * (1 - u), freio=.965, esp=.030)
+        S.passo(limite=lim_(e, 2.7 + (.52 - 2.7) * u if u else 9., 1.35 + (.48 - 1.35) * u if u else 9.), grav=5.0 + 5 * (1 - e), press=60 * e * e, forca=lambda p: (ID * [1, 1, .4 + .6 * e] - p) * np.where(P0[:, 2] > .45, 60, 14)[:, None] * e * (1 - u), freio=.965, esp=.030)
         out.append(S.p.copy())
     return np.array(out)
 
@@ -310,6 +323,9 @@ if __name__ == "__main__":
             np.save(f"/tmp/fab/bola{i}.npy", b)
         bolas.append(np.load(f"/tmp/fab/bola{i}.npy"))
         print("bola", i, np.ptp(bolas[-1][USA], axis=0).round(2), flush=True)
+    for i in range(4):
+        if f"solta{i}" not in D or q == "tudo":
+            D[f"solta{i}"] = cod(amassa(i + 21, bola=True))
     ID = ideal()
     D["ideal"] = cod(ID)
     print('ideal', ID[USA].min(0).round(2), ID[USA].max(0).round(2))
