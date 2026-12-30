@@ -203,31 +203,8 @@
   "titulo": "Mini fouet de inox com cabo de madeira",
   "status": "livre",
   "porque": "comissão ativa até R$ 2,33",
-  "ideia": "bate e a mistura vira espuma"
- },
- {
-  "slug": "porta-copos-flor",
-  "id": "b3db9d2a-3f76-4bc2-9837-7f44c3adc4c7",
-  "titulo": "Porta-copos de silicone flor de cerejeira",
-  "status": "livre",
-  "porque": "comissão ativa até R$ 2,19",
-  "ideia": "flores caem e o copo pousa em cima"
- },
- {
-  "slug": "garra-strass",
-  "id": "988c8985-c434-4629-8a3d-f46616a925f6",
-  "titulo": "Garra de cabelo grande com strass 10 cm",
-  "status": "livre",
-  "porque": "comissão ativa até R$ 4,59",
-  "ideia": "pedras acendendo; garra abre e fecha"
- },
- {
-  "slug": "presilha-margarida",
-  "id": "73b2034b-15b1-4577-b671-ec8b30753e5f",
-  "titulo": "Mini presilhas coloridas de margarida",
-  "status": "livre",
-  "porque": "comissão ativa até R$ 3,5",
-  "ideia": "campo de margaridas que viram presilhas"
+  "ideia": "cafeteira comum faz uma bolhinha triste; o fouet entra, a espuma cresce sem parar, transborda a xícara, engole a mesa e vira onda; no fim o fouet surfa na espuma",
+  "formato": "absurdo"
  },
  {
   "slug": "kit-franja",
@@ -238,28 +215,21 @@
   "ideia": "espuma torce e solta cacho; só mecha de cabelo, sem rosto"
  },
  {
+  "slug": "garra-strass",
+  "id": "988c8985-c434-4629-8a3d-f46616a925f6",
+  "titulo": "Garra de cabelo grande com strass 10 cm",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 4,59",
+  "ideia": "pedras acendendo; garra abre e fecha"
+ },
+ {
   "slug": "chapeu-palha",
   "id": "ec2989b7-37bf-4135-bd90-dbb679df32e4",
   "titulo": "Chapéu de palha vazado aba larga",
   "status": "livre",
   "porque": "comissão ativa até R$ 11,99",
-  "ideia": "sol passando pela trama fazendo desenho de sombra"
- },
- {
-  "slug": "porta-joias-tecido",
-  "id": "ea51547f-fec5-4872-997f-4d1454ba5d74",
-  "titulo": "Porta-joias de tecido bordado pra viagem",
-  "status": "livre",
-  "porque": "comissão ativa até R$ 2,87",
-  "ideia": "enrola e desenrola com as joias no lugar"
- },
- {
-  "slug": "jogo-americano",
-  "id": "8ca9e576-1222-47ef-aaca-9eea4c903a8a",
-  "titulo": "Jogo americano redondo pra mesa posta",
-  "status": "livre",
-  "porque": "comissão ativa até R$ 3,99",
-  "ideia": "mesa posta montando sozinha"
+  "ideia": "sol gigante encosta cada vez mais na areia e derrete tudo (picolé, guarda-sol, castelo); o chapéu cai do céu, enorme, e faz sombra pra praia inteira; o sol desiste e vai embora",
+  "formato": "absurdo"
  },
  {
   "slug": "tiara-cachos",
@@ -270,12 +240,21 @@
   "ideia": "mecha enrola na tiara de cetim, solta e cai em cacho; só o cabelo numa cabeça de manequim sem rosto"
  },
  {
+  "slug": "presilha-margarida",
+  "id": "73b2034b-15b1-4577-b671-ec8b30753e5f",
+  "titulo": "Mini presilhas coloridas de margarida",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 3,5",
+  "ideia": "campo de margaridas que viram presilhas"
+ },
+ {
   "slug": "necessaire",
   "id": "437539a7-214d-81d7-864b-c856937e8472",
   "titulo": "Necessaire transparente de cosméticos com zíper",
   "status": "livre",
   "porque": "comissão ativa até R$ 5,44",
-  "ideia": "itens caem dentro, zíper fecha, tudo visível"
+  "ideia": "bolsa comum engole o batom como um buraco negro e cospe tudo menos ele; a necessaire transparente cai em cima e o batom aparece na hora",
+  "formato": "absurdo"
  },
  {
   "slug": "pente-oleo",
@@ -284,5 +263,30 @@
   "status": "livre",
   "porque": "comissão ativa até R$ 4,40",
   "ideia": "corte transversal: óleo desce pelos dentes até a raiz"
+ },
+ {
+  "slug": "jogo-americano",
+  "id": "8ca9e576-1222-47ef-aaca-9eea4c903a8a",
+  "titulo": "Jogo americano redondo pra mesa posta",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 3,99",
+  "ideia": "mesa posta montando sozinha"
+ },
+ {
+  "slug": "porta-copos-flor",
+  "id": "b3db9d2a-3f76-4bc2-9837-7f44c3adc4c7",
+  "titulo": "Porta-copos de silicone flor de cerejeira",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 2,19",
+  "ideia": "copo gelado pinga uma gota, a poça cresce e vira mar com ondas na mesa, o controle remoto boia; as flores caem, o copo pousa e o mar seca num estalo",
+  "formato": "absurdo"
+ },
+ {
+  "slug": "porta-joias-tecido",
+  "id": "ea51547f-fec5-4872-997f-4d1454ba5d74",
+  "titulo": "Porta-joias de tecido bordado pra viagem",
+  "status": "livre",
+  "porque": "comissão ativa até R$ 2,87",
+  "ideia": "enrola e desenrola com as joias no lugar"
  }
 ]

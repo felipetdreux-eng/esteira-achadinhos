@@ -40,6 +40,17 @@ O Instagram mede, nesta ordem de peso pra quem não segue: tempo assistido, envi
 - Gancho fala da situação da pessoa ("Abriu o armário e a tampa caiu?"), não do produto ("Suporte de tampas").
 - Cada vídeo tem uma cara própria: não repita cor de fundo, abertura nem jeito de terminar dos 5 últimos da fila.
 
+## Formato "absurdo" (teste de 30/12, liberado pelo Felipe)
+Os vídeos prendem, mas ninguém manda pra ninguém: têm cara de propaganda. Se `proximo` disser `FORMATO: absurdo`, o vídeo é uma piada curta em 3D, e a meta é a pessoa mandar pro amigo.
+- O problema do dia a dia é levado ao exagero impossível (avalanche, tsunami, buraco negro) e PIORA a cada corte. Uma ideia só, que se entende sem som.
+- O produto entra só depois da metade, resolve num estalo, e o final tem uma última graça (o problema tenta voltar, o objeto desiste).
+- Voz: narrador sério de documentário ou de plantão contando a tragédia, 16 a 28 palavras. Não descreva o produto. Última frase é a piada, não "manda pra quem".
+- Exagere o PROBLEMA, nunca o que o produto faz: o que ele faz na cena tem que ser verdade. O exagero tem que ser claramente impossível.
+- Nada de humilhar pessoa, tema pesado, marca, rosto ou personagem conhecido.
+- Título do gancho no tom de notícia ou meme próprio ("Tragédia na cozinha"). "Link na bio" só escrito, no fim. Legenda curta e engraçada, com a linha do @, "Animação 3D ilustrativa do produto." e #publi.
+- Na lista de qualidade, troque os itens 9 e 10 por: a piada se entende em 2 s? A última cena dá vontade de mandar pra alguém?
+Se não disser nada, é o formato normal, abaixo e acima.
+
 ## Visual
 - Fundo liso infinito de UMA cor forte que contraste com o produto. O render clareia muito: use cor escura no código. Já usadas: petróleo, menta, violeta, azul, vermelho, verde-floresta, ciano. Varie. Evite laranja e amarelo claros (lavam) e verde vivo (vira chroma key).
 - Cor do produto igual à da foto. Se ficar neon ou lavada, escureça o valor.

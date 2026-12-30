@@ -124,6 +124,7 @@ def proximo(quem):
     if fs:
         grade(fs, d / "fotos.jpg", 4, 460)
     print(json.dumps(p, ensure_ascii=False, indent=1))
+    print("FORMATO:", p.get("formato", "normal"), "(ver a seção do formato na RECEITA.md)")
     print("roteiro antigo (só referência de fatos):\n" + ped["roteiro"][:700])
     print("link:", ped["link_produto"][:200], "\nfotos:", d / "fotos.jpg")
 
