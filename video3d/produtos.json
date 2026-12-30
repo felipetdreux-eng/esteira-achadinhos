@@ -179,11 +179,12 @@
   "slug": "escova-couro",
   "id": "26dfe4da-073c-4647-b656-f158c6bdadc5",
   "titulo": "Escova massageadora de couro cabeludo",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 5,11",
   "ideia": "cerdas de silicone macias amassando; sem promessa de saúde",
   "quem": "Fábrica 30/12 12h50",
-  "em": "2026-12-30T12:51-03:00"
+  "em": "2026-12-30T12:51-03:00",
+  "postar_em": "2026-12-31T18:00:00-03:00"
  },
  {
   "slug": "toalha-turbante",
