@@ -204,7 +204,8 @@
   "status": "livre",
   "porque": "comissão ativa até R$ 2,33",
   "ideia": "cafeteira comum faz uma bolhinha triste; o fouet entra, a espuma cresce sem parar, transborda a xícara, engole a mesa e vira onda; no fim o fouet surfa na espuma",
-  "formato": "absurdo"
+  "formato": "absurdo",
+  "legenda": "curta"
  },
  {
   "slug": "kit-franja",
@@ -212,7 +213,8 @@
   "titulo": "Kit 8 peças de enrolar franja e cabelo sem calor",
   "status": "livre",
   "porque": "comissão ativa até R$ 15,19",
-  "ideia": "espuma torce e solta cacho; só mecha de cabelo, sem rosto"
+  "ideia": "espuma torce e solta cacho; só mecha de cabelo, sem rosto",
+  "legenda": "normal"
  },
  {
   "slug": "garra-strass",
@@ -220,7 +222,8 @@
   "titulo": "Garra de cabelo grande com strass 10 cm",
   "status": "livre",
   "porque": "comissão ativa até R$ 4,59",
-  "ideia": "pedras acendendo; garra abre e fecha"
+  "ideia": "pedras acendendo; garra abre e fecha",
+  "legenda": "curta"
  },
  {
   "slug": "chapeu-palha",
@@ -229,7 +232,8 @@
   "status": "livre",
   "porque": "comissão ativa até R$ 11,99",
   "ideia": "sol gigante encosta cada vez mais na areia e derrete tudo (picolé, guarda-sol, castelo); o chapéu cai do céu, enorme, e faz sombra pra praia inteira; o sol desiste e vai embora",
-  "formato": "absurdo"
+  "formato": "absurdo",
+  "legenda": "normal"
  },
  {
   "slug": "tiara-cachos",
@@ -237,7 +241,8 @@
   "titulo": "Tiara enroladora de cabelo sem calor com fita de seda",
   "status": "livre",
   "porque": "comissão ativa até R$ 5,74",
-  "ideia": "mecha enrola na tiara de cetim, solta e cai em cacho; só o cabelo numa cabeça de manequim sem rosto"
+  "ideia": "mecha enrola na tiara de cetim, solta e cai em cacho; só o cabelo numa cabeça de manequim sem rosto",
+  "legenda": "curta"
  },
  {
   "slug": "presilha-margarida",
@@ -245,7 +250,8 @@
   "titulo": "Mini presilhas coloridas de margarida",
   "status": "livre",
   "porque": "comissão ativa até R$ 3,5",
-  "ideia": "campo de margaridas que viram presilhas"
+  "ideia": "campo de margaridas que viram presilhas",
+  "legenda": "normal"
  },
  {
   "slug": "necessaire",
@@ -254,7 +260,8 @@
   "status": "livre",
   "porque": "comissão ativa até R$ 5,44",
   "ideia": "bolsa comum engole o batom como um buraco negro e cospe tudo menos ele; a necessaire transparente cai em cima e o batom aparece na hora",
-  "formato": "absurdo"
+  "formato": "absurdo",
+  "legenda": "curta"
  },
  {
   "slug": "pente-oleo",
@@ -262,7 +269,8 @@
   "titulo": "Pente aplicador de óleo para cabelo",
   "status": "livre",
   "porque": "comissão ativa até R$ 4,40",
-  "ideia": "corte transversal: óleo desce pelos dentes até a raiz"
+  "ideia": "corte transversal: óleo desce pelos dentes até a raiz",
+  "legenda": "normal"
  },
  {
   "slug": "jogo-americano",
@@ -270,7 +278,8 @@
   "titulo": "Jogo americano redondo pra mesa posta",
   "status": "livre",
   "porque": "comissão ativa até R$ 3,99",
-  "ideia": "mesa posta montando sozinha"
+  "ideia": "mesa posta montando sozinha",
+  "legenda": "curta"
  },
  {
   "slug": "porta-copos-flor",
@@ -279,7 +288,8 @@
   "status": "livre",
   "porque": "comissão ativa até R$ 2,19",
   "ideia": "copo gelado pinga uma gota, a poça cresce e vira mar com ondas na mesa, o controle remoto boia; as flores caem, o copo pousa e o mar seca num estalo",
-  "formato": "absurdo"
+  "formato": "absurdo",
+  "legenda": "normal"
  },
  {
   "slug": "porta-joias-tecido",
@@ -287,6 +297,7 @@
   "titulo": "Porta-joias de tecido bordado pra viagem",
   "status": "livre",
   "porque": "comissão ativa até R$ 2,87",
-  "ideia": "enrola e desenrola com as joias no lugar"
+  "ideia": "enrola e desenrola com as joias no lugar",
+  "legenda": "curta"
  }
 ]

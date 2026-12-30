@@ -125,6 +125,7 @@ def proximo(quem):
         grade(fs, d / "fotos.jpg", 4, 460)
     print(json.dumps(p, ensure_ascii=False, indent=1))
     print("FORMATO:", p.get("formato", "normal"), "(ver a seção do formato na RECEITA.md)")
+    print("LEGENDA:", p.get("legenda", "normal"), "(ver a seção Legenda na RECEITA.md)")
     print("roteiro antigo (só referência de fatos):\n" + ped["roteiro"][:700])
     print("link:", ped["link_produto"][:200], "\nfotos:", d / "fotos.jpg")
 
@@ -279,7 +280,7 @@ def entrega(slug, gancho):
     if not leg.exists():
         raise SystemExit("falta video3d/<slug>/legenda.txt")
     t = leg.read_text(encoding="utf-8")
-    if re.search(r"R\$|\breais\b|\bbarat", t, re.I) or "#publi" not in t or not ("@achadinhos.shein.do.dia" in t and "link de afiliado" in t):
+    if re.search(r"R\$|\breais\b|\bbarat", t, re.I) or "#publi" not in t or not ("@achadinhos.shein.do.dia" in t and "link de afiliado" in t.lower()):
         raise SystemExit("legenda precisa da linha 'Link do produto no perfil, é só tocar: @achadinhos.shein.do.dia (link de afiliado)', #publi e nenhum preço")
     dur = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", d / f"{slug}.mp4"))
     if not 8 <= dur <= 40:

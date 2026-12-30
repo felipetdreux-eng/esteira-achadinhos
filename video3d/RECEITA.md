@@ -67,6 +67,7 @@ Se não disser nada, é o formato normal, abaixo e acima.
 - NUNCA corte a voz no meio de frase. Se passar do tempo, refaça o texto.
 
 ## Legenda (`legenda.txt`)
+Teste de 30/12: se `proximo` disser `LEGENDA: curta`, escreva só isto, em até 100 letras no total: uma pergunta curta sobre o problema (até 45 letras) e, na linha de baixo, "Link de afiliado em @achadinhos.shein.do.dia #publi". Nada mais. Se disser `normal`:
 Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustrativa do produto.", logo na SEGUNDA linha "Link do produto no perfil, é só tocar: @achadinhos.shein.do.dia (link de afiliado)" (o @ é clicável e leva ao perfil), uma pergunta fácil de responder sobre o problema, "Segue a página: todo dia tem achado novo.", e 5 hashtags com #achadinhos #shein ... #publi. Sem preço.
 
 ## Lista de qualidade (tudo "sim" antes de entregar)
