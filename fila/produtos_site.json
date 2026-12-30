@@ -1,5 +1,16 @@
 [
  {
+  "id": "6c03eab3-52a3-54bb-a30a-480283e3de4b",
+  "titulo": "Dispensador de sacolas plásticas de parede",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/09/7b/17679705938a963c154f3c3e5067405128146bf380.webp",
+  "link": "https://onelink.shein.com/64/6bpfie434gnc?ismg_ol=G7rTz17UmwR_01_KOC-C",
+  "data": "2026-12-30",
+  "em": "2026-12-30T20:03:59.124785-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "42a6d45b-704f-5cb7-8ee7-10c443ef3144",
   "titulo": "Luva de forno de silicone acolchoada",
   "categoria": "Casa",
@@ -129,7 +140,7 @@
   "data": "2026-12-29",
   "em": "2026-12-29T00:04:03.782548-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "8e3cdc44-52be-5187-b6b8-490977fa3e91",
@@ -448,17 +459,6 @@
   "data": "2026-12-26",
   "em": "2026-12-26T22:03:46.846938-03:00",
   "ativa": false,
-  "semana": false
- },
- {
-  "id": "436539a7-214d-81b8-9926-c124c4adb938",
-  "titulo": "Dispensador de sacolas plásticas de parede",
-  "categoria": "Casa",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/09/7b/17679705938a963c154f3c3e5067405128146bf380.webp",
-  "link": "https://onelink.shein.com/64/6bpfie434gnc?ismg_ol=G7rTz17UmwR_01_KOC-C",
-  "data": "2026-12-26",
-  "em": "2026-12-26T21:03:59.659515-03:00",
-  "ativa": true,
   "semana": false
  },
  {
