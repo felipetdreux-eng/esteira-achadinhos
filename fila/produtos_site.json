@@ -1,5 +1,16 @@
 [
  {
+  "id": "0f0da05f-eb63-5895-9801-f334c930f2c1",
+  "titulo": "Tampas elásticas ajustáveis pra potes e tigelas",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/06/eb/1786024973c79eb3fc3a6411fc4a82954bda0b54b4.jpg",
+  "link": "https://onelink.shein.com/64/6bpfjbnm23j1?ismg_ol=CF5QybrCXpF_01_KOC-C",
+  "data": "2026-12-30",
+  "em": "2026-12-30T15:04:11.705321-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "e20ee6de-2d31-5d8d-99ba-311fef49cfb0",
   "titulo": "Prateleira elevada de bancada pra panelas e tigelas",
   "categoria": "Casa",
@@ -129,7 +140,7 @@
   "data": "2026-12-28",
   "em": "2026-12-28T19:04:27.134345-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "437539a7-214d-8116-9d15-f4270be51bed",
@@ -414,17 +425,6 @@
   "link": "https://onelink.shein.com/64/6bpfof5hklqz?ismg_ol=3vDPWS4K8iT_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T00:03:53.360886-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "437539a7-214d-816a-9018-e7e1d49116c8",
-  "titulo": "Tampas elásticas ajustáveis pra potes e tigelas",
-  "categoria": "Casa",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/06/eb/1786024973c79eb3fc3a6411fc4a82954bda0b54b4.jpg",
-  "link": "https://onelink.shein.com/64/6bpfjbnm23j1?ismg_ol=CF5QybrCXpF_01_KOC-C",
-  "data": "2026-12-26",
-  "em": "2026-12-26T23:03:55.082842-03:00",
   "ativa": true,
   "semana": false
  },
