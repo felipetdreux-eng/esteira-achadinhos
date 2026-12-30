@@ -28,11 +28,11 @@ def quadro(im, f):
         cola(q, G2, W / 2, 312, 1 + .05 * max(0, 1 - t / .2), a)
     if t >= TF + .35:
         a = t - TF - .35
-        cola(q, C1, W / 2, 215, pula(a) * (1 + .025 * np.sin(a * 6)))
+        cola(q, C1, W / 2, 150, pula(a) * (1 + .025 * np.sin(a * 6)))
         cola(q, AV, W / 2, 1715, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1600, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1650 if t < TB else 1600, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
