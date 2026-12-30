@@ -56,7 +56,7 @@ O Instagram mede, nesta ordem de peso pra quem não segue: tempo assistido, envi
 - NUNCA corte a voz no meio de frase. Se passar do tempo, refaça o texto.
 
 ## Legenda (`legenda.txt`)
-Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustrativa do produto.", "Link de afiliado na bio.", uma pergunta fácil de responder sobre o problema, "Segue a página: todo dia tem achado novo.", e 5 hashtags com #achadinhos #shein ... #publi. Sem preço.
+Problema em uma linha, o que o produto faz em uma ou duas, "Animação 3D ilustrativa do produto.", logo na SEGUNDA linha "Link do produto no perfil, é só tocar: @achadinhos.shein.do.dia (link de afiliado)" (o @ é clicável e leva ao perfil), uma pergunta fácil de responder sobre o problema, "Segue a página: todo dia tem achado novo.", e 5 hashtags com #achadinhos #shein ... #publi. Sem preço.
 
 ## Lista de qualidade (tudo "sim" antes de entregar)
 1. Dá pra reconhecer o produto da foto em qualquer quadro?

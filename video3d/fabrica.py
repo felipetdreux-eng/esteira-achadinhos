@@ -278,8 +278,8 @@ def entrega(slug, gancho):
     if not leg.exists():
         raise SystemExit("falta video3d/<slug>/legenda.txt")
     t = leg.read_text(encoding="utf-8")
-    if re.search(r"R\$|\breais\b|\bbarat", t, re.I) or "#publi" not in t or "Link de afiliado na bio" not in t:
-        raise SystemExit("legenda precisa de 'Link de afiliado na bio', #publi e nenhum preço")
+    if re.search(r"R\$|\breais\b|\bbarat", t, re.I) or "#publi" not in t or not ("@achadinhos.shein.do.dia" in t and "link de afiliado" in t):
+        raise SystemExit("legenda precisa da linha 'Link do produto no perfil, é só tocar: @achadinhos.shein.do.dia (link de afiliado)', #publi e nenhum preço")
     dur = float(sh("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", d / f"{slug}.mp4"))
     if not 8 <= dur <= 40:
         raise SystemExit(f"duração {dur}")
