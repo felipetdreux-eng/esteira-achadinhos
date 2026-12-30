@@ -330,7 +330,7 @@ class Filme:
 
     def carro_x(s, t):
         if t < 0:
-            return s.X0 + 1.5 * (t / 1.35) ** 2
+            return s.X0 + .9 * (t / 1.35) ** 2
         u = t / TB
         if t < TB:
             return s.X0 - .62 * u ** 4
@@ -482,7 +482,7 @@ class Filme:
                 s.solta(i, p, q)
         else:
             s.cad.location, s.cad.scale = CAD + V((0, 0, 9)), (1, 1, 1)
-        if tn > -1.98:
+        if tn > -9:
             x = s.carro_x(tn)
             s.c2.poe((x, 0, 0), 0, math.radians(90), x / RODA)
         k = suave((t - .3) / (fim - .3))
