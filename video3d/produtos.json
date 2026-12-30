@@ -146,11 +146,12 @@
   "slug": "tabua-metal",
   "id": "7634f0d5-a738-4419-9c38-8cebbac6d4a0",
   "titulo": "Tábua de corte de metal",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 5,38",
   "ideia": "legumes cortados caindo em ritmo",
   "quem": "Fábrica 30/12 03h50",
-  "em": "2026-12-30T03:51-03:00"
+  "em": "2026-12-30T03:51-03:00",
+  "postar_em": "2026-12-31T09:00:00-03:00"
  },
  {
   "slug": "carrinho-giratorio",
