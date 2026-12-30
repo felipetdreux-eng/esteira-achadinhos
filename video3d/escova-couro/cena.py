@@ -660,7 +660,7 @@ class Filme:
         s.esp.poe(C, s.fr * c)
         k = suave(t / 2.1)
         tr = .04 * math.exp(-max(0, d) * 10) * math.sin(d * 85) if d > 0 else 0
-        s.mira(-24 + 34 * k, 19 - 3 * k, 9.2 - 1.6 * k, (.0, 0, ZB + .42 + tr), 62, 2 - 4 * k, 1.0, 2.6)
+        s.mira(-24 + 34 * k, 19 - 3 * k, 9.6 - .9 * k, (cx * .60, 0, ZB + .42 + tr), 62, 2 - 4 * k, 1.0, 2.6)
 
     def tomadaC(s, t):
         """Parece que espeta: um balão cai nas pontas, elas dobram e ele quica."""

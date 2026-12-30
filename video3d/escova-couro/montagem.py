@@ -14,7 +14,7 @@ LEG = [("Shampoo", 0, .65, 0), ("só por cima", .65, 1.42, 1), ("do cabelo?", 1.
        ("Parece que", 6.73, 7.32, 0), ("espeta,", 7.32, 7.80, 1), ("mas é macia!", 7.82, 8.85, 1), ("Manda pra quem", 9.04, 9.63, 0), ("ama um cafuné!", 9.63, 10.75, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Shampoo só", 92, BR, caixa=PR), texto("por cima do cabelo?", 80, PR, caixa=AM)
-G3, F1 = texto("OLHA A ESPUMA!", 96, AM, 14), texto("cerdas macias", 80, PR, caixa=AM)
+G3 = texto("OLHA A ESPUMA!", 96, AM, 14)
 C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
 TI, TB, TE, TC, TD = .86, 2.6, 4.7, 6.8, 9.1
 BAL = [TC + .52]                                   # batidas do balão (mesma conta da cena)
@@ -34,15 +34,13 @@ def quadro(im, f):
         cola(q, G2, W / 2, 385, 1 + .05 * max(0, 1 - t / .2), a)
     if 1.35 <= t < TB:
         cola(q, G3, W / 2, 380, pula(t - 1.35))
-    if BAL[0] + .5 <= t < TD:
-        cola(q, F1, W / 2, 262, pula(t - BAL[0] - .5))
     if t >= TD + .15:
         a = t - TD - .15
         cola(q, C1, W / 2, 262, pula(a) * (1 + .025 * np.sin(a * 6)))
         cola(q, AV, W / 2, 1640, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1490, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1690 if TC <= t < TD else 1490, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
