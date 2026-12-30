@@ -168,11 +168,12 @@
   "slug": "descascador",
   "id": "559d9c80-cd80-4120-b68f-915f8ee62ea9",
   "titulo": "Descascador 2 em 1 de aço inox que corta em tirinhas",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 2,15",
   "ideia": "cenoura vira fitas e tirinhas voando",
   "quem": "Fábrica 30/12 09h51",
-  "em": "2026-12-30T09:51-03:00"
+  "em": "2026-12-30T09:51-03:00",
+  "postar_em": "2026-12-31T15:00:00-03:00"
  },
  {
   "slug": "escova-couro",
