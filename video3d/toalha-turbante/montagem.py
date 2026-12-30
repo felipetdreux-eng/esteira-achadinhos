@@ -11,11 +11,11 @@ W, SR, D, texto, cola, pula, rng = m.W, m.SR, m.D, m.texto, m.cola, m.pula, m.rn
 AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
 LEG = [("Cabelo", 0, .62, 0), ("pingando", .62, 1.24, 1), ("nas costas?", 1.24, 2.05, 0), ("Veste", 2.10, 2.56, 1), ("essa toalha,", 2.56, 3.40, 0),
        ("torce", 3.46, 3.86, 1), ("e prende", 3.86, 4.30, 0), ("no botão!", 4.30, 4.86, 1), ("É microfibra,", 4.88, 5.92, 1), ("que puxa", 5.92, 6.58, 0),
-       ("a água,", 6.58, 6.90, 1), ("e você fica", 6.92, 7.54, 0), ("de mãos livres.", 7.54, 8.60, 1), ("Manda pra quem", 8.74, 9.36, 0), ("molha a casa toda!", 9.36, 10.88, 1)]
+       ("a água,", 6.58, 6.90, 1), ("e você fica", 6.92, 7.54, 0), ("de mãos livres.", 7.54, 8.60, 1), ("Manda pra quem", 8.74, 9.36, 0), ("molha", 9.36, 9.62, 0), ("a casa toda!", 9.62, 10.88, 1)]
 sp = {(t, k): texto(t, 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Cabelo pingando", 88, BR, caixa=PR), texto("nas costas?", 88, PR, caixa=AM)
 G4 = texto("5 cores", 84, PR, caixa=AM)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
+C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 TB, TC, TD, TE = 2.4, 5.2, 7.2, 9.0
 
 
@@ -24,17 +24,17 @@ def quadro(im, f):
     q = im.convert("RGBA")
     if t < .60:
         a = min(1, (.60 - t) / .08)
-        cola(q, G1, W / 2, 245, 1, a)
-        cola(q, G2, W / 2, 385, 1 + .05 * max(0, 1 - t / .2), a)
+        cola(q, G1, W / 2, 222, 1, a)
+        cola(q, G2, W / 2, 360, 1 + .05 * max(0, 1 - t / .2), a)
     if t >= TE + .10:
         a = t - TE - .10
         some = 1 if t < TE + 1.30 else max(0, 1 - (t - TE - 1.30) / .08)
         volta = t - TE - 1.86
-        cola(q, C1, W / 2, 262, pula(a if volta < 0 else volta) * (1 + .025 * np.sin(a * 6)), some if volta < 0 else 1)
-        cola(q, AV, W / 2, 1640, 1, min(1, a / .3))
+        cola(q, C1, W / 2, 235, pula(a if volta < 0 else volta) * (1 + .025 * np.sin(a * 6)), some if volta < 0 else 1)
+        cola(q, AV, W / 2, 1690, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1580 if TC <= t < TD else 1490, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1585, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 

@@ -488,7 +488,7 @@ class Filme:
         s.liga(s.corpo)
         ti, d = 1.10, t - 1.10
         s.toque = ti
-        if t < 1.12:
+        if t < 1.09:
             s.liga([s.fios])
             s.cabelo(clamp((t - .46) / .52), t)
         i = s.pinga(t, .50)
