@@ -66,7 +66,7 @@ def materiais():
     M = {n: sacola_mat(n, c, "estampa.png" if n == "estampa" else None) for n, c in CORES.items()}
     M["fio"] = mat("fio", (.010, .010, .012), .45, Coat_Weight=.2)
     M["tule"] = mat("tule", (.012, .012, .015), .6, Alpha=.16)
-    m = M["fita"] = mat("fita", (.016, .016, .019), .62, Sheen_Weight=.35)
+    m = M["fita"] = mat("fita", (.007, .007, .008), .6, Coat_Weight=.12, Coat_Roughness=.4)
     nt = m.node_tree                              # trama do tecido
     co, bk, bu = nt.nodes.new("ShaderNodeTexCoord"), nt.nodes.new("ShaderNodeTexVoronoi"), nt.nodes.new("ShaderNodeBump")
     bk.inputs["Scale"].default_value = 38
@@ -75,7 +75,7 @@ def materiais():
     bu.inputs["Strength"].default_value, bu.inputs["Distance"].default_value = .5, .012
     nt.links.new(bu.outputs[0], nt.nodes["Principled BSDF"].inputs["Normal"])
     M["metal"] = mat("metal", (.62, .63, .65), .18, Metallic=.7, Coat_Weight=.4)
-    M["placa"] = mat("placa", (.92, .95, .97), .05, Alpha=.42, Coat_Weight=1.0, Coat_Roughness=.02)
+    M["placa"] = mat("placa", (.92, .95, .97), .05, Alpha=.22, Coat_Weight=1.0, Coat_Roughness=.02)
     return M
 
 
@@ -223,7 +223,7 @@ def gancho(M):
     """Gancho adesivo genérico. Origem onde a alça apoia."""
     r = vazio("gancho")
     y = PAREDE - .52
-    H.loft("placa", [(.40, .40, .10, 0), (.44, .44, .11, .012), (.44, .44, .11, .030), (.40, .40, .10, .042)], M["placa"], r, liso=40).rotation_euler = Euler((math.pi / 2, 0, 0))
+    H.loft("placa", [(.32, .32, .08, 0), (.35, .35, .09, .010), (.35, .35, .09, .024), (.32, .32, .08, .034)], M["placa"], r, liso=40).rotation_euler = Euler((math.pi / 2, 0, 0))
     r.children[0].location = (0, y - .004, .20)
     K.tubo("haste", [(0, y - .03, .24), (0, y - .06, .24), (0, y - .075, .20), (0, y - .075, .02), (0, y - .10, -.030), (0, y - .15, -.045), (0, y - .20, -.030), (0, y - .225, .02), (0, y - .225, .07)], .017, M["metal"], r)
     H.loft("botao", [c_(.075, 0), c_(.075, .02), c_(.05, .035), c_(.012, .04)], M["metal"], r, liso=40).rotation_euler = Euler((math.pi / 2, 0, 0))
@@ -277,7 +277,7 @@ class Sacola:
 def estudio():
     B.estudio()
     nt = bpy.data.materials["fundo"].node_tree.nodes["Principled BSDF"].inputs
-    nt["Base Color"].default_value = (.400, .068, .058, 1)
+    nt["Base Color"].default_value = (.270, .040, .052, 1)
     nt["Roughness"].default_value = .55
     w = bpy.context.scene.world.node_tree.nodes["Background"].inputs
     w[0].default_value, w[1].default_value = (1, .92, .90, 1), .50
@@ -333,6 +333,8 @@ class Filme:
     def pendura(s, z=0.0, ang=0.0, frente=0.0, giro=0.0, bojos=(), rf=RF, zf=ZF, solto=None, gz=None):
         """Tubo pendurado: balança em volta do gancho (ang de lado). Devolve função local -> mundo."""
         topo = V3((0, .52, z + AT + ALCA))
+        for o, p in s.luz.values():                # as luzes sobem junto
+            o.location = p + V3((0, 0, z - ZA + .9))
         for o in s.t.pecas():
             o.hide_render = False
         for o in s.g.children_recursive:

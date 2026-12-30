@@ -246,11 +246,11 @@ def puxa(bola, sem, ID, nq=46):
         fora = np.clip((ZF - .15 - z) / .5, 0, 1)
         press = fora * 2600 * min(1, max(0, (t - .16) / .3))
         ab = .55 + .45 * min(1, max(0, t - .4) / .35)
-        ms = 420 * min(1, max(0, (t - .34) / .16))
+        ms = 1500 * min(1, max(0, (t - .30) / .20))
         def forma(p):
             alvo = ID + [0, 0, Z(t)]
             return (alvo - p) * (np.clip((ZF - .10 - p[:, 2]) / .4, 0, 1) * ms)[:, None]
-        S.passo(limite=lim, forca=forma, grav=3.0, press=press, freio=.978 if t < .7 else .965, esp=.026,
+        S.passo(limite=lim, forca=forma, grav=3.0, press=press, freio=.978 if t < .7 else .965, esp=.026 if t < .36 else .010,
                 garra=(ponta, lambda f: np.array([0, 0, Z(t + f / 30)]) + (P0[ponta] - P0[ponta].mean(0)) * [ab, 1, 1]))
         out.append(S.p.copy())
         if not np.isfinite(S.p).all():
