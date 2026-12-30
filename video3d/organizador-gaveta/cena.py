@@ -762,7 +762,8 @@ class Filme:
             for i, m in enumerate(s.meias):
                 g = s.lugar[i]
                 m.rolo()
-                if not dentro:
+                if not dentro:                                        # escondida, já no lugar de onde sai (senão o borrão risca a gaveta)
+                    m.v.location, m.v.rotation_quaternion, m.v.scale = s.fina(0, i).reshape(-1, 3).mean(0), Quaternion(), (1, 1, 1)
                     continue
                 c = casa(g["c"], g["k"]) + Vector((0, y + YC[g["b"]], ZG))
                 d = t - (.10 + .05 * (g["n"] - 24)) if g["n"] >= 24 else 9
