@@ -1,5 +1,16 @@
 [
  {
+  "id": "e0d04aa6-5009-5b3c-bd47-647c165f2ce2",
+  "titulo": "Organizador de pia anti-ferrugem com barra de toalha e bandeja",
+  "categoria": "Casa",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/01/18/55/17687519010cddcb70ab0a90da6a12b9e0e0f83292.jpg",
+  "link": "https://onelink.shein.com/64/6bpm3nkvrebd?ismg_ol=IDe2Ijxn40n_01_KOC-C",
+  "data": "2026-12-30",
+  "em": "2026-12-30T09:04:07.406685-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "5944c12c-56ef-5943-8549-0eec15eb1351",
   "titulo": "Caixa organizadora de cabos com divisórias",
   "categoria": "Casa",
@@ -173,7 +184,7 @@
   "data": "2026-12-28",
   "em": "2026-12-28T07:04:41.061484-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "988c8985-c434-4629-8a3d-f46616a925f6",
