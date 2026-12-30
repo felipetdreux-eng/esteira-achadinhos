@@ -124,9 +124,11 @@
   "slug": "dispensador-sacolas",
   "id": "436539a7-214d-81b8-9926-c124c4adb938",
   "titulo": "Dispensador de sacolas plásticas de parede",
-  "status": "livre",
+  "status": "fazendo",
   "porque": "comissão ativa até R$ 2,4",
-  "ideia": "monte de sacola entra por cima e sai uma por uma embaixo"
+  "ideia": "monte de sacola entra por cima e sai uma por uma embaixo",
+  "quem": "Fábrica 29/12 21h50",
+  "em": "2026-12-29T21:51-03:00"
  },
  {
   "slug": "organizador-gaveta",
