@@ -14,7 +14,7 @@ LEG = [("O elástico", 0, .74, 0), ("arrebentou", .74, 1.28, 1), ("de novo?", 1.
        ("de ponta a ponta.", 7.62, 8.84, 1), ("Manda pra quem", 8.98, 9.50, 0), ("estoura elástico!", 9.50, 10.70, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("O elástico", 84, BR, caixa=PR), texto("arrebentou de novo?", 72, PR, caixa=AM)
-G3, G4, G5 = texto("NHAC!", 140, AM, 14), texto("10 cm", 150, AM, 14), texto("PLOFT!", 120, BR, 14)
+G3, G4 = texto("NHAC!", 140, AM, 14), texto("10 cm", 150, AM, 14)
 C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
 TB, TC, TD, TE, TF = 2.6, 4.4, 6.4, 7.7, 9.2
 
@@ -24,8 +24,8 @@ def quadro(im, f):
     q = im.convert("RGBA")
     if t < 1.55:
         a = min(1, (1.55 - t) / .08)
-        cola(q, G1, W / 2, 128, 1, a)
-        cola(q, G2, W / 2, 262, 1 + .05 * max(0, 1 - t / .2), a)
+        cola(q, G1, W / 2, 172, 1, a)
+        cola(q, G2, W / 2, 303, 1 + .05 * max(0, 1 - t / .2), a)
     if TC + .62 <= t < TC + 1.35:
         cola(q, G3, W / 2, 420, pula(t - TC - .62))
     if TD + .62 <= t < TE:
@@ -36,7 +36,7 @@ def quadro(im, f):
         cola(q, AV, W / 2, 1800, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1650 if t < TC or t >= TF else 1490, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1650 if t < TC or t >= TE + .9 else 1490, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
