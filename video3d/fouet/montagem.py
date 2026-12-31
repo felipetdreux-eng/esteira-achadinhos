@@ -9,8 +9,7 @@ m = importlib.util.module_from_spec(_e)
 _e.loader.exec_module(m)
 W, SR, D, texto, cola, pula, rng = m.W, m.SR, m.D, m.texto, m.cola, m.pula, m.rng
 AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
-LEG = [("Sete da manhã.", 0, 1.36, 0), ("Alguém mexe o", 1.41, 2.28, 0), ("achocolatado", 2.28, 2.96, 1), ("com a colher.", 2.96, 3.60, 0), ("O grumo", 3.77, 4.20, 0), ("cresce.", 4.20, 4.92, 1),
-       ("Ganha gravidade", 4.95, 5.66, 1), ("própria.", 5.66, 6.40, 0), ("Aí entra", 6.63, 7.09, 0), ("o mini fouet.", 7.09, 7.98, 1), ("Um grumo ainda", 8.16, 8.72, 0), ("tenta voltar.", 8.72, 9.95, 1), ("Melhor não.", 10.32, 11.35, 1)]
+LEG = [('Sete da manhã.', 0.0, 1.3, 0), ('Alguém mexe o', 1.41, 2.43, 0), ('achocolatado', 2.43, 3.26, 1), ('com a colher.', 3.26, 4.04, 0), ('O grumo', 4.09, 4.48, 0), ('cresce.', 4.48, 5.18, 1), ('Ganha gravidade', 5.23, 6.12, 1), ('própria.', 6.12, 6.67, 0), ('Aí entra', 6.72, 7.39, 0), ('o mini fouet.', 7.39, 8.33, 1), ('Um grumo ainda', 8.38, 9.24, 0), ('tenta voltar.', 9.24, 10.22, 1), ('Melhor não.', 10.32, 10.95, 1)]
 sp = {(t, k): texto(t, 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Tragédia às 7h:", 88, BR, caixa=PR), texto("o grumo reagiu", 88, PR, caixa=AM)
 TAM = [(3.96, 4.32, texto("grumo: 3 cm", 84, BR, caixa=PR)), (4.32, 4.70, texto("grumo: 30 cm", 92, BR, caixa=PR)), (4.70, 5.0, texto("grumo: 2 METROS", 98, PR, caixa=AM)), (5.35, 6.30, texto("já tem até lua", 92, PR, caixa=AM))]

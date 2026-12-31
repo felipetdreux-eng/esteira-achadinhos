@@ -44,7 +44,7 @@ O Instagram mede, nesta ordem de peso pra quem não segue: tempo assistido, envi
 Os vídeos prendem, mas ninguém manda pra ninguém: têm cara de propaganda. Se `proximo` disser `FORMATO: absurdo`, o vídeo é uma piada curta em 3D, e a meta é a pessoa mandar pro amigo.
 - O problema do dia a dia é levado ao exagero impossível (avalanche, tsunami, buraco negro) e PIORA a cada corte. Uma ideia só, que se entende sem som.
 - O produto entra só depois da metade, resolve num estalo, e o final tem uma última graça (o problema tenta voltar, o objeto desiste).
-- Voz: narrador sério de documentário ou de plantão contando a tragédia, 16 a 28 palavras. Não descreva o produto. Última frase é a piada, não "manda pra quem".
+- Voz: narrador sério contando a tragédia (o Voz 3D já usa a voz calma de `vozes_estilo.json`), 14 a 20 palavras, frases de até 5. O Felipe achou a voz animada e acelerada MUITO irritante: nunca acelere com `atempo` acima de 1,08; se não couber, corte palavra ou alongue a cena. Não descreva o produto. Última frase é a piada, não "manda pra quem".
 - Exagere o PROBLEMA, nunca o que o produto faz: o que ele faz na cena tem que ser verdade. O exagero tem que ser claramente impossível.
 - Nada de humilhar pessoa, tema pesado, marca, rosto ou personagem conhecido.
 - Título do gancho no tom de notícia ou meme próprio ("Tragédia na cozinha"). "Link na bio" só escrito, no fim. Legenda curta e engraçada, com a linha do @, "Animação 3D ilustrativa do produto." e #publi.
