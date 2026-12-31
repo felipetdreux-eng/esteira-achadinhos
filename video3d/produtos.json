@@ -263,12 +263,13 @@
   "slug": "presilha-margarida",
   "id": "73b2034b-15b1-4577-b671-ec8b30753e5f",
   "titulo": "Mini presilhas coloridas de margarida",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 3,5",
   "ideia": "campo de margaridas que viram presilhas",
   "legenda": "normal",
   "quem": "Fábrica 31/12 09h50",
-  "em": "2026-12-31T09:50-03:00"
+  "em": "2026-12-31T09:50-03:00",
+  "postar_em": "2027-01-01T20:00:00-03:00"
  },
  {
   "slug": "necessaire",
