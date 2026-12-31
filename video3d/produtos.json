@@ -288,12 +288,13 @@
   "slug": "pente-oleo",
   "id": "437539a7-214d-8138-a3f7-e1a9c619f730",
   "titulo": "Pente aplicador de óleo para cabelo",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 4,40",
   "ideia": "corte transversal: óleo desce pelos dentes até a raiz",
   "legenda": "normal",
   "quem": "Fábrica 31/12 15h50",
-  "em": "2026-12-31T15:51-03:00"
+  "em": "2026-12-31T15:51-03:00",
+  "postar_em": "2027-01-02T09:00:00-03:00"
  },
  {
   "slug": "jogo-americano",
