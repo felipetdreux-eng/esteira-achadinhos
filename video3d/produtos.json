@@ -302,5 +302,115 @@
   "porque": "comissão ativa até R$ 2,87",
   "ideia": "enrola e desenrola com as joias no lugar",
   "legenda": "curta"
+ },
+ {
+  "slug": "tapete-patinho",
+  "id": "1c9765f8-d500-4dbc-866a-8677dfdaad91",
+  "titulo": "Tapete de banheiro de patinho antiderrapante",
+  "status": "livre",
+  "porque": "comissão ativa; antes só teve vídeo comum",
+  "ideia": "pé molhado escorregando no piso; o patinho cai no chão, o pé pousa e a água some no tecido",
+  "formato": "normal",
+  "legenda": "curta"
+ },
+ {
+  "slug": "gancho-cintos",
+  "id": "8b76374a-73ec-579d-b616-f50ff175955b",
+  "titulo": "Cabide com ganchos pra cintos e bolsas",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "cintos na gaveta viram um ninho de cobras que sibila e se mexe (cinto, sem cobra de verdade); o cabide desce como domador, cada cinto pula pro seu gancho e fica quieto; uma fivela ainda tenta morder",
+  "formato": "absurdo",
+  "legenda": "curta"
+ },
+ {
+  "slug": "prato-aneis",
+  "id": "5bed95bd-5b18-54b1-9ba7-24a08b062bd7",
+  "titulo": "Prato de cerâmica com inicial pra anéis e brincos",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "anel rola da pia rumo ao ralo; o prato desliza e pega na última hora; anéis e brincos caem dentro e a inicial dourada brilha",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "escova-ventilador",
+  "id": "7c687f7f-cd1f-5410-861e-15c04b1daf6e",
+  "titulo": "Escova de cerdas pra limpar grade de ventilador e frestas",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "alguém liga o ventilador e ele cospe uma tempestade de poeira que vira deserto na sala, com camelo de poeira; a escova passa na grade e o deserto cai num montinho; um tufinho ainda acena",
+  "formato": "absurdo",
+  "legenda": "normal"
+ },
+ {
+  "slug": "alicate-furador",
+  "id": "327f28dd-3ab6-52e4-a9e6-68c8ad33971c",
+  "titulo": "Alicate furador de 2 mm pra cinto e couro",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "cinto que falta um furo; o alicate morde, sai a rodelinha de couro, a fivela entra no furo novo",
+  "formato": "normal",
+  "legenda": "curta"
+ },
+ {
+  "slug": "joias-parede",
+  "id": "be91cb2f-15f8-51a9-98a6-0d7f165f7ac8",
+  "titulo": "Organizador de joias de parede em acrílico",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "um nó de colares cresce até virar um novelo gigante que rola pelo quarto engolindo tudo; os ganchos grudam na parede, o novelo se desfaz e cada colar cai no seu gancho; um último colar tenta dar nó sozinho",
+  "formato": "absurdo",
+  "legenda": "curta"
+ },
+ {
+  "slug": "aromatizador",
+  "id": "9a4453ce-ccb3-5440-a812-197c22ec0790",
+  "titulo": "Aromatizador redondo pra banheiro, armário e carro",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "tênis e armário soltando nuvenzinha verde; o disco gruda e folhas e flores tomam o lugar. Não prometer matar germe nem quanto tempo dura",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "sache-perfumado",
+  "id": "70734ab3-1fca-511f-b92e-923ed6b1ffbe",
+  "titulo": "Sachê perfumado de pendurar no guarda-roupa (6 un.)",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "o guarda-roupa abre e sai uma nuvem verde que faz a planta murchar, a mosca desmaiar e a câmera entortar; os sachês descem de paraquedas e viram um jardim lá dentro. Sem escrever marca na embalagem",
+  "formato": "absurdo",
+  "legenda": "normal"
+ },
+ {
+  "slug": "faixa-coroa",
+  "id": "1d2beefd-9643-537e-a67b-eff56df40106",
+  "titulo": "Faixa de cabelo trançada estilo coroa",
+  "status": "livre",
+  "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
+  "ideia": "franja caindo na frente do rosto; a faixa entra, puxa tudo pra trás e as cores trocam. Cabeça de manequim sem rosto",
+  "formato": "normal",
+  "legenda": "curta"
+ },
+ {
+  "slug": "garra-grande",
+  "id": "8a0252da-1bab-4ed2-b9a9-3e18b4ab52a8",
+  "titulo": "Garra de cabelo grande pra coque",
+  "status": "livre",
+  "porque": "comissão ativa; antes só teve vídeo comum",
+  "ideia": "coque que cai toda hora; a garra grande morde e segura",
+  "formato": "normal",
+  "legenda": "curta"
+ },
+ {
+  "slug": "escova-ovo",
+  "id": "ebd05407-c9fe-4205-8e3b-1cdcc6a76151",
+  "titulo": "Mini escova de cabelo em formato de ovo",
+  "status": "livre",
+  "porque": "comissão ativa; antes só teve vídeo comum",
+  "ideia": "nó no cabelo; a escova em formato de ovo passa e desfaz",
+  "formato": "normal",
+  "legenda": "normal"
  }
 ]
