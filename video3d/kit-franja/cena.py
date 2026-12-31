@@ -54,7 +54,7 @@ def mat_fumo():
     no.inputs["Scale"].default_value, no.inputs["Detail"].default_value = 3.0, 4
     ru = conta("MAXIMUM", conta("SUBTRACT", conta("MULTIPLY", no.outputs[0], 2.6), .55), 0.0)
     a = conta("MINIMUM", conta("MULTIPLY", conta("MULTIPLY", conta("POWER", q, 1.6), sp.outputs[2]), ru), .9)
-    em.inputs[0].default_value, em.inputs[1].default_value = (1, .87, .60, 1), .80
+    em.inputs[0].default_value, em.inputs[1].default_value = (.92, .90, .88, 1), .95
     nt.links.new(a, mx.inputs[0])
     nt.links.new(tr.outputs[0], mx.inputs[1])
     nt.links.new(em.outputs[0], mx.inputs[2])
