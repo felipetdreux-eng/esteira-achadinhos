@@ -12,28 +12,29 @@ AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
 LEG = [("A bolsa", 0, .59, 0), ("engoliu o batom.", .59, 1.80, 1), ("Depois,", 2.1, 2.54, 0), ("o sofá.", 2.54, 3.65, 1), ("Depois,", 3.95, 4.40, 0), ("a Lua.", 4.40, 5.60, 1),
        ("Entra a", 6.1, 6.80, 0), ("necessaire", 6.80, 7.43, 1), ("transparente.", 7.43, 8.50, 1), ("Acharam", 8.85, 9.35, 0), ("o batom.", 9.35, 10.05, 1), ("A Lua,", 10.40, 11.0, 0), ("não.", 11.36, 12.1, 1)]
 sp = {(t, k): texto(t, 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
-G1, G2 = texto("Urgente: a bolsa", 86, BR, caixa=PR), texto("virou buraco negro", 86, PR, caixa=AM)
+G1, G2 = texto("Urgente: a bolsa", 80, BR, caixa=PR), texto("virou buraco negro", 80, PR, caixa=AM)
 TB, TC, TD, TE, TF = 2.3, 4.1, 6.2, 8.9, 10.6
-TAM = [(2.36, 3.95, texto("sumiu: 1 sofá", 88, BR, caixa=PR)), (4.62, 6.1, texto("sumiu: A LUA", 104, PR, caixa=AM)), (9.62, 10.55, texto("batom: ENCONTRADO", 82, PR, caixa=AM)), (11.0, 11.72, texto("Lua: em análise", 82, BR, caixa=PR))]
+TAM = [(3.0, 3.98, texto("sumiu: 1 sofá", 88, BR, caixa=PR)), (4.62, 6.1, texto("sumiu: A LUA", 104, PR, caixa=AM)), (9.62, 10.55, texto("batom: ENCONTRADO", 82, PR, caixa=AM)), (11.0, 11.72, texto("Lua: em análise", 82, BR, caixa=PR))]
 C1, AV = texto("Link na bio", 72, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 
 
 def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
-    if t < 2.0:
-        cola(q, G1, W / 2, 195)
-        cola(q, G2, W / 2, 331, 1 + .05 * max(0, 1 - t / .2))
+    if t < 1.42:
+        cola(q, G1, W / 2, 160)
+        cola(q, G2, W / 2, 287, 1 + .05 * max(0, 1 - t / .2))
     for a, b, g in TAM:
         if a <= t < b:
             cola(q, g, W / 2, 235, pula(t - a))
     if t >= 11.80:
         cola(q, C1, W / 2, 240, pula(t - 11.80))
     if t >= TF:
-        cola(q, AV, W / 2, 1745, 1, min(1, (t - TF) / .3))
+        cola(q, AV, W / 2, 1735, 1, min(1, (t - TF) / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1650, .82 + .18 * pula(t - a - D))
+            lado = TB <= t < TD or t >= TF          # necessaire no canto direito: legenda à esquerda dela
+            cola(q, sp[(tx, k)], 290 if lado else W / 2, 1600 if lado else 1640, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
@@ -74,23 +75,23 @@ def efeitos(dur):
     zumbe(0, 2.15, .13)
     for i, t in enumerate((.34, .62, .95)):
         gole(t + .10, .55, 1.25 - .08 * i)
-    gole(1.74, 1.0, 1.0)
+    gole(1.74, .75, 1.0)
     # B: sofá
     zumbe(TB, TB + 1.55, .20, 48)
     sopro(TB, .5, .30)
     desliza(TB + .55, .14, 520, 130, .66, 9)
     for k in range(5):
-        poe(m.baque(170 - 12 * k, .05, .5), TB + .86 + .07 * k, .35)
-    gole(TB + 1.24, 1.25, .75)
-    poe(m.baque(62, .20, .3), TB + 1.26, 1.2)
+        poe(m.baque(170 - 12 * k, .05, .5), TB + .86 + .07 * k, .22)
+    gole(TB + 1.24, .55, .75)
+    poe(m.baque(62, .20, .3), TB + 1.26, .5)
     # C: Lua
     zumbe(TC, TC + 1.65, .28, 41)
     tim(TC + .10, .16, 1318, .5)
     tim(TC + .22, .12, 1760, .5)
     desliza(TC + .60, .16, 400, 80, .82, 7)
     sopro(TC + .7, .85, .35, 200, 1500)
-    gole(TC + 1.46, 1.4, .58)
-    poe(m.baque(48, .28, .3), TC + 1.48, 1.5)
+    gole(TC + 1.46, .75, .58)
+    poe(m.baque(48, .28, .3), TC + 1.48, .8)
     # D: pousa, soluço, encaixa
     sopro(TD, .34, .40, 500, 4000)
     poe(m.baque(110, .10, .4), TD + .34, 1.2)
@@ -115,8 +116,8 @@ def efeitos(dur):
     # F: a Lua espia e volta
     desliza(TF + .15, .16, 260, 520, .55, 6)
     tim(TF + .55, .14, 1760, .5)
-    gole(TF + 1.32, 1.3, .62)
-    poe(m.baque(55, .22, .3), TF + 1.34, 1.3)
+    gole(TF + 1.32, .45, .62)
+    poe(m.baque(55, .22, .3), TF + 1.34, .4)
     poe(m.baque(170, .05, .4), TF + 1.59, .5)
     zumbe(TF + 1.65, TF + 2.2, .10)
     return x[:int(dur * SR)]
