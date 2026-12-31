@@ -17,7 +17,7 @@ LEG = [(t, a * x_, b * x_, k) for t, a, b, k in LEG]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Ainda fritando", 88, BR, caixa=PR), texto("a franja?", 96, PR, caixa=AM)
 G3, G4, G5 = texto("SEM CALOR!", 104, AM, 14), texto("Zzz...", 120, BR, 12), texto("OLHA O CACHO!", 96, AM, 14)
-C1, C2, AV = texto("Link na bio", 76, PR, caixa=AM), texto("kit com 8 peças", 56, BR, caixa=PR), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
+C1, C2, AV = texto("Link na bio", 76, PR, caixa=AM), texto("kit com 8 peças", 56, BR, caixa=PR), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
 TB, TG, TC, TD, TE = 1.6, 3.1, 4.4, 7.8, 9.2
 
 
@@ -26,8 +26,8 @@ def quadro(im, f):
     q = im.convert("RGBA")
     if t < 1.30:
         a = min(1, (1.30 - t) / .08)
-        cola(q, G1, W / 2, 205, 1, a)
-        cola(q, G2, W / 2, 352, 1 + .05 * max(0, 1 - t / .2), a)
+        cola(q, G1, W / 2, 172, 1, a)
+        cola(q, G2, W / 2, 318, 1 + .05 * max(0, 1 - t / .2), a)
     if TG + .10 <= t < TC:
         cola(q, G3, W / 2, 350, pula(t - TG - .10))
     if TC + 2.72 <= t < TD:
@@ -39,7 +39,7 @@ def quadro(im, f):
         a = t - TE - .12
         cola(q, C1, W / 2, 205, pula(a) * (1 + .025 * np.sin(a * 6)))
         cola(q, C2, W / 2, 335, pula(a - .15) if a > .15 else 0)
-        cola(q, AV, W / 2, 1810, 1, min(1, a / .3))
+        cola(q, AV, W / 2, 1812, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
             cola(q, sp[(tx, k)], W / 2, 1700 if t < TB or t >= TE else 1490, .82 + .18 * pula(t - a - D))
