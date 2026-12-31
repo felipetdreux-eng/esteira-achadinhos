@@ -238,11 +238,13 @@
   "slug": "chapeu-palha",
   "id": "ec2989b7-37bf-4135-bd90-dbb679df32e4",
   "titulo": "Chapéu de palha vazado aba larga",
-  "status": "livre",
+  "status": "fazendo",
   "porque": "comissão ativa até R$ 11,99",
   "ideia": "sol gigante encosta cada vez mais na areia e derrete tudo (picolé, guarda-sol, castelo); o chapéu cai do céu, enorme, e faz sombra pra praia inteira; o sol desiste e vai embora",
   "formato": "absurdo",
-  "legenda": "normal"
+  "legenda": "normal",
+  "quem": "Fábrica 31/12 03h51",
+  "em": "2026-12-31T03:51-03:00"
  },
  {
   "slug": "tiara-cachos",
