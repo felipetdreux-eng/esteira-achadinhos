@@ -300,10 +300,12 @@
   "slug": "jogo-americano",
   "id": "8ca9e576-1222-47ef-aaca-9eea4c903a8a",
   "titulo": "Jogo americano redondo pra mesa posta",
-  "status": "livre",
+  "status": "fazendo",
   "porque": "comissão ativa até R$ 3,99",
   "ideia": "mesa posta montando sozinha",
-  "legenda": "curta"
+  "legenda": "curta",
+  "quem": "Fábrica 31/12 18h50",
+  "em": "2026-12-31T18:51-03:00"
  },
  {
   "slug": "porta-copos-flor",
