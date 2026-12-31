@@ -113,7 +113,7 @@ def efeitos(dur):
         sopro(t0 + .02, .45, .40)
         pano(t0 + .45, .5)
         pouso(t0, 1.30, .6)
-    return x[:int(dur * SR)]
+    return .62 * x[:int(dur * SR)]   # a louça não pode tapar a fala
 
 
 m.quadro, m.efeitos = quadro, efeitos
