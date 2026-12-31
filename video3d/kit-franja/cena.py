@@ -15,8 +15,8 @@ P, H, B, K = S.P, S.H, S.B, S.K
 clamp, suave, sai, mat, obj, vazio, nrm = B.clamp, B.suave, B.sai, B.mat, B.obj, K.vazio, S.nrm
 
 FPS = 30
-TOTAL = 330
-CORTES = [("A", 0.0), ("B", 2.0), ("C", 4.4), ("D", 7.4), ("E", 9.2)]
+TOTAL = 324
+CORTES = [("A", 0.0), ("B", 1.6), ("G", 3.1), ("C", 4.4), ("D", 7.8), ("E", 9.2)]
 CAB, EIX = np.array((0, 0, 3.55)), np.array((1.0, 1.10, 1.18))
 RR = .125                                  # raio da faixa de cetim
 NS, NL = 24, 72                            # pontos no couro e soltos
@@ -107,7 +107,7 @@ class Fumaca:
 
 def materiais():
     M = {"fumo": mat_fumo()}
-    M["cabelo"] = S.mat_cabelo("cabelo", .30, .24)
+    M["cabelo"] = S.mat_cabelo("cabelo", .19, .24)
     M["pele"] = mat("pele", (.70, .42, .30), .42, Subsurface_Weight=.3, Subsurface_Scale=.12)
     M["blusa"] = P.bump(mat("blusa", (.10, .27, .42), .75, Sheen_Weight=.5), 40, .25, .02)
     M["gola"] = mat("gola", (.74, .76, .78), .6, Sheen_Weight=.4)
@@ -137,11 +137,11 @@ def catmull(Pk, n):
 
 def centro(n=700):
     """Linha da faixa de cetim: arco por cima da cabeça e duas pernas na frente do ombro. Devolve pontos por comprimento."""
-    lado = [(1.24, -.36, 3.95), (1.31, -.42, 3.45), (1.28, -.62, 2.90), (1.20, -.98, 2.35), (1.10, -1.24, 1.80), (1.02, -1.32, 1.25), (1.0, -1.33, .80)]
+    lado = [(1.215, -.34, 3.90), (1.30, -.42, 3.42), (1.28, -.62, 2.90), (1.20, -.98, 2.35), (1.10, -1.24, 1.80), (1.02, -1.32, 1.25), (1.0, -1.33, .80)]
     arco = []
     for a in np.linspace(-68, 68, 9):
         a = math.radians(a)
-        arco.append((1.30 * math.sin(a), -.32, 3.55 + 1.49 * math.cos(a)))
+        arco.append((1.20 * math.sin(a), -.30, 3.55 + 1.355 * math.cos(a)))
     pts = [(-x, y, z) for x, y, z in lado[::-1]] + arco + lado
     c = catmull(np.array(pts)[:, None, :], 1500)[0]
     d = np.r_[0, np.cumsum(np.linalg.norm(np.diff(c, axis=0), axis=1))]
@@ -177,7 +177,7 @@ def eixos(p):
 
 class Longo:
     """Cabelo dos dois lados, repartido no meio."""
-    NC = 9                                  # cachos por lado
+    NC = 8                                  # cachos por lado
 
     def __init__(s, n, sem, m):
         g = np.random.default_rng(sem)
@@ -202,12 +202,12 @@ class Longo:
         s.couro = CAB + d * (EIX + off[..., None])
         # queda até a frente do peito
         p1, dp = s.couro[:, -1], s.couro[:, -1] - s.couro[:, -2]
-        x3 = .70 + .62 * f + g.normal(0, .035, N)
+        x3 = .68 + .68 * f + g.normal(0, .035, N)
         y3 = -1.02 - .16 * s.cam - .10 * np.sin(math.pi * f)
         z = np.zeros(N)
         k = [p1, p1 + nrm(dp) * .28 + np.stack([s.sg * .02, z - .02, z - .10], -1)]
-        k.append(np.stack([s.sg * (.98 + .26 * f), -.42 - .10 * s.cam + .42 * f, z + 2.62], -1))
-        k.append(np.stack([s.sg * (.84 + .50 * f), -.90 - .12 * s.cam + .12 * f, z + 2.02], -1))
+        k.append(np.stack([s.sg * (.80 + .46 * f), -.50 - .12 * s.cam + .50 * f, z + 2.72], -1))
+        k.append(np.stack([s.sg * (.72 + .62 * f), -.90 - .12 * s.cam + .12 * f, z + 2.02], -1))
         k.append(np.stack([s.sg * x3, y3, z + 1.40], -1))
         k.append(np.stack([s.sg * x3 * .98, y3 - .02, .72 + .30 * g.random(N) - .1 * np.cos(f * 9)], -1))
         s.solto = catmull(np.stack(k), NL)
@@ -221,10 +221,10 @@ class Longo:
         s.guia = np.stack([s.solto[s.c == q].mean(0) for q in range(2 * s.NC)])
         ordem = np.arange(2 * s.NC) % s.NC
         s.gfase = g.uniform(0, 6.3, 2 * s.NC)
-        s.ggiro = g.uniform(3.0, 3.9, 2 * s.NC)
+        s.ggiro = g.uniform(2.3, 2.9, 2 * s.NC)
         s.gcomp = g.uniform(.74, .86, 2 * s.NC)
         lado = np.where(np.arange(2 * s.NC) < s.NC, 1.0, -1.0)
-        s.gabre = np.stack([lado * (.05 + .30 * ordem / s.NC) , -.12 * (ordem % 2) - .06, 0 * lado], -1)
+        s.gabre = np.stack([lado * (.0 + .34 * ordem / s.NC), -.30 * (ordem % 2) + .02, 0 * lado], -1)
         s.liso = np.concatenate([s.couro, s.solto], 1)
         s.o = S.fios("agua_longo", s.liso, r, m)
         # hélice em volta da faixa
@@ -239,7 +239,7 @@ class Longo:
         j = s.j[None]
         a = math.tau * (s.v[:, None] * .93 + voltas * j) + .6
         r = RR + .035 + (.05 + .15 * np.sin(math.pi * s.v) ** .6 * s.v2 ** .4)[:, None] * (1 - .25 * j)
-        r = r + .05 * np.exp(-j * 9)
+        r = RR + .02 + (r - RR - .02) * (.45 + .55 * sm(j / .16))
         p = s.hc[None] + r[..., None] * (np.cos(a)[..., None] * s.hu[None] + np.sin(a)[..., None] * s.hv[None])
         t = nrm(np.gradient(p, axis=1))
         p[s.sg < 0, :, 0] *= -1
@@ -284,11 +284,11 @@ class Longo:
             G[q] = np.stack([np.interp(u, np.arange(NL), s.guia[q][:, k]) for k in range(3)], -1)
             G[q] += s.gabre[q] * sm(j * 2.2)[:, None]
             G[q, :, 0] += lado * j ** 1.7
-        ro = .175 * sm(j / .28) * (1 - .30 * j) * (1 - .45 * osc)
+        ro = .215 * sm(j / .24) * (1 - .32 * j) * (1 - .45 * osc)
         sg = np.where(np.arange(2 * s.NC) < s.NC, 1.0, -1.0)
         a = (s.gfase + gira)[:, None] + math.tau * s.ggiro[:, None] * (j ** .92)[None]
-        a = (a[s.c] + (s.v[:, None] - .5) * 1.5) * sg[s.c][:, None]
-        rr = ro[None] * (.72 + .42 * s.v2[:, None])
+        a = (a[s.c] + (s.v[:, None] - .5) * 1.9) * sg[s.c][:, None]
+        rr = ro[None] * (.74 + .34 * s.v2[:, None])
         p = G[s.c] + np.stack([np.cos(a) * rr, np.sin(a) * rr, .10 * (s.v[:, None] - .5) * sm(j * 4)[None]], -1)
         # antes de cachear, o fio segue o próprio caminho liso
         k = sm(j / .22)[None, :, None]
@@ -311,7 +311,7 @@ class Franja:
         el = np.radians(np.linspace(74, 41, s.NF))[None] + np.radians(g.uniform(0, 9, n))[:, None] * np.linspace(1, 0, s.NF)[None]
         x = s.x[:, None] * np.linspace(.62, .97, s.NF)[None]
         cx = np.sqrt(np.clip(1 - x ** 2, .1, 1))
-        off = .07 + .12 * np.linspace(.2, 1, s.NF)[None] * (.6 + .4 * s.v[:, None])
+        off = .03 + (.03 + .15 * np.linspace(0, 1, s.NF)[None] ** .8) * (.45 + .55 * s.v[:, None]) * (1 - .55 * (np.abs(s.x[:, None]) / .5) ** 4)
         s.co = CAB + np.stack([x, -np.cos(el) * cx, np.sin(el) * cx], -1) * (EIX + off[..., None])
         s.onda = g.uniform(0, 6.3, (n, 2))
         s.mec = g.uniform(0, 6.3, 20)[((s.x + .5) * 13).astype(int)]
@@ -491,11 +491,11 @@ def malha_xuxinha(M, sem):
     g = np.random.default_rng(sem)
     nu, nv = 200, 40
     u, v = np.meshgrid(np.linspace(0, math.tau, nu, endpoint=False), np.linspace(0, math.tau, nv, endpoint=False), indexing="ij")
-    b = .5 * np.sin(11 * u + .8 * np.sin(3 * u + g.uniform(0, 6))) + .35 * np.sin(17 * u + 2 * v + g.uniform(0, 6)) + .2 * np.sin(6 * u - 2 * v)
+    b = .62 * np.sin(8 * u + .7 * np.sin(3 * u + g.uniform(0, 6))) + .28 * np.sin(13 * u + v + g.uniform(0, 6))
     fo = np.clip(np.cos(v) * .5 + .5, 0, 1)            # babado cresce pra fora
-    r = .55 * (1 + .30 * b * fo + .10 * np.sin(23 * u + v))
+    r = .55 * (1 + .26 * b * fo + .03 * np.sin(23 * u + v))
     R = 1.0 + r * np.cos(v) * (1 + .22 * fo * np.sin(5 * u + 1))
-    z = r * np.sin(v) * .85 + .30 * fo * np.sin(9 * u + 1.2 * np.sin(4 * u)) * .8
+    z = r * np.sin(v) * .85 + .26 * fo * np.sin(7 * u + 1.2 * np.sin(4 * u)) * .8
     V = np.stack([R * np.cos(u), R * np.sin(u), z], -1).reshape(-1, 3)
     F = [(i * nv + j, ((i + 1) % nu) * nv + j, ((i + 1) % nu) * nv + (j + 1) % nv, i * nv + (j + 1) % nv) for i in range(nu) for j in range(nv)]
     o = obj("xux", V.tolist(), F, M["cetim"], 180)
@@ -533,7 +533,7 @@ class Chapinha:
 def estudio():
     B.estudio()
     nt = bpy.data.materials["fundo"].node_tree.nodes["Principled BSDF"].inputs
-    nt["Base Color"].default_value = (.060, .020, .010, 1)
+    nt["Base Color"].default_value = (.050, .017, .017, 1)
     nt["Roughness"].default_value = .45
 
 
@@ -591,10 +591,12 @@ class Filme:
 
     # ------------------------------------------------ apoio
     def pose(s, f):
+        bpy.context.scene.cycles.transparent_max_bounces = 256   # senão a fumaça fica preta
         t = f / FPS
         nome = [n for n, t0 in CORTES if t >= t0 - 1e-6][-1]
         for o in s.tudo:
             o.hide_render = True
+        bpy.data.objects['fundo'].rotation_euler = (0, 0, math.radians(38) if nome == 'G' else 0)
         s.luz(0)
         s.liga(s.longo.o, s.franja.o, *s.corpo)
         getattr(s, "tomada" + nome)(t - dict(CORTES)[nome])
@@ -609,7 +611,7 @@ class Filme:
         cor = lambda a, b, c: tuple(np.array(a) * (1 - noite) * (1 - manha) + np.array(b) * noite + np.array(c) * manha * (1 - noite))
         for n, e, c, no, cn, cm in (("chave", 560, (1, .96, .90), .16, (.35, .5, 1), (1, .82, .58)), ("lado", 330, (1, .95, .92), .45, (.30, .48, 1), (1, .90, .78)),
                                     ("contra", 620, (1, .90, .78), .55, (.35, .52, 1), (1, .80, .50)), ("topo", 260, (1, 1, 1), .20, (.4, .55, 1), (1, .92, .8)),
-                                    ("frente", 210, (1, .98, .96), .16, (.4, .55, 1), (1, .92, .82)), ("halo", 420, (1, .52, .30), .35, (.22, .32, 1), (1, .62, .25))):
+                                    ("frente", 210, (1, .98, .96), .16, (.4, .55, 1), (1, .92, .82)), ("halo", 330, (1, .66, .56), .35, (.22, .32, 1), (1, .62, .25))):
             l[n].energy, l[n].color = e * (1 - noite * (1 - no)) * (1 + .25 * manha), cor(c, cn, cm)
         s.bgw[0].default_value = (*cor((1, .90, .84), (.35, .5, 1), (1, .85, .68)), 1)
         s.bgw[1].default_value = .5 * (1 - .6 * noite)
@@ -630,25 +632,34 @@ class Filme:
         s.mesa.location = (0, -2.55, MESA - .15)
         s.liga(s.mesa)
         r = Rolo.R
-        lug = {1: (-1.02, 0, 0, 74), 2: (-1.02 + 2 * r + .03, .02, 0, 68), 3: (-1.02 + r + .015, .0, 1.76, 72), 4: (.98, .05, 0, 24)}
+        lug = {1: (-.86, 0, 0, 74), 2: (-.86 + 2 * r + .03, .02, 0, 68), 3: (-.86 + r + .015, .0, 1.76, 72), 4: (.80, .05, 0, 62)}
         for i in quais:
             x, y, k, a = lug[i]
             s.rolos[i].poe((x, -2.55 + y, MESA + r * (1.03 + k)), Quaternion((0, 0, 1), math.radians(a)))
 
-    TI, TR, TS = .60, .78, 1.62                # batida, começa a enrolar, termina
+    def pescoco(s):
+        """Faixa pendurada no pescoço e as duas xuxinhas na mesa: o kit inteiro aparece."""
+        s.faixa.poe(PESCOCO)
+        for i, ((v, o), (x, y, z, a)) in enumerate(zip(s.xux, ((.0, -2.98, .10, .0), (.03, -2.95, .27, .16)))):
+            v.location, v.scale = (x, y, MESA + z), (.155,) * 3
+            v.rotation_quaternion = Quaternion((0, 1, 0), a) @ Quaternion((0, 0, 1), i)
+            o.hide_render = False
+
+    TI, TR, TS = .50, .64, 1.36                # batida, começa a enrolar, termina
     ALTO, BAIXO = (1.31, 4.12), (1.50, 2.86)   # centro do rolinho (h, z)
 
     def camA(s, t):
-        k = suave(t / 2.0)
+        k = suave(t / 1.8)
         d = t - s.TI
         tr = .05 * math.exp(-max(0, d) * 9) * math.sin(d * 85) if d > 0 else 0
-        s.mira(-9 + 15 * k, 5 - 1 * k, 10.6 - 1.9 * k, (.04, -.3, 3.12 + .28 * k + tr), 62, 0, None, 2.6)
+        s.mira(-9 + 15 * k, 5 - 1 * k, 10.7 - .45 * k, (.04, -.3, 3.12 + .28 * k + tr), 62, 0, None, 2.6)
 
     def tomadaA(s, t):
         """A chapinha frita a franja; o rolinho dá uma pancada nela e enrola tudo."""
         s.penteadeira()
+        s.pescoco()
         d = t - s.TI
-        zc = 3.42 - .30 * suave((t + .2) / .8)
+        zc = 3.42 - .30 * suave((t + .2) / .7)
         base = Vector((.05, -(s.franja.AH + .185), zc))
         if d < 0:
             s.chap.poe(base + Vector((0, 0, .008 * math.sin(t * 60))), Quaternion((0, 1, 0), .05 * math.sin(t * 5)) @ Quaternion((0, 0, 1), -.10), 0)
@@ -660,8 +671,8 @@ class Filme:
         h1, z1 = s.BAIXO
         if d < 0:
             u = clamp((t + .12) / (s.TI + .12))
-            a, b = Vector((-1.12, -2.3, 3.05)), Vector((-.62, -(s.franja.AH + .60), zc))
-            p = a.lerp(b, u * u) + Vector((0, 0, .45 * math.sin(math.pi * u)))
+            a, b = Vector((-.86, -2.0, 4.30)), Vector((-.62, -(s.franja.AH + .60), zc))
+            p = a.lerp(b, u * u) + Vector((0, 0, .15 * math.sin(math.pi * u)))
             p += Vector((-.16, 0, 0)) * math.sin(math.pi * clamp((t - .05) / .3))
             r.poe(p, Quaternion((0, 0, 1), .35 - .2 * u) @ Quaternion((0, 1, 0), -.45 + .45 * u) @ Quaternion((1, 0, 0), 7 * u * u))
             k = 0
@@ -689,12 +700,12 @@ class Filme:
                 F = F0 * (1 - m) + s.franja.rolada(hc, zc_, R) * m
         s.cabelo(s.longo.liso, s.franja.fecha(F))
         s.camA(t)
-        s.fumo.poe(t + 1.0, s.cam, lambda n: (.0, -(s.franja.AH + .22), 3.50), (.5, .10), .62, 1.5, 1.0, .62, ate=1.0 + s.TI)
+        s.fumo.poe(t + 1.0, s.cam, lambda n: (.0, -(s.franja.AH + .22), 3.50), (.5, .10), 1.0, 1.7, 1.15, .85, ate=1.0 + s.TI)
 
     def tomadaB(s, t):
         """De perto: o rolinho gruda sozinho, sai de lado e a franja pula em curvinha."""
         r = s.rolos[0]
-        TS = .95
+        TS = .72
         d = t - TS
         h, z = s.ALTO
         giro = 16.5
@@ -710,8 +721,21 @@ class Filme:
             osc = 1.5 * math.exp(-e * 3.6) * math.cos(e * 15)
             F = s.franja.rolada(h, z, r.R) * (1 - m) + s.franja.curva(osc, .05 * math.sin(e * 5) * math.exp(-e)) * m
         s.cabelo(s.longo.liso, s.franja.fecha(F))
-        k = suave(t / 2.4)
-        s.mira(-34 + 26 * k, 7 - 3 * k, 5.9 + 1.0 * k, (.02, -.65, 3.98 - .16 * k), 62, 0, 5.1 + 1.0 * k, 2.8)
+        k = suave(t / 1.6)
+        s.mira(-36 + 24 * k, 7 - 3 * k, 6.7 + .5 * k, (.10, -.65, 3.98 - .16 * k), 62, 0, 5.8 + .5 * k, 2.8)
+
+    def tomadaG(s, t):
+        """De perfil: o rolinho dá um toque por baixo e a curva balança."""
+        r = s.rolos[0]
+        t1 = .30
+        u = t - t1
+        z = 2.86 - (2.6 * u * u * 6 if u < 0 else 3.4 * u + 2 * u * u)
+        if z > 1.2:
+            r.poe((0, -1.58, z), Quaternion((1, 0, 0), 9 * t))
+        osc = 1.0 * math.exp(-u * 3.0) * math.sin(u * 13 + .3) if u > 0 else 0
+        s.cabelo(s.longo.liso, s.franja.fecha(s.franja.curva(osc, .04 * math.sin(max(0, u) * 5))))
+        k = suave(t / 1.4)
+        s.mira(62 - 34 * k, 3 + 2 * k, 8.0 - .6 * k, (0, -1.05, 3.72 + .05 * k), 62, 0, 7.5 - .6 * k, 2.8)
 
     def xuxas(s, n, k):
         """Xuxinha na ponta de cada lado; k 0..1 = sobe pela perna até prender."""
@@ -736,30 +760,30 @@ class Filme:
         ab = max(0, .18 * math.exp(-max(0, d) * 6) * math.cos(max(0, d) * 22))
         C = C + np.stack([np.sign(C[:, 0]) * ab * np.clip((4 - C[:, 2]) / 3, 0, 1), 0 * C[:, 0], np.full(len(C), q)], -1)
         s.faixa.poe(C)
-        w = clamp((t - .38) / 1.25)
+        w = clamp((t - .72) / 1.25)
         w = .5 * w + .5 * suave(w)
         s.cabelo(s.longo.enrolado(w), s.franja.fecha(s.franja.curva()))
-        tx = 1.60
+        tx = 2.13
         if t > tx - .02:
             k = clamp((t - tx) / .22)
             e = max(0, t - tx - .22)
             s.xuxas(1 + .35 * math.exp(-e * 9) * math.cos(e * 30), k * k)
-        no = suave((t - 2.15) / .45)
+        no = .62 * suave((t - 2.62) / .40)
         s.luz(no)
-        k = suave(t / 2.1)
-        s.mira(24 - 30 * k, 8 - 3 * k, 9.9 - .5 * k - .5 * no, (0, -.3, 3.02 - .10 * k), 62, 0, None, 2.8)
+        k = suave(t / 2.9)
+        s.mira(26 - 34 * k, 8 - 3 * k, 10.9 - .4 * k - .4 * no, (0, -.3, 3.12 - .06 * k), 62, 0, None, 2.8)
 
     def tomadaD(s, t):
         """Amanheceu: a faixa escorrega pra fora e os cachos pulam."""
-        s.luz(1 - suave((t + .05) / .30), suave(t / .4))
-        t0 = .34
+        s.luz((1 - suave((t + .05) / .22)) * .62, suave(t / .4))
+        t0 = .14
         d = t - t0
         o = 8.6 * clamp(d / .52) ** 1.7 if d > 0 else 0
         if o < 8.5:
             s.faixa.poe(na_linha(np.linspace(0, COMP, s.faixa.N) + o))
         W = s.longo.enrolado(1)
-        if t < .20:
-            s.xuxas(1 + .5 * clamp(t / .2), 1 - clamp(t / .2) ** 2 * .9)
+        if t < .14:
+            s.xuxas(1 + .5 * clamp(t / .14), 1 - clamp(t / .14) ** 2 * .9)
         # a ponta da faixa passa primeiro pelo lado esquerdo, depois pelo direito
         L = W
         if d > 0:
@@ -776,14 +800,15 @@ class Filme:
             L = Q
         s.cabelo(L, s.franja.fecha(s.franja.curva(.25 * math.exp(-max(0, d) * 3) * math.sin(max(0, d) * 14) if d > 0 else 0)))
         k = suave(t / 1.8)
-        s.mira(-14 + 22 * k, 5, 9.2 - .5 * k, (0, -.3, 2.95 + .05 * k), 62, 0, None, 2.8)
+        s.mira(-14 + 22 * k, 5, 10.7 - .3 * k, (0, -.3, 3.08), 62, 0, None, 2.8)
 
     def tomadaE(s, t):
         """Kit na mesa, cachos balançando; a chapinha tenta voltar e o vídeo emenda no começo."""
         s.luz(0, 1 - suave(t / 1.6))
         s.penteadeira(())
+        s.pescoco()
         r, y0 = Rolo.R, -2.55
-        lug = {1: (-1.02, 0, 0, 74, .0), 2: (-1.02 + 2 * r + .03, .02, 0, 68, .10), 3: (-1.02 + r + .015, .0, 1.76, 72, .24), 4: (.98, .05, 0, 24, .16)}
+        lug = {1: (-.86, 0, 0, 74, .0), 2: (-.86 + 2 * r + .03, .02, 0, 68, .10), 3: (-.86 + r + .015, .0, 1.76, 72, .24), 4: (.80, .05, 0, 62, .16)}
         for i, (x, y, k, a, tn) in lug.items():
             u = t - tn - .22
             alt = 14 * u * u if u < 0 else .16 * abs(math.sin(u * 13)) * math.exp(-u * 7)
@@ -791,10 +816,29 @@ class Filme:
         b = math.exp(-t * .8)
         s.cabelo(s.longo.cacheado(.5 * math.exp(-t * 3) * math.cos(t * 13), .13 * math.sin(t * 5.2) * b), s.franja.fecha(s.franja.curva(.15 * math.sin(t * 6) * b)))
         fim = (TOTAL / FPS) - dict(CORTES)["E"]
+        u = clamp((t - fim + .75) / .75)
+        if u > 0:                                      # ela volta, soltando fumaça, bem no lugar do quadro 0
+            v = 1 - (1 - u) ** 2.2
+            zc = 3.42 - .30 * suave(.25)
+            alvo = Vector((.05, -(s.franja.AH + .185), zc))
+            s.chap.poe(alvo + Vector((1.18 + 1.6 * (1 - v), -.75, .22 + .03 * math.sin(t * 9))), Quaternion((0, 0, 1), -.10), 9 + 5 * math.sin(t * 16))
+            s.fumo.poe(t - fim + 1.0, s.cam, lambda n: (.95, -2.0, 3.72), (.28, .10), 1.0, 1.7, 1.0, .8, desde=.42)
+            w = suave((t - fim + .5) / .5)
+            s.rolos[0].poe((-.86 - 1.6 * (1 - w), -2.0, 4.30 + .2 * (1 - w)), Quaternion((0, 0, 1), .35) @ Quaternion((0, 1, 0), -.45))
         s.camA(0)
 
 
 MESA = 1.42
+
+
+def linha_pescoco(n):
+    d = [(.50, .62, 2.36), (.70, .12, 2.34), (.62, -.46, 2.20), (.48, -.84, 1.93), (.42, -1.02, 1.55), (.42, -1.06, 1.15), (.44, -1.06, .75)]
+    c = catmull(np.array([(-x, y, z) for x, y, z in d[::-1]] + [(0, .80, 2.36)] + d)[:, None, :], 1500)[0]
+    e = np.r_[0, np.cumsum(np.linalg.norm(np.diff(c, axis=0), axis=1))]
+    return np.stack([np.interp(np.linspace(0, e[-1], n), e, c[:, k]) for k in range(3)], 1)
+
+
+PESCOCO = linha_pescoco(Faixa.N)
 
 if __name__ == "__main__":
     B.TOTAL, B.CORTES, B.Filme = TOTAL, CORTES, Filme
