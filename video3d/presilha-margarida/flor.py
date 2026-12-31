@@ -16,7 +16,7 @@ def lado(x, z):
     return .54 - .40 * np.clip(b / .95, 0, 1.2) ** 2.2 + .30 * c ** 1.5 - .16 * np.abs(x) ** 2.2
 
 
-def petala(a, L=1.0, W=.37, nu=22, nv=13):
+def petala(a, L=1.0, W=.335, nu=22, nv=13):
     u, v = np.meshgrid(np.linspace(0, 1, nu), np.linspace(-1, 1, nv), indexing="ij")
     w = W * np.sin(math.pi * np.clip(u, 0, 1) ** .86 * .985 + .012) ** .72 * (1 - .10 * u)
     r = .05 + (L - .05) * u
@@ -44,7 +44,7 @@ def _malha(nome, l):
 def metade(GA, esp=.045):
     l = []
     for i in range(5):
-        P = petala(math.radians(90 + 72 * i), 1.02 if i == 0 else .98, .33 if i == 0 else .37)
+        P = petala(math.radians(90 + 72 * i), 1.02 if i == 0 else .98, .31 if i == 0 else .335)
         nu, nv = P.shape[:2]
         n = np.cross(np.gradient(P, axis=0), np.gradient(P, axis=1))
         n /= np.linalg.norm(n, axis=-1, keepdims=True) + 1e-9
@@ -117,37 +117,7 @@ class Flor:
             o.hide_render = True
 
 
-def plastico(nome, cor):
-    """Acrílico colorido: deixa ver através tingido, beirada forte, brilho por cima. Sem refração (leve)."""
-    m = bpy.data.materials.new(nome)
-    m.use_nodes = True
-    nt = m.node_tree
-    N, L = nt.nodes.new, nt.links.new
-    b = nt.nodes["Principled BSDF"]
+def acrilico(mat, nome, cor, brilho=.07):
+    """Acrílico colorido: refrata, beirada forte; a emissão fraca segura a cor em cima do cabelo escuro."""
     c = np.array(cor)
-    b.inputs["Base Color"].default_value = (*(c * .80), 1)
-    b.inputs["Roughness"].default_value = .06
-    b.inputs["Coat Weight"].default_value, b.inputs["Coat Roughness"].default_value = 1.0, .02
-    b.inputs["Specular IOR Level"].default_value = .9
-    b.inputs["Emission Color"].default_value = (*c, 1)
-    b.inputs["Emission Strength"].default_value = .10
-    tr, mx, lw, rp = N("ShaderNodeBsdfTransparent"), N("ShaderNodeMixShader"), N("ShaderNodeLayerWeight"), N("ShaderNodeMapRange")
-    tr.inputs[0].default_value = (*(1 - (1 - c) * .42), 1)
-    lw.inputs["Blend"].default_value = .45
-    rp.inputs["To Min"].default_value, rp.inputs["To Max"].default_value = .22, .88
-    L(lw.outputs["Facing"], rp.inputs["Value"])
-    L(rp.outputs[0], mx.inputs[0])
-    L(tr.outputs[0], mx.inputs[1])
-    L(b.outputs[0], mx.inputs[2])
-    lp, t2, m2 = N("ShaderNodeLightPath"), N("ShaderNodeBsdfTransparent"), N("ShaderNodeMixShader")
-    t2.inputs[0].default_value = (*(1 - (1 - c) * .5) * .92, 1)
-    L(lp.outputs["Is Shadow Ray"], m2.inputs[0])
-    L(mx.outputs[0], m2.inputs[1])
-    L(t2.outputs[0], m2.inputs[2])
-    L(m2.outputs[0], nt.nodes["Material Output"].inputs[0])
-    return m
-
-
-def vidro(mat, nome, cor):
-    c = np.array(cor)
-    return mat(nome, tuple(1 - (1 - c) * .62), .03, True, Transmission_Weight=1.0, IOR=1.42, Coat_Weight=.6, Coat_Roughness=.02)
+    return mat(nome, tuple(c ** .55), .03, True, Transmission_Weight=.95, IOR=1.38, Coat_Weight=.6, Coat_Roughness=.02, Emission_Color=(*c, 1), Emission_Strength=brilho)
