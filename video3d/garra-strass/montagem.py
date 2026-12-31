@@ -91,8 +91,8 @@ def efeitos(dur):
     # E: varredura e castanholas
     for i, f in enumerate((1319, 1568, 1760, 2093, 2349, 2637, 3136)):
         sino(TE + .06 + .12 * i, f, .085)
-    sopro(TE + .86, .25, .35, 700, 5000)
-    for t in (.92 + .20, .92 + .45):
+    sopro(TE + .84, .25, .35, 700, 5000)
+    for t in (.9 + .25, .9 + .50):
         poe(m.clique(1800), TE + t, .7)
         poe(m.clique(2400), TE + t + .05, .6)
         poe(m.baque(190, .05, .4), TE + t, .4)

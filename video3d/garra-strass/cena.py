@@ -25,7 +25,7 @@ CAB, EIX = S.CAB, S.EIXOS
 
 FPS = 30
 TOTAL = 333
-CORTES = [("A", 0.0), ("B", 2.6), ("C", 4.4), ("D", 6.4), ("E", 7.7), ("F", 9.2)]
+CORTES = [("A", 0.0), ("B", 2.6), ("C", 4.4), ("D", 6.4), ("E", 7.7), ("G", 8.6), ("F", 9.2)]
 EG = .70                                   # tamanho da garra perto da cabeça
 OG = Vector((0, -1.70, 3.66))              # dobradiça da garra presa
 QG = Matrix(((0, -1, 0), (0, 0, -1), (1, 0, 0))).to_quaternion()      # comprida na vertical, pegador pra fora
@@ -399,8 +399,8 @@ class Filme:
             q = c.mistura(c.rabo(.165, s.TE, .10 * math.sin(s.TE * 9)), L, u ** .8, .30, .45)
             e = max(0, d - .45)
             q[..., 0] += .14 * c.j ** 2 * math.sin(e * 9) * math.exp(-e * 2.5)
-            if t > s.TB - .34:
-                q = c.mistura(q, c.C, clamp((t - s.TB + .34) / .52), .45, .30)
+            if t > s.TB - .56:                       # junta antes de a garra fechar, senão o fio passa por cima dela
+                q = c.mistura(q, c.C, clamp((t - s.TB + .56) / .50), .04, .30)
             c.poe(q)
             # tira arrebentada chicoteia e voa pra perto da câmera
             if d < .55:
@@ -517,19 +517,18 @@ class Filme:
 
     def tomadaE(s, t):
         """Luz baixa: o brilho corre pelas pedras, de uma ponta até a outra; depois vem a marrom."""
-        TT = .92
-        if t < TT:
-            k = t / TT
-            x = -1.05 + 2.1 * k
-            s.g1.poe((0, 0, 3.0), Quaternion((0, 0, 1), .30 - .55 * k) @ Quaternion((1, 0, 0), .12), 1, 0)
-            s.mira(-8 + 14 * k, 10, 3.75, (-.42 + .84 * k, -.25, 2.68), 1.7, foco=3.35, f=4.0, rolo=-7 + 9 * k, todas=.42, contra=.9)
-            s.g1.brilha(t, s.cam, 1.25, .105, 1.0, lambda q: math.exp(-((q - x) / .26) ** 2))
-            return
-        d = t - TT
-        for g, sg, tn in ((s.g2, -1, 0), (s.g1, 1, .05)):
-            e = max(0, d - tn)
+        k = t / .9
+        x = -1.05 + 2.1 * k
+        s.g1.poe((0, 0, 3.0), Quaternion((0, 0, 1), .30 - .55 * k) @ Quaternion((1, 0, 0), .12), 1, 0)
+        s.mira(-8 + 14 * k, 10, 3.75, (-.42 + .84 * k, -.25, 2.68), 1.7, foco=3.35, f=4.0, rolo=-7 + 9 * k, todas=.42, contra=.9)
+        s.g1.brilha(t, s.cam, 1.25, .105, 1.0, lambda q: math.exp(-((q - x) / .26) ** 2))
+
+    def tomadaG(s, d):
+        """As duas cores entram batendo os dentes."""
+        for g, sg, tn in ((s.g2, -1, .05), (s.g1, 1, .08)):
+            e = d + tn
             u = 1 - math.exp(-e * 9) * math.cos(e * 13)
-            ab = 30 * abs(math.sin((d + tn) * 12.5)) * (d < .56)
+            ab = 30 * abs(math.sin(d * 12.5)) * (d < .56)
             z = 3.02 - sg * .80
             g.poe((sg * 2.6 * (u - 1) * (1 if sg < 0 else -1) * -1 + .10 * sg, .2 * sg, z), Quaternion((0, 0, 1), -.30 * sg + .25 * d * sg) @ Quaternion((0, 1, 0), .10 * sg), .92, ab)
         k = suave(d / .6)
