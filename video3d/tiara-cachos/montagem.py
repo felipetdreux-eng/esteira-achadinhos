@@ -37,7 +37,7 @@ def quadro(im, f):
     if 2.62 <= t < TB:
         cola(q, G4, W / 2, 330, pula(t - 2.62))
     if TE + .12 <= t < TF:
-        cola(q, G5, W / 2, 330, pula(t - TE - .12))
+        cola(q, G5, W / 2, 285, pula(t - TE - .12))
     if t >= TF + .12:
         a = t - TF - .12
         cola(q, C1, W / 2, 230, pula(a) * (1 + .025 * np.sin(a * 6)))

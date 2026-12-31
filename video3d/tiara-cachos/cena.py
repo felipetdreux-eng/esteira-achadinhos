@@ -396,6 +396,9 @@ class Filme:
             s.faixa.poe(PESCOCO + np.array((.018 * a * math.sin(t * 75), 0, .02 * a * math.sin(t * 61) - .07 * a)))
             return
         if t < te:
+            s.presilha_topo(1.7, 34)               # já no lugar, escondida: senão o borrão risca
+            for o in s.pre.p:
+                o.hide_render = True
             u = clamp((t - ti) / (te - ti))
             u = u ** 1.25
             ctrl = (PESCOCO + CABECA) / 2 + np.array((0, 1.3, 1.6)) * np.sin(np.linspace(0, math.pi, N))[:, None]
@@ -459,6 +462,9 @@ class Filme:
         w = .6 * w + .4 * suave(w)
         s.cab.poe(s.cab.enrolado(w))
         tx = 1.20
+        s.xuxas_ponta(0)
+        for _, o in s.xux:
+            o.hide_render = True
         if t > tx - .24:
             u, e = clamp((t - tx + .24) / .24), max(0, t - tx)
             s.xuxas_ponta(u * u, 1 + .45 * math.exp(-e * 8) * math.cos(e * 28))
