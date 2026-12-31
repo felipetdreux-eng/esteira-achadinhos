@@ -1,5 +1,16 @@
 [
  {
+  "id": "1cbfd4a6-e35e-51e6-af63-909f11e2a77d",
+  "titulo": "Escova massageadora de couro cabeludo",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/images3_pi/2022/07/28/1658986297476fdaa3429c04b6234fc53b70b8119c.webp",
+  "link": "https://onelink.shein.com/65/6cogapawvh1i?ismg_ol=KLiR3zcCHqM_01_KOC-C",
+  "data": "2026-12-31",
+  "em": "2026-12-31T18:04:10.814337-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "88d83151-3e08-56dc-aa8e-225569c12bd0",
   "titulo": "Descascador 2 em 1 de aço inox que corta em tirinhas",
   "categoria": "Casa",
@@ -129,7 +140,7 @@
   "data": "2026-12-29",
   "em": "2026-12-29T19:04:04.542882-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "2e4582a3-86ab-5512-8f04-b0da41e4c421",
@@ -524,17 +535,6 @@
   "link": "https://onelink.shein.com/65/6cogadgq758i?ismg_ol=EWaNrtwmynh_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T16:03:37.953338-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "26dfe4da-073c-4647-b656-f158c6bdadc5",
-  "titulo": "Escova massageadora de couro cabeludo",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/images3_pi/2022/07/28/1658986297476fdaa3429c04b6234fc53b70b8119c.webp",
-  "link": "https://onelink.shein.com/65/6cogapawvh1i?ismg_ol=KLiR3zcCHqM_01_KOC-C",
-  "data": "2026-12-26",
-  "em": "2026-12-26T15:03:52.314949-03:00",
   "ativa": true,
   "semana": false
  },
