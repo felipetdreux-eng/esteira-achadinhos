@@ -226,12 +226,13 @@
   "slug": "garra-strass",
   "id": "988c8985-c434-4629-8a3d-f46616a925f6",
   "titulo": "Garra de cabelo grande com strass 10 cm",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 4,59",
   "ideia": "pedras acendendo; garra abre e fecha",
   "legenda": "curta",
   "quem": "Fábrica 31/12 00h50",
-  "em": "2026-12-31T00:51-03:00"
+  "em": "2026-12-31T00:51-03:00",
+  "postar_em": "2027-01-01T12:00:00-03:00"
  },
  {
   "slug": "chapeu-palha",
