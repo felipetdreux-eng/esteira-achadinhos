@@ -13,8 +13,8 @@ W, SR, D, texto, cola, pula, rng = m.W, m.SR, m.D, m.texto, m.cola, m.pula, m.rn
 AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
 V = 1.06                                     # voz só um tiquinho mais rápida
 LEG = [("Trança", 0, .58, 0), ("desmanchando?", .58, 1.46, 1), ("Prende com", 1.54, 2.06, 0), ("flor!", 2.06, 2.60, 1), ("Mini presilha", 2.64, 3.38, 0), ("de margarida,", 3.38, 4.02, 1),
-       ("de várias cores.", 4.02, 5.20, 1), ("Abriu,", 5.36, 5.80, 0), ("mordeu,", 5.84, 6.32, 1), ("ficou.", 6.34, 6.92, 1), ("Na trança,", 6.98, 7.66, 0), ("no coque,", 7.68, 8.22, 0),
-       ("onde você quiser.", 8.24, 9.40, 1), ("Manda pra quem", 9.50, 10.18, 0), ("ama trança!", 10.18, 11.35, 1)]
+       ("de várias cores.", 4.02, 5.06, 1), ("Abriu,", 5.36, 5.80, 0), ("mordeu,", 5.84, 6.32, 1), ("ficou.", 6.34, 6.92, 1), ("Na trança,", 6.98, 7.66, 0), ("no coque,", 7.68, 8.22, 0),
+       ("onde você quiser.", 8.24, 9.30, 1), ("Manda pra quem", 9.50, 10.18, 0), ("ama trança!", 10.18, 11.35, 1)]
 LEG = [(t, a / V, b / V, k) for t, a, b, k in LEG]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Sua trança", 84, BR, caixa=PR), texto("já desmanchou?", 80, PR, caixa=AM)
@@ -39,7 +39,7 @@ def quadro(im, f):
         cola(q, AV, W / 2, 1850, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            y = 1740 if t < TB or t >= TE else 1650 if TB <= t < TC else 1640
+            y = 1740 if t < TB or t >= TE or TF <= t < TD else 1650 if TB <= t < TC else 1640
             cola(q, sp[(tx, k)], W / 2, y, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
