@@ -275,13 +275,14 @@
   "slug": "necessaire",
   "id": "437539a7-214d-81d7-864b-c856937e8472",
   "titulo": "Necessaire transparente de cosméticos com zíper",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 5,44",
   "ideia": "bolsa comum engole o batom como um buraco negro e cospe tudo menos ele; a necessaire transparente cai em cima e o batom aparece na hora",
   "formato": "absurdo",
   "legenda": "curta",
   "quem": "Fábrica 31/12 12h50",
-  "em": "2026-12-31T12:51-03:00"
+  "em": "2026-12-31T12:51-03:00",
+  "postar_em": "2027-01-02T00:00:00-03:00"
  },
  {
   "slug": "pente-oleo",
