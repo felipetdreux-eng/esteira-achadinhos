@@ -363,13 +363,14 @@
   "slug": "prato-aneis",
   "id": "5bed95bd-5b18-54b1-9ba7-24a08b062bd7",
   "titulo": "Prato de cerâmica com inicial pra anéis e brincos",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
   "ideia": "anel rola da pia rumo ao ralo; o prato desliza e pega na última hora; anéis e brincos caem dentro e a inicial dourada brilha",
   "formato": "normal",
   "legenda": "normal",
   "quem": "Fábrica 01/01 09h50",
-  "em": "2027-01-01T09:51-03:00"
+  "em": "2027-01-01T09:51-03:00",
+  "postar_em": "2027-01-03T09:00:00-03:00"
  },
  {
   "slug": "escova-ventilador",
