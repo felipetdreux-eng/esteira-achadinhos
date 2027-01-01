@@ -164,8 +164,8 @@ class Alicate:
         x0 = s.FURO[0]
         rd = lambda r0, r1, z0, z1, m, v: H.loft("punc", [(2 * r, 2 * r, r, z) for r, z in ((r0, z0), (r1, z0 + .012), (r1, z1 - .012), (r1 - .012, z1))], m, v, liso=40)
         rd(.10, .10, -.10, .018, M["preto"], s.m[1]).location.x = x0
-        rd(.046, .046, .0, .125, M["preto"], s.m[1]).location.x = x0
-        H.loft("matriz", [(2 * r, 2 * r, r, z) for r, z in ((.052, .0835), (.052, .30))], M["escuro"], s.m[0]).location.x = x0
+        rd(.055, .055, .0, .125, M["preto"], s.m[1]).location.x = x0
+        H.loft("matriz", [(2 * r, 2 * r, r, z) for r, z in ((.062, .0835), (.062, .30))], M["escuro"], s.m[0]).location.x = x0
         # mola entre os cabos, altura 1
         s.mola = K.tubo("mola", [(.44 + .068 * math.cos(a), .068 * math.sin(a), a / (math.tau * 6) - .5) for a in np.linspace(0, math.tau * 6, 150)], .015, M["preto"], s.r)
         s.p = [o for o in s.r.children_recursive if o.type == "MESH"]
@@ -483,7 +483,7 @@ class Boneco:
         s.corpo = Malha("corpo", .07, 3.26, 26, 40, M["boneco"])
         s.corpo.grava(s.corpo.forma())
         s.cueca = Malha("cueca", 1.56, 2.90, 34, 22, com_imagem("cueca", coracoes(), .62, Sheen_Weight=.3), .018)
-        s.cueca.grava(s.cueca.forma(.022, calca=False, onda=.006 * np.sin(s.cueca.j * .9 + s.cueca.h * 9)))
+        s.cueca.grava(s.cueca.forma(.014, calca=False, onda=.004 * np.sin(s.cueca.j * .9 + s.cueca.h * 9)))
         s.calca = Malha("agua_calca", H0, H1, 46, 120, com_imagem("jeans", jeans(), .78, .22, Sheen_Weight=.25), .026)
         s.fix = [s.corpo.o, s.cueca.o]
         # tampa de madeira em cima e pés
@@ -536,7 +536,8 @@ class Boneco:
         zp = zp + perto * (.030 * np.cos(fase) + .030 * np.sin(an * 2 + 1) * sm((h - ZC) / .6) + .016 * np.sin(3 * an))
         zp = np.maximum(zp, .018)
         fk = sm((h - 2.45) / .45)
-        V = c.forma(.034, zp, True, perto, folga * fk - aperto * fk, onda)
+        onda = np.maximum(onda, -.008)
+        V = c.forma(.050, zp, True, perto, folga * fk - aperto * fk, onda)
         V[:, 1] -= folga * .55 * fk                          # pende pra frente
         c.grava(V)
         # linha da cintura (h = 2.935) vira o caminho do cinto
@@ -609,7 +610,7 @@ class Cinta:
 def materiais():
     M = C.materiais()
     M["couro"] = C.couro("couro", COURO, LINHA)
-    M["rodela"] = mat("rodela", (.42, .19, .065), .6)
+    M["rodela"] = mat("rodela", (.60, .33, .15), .6)
     M["couroliso"] = mat("couroliso", tuple(c * .8 for c in COURO), .42, Coat_Weight=.3, Coat_Roughness=.28)
     M["borda"] = mat("borda", (.100, .034, .012), .6)
     M["furo"] = mat("furo", (.14, .050, .018), .8)
@@ -617,9 +618,9 @@ def materiais():
     M["aco_liso"] = escovado("aco_liso", (14, 14, 14))
     M["preto"] = mat("pretoa", (.014, .014, .016), .36, Metallic=.3, Coat_Weight=.3)
     M["escuro"] = mat("escuroa", (.006, .006, .007), .8)
-    M["amarelo"] = mat("amareloa", (.84, .42, .004), .30, Coat_Weight=.55, Coat_Roughness=.16)
+    M["amarelo"] = mat("amareloa", (.86, .50, .004), .30, Coat_Weight=.55, Coat_Roughness=.16)
     M["boneco"] = mat("boneco", (.72, .69, .66), .30, Coat_Weight=.35, Coat_Roughness=.2)
     M["passante"] = mat("passante", (.024, .055, .150), .8, Sheen_Weight=.25)
     M["sola"] = mat("sola", (.85, .83, .78), .5)
-    M["tenis"] = mat("tenis", (.80, .78, .73), .55)
+    M["tenis"] = mat("tenis", (.030, .030, .036), .5, Coat_Weight=.3)
     return M

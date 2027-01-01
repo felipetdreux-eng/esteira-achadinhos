@@ -15,12 +15,12 @@ B, K, H = A.B, A.K, A.H
 clamp, suave, sai, qx, qy, qz = B.clamp, B.suave, B.sai, A.qx, A.qy, A.qz
 
 FPS = 30
-TOTAL = 330
-CORTES = [("A", 0.0), ("B", 2.1), ("C", 5.0), ("D", 6.6)]
-MORDE = [.34, 1.05, 1.60, 2.10]      # instante em que cada mordida fecha (cena B)
+TOTAL = 312
+CORTES = [("A", 0.0), ("B", 2.1), ("C", 5.5), ("D", 6.9)]
+MORDE = [.34, 1.42, 2.02, 2.50]      # instante em que cada mordida fecha (cena B)
 PASSO = .36                           # distância entre furos no alicate grande
 LT, ET = .62, .06                     # tira grande: largura e espessura
-RF = .050
+RF = .060
 EC_ = 4.3                             # escala do boneco no close da fivela
 EM_PE = qy(math.pi / 2)               # alicate de boca pra cima, cabos viram pernas
 
@@ -61,15 +61,17 @@ class Filme:
         s.b = A.Boneco(M)
         s.a = A.Alicate(M)
         # tira grande da cena B: 3 furos velhos e 4 novos
-        s.comp, s.u0 = 8.4, 4.3
+        s.comp, s.u0 = 9.8, 4.3
         s.novos = [s.u0 + PASSO * k for k in range(4)]
         s.velhos = [s.u0 - PASSO * (k + 1) for k in range(4)]
-        s.tira = A.Tira("tira", s.comp, LT, ET, s.velhos + s.novos, RF, M["couro"], M["borda"])
-        s.tira.forma(lambda u, v, w: np.stack([v, -(u - s.u0), w], 1))
-        s.tira.o.rotation_mode = "QUATERNION"
+        s.tiras = []                       # uma tira por número de furos prontos: antes da mordida o couro é liso de verdade
+        for n in range(5):
+            x = A.Tira("tira", s.comp, LT, ET, s.velhos + s.novos[:n], RF, M["couro"], M["borda"])
+            x.forma(lambda u, v, w: np.stack([-v - .085 * np.maximum(0, u - s.u0 - 1.35) ** 2, u - s.u0, w], 1))
+            s.tiras.append(x.o)
         s.rod = []
         for k in range(4):
-            o = H.loft("rodela", [(2 * r, 2 * r, r, z) for r, z in ((RF * .90, -ET / 2), (RF, -ET / 2 + .006), (RF, ET / 2 - .006), (RF * .96, ET / 2))], M["rodela"] if "rodela" in M else M["couro"], None, liso=40)
+            o = H.loft("rodela", [(2 * r, 2 * r, r, z) for r, z in ((RF * .90, -ET / 2), (RF, -ET / 2 + .006), (RF, ET / 2 - .006), (RF * .96, ET / 2))], M["rodela"], None, liso=40)
             o.rotation_mode = "QUATERNION"
             s.rod.append(o)
         # cena C: cauda com furos, fivela grande
@@ -87,7 +89,7 @@ class Filme:
         b = s.pas.modifiers.new("b", "BEVEL")
         b.width, b.segments = .015, 3
         s.gC = [s.cauda.o, s.cos.o, *[o for o in s.fiv.children_recursive if o.type == "MESH"], s.pas]
-        s.todos = [*s.b.p, *s.a.p, s.tira.o, *s.rod, *s.gC]
+        s.todos = [*s.b.p, *s.a.p, *s.tiras, *s.rod, *s.gC]
 
     def liga(s, l, v=True):
         for o in l:
@@ -119,7 +121,7 @@ class Filme:
         e = s.EA
         s.a.abre(boca)
         c = math.radians(A.ABRE * boca)
-        alt = (2.95 * math.cos(c) + .205 * math.sin(c) + .06) * e
+        alt = (2.95 * math.cos(c) + .205 * math.sin(c) - .01) * e
         s.a.r.location = (x, y, z + alt * am)
         s.a.r.rotation_quaternion = qz(giro) @ qy(tomba) @ EM_PE
         s.a.r.scale = (e * am, e / math.sqrt(am), e / math.sqrt(am))
@@ -150,7 +152,7 @@ class Filme:
         s.bicho(x, y, z, am, .22, .10 * math.sin(t * 7) * (e < 0) - .5 * sl, boca)
         k = suave(t / 2.1)
         tr = .05 * math.exp(-max(0, e) * 9) * math.sin(e * 85) if e > 0 else 0
-        s.mira(-9 + 15 * k, 8 - 1.5 * k, 12.4 - 1.5 * k, (.02, 0, 1.62 + .05 * k + tr), 62, 0, .5, 2.2)
+        s.mira(-9 + 15 * k, 8 - 1.5 * k, 11.7 - 1.1 * k, (.02, 0, 1.56 + .05 * k + tr), 62, 0, .5, 2.2)
 
     def fecha(s, t):
         """Abertura da boca (1 aberta, 0 fechada) e quantos furos já saíram."""
@@ -171,12 +173,13 @@ class Filme:
     def tomadaB(s, t):
         """De perto: a boca fecha no couro, a rodelinha pula, a tira anda e vem outra."""
         zb = 2.0
-        s.liga([*s.a.p, s.tira.o])
         ab, n = s.fecha(t)
+        s.liga([*s.a.p, s.tiras[n]])
         anda = 0.0
         for k, tb in enumerate(MORDE[:-1]):
             anda += PASSO * suave((t - tb - .15) / (MORDE[k + 1] - tb - .15 - .12))
-        anda += 1.3 * suave((t - MORDE[-1] - .25) / .75) * 0
+        fim = suave((t - MORDE[-1] - .16) / .55)
+        anda += .95 * fim                                # a tira corre pra câmera e mostra os furos novos em fila
         tr = 0
         for tb in MORDE:
             if t > tb:
@@ -184,23 +187,26 @@ class Filme:
         s.a.abre(ab)
         px = -A.Alicate.FURO[0]
         cai = 1.6 * (1 - suave(clamp((t + .12) / .30))) ** 2
-        s.a.poe((px + cai, 0, zb - .05 + tr * .6), qy(-math.radians(2.0) * ab))
+        s.a.poe((px + cai + 1.0 * fim, 0, zb - .05 + tr * .6 + .25 * fim), qy(-math.radians(2.0) * ab))
         # furo k fica em y = -(novos[k]-u0) + anda = anda - k*PASSO
-        s.tira.o.location = (0, anda, zb + tr * .6)
+        for o in s.tiras:
+            o.location = (0, -anda, zb + tr * .6)
         for k, o in enumerate(s.rod):
-            o.hide_render = False
             tb = MORDE[k]
-            y0 = anda - k * PASSO
+            o.hide_render = t < tb - 1e-6
+            y0 = k * PASSO - anda
             e = t - tb - .10
             if e < 0:
+                o.scale = (1, 1, 1)
                 sub = .0 if t < tb - .03 else .045 * clamp((t - tb + .03) / .03)
                 o.location, o.rotation_quaternion = (0, y0, zb + sub + tr * .6), Quaternion()
             else:
-                v = Vector(((-.55, .35, -.75, -.30)[k], -2.3 - .3 * k, 3.4 + .25 * k))
-                o.location = Vector((0, y0 * 0, zb + .05)) + v * e - Vector((0, 0, 5.2 * e * e))
+                v = Vector(((-.75, .30, -1.0, -.20)[k], -3.4, 4.3 + .15 * k))
+                o.scale = (1 + .9 * clamp(e / .35),) * 3
+                o.location = Vector((0, y0 * 0, zb + .05)) + v * e - Vector((0, 0, 6.0 * e * e))
                 o.rotation_quaternion = Quaternion(Vector((.8, .5, .2)).normalized(), 15 * e)
-        k = suave(t / 2.9)
-        s.mira(-16 + 20 * k, 40 - 6 * k, 7.5 - .9 * k, (.62 - .12 * k, -.05, zb + .05), 60, -44 + 8 * k, .2, 2.0)
+        k = suave(t / 3.4)
+        s.mira(-16 + 20 * k, 40 - 6 * k, 6.7 - .2 * k, (.50 - .30 * k, -.10 - .15 * k, zb + .05), 60, -46 + 8 * k, .2, 2.0)
 
     def tomadaC(s, t):
         """O furo novo desce no pino e a fivela fecha: TLIM."""
@@ -219,26 +225,33 @@ class Filme:
         e = t - .87
         q = vira if e < 0 else 1 - .10 * abs(math.sin(e * 26)) * math.exp(-e * 11)
         ang = 76 * (1 - q)
-        hx = .24 * (1 - q)
+        alt_ = .14 + 1.14 * longe                       # altura do couro na frente do pino
+        hx = (-.145 + .35 * clamp((1.12 - alt_) / .98)) * (1 - q)     # o furo acompanha a linha do pino
         ap = .05 * math.exp(-max(0, e) * 9) * math.sin(max(0, e) * 40)
 
         def cauda(u, v, w):
             x = u - s.uh + hx - puxa
             fora = A.sm((x + 1.42) / .75)                # atrás da argola à esquerda, na frente do pino daí em diante
-            y = fr(x) + .10 - .24 * fora - .98 * longe * np.exp(-((x - .15) / .75) ** 2)
+            y = fr(x) + .10 - .24 * fora - 1.14 * longe * np.exp(-((x - .05) / .75) ** 2)
             return np.stack([x, y - w, zc + v], 1)
         s.cauda.forma(cauda)
         s.cos.forma(lambda u, v, w: np.stack([u - .02, fr(u) + .10 - w, zc + v], 1))
         s.fiv.location = (0, y0 + .04, zc + ap)
         s.pino.rotation_quaternion = qz(math.radians(ang))
-        s.pas.location = (0, float(fr(np.array(1.05))) + .09, zc)
-        s.pas.rotation_quaternion = Quaternion()
+        px = 1.05 * (1 - suave(clamp((t - .92) / .22)))         # passador corre pro lugar depois que o pino fecha
+        s.pas.location = (px, float(fr(np.array(1.05 + px))) + .09, zc)
+        s.pas.rotation_quaternion = qz(.30 * px)
+        # o alicate espia no canto e bate a boca quando fecha
+        s.liga(s.a.p)
+        s.a.abre(.75 + .25 * math.sin(t * 9) if e < 0 else .15 + .85 * abs(math.cos(e * 13)))
+        sobe = suave(t / .30)
+        s.a.poe((-.66, y0 - .85, zc - 1.34 - 1.2 * (1 - sobe) + .10 * math.exp(-max(0, e) * 5) * abs(math.sin(max(0, e) * 13))), qz(.25) @ qy(.16 + .05 * math.sin(t * 7)) @ EM_PE, .62)
         s.sobe_luz(1.6, -1.4)
-        k = suave(t / 1.6)
+        k = suave(t / 1.4)
         s.mira(-30 + 20 * k, 15 - 7 * k, 9.3 - 1.3 * k, (.02, y0, zc + .02 + .4 * ap), 62, 3 - 3 * k, .25, 2.2)
 
     SOBE = .36
-    PULOS = ((1.12, .42, .50), (1.74, .42, .62))
+    PULOS = ((1.04, .42, .50), (1.66, .42, .62))
 
     def tomadaD(s, t):
         """A calça sobe num puxão, o boneco pula e ela não cai."""
@@ -253,8 +266,8 @@ class Filme:
             z1, a1 = pulo(t, t0, du, h)
             z += z1
             am *= a1
-        g = clamp((t - .9) / .3) * (1 - suave((t - 3.2) / .6))
-        fim = suave((t - 3.55) / .7)
+        g = clamp((t - .9) / .3) * (1 - .6 * suave((t - 2.75) / .5))
+        fim = suave((t - 2.95) / .45)
         s.b.veste(max(0, d) + .13 * fim * 0, 0, .014 * (1 if e > 0 else 0), cauda=.72, bamba=t * 3)
         s.b.r.location = (.52, 0, z)
         ginga = .07 * math.sin((t - .9) * 2 * math.pi / .62) * g
@@ -262,18 +275,18 @@ class Filme:
         s.b.r.scale = (1 / math.sqrt(am), 1 / math.sqrt(am), am)
         # alicate comemora: bate a boca no ritmo e pula no contratempo
         za, aa, boca = 0, 1, .55
-        for t0 in (.62, 1.44, 2.06, 2.66):
+        for t0 in (.62, 1.36, 1.98, 2.56):
             z1, a1 = pulo(t, t0, .32, .30)
             za += z1
             aa *= a1
         bt = (t * 3.2) % 1
-        if .5 < t < 3.3:
+        if .5 < t < 3.0:
             boca = .15 + .95 * abs(math.sin(math.pi * bt))
         boca = boca + (.55 - boca) * fim
-        s.bicho(-.98, -.55, za, aa, .22, .10 * math.sin(t * 7) * (1 - fim), boca)
-        k = suave(t / 4.4)
+        s.bicho(-.98, -.55, za, aa, .22, .10 * math.sin(t * 7) * (1 - .4 * fim), boca)
+        k = suave(t / 3.5)
         tr = .05 * math.exp(-max(0, e) * 9) * math.sin(e * 80) if e > 0 else 0
-        s.mira(12 - 21 * k, 6 + 2 * k, 11.2 + 1.2 * k, (.02, 0, 1.78 - .16 * k + tr), 62, 0, .5, 2.2)
+        s.mira(12 - 21 * k, 6 + 2 * k, 11.0 + .7 * k, (.02, 0, 1.78 - .22 * k + tr), 62, 0, .5, 2.2)
 
 
 if __name__ == "__main__":
