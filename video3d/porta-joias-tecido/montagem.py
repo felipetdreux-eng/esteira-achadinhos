@@ -14,7 +14,7 @@ LEG = [("Puxou um colar", .04, .96, 0), ("e veio o nó", .96, 1.48, 0), ("inteir
        ("Manda pra quem", 8.36, 9.0, 0), ("embola tudo", 9.0, 9.9, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Puxou UM colar", 78, BR, caixa=PR), texto("e veio TODOS", 82, PR, caixa=AM)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 CAI = [2.1 + t for t in (.16, .46, .78, 1.08, 1.40, 1.72)]
 
 

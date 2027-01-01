@@ -20,7 +20,7 @@ LEG = [(t, a / V, b / V, k) for t, a, b, k in LEG]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Acordou com", 84, BR, caixa=PR), texto("juba de leão?", 92, PR, caixa=AM)
 G3, G4, G5 = texto("Zzz...", 120, BR, 12), texto("OLHA O CACHO!", 96, AM, 14), texto("SEM CALOR!", 110, AM, 14)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
 TB, TC, TD, TE, TF = 3.1, 4.6, 6.3, 7.4, 8.8
 
 

@@ -15,7 +15,7 @@ LEG = [("O elástico", 0, .74, 0), ("arrebentou", .74, 1.28, 1), ("de novo?", 1.
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("O elástico", 84, BR, caixa=PR), texto("arrebentou de novo?", 72, PR, caixa=AM)
 G3, G4 = texto("NHAC!", 140, AM, 14), texto("10 cm", 150, AM, 14)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
 TB, TC, TD, TE, TF = 2.6, 4.4, 6.4, 7.7, 9.2
 
 

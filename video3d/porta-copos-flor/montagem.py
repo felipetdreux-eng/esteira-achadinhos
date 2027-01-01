@@ -16,7 +16,7 @@ G1, G2 = texto("Tragédia na mesa:", 82, BR, caixa=PR), texto("o copo suou", 92,
 TAM = [(2.05, 3.2, texto("nível: poça", 84, BR, caixa=PR)), (3.35, 4.5, texto("nível: OCEANO", 94, PR, caixa=AM)), (4.85, 6.3, texto("nível: TUBARÃO", 98, BR, caixa=(178, 22, 30))),
        (8.0, 8.8, texto("nível: seco", 88, PR, caixa=AM))]
 FI = texto("pingou? fica na flor", 66, PR, caixa=AM)
-C1, AV = texto("Link na bio", 72, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 
 
 def quadro(im, f):

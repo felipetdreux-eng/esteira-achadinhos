@@ -14,7 +14,7 @@ LEG = [("Visita chegando", 0, 1.28, 1), ("e a mesa tá assim?", 1.28, 2.38, 0), 
        ("Manda pra quem", 9.04, 9.64, 0), ("ama receber!", 9.64, 10.85, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 12) for t, _, _, k in LEG}
 G1, G2 = texto("Visita chegando", 88, BR, caixa=PR), texto("e a mesa assim?", 84, PR, caixa=AM)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 220))
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 220))
 TA, TB, TC, TD, TE = 1.12, 2.7, 5.4, 7.2, 9.3
 
 

@@ -15,7 +15,7 @@ sp = {(t, k): texto(t, 100 if k else 92, AM if k else BR, 10) for t, _, _, k in 
 G1, G2 = texto("Urgente: a bolsa", 80, BR, caixa=PR), texto("virou buraco negro", 80, PR, caixa=AM)
 TB, TC, TD, TE, TF = 2.3, 4.1, 6.2, 8.9, 10.6
 TAM = [(3.0, 3.98, texto("sumiu: 1 sofá", 88, BR, caixa=PR)), (4.62, 6.1, texto("sumiu: A LUA", 104, PR, caixa=AM)), (9.62, 10.55, texto("batom: ENCONTRADO", 82, PR, caixa=AM)), (11.0, 11.72, texto("Lua: em análise", 82, BR, caixa=PR))]
-C1, AV = texto("Link na bio", 72, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 
 
 def quadro(im, f):

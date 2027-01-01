@@ -19,7 +19,7 @@ LEG = [(t, a / V, b / V, k) for t, a, b, k in LEG]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Sua trança", 84, BR, caixa=PR), texto("já desmanchou?", 80, PR, caixa=AM)
 G3 = texto("NHAC!", 140, AM, 14)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 30, BR, caixa=(12, 20, 24, 170), pad=(16, 6), raio=14)
 TB, TC, TF, TD, TE = 2.7, 5.1, 6.8, 7.6, 9.1
 MORDE = (.98, 1.18, 1.38, 1.58, 1.78, 1.98, 2.16)
 

@@ -15,7 +15,7 @@ LEG = [("Óleo escorrendo", 0, .90, 1), ("pela cabeça toda?", .90, 1.95, 0), ("
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Óleo escorrendo", 88, BR, caixa=PR), texto("pela cabeça toda?", 84, PR, caixa=AM)
 G3 = texto("CHEGA!", 140, AM, 14)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
 TI, TB, TC, TD, TE = 1.22, 2.3, 4.7, 6.6, 9.1
 
 

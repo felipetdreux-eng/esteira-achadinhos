@@ -14,7 +14,7 @@ LEG = [("Saiu do banho", .04, .85, 0), ("e quase caiu?", .85, 1.72, 1), ("Joga e
        ("e ele ainda", 6.18, 6.81, 0), ("faz charme", 6.81, 7.72, 1), ("Manda pra quem", 7.83, 8.49, 0), ("sai do banho", 8.49, 9.07, 0), ("pingando!", 9.07, 9.75, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Banho tomado,", 82, BR, caixa=PR), texto("tombo marcado?", 82, PR, caixa=AM)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 
 
 def quadro(im, f):

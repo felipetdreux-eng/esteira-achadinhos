@@ -15,7 +15,7 @@ sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in 
 G1, G2 = texto("Plantão do armário:", 80, BR, caixa=PR), texto("os cintos acordaram", 80, PR, caixa=AM)
 TAM = [(2.55, 4.2, texto("nível: NINHO", 92, PR, caixa=AM)), (4.45, 6.2, texto("nível: ANACONDA", 92, BR, caixa=(178, 22, 30)))]
 FI = texto("nível: domados", 84, PR, caixa=AM)
-C1, AV = texto("Link na bio", 72, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 CHEGA = [7.9 + x for x in (.42, .66, .88, 1.08, 1.26, 1.42)]
 
 

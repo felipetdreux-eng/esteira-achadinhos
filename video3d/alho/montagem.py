@@ -15,7 +15,7 @@ LEG = [("Moedor de alho", 0, .80, 1), ("manual", .80, 1.35, 0), ("pique", 1.46, 
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Alho picado", 88, BR, caixa=PR), texto("numa batida só", 84, PR, caixa=AM)
 G3 = texto("TÁ!", 150, AM, 14)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, (255, 255, 255, 200))
 BATE = .62
 
 

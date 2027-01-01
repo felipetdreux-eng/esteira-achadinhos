@@ -47,7 +47,7 @@ Os vídeos prendem, mas ninguém manda pra ninguém: têm cara de propaganda. Se
 - Voz: narrador sério contando a tragédia (o Voz 3D já usa a voz calma de `vozes_estilo.json`), 14 a 20 palavras, frases de até 5. O Felipe achou a voz animada e acelerada MUITO irritante: nunca acelere com `atempo` acima de 1,08; se não couber, corte palavra ou alongue a cena. Não descreva o produto. Última frase é a piada, não "manda pra quem".
 - Exagere o PROBLEMA, nunca o que o produto faz: o que ele faz na cena tem que ser verdade. O exagero tem que ser claramente impossível.
 - Nada de humilhar pessoa, tema pesado, marca, rosto ou personagem conhecido.
-- Título do gancho no tom de notícia ou meme próprio ("Tragédia na cozinha"). "Link na bio" só escrito, no fim. Legenda curta e engraçada, com a linha do @, "Animação 3D ilustrativa do produto." e #publi.
+- Título do gancho no tom de notícia ou meme próprio ("Tragédia na cozinha"). "Link? Toca no @ embaixo" só escrito, no fim (era "Link na bio": 0 visita ao perfil em 2.700 pessoas). Legenda curta e engraçada, com a linha do @, "Animação 3D ilustrativa do produto." e #publi.
 - Na lista de qualidade, troque os itens 9 e 10 por: a piada se entende em 2 s? A última cena dá vontade de mandar pra alguém?
 Se não disser nada, é o formato normal, abaixo e acima.
 
@@ -62,7 +62,7 @@ Se não disser nada, é o formato normal, abaixo e acima.
 
 ## Montagem e som
 - Copie `video3d/alho/montagem.py`: troque `LEG` (blocos de até 17 letras, tempos da voz, 1 = amarelo), os títulos e `efeitos`.
-- Gancho em duas linhas: caixa preta e caixa amarela, até ~18 letras por linha. "Link na bio" e "animação 3D ilustrativa" na última cena.
+- Gancho em duas linhas: caixa preta e caixa amarela, até ~18 letras por linha. "Link? Toca no @ embaixo" (tamanho 58) e "animação 3D ilustrativa" na última cena. Os vídeos antigos ainda dizem "Link na bio": não copie.
 - Um som pra cada impacto, no instante exato da cena.
 - NUNCA corte a voz no meio de frase. Se passar do tempo, refaça o texto.
 

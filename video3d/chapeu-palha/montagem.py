@@ -14,7 +14,7 @@ LEG = [("Meio-dia", 0, .94, 1), ("na praia.", .94, 1.75, 0), ("O sol", 2.28, 2.6
 sp = {(t, k): texto(t, 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Plantão na praia:", 84, BR, caixa=PR), texto("o sol encostou", 88, PR, caixa=AM)
 TAM = [(2.70, 3.36, texto("40 graus", 92, BR, caixa=PR)), (3.38, 3.90, texto("90 graus", 98, BR, caixa=PR)), (4.60, 5.70, texto("4 MIL GRAUS", 112, PR, caixa=AM)), (6.75, 7.0, texto("ufa, sombra", 98, BR, caixa=PR)), (7.0, 7.9, texto("ufa, sombra", 98, BR, caixa=PR))]
-C1, AV = texto("Link na bio", 64, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 PASSOS = ((.45, .4), (1.35, .5), (2.62, .7), (3.30, .85), (4.50, 1.25))
 
 
