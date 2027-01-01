@@ -182,8 +182,7 @@ class Filme:
             o.scale = (1, 1, 1)
             T_ = .52
             if d > T_ + .2:
-                o.hide_render = True
-                continue
+                o.hide_render = True              # escondida, mas já no caminho: senão o borrão sai riscado
             u = d / T_
             R = s.l.f[fo].r.matrix_world.to_3x3()
             n = (R @ Vector((0, 0, 1))) * (1 if fo == 3 else -1)

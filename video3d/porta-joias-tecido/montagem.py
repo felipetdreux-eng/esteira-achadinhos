@@ -9,11 +9,11 @@ m = importlib.util.module_from_spec(_e)
 _e.loader.exec_module(m)
 W, SR, D, texto, cola, pula, rng = m.W, m.SR, m.D, m.texto, m.cola, m.pula, m.rng
 AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
-LEG = [("Puxou um colar", 0, 1.32, 0), ("e veio o nó", 1.32, 1.84, 0), ("inteiro?", 1.84, 2.45, 1), ("Nesse livrinho", 2.66, 3.48, 0), ("de tecido", 3.48, 4.2, 1),
+LEG = [("Puxou um colar", .04, .96, 0), ("e veio o nó", .96, 1.48, 0), ("inteiro?", 1.48, 2.12, 1), ("Nesse livrinho", 2.66, 3.48, 0), ("de tecido", 3.48, 4.2, 1),
        ("cada joia tem", 4.28, 5.14, 0), ("o seu bolso", 5.14, 5.95, 1), ("Folheia", 6.14, 6.76, 1), ("acha", 6.86, 7.06, 1), ("e fecha", 7.06, 7.58, 0), ("no zíper", 7.58, 8.2, 1),
        ("Manda pra quem", 8.36, 9.0, 0), ("embola tudo", 9.0, 9.9, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
-G1, G2 = texto("Puxou UM colar", 88, BR, caixa=PR), texto("e veio TODOS", 92, PR, caixa=AM)
+G1, G2 = texto("Puxou UM colar", 78, BR, caixa=PR), texto("e veio TODOS", 82, PR, caixa=AM)
 C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 CAI = [2.1 + t for t in (.16, .46, .78, 1.08, 1.40, 1.72)]
 
@@ -23,9 +23,9 @@ def quadro(im, f):
     q = im.convert("RGBA")
     if t < 2.1:
         cola(q, G1, W / 2, 262)
-        cola(q, G2, W / 2, 417, 1 + .05 * max(0, 1 - t / .2))
+        cola(q, G2, W / 2, 398, 1 + .05 * max(0, 1 - t / .2))
     if t >= 8.95:
-        cola(q, C1, W / 2, 300, pula(t - 8.95) * (1 + .025 * np.sin((t - 8.95) * 6)))
+        cola(q, C1, W / 2 - 70, 300, pula(t - 8.95) * (1 + .025 * np.sin((t - 8.95) * 6)))
         cola(q, AV, W / 2, 1740, 1, min(1, (t - 8.95) / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
