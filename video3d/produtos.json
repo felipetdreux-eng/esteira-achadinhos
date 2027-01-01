@@ -402,13 +402,14 @@
   "slug": "joias-parede",
   "id": "be91cb2f-15f8-51a9-98a6-0d7f165f7ac8",
   "titulo": "Organizador de joias de parede em acrílico",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
   "ideia": "um nó de colares cresce até virar um novelo gigante que rola pelo quarto engolindo tudo; os ganchos grudam na parede, o novelo se desfaz e cada colar cai no seu gancho; um último colar tenta dar nó sozinho",
   "formato": "absurdo",
   "legenda": "curta",
   "quem": "Fábrica 01/01 18h50",
-  "em": "2027-01-01T18:51-03:00"
+  "em": "2027-01-01T18:51-03:00",
+  "postar_em": "2027-01-03T18:00:00-03:00"
  },
  {
   "slug": "aromatizador",
