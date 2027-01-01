@@ -312,13 +312,14 @@
   "slug": "porta-copos-flor",
   "id": "b3db9d2a-3f76-4bc2-9837-7f44c3adc4c7",
   "titulo": "Porta-copos de silicone flor de cerejeira",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "comissão ativa até R$ 2,19",
   "ideia": "copo gelado pinga uma gota, a poça cresce e vira mar com ondas na mesa, o controle remoto boia; as flores caem, o copo pousa e o mar seca num estalo",
   "formato": "absurdo",
   "legenda": "normal",
   "quem": "Fábrica 31/12 21h50",
-  "em": "2026-12-31T21:51-03:00"
+  "em": "2026-12-31T21:51-03:00",
+  "postar_em": "2027-01-02T15:00:00-03:00"
  },
  {
   "slug": "porta-joias-tecido",
