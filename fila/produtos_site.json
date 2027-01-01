@@ -1,5 +1,16 @@
 [
  {
+  "id": "a5d66f12-c711-535c-aa54-907647b3b69c",
+  "titulo": "Chapéu de palha vazado aba larga",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/29/96/17747715839730b1f99655e415833f29b7f9258c5c.jpg",
+  "link": "https://onelink.shein.com/65/6comltqz8t2v?ismg_ol=4wxhUSeGT27_01_KOC-C",
+  "data": "2027-01-01",
+  "em": "2027-01-01T15:04:35.108637-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "7a07a588-7273-5a91-a089-8ff4cde7a6ba",
   "titulo": "Garra de cabelo grande com strass 10 cm",
   "categoria": "Beleza e moda",
@@ -129,7 +140,7 @@
   "data": "2026-12-30",
   "em": "2026-12-30T15:04:11.705321-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "e20ee6de-2d31-5d8d-99ba-311fef49cfb0",
@@ -898,17 +909,6 @@
   "link": "https://onelink.shein.com/65/6coml05io754?ismg_ol=0Pi26fserE4_01_KOC-C",
   "data": "2026-12-24",
   "em": "2026-12-24T19:03:58.251692-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "ec2989b7-37bf-4135-bd90-dbb679df32e4",
-  "titulo": "Chapéu de palha vazado aba larga",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/03/29/96/17747715839730b1f99655e415833f29b7f9258c5c.jpg",
-  "link": "https://onelink.shein.com/65/6comltqz8t2v?ismg_ol=4wxhUSeGT27_01_KOC-C",
-  "data": "2026-12-24",
-  "em": "2026-12-24T17:04:02.241218-03:00",
   "ativa": true,
   "semana": false
  },
