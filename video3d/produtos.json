@@ -450,5 +450,105 @@
   "ideia": "nó no cabelo; a escova em formato de ovo passa e desfaz",
   "formato": "normal",
   "legenda": "normal"
+ },
+ {
+  "slug": "debulhador-milho",
+  "id": "e2c0d392-727f-5af8-aa97-d2b579d34555",
+  "titulo": "Debulhador de milho em aço inox",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "plantão: espiga foge pela bancada, o debulhador encaixa e os grãos viram chuva; no fim um vira pipoca",
+  "formato": "absurdo",
+  "legenda": "normal"
+ },
+ {
+  "slug": "carteira-compacta",
+  "id": "125e30ce-c9c8-4e3a-a6f7-3bd0ae5fbb8d",
+  "titulo": "Carteira feminina compacta com porta-moedas",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "carteira velha estourando de papel e moeda; a compacta abre, tudo entra na ordem e o botão fecha",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "oculos-oval",
+  "id": "fafc7afc-fdf9-4813-8376-3df2ef8d1c53",
+  "titulo": "Kit 2 óculos ovais retrô",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "um abacaxi comum é ignorado, põe o óculos oval e vira celebridade com flashes",
+  "formato": "absurdo",
+  "legenda": "normal"
+ },
+ {
+  "slug": "bandana-cetim",
+  "id": "b3d9d068-652b-42ed-bff1-1cf15531beee",
+  "titulo": "Bandana de cetim estampada pra praia",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "vento bagunça o cabelo de um busto sem rosto; a bandana de cetim pousa, dá o nó e o vento só balança a ponta",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "brinco-flor",
+  "id": "d7277bc4-75b4-4f8d-957c-fedf2ab1d25e",
+  "titulo": "Brinco de flor vazada em metal",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "botões de flor abrem em fio dourado e viram o par de brincos num expositor",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "colar-bolinhas",
+  "id": "d57f410d-d3d0-4e5e-a9a1-6d59485c4157",
+  "titulo": "Colar de bolinhas em aço banhado a ouro 18K",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "bolinhas douradas quicam, rolam em fila e se encaixam formando o colar num busto",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "brinco-perola",
+  "id": "7b36fabc-adc1-48d1-a638-220b7e97368a",
+  "titulo": "Kit 3 pares de brincos de pérola",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "conchas abrem uma por uma e mostram os 3 pares",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "touca-banho",
+  "id": "437539a7-214d-813d-9fd3-f682ec013124",
+  "titulo": "Kit toucas de banho impermeáveis",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "cabelo escovado vê o chuveiro e entra em pânico; a touca chega como bombeiro e as gotas quicam",
+  "formato": "absurdo",
+  "legenda": "normal"
+ },
+ {
+  "slug": "grampo-coque",
+  "id": "02280cab-6050-4f34-998e-7f3622e73e87",
+  "titulo": "Kit 3 grampos franceses em U pra coque",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "cabelo solto de manequim sem rosto enrola, o grampo em U entra e o coque trava",
+  "formato": "normal",
+  "legenda": "normal"
+ },
+ {
+  "slug": "aneis-fininhos",
+  "id": "e78913d2-ba84-4c14-ac9f-bf1a605e4bda",
+  "titulo": "Kit 6 anéis fininhos torcidos",
+  "status": "livre",
+  "porque": "comissão ativa; ainda sem vídeo 3D",
+  "ideia": "os 6 anéis rolam como rodas e caem empilhados num suporte em forma de mão lisa",
+  "formato": "normal",
+  "legenda": "normal"
  }
 ]
