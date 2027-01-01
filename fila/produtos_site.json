@@ -1,5 +1,16 @@
 [
  {
+  "id": "5344066b-fcbf-568f-9d24-ce1b5c1ea6c6",
+  "titulo": "Tiara enroladora de cabelo sem calor com fita de seda",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/images3_spmp/2023/07/20/1689820997b3b2cbed8456a288ecd8ff7d9ee88d35.jpg",
+  "link": "https://onelink.shein.com/64/6bpxtefphmb4?ismg_ol=9RGolNgpLe1_01_KOC-C",
+  "data": "2027-01-01",
+  "em": "2027-01-01T18:04:10.948826-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "a5d66f12-c711-535c-aa54-907647b3b69c",
   "titulo": "Chapéu de palha vazado aba larga",
   "categoria": "Beleza e moda",
@@ -129,7 +140,7 @@
   "data": "2026-12-30",
   "em": "2026-12-30T18:04:27.395891-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "0f0da05f-eb63-5895-9801-f334c930f2c1",
@@ -337,17 +348,6 @@
   "link": "https://onelink.shein.com/65/6cog3oqy2ej1?ismg_ol=Ek4oqOyrEyi_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T07:04:41.061484-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "437539a7-214d-815e-8d11-e16c5ddbb9e2",
-  "titulo": "Tiara enroladora de cabelo sem calor com fita de seda",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/images3_spmp/2023/07/20/1689820997b3b2cbed8456a288ecd8ff7d9ee88d35.jpg",
-  "link": "https://onelink.shein.com/64/6bpxtefphmb4?ismg_ol=9RGolNgpLe1_01_KOC-C",
-  "data": "2026-12-28",
-  "em": "2026-12-28T01:03:53.656307-03:00",
   "ativa": true,
   "semana": false
  },
