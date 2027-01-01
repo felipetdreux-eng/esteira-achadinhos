@@ -10,7 +10,7 @@ _e.loader.exec_module(m)
 W, SR, D, texto, cola, pula, rng = m.W, m.SR, m.D, m.texto, m.cola, m.pula, m.rng
 AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
 LEG = [("A calça cai", 0, 1.16, 1), ("e o cinto não", 1.16, 1.82, 0), ("tem mais furo?", 1.82, 2.62, 1), ("Esse alicate", 2.76, 3.20, 0), ("morde o couro", 3.20, 4.20, 1),
-       ("e abre um", 4.20, 4.56, 0), ("furo novo.", 4.56, 5.34, 1), ("Cinto firme,", 5.50, 6.50, 1), ("calça no lugar!", 6.54, 7.48, 1),
+       ("e abre um", 4.20, 4.56, 0), ("furo novo.", 4.56, 5.18, 1), ("Cinto firme,", 5.50, 6.50, 1), ("calça no lugar!", 6.54, 7.48, 1),
        ("Manda pra quem", 7.62, 8.18, 0), ("vive segurando", 8.18, 8.98, 0), ("a calça.", 8.98, 9.85, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("O cinto tá largo", 84, BR, caixa=PR), texto("e acabou o furo?", 84, PR, caixa=AM)
@@ -24,13 +24,13 @@ PULOS = [6.9 + x for x in (1.04, 1.66)]
 def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
-    if t < 2.1:
+    if t < 1.78:
         cola(q, G1, W / 2, 250)
         cola(q, G2, W / 2, 392, 1 + .05 * max(0, 1 - t / .2))
     if MORDE[0] <= t < MORDE[0] + .55:
-        cola(q, NH, W / 2 - 190, 1180, pula(t - MORDE[0]), min(1, (MORDE[0] + .55 - t) / .12))
-    if t >= 8.0:
-        cola(q, C1, W / 2, 262, pula(t - 8.0) * (1 + .02 * np.sin((t - 8.0) * 6)))
+        cola(q, NH, 330, 560, pula(t - MORDE[0]), min(1, (MORDE[0] + .55 - t) / .12))
+    if t >= 9.0:
+        cola(q, C1, W / 2, 262, pula(t - 9.0) * (1 + .02 * np.sin((t - 9.0) * 6)))
     if t >= 7.0:
         cola(q, AV, W / 2, 1712, 1, min(1, (t - 7.0) / .3))
     for tx, a, b, k in LEG:
@@ -61,7 +61,7 @@ def efeitos(dur):
     sopro(.0, .45, .20, 300, 2200)
     n = int(.40 * SR)
     poe(m.ruido(.40, 300, 3000) * np.linspace(.1, 1, n) ** 1.5, .42, .36)
-    poe(m.baque(85, .12, .5), .82, .85)
+    poe(m.baque(85, .12, .5), .82, .62)
     tim(.84, .14, 2400, .07)
     sopro(.84, .22, .28, 250, 1800)
     boing(.96, .20, 320, 760)
@@ -69,7 +69,7 @@ def efeitos(dur):
     sopro(1.72, .42, .42)
     # B: mordidas
     for k, t in enumerate(MORDE):
-        v = (1.0, .9, .75, .85)[k]
+        v = (1.0, .80, .70, .60)[k]
         poe(m.clique(1500), t - .02, .8 * v)
         poe(m.baque(150, .06, .7), t, .85 * v)
         poe(m.clique(950), t + .015, .9 * v)
@@ -88,11 +88,11 @@ def efeitos(dur):
     # D: sobe, pulos
     n = int(.34 * SR)
     poe(m.ruido(.34, 500, 4500) * np.linspace(.2, 1, n), SOBE - .34, .32)
-    poe(m.baque(110, .09, .5), SOBE, .75)
+    poe(m.baque(110, .09, .5), SOBE, .50)
     tim(SOBE + .01, .12, 2300, .08)
     for t in PULOS:
         boing(t, .15, 260, 620, .30)
-        poe(m.baque(80, .12, .4), t + .42, .80)
+        poe(m.baque(80, .12, .4), t + .42, .40)
         tim(t + .43, .07, 2500, .05)
     t = 7.45
     while t < 9.8:                                       # alicate bate palma

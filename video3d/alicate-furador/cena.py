@@ -139,7 +139,7 @@ class Filme:
         s.b.r.location = (.52, 0, 0)
         s.b.r.rotation_quaternion = qz(-.16)
         e = t - s.CHAO
-        z, am, boca, x, tb = 0, 1, .55 + .10 * math.sin(t * 9), -.98, 0
+        z, am, boca, x, tb = 0, 1, .55 + .10 * math.sin(t * 9), -.95, 0
         if e > 0:
             z, am = pulo(e, .10, .34, .42)
             boca = .6 + .75 * clamp(e / .08) * (1 - .5 * suave((e - .5) / .2))
@@ -201,7 +201,7 @@ class Filme:
                 sub = .0 if t < tb - .03 else .045 * clamp((t - tb + .03) / .03)
                 o.location, o.rotation_quaternion = (0, y0, zb + sub + tr * .6), Quaternion()
             else:
-                v = Vector(((-.75, .30, -1.0, -.20)[k], -3.4, 4.3 + .15 * k))
+                v = Vector(((-.75, .78, -1.0, -1.25)[k], -3.4, 4.3 + .15 * k))
                 o.scale = (1 + .9 * clamp(e / .35),) * 3
                 o.location = Vector((0, y0 * 0, zb + .05)) + v * e - Vector((0, 0, 6.0 * e * e))
                 o.rotation_quaternion = Quaternion(Vector((.8, .5, .2)).normalized(), 15 * e)
@@ -281,9 +281,9 @@ class Filme:
             aa *= a1
         bt = (t * 3.2) % 1
         if .5 < t < 3.0:
-            boca = .15 + .95 * abs(math.sin(math.pi * bt))
+            boca = .12 + .80 * abs(math.sin(math.pi * bt))
         boca = boca + (.55 - boca) * fim
-        s.bicho(-.98, -.55, za, aa, .22, .10 * math.sin(t * 7) * (1 - .4 * fim), boca)
+        s.bicho(-.92, -.55, za, aa, .22, .10 * math.sin(t * 7) * (1 - .4 * fim), boca)
         k = suave(t / 3.5)
         tr = .05 * math.exp(-max(0, e) * 9) * math.sin(e * 80) if e > 0 else 0
         s.mira(12 - 21 * k, 6 + 2 * k, 11.0 + .7 * k, (.02, 0, 1.78 - .22 * k + tr), 62, 0, .5, 2.2)
