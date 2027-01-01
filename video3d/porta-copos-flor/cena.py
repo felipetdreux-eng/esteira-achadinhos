@@ -772,13 +772,15 @@ class Filme:
         # mar: aberto pela flor, despenca da mesa
         d = t - (s.TF - .07)
         bu = 0 if d < 0 else .30 + 6.6 * d
-        if bu < T + .15:
+        d2 = max(0, (bu - T - .05) / 6.6)          # o anel passou da borda: despenca e afina até sumir
+        bu, q2 = min(bu, T + .05 + d2), clamp(1 - d2 / .27)
+        if q2 > 0:
             s.liga(s.mar.o)
             R = RM + (0 if d < 0 else 1.3 * d)
             fi = clamp(1 - (bu - 1.0) / 1.15) if d > 0 else 1
             if d > 0:
-                s.mar.forma(max(R, bu + .12), alt * (.25 + .75 * fi), amp * fi, g, buraco=bu, P=22, labio=1.0 * clamp(d * 9) * fi, cai=3.5, espuma=())
-                s.mar.o.location = (P0.x * clamp(1 - d * 3.5), P0.y * clamp(1 - d * 3.5), 0)
+                s.mar.forma(max(R, bu + .12), alt * (.25 + .75 * fi) * q2 ** .6, amp * fi * q2, g, alfa=q2 ** .5, buraco=bu, P=22, labio=1.0 * clamp(d * 9) * fi, cai=3.5, espuma=())
+                s.mar.o.location = (P0.x * clamp(1 - d * 3.5), P0.y * clamp(1 - d * 3.5), -2.5 * d2 - 10 * d2 * d2)
             else:
                 s.mar.forma(RM, alt, amp, g, P=34, espuma=[(P0.x, P0.y, .30, .8)], calmo=[(*s.CTM, .62)] + ([(*s.FLM, .78)] if t < .06 else []))
                 s.mar.o.location = (0, 0, 0)
