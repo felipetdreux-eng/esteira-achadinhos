@@ -267,12 +267,10 @@ class Filme:
         for k, lx, ly in s.ORD:
             ti = .16 + .115 * k
             d = t - ti
-            tq = .46
             x, y = lx * .84, ly * 1.72 - .05
             if d < 0:
-                u = clamp(1 + d / tq)
-                z = 5.2 * (1 - u * u)
-                q = Quaternion((1, 0, 0), math.pi * 1.0 * (1 - u) * 1.15) @ Quaternion(Z, .5 * lx * (1 - u))
+                z = -20 * d - 8 * d * d                  # vem de fora do quadro, sem ficar parado no ar
+                q = Quaternion((1, 0, 0), -d * 7.5) @ Quaternion(Z, -d * lx)
             else:
                 # bamboleio de prato caindo na mesa
                 al = .19 * math.exp(-d * 5.2)

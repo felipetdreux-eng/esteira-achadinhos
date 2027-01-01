@@ -12,7 +12,7 @@ AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
 LEG = [("O anel tá indo", .0, 1.02, 0), ("pro ralo!", 1.02, 1.95, 1), ("Com esse pratinho,", 2.16, 3.10, 1), ("ele tem", 3.12, 3.54, 0), ("onde ficar.", 3.54, 4.30, 1),
        ("Cabe anel,", 4.40, 5.16, 1), ("brinco", 5.28, 5.62, 1), ("e colar.", 5.62, 6.40, 1), ("E a inicial", 6.50, 7.04, 0), ("vem em dourado.", 7.04, 8.15, 1),
        ("Manda pra quem", 8.28, 9.02, 0), ("já perdeu um anel!", 9.02, 10.35, 1)]
-sp = {(t, k): texto(t, 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
+sp = {(t, k): texto(t, 88 if len(t) > 16 else 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Seu anel quase", 78, BR, caixa=PR), texto("foi pro ralo?", 84, PR, caixa=AM)
 R1, R2 = texto("salvo!", 84, PR, caixa=AM), texto("qual é a tua letra?", 72, PR, caixa=AM)
 C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
@@ -22,9 +22,9 @@ CAI, PRA = (5.05, 5.64, 5.84), [7.06 + .115 * k for k in range(6)]
 def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
-    if t < 1.03:
-        cola(q, G1, W / 2, 258)
-        cola(q, G2, W / 2, 392, 1 + .05 * max(0, 1 - t / .2))
+    if t < .95:
+        cola(q, G1, W / 2, 222)
+        cola(q, G2, W / 2, 356, 1 + .05 * max(0, 1 - t / .2))
     if 2.10 <= t < 4.5:
         cola(q, R1, W / 2, 330, pula(t - 2.10), min(1, (4.5 - t) / .15))
     if 7.45 <= t < 8.6:
@@ -67,7 +67,7 @@ def efeitos(dur):
             poe(m.clique(rng.uniform(2200, 3400)), t, v * .9)
             t += 1 / (r0 + (r1 - r0) * u)
     # A: rola rumo ao ralo, pula, prato chega, anel cai
-    rola(0, 1.08, 11, 26, .10)
+    rola(0, 1.08, 11, 26, .07)
     sopro(0, 1.1, .12, 500, 2500)
     tim(1.10, .30, 2900, .22)
     sopro(1.03, .62, .42)
@@ -92,14 +92,14 @@ def efeitos(dur):
     # D: pratos batendo no ritmo e brilho subindo
     sopro(6.85, .5, .30)
     for k, t in enumerate(PRA):
-        louca(t, .75, (980, 1100, 1175, 1318, 1480, 1568)[k])
+        louca(t, .42, (980, 1100, 1175, 1318, 1480, 1568)[k])
         tim(7.90 + .07 * k, .09, (2093, 2349, 2637, 3136, 3520, 4186)[k], .25)
     # E: prato encosta, outro anel cai e rola
-    sopro(8.58, .28, .30)
-    louca(8.86, .9)
-    tim(10.04, .30, 2900, .20)
+    sopro(8.58, .28, .12)
+    louca(8.86, .32)
+    tim(10.04, .20, 2900, .20)
     tim(10.60, .18, 2600, .10)
-    rola(10.62, dur, 9, 11, .10)
+    rola(10.62, dur, 9, 11, .06)
     return x[:int(dur * SR)]
 
 
