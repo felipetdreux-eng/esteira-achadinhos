@@ -24,20 +24,20 @@ def quadro(im, f):
     q = im.convert("RGBA")
     if t < 1.9:
         k = min(1, (1.9 - t) / .12)
-        cola(q, G1, W / 2, 130, 1, k)
-        cola(q, G2, W / 2, 272, 1 + .05 * max(0, 1 - t / .2), k)
+        cola(q, G1, W / 2, 250, 1, k)
+        cola(q, G2, W / 2, 388, 1 + .05 * max(0, 1 - t / .2), k)
     for a, b, g in TAM:
         if a <= t < b:
-            cola(q, g, W / 2, 190, pula(t - a))
+            cola(q, g, W / 2, 262, pula(t - a))
     if 10.12 <= t < 11.3:
-        cola(q, FI, W / 2, 205, pula(t - 10.12))
+        cola(q, FI, W / 2, 272, pula(t - 10.12))
     if t >= 11.3:
-        cola(q, C1, W / 2, 205, pula(t - 11.3))
+        cola(q, C1, W / 2, 272, pula(t - 11.3))
     if t >= 10.12:
-        cola(q, AV, W / 2, 1780, 1, min(1, (t - 10.12) / .3))
+        cola(q, AV, W / 2, 1712, 1, min(1, (t - 10.12) / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1655, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1582, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
