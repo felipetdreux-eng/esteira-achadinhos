@@ -15,7 +15,7 @@ LEG = [("O anel tá indo", .0, 1.02, 0), ("pro ralo!", 1.02, 1.95, 1), ("Com ess
 sp = {(t, k): texto(t, 88 if len(t) > 16 else 100 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("Seu anel quase", 78, BR, caixa=PR), texto("foi pro ralo?", 84, PR, caixa=AM)
 R1, R2 = texto("salvo!", 84, PR, caixa=AM), texto("qual é a tua letra?", 72, PR, caixa=AM)
-C1, AV = texto("Link na bio", 76, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
+C1, AV = texto("Link? Toca no @ embaixo", 58, PR, caixa=AM), texto("animação 3D ilustrativa", 28, BR, caixa=(12, 20, 24, 150), pad=(18, 6), raio=16)
 CAI, PRA = (5.05, 5.64, 5.84), [7.06 + .115 * k for k in range(6)]
 
 
