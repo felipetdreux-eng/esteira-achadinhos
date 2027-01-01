@@ -304,6 +304,7 @@ class Filme:
             c0 = p0 + q0 @ Vector((0, 0, .95 * 1.18))
             cf = p1 + q1 @ Vector((0, 0, .95 * SE)) + Vector((0, -.5 * (1 - clamp((t - 1.06) / .2)) ** 2 if t > 1.06 else -.5, 0))
             c = c0 * (1 - b) ** 2 + m * 2 * b * (1 - b) + cf * b * b
+            c.x -= .52 * math.sin(math.pi * clamp(a / .45)) ** 2           # senão o cabo sai da tela no giro
             p = c - q @ Vector((0, 0, .95 * e))
         s.e.dobra(.05 * math.sin(t * 30) * math.exp(-max(0, t - tp) * 3) if t > tp else 0)
         s.e.poe(p, q, e)
