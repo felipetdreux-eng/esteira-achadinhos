@@ -337,11 +337,13 @@
   "slug": "tapete-patinho",
   "id": "1c9765f8-d500-4dbc-866a-8677dfdaad91",
   "titulo": "Tapete de banheiro de patinho antiderrapante",
-  "status": "livre",
+  "status": "fazendo",
   "porque": "comissão ativa; antes só teve vídeo comum",
   "ideia": "pé molhado escorregando no piso; o patinho cai no chão, o pé pousa e a água some no tecido",
   "formato": "normal",
-  "legenda": "curta"
+  "legenda": "curta",
+  "quem": "Fábrica 01/01 03h50",
+  "em": "2027-01-01T03:51-03:00"
  },
  {
   "slug": "gancho-cintos",
