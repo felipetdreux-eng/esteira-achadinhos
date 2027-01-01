@@ -11,7 +11,7 @@ W, SR, D, texto, cola, pula, rng = m.W, m.SR, m.D, m.texto, m.cola, m.pula, m.rn
 AM, BR, PR = m.AMARELO, m.BRANCO, m.PRETO
 LEG = [("A calça cai", 0, 1.16, 1), ("e o cinto não", 1.16, 1.82, 0), ("tem mais furo?", 1.82, 2.62, 1), ("Esse alicate", 2.76, 3.20, 0), ("morde o couro", 3.20, 4.20, 1),
        ("e abre um", 4.20, 4.56, 0), ("furo novo.", 4.56, 5.18, 1), ("Cinto firme,", 5.50, 6.50, 1), ("calça no lugar!", 6.54, 7.48, 1),
-       ("Manda pra quem", 7.62, 8.18, 0), ("vive segurando", 8.18, 8.98, 0), ("a calça.", 8.98, 9.85, 1)]
+       ("Manda pra quem", 7.61, 8.15, 0), ("vive segurando", 8.15, 8.90, 0), ("a calça.", 8.90, 9.75, 1)]
 sp = {(t, k): texto(t, 104 if k else 92, AM if k else BR, 10) for t, _, _, k in LEG}
 G1, G2 = texto("O cinto tá largo", 84, BR, caixa=PR), texto("e acabou o furo?", 84, PR, caixa=AM)
 NH = texto("NHAC!", 130, AM, 14)
