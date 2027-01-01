@@ -325,10 +325,12 @@
   "slug": "porta-joias-tecido",
   "id": "ea51547f-fec5-4872-997f-4d1454ba5d74",
   "titulo": "Porta-joias de tecido bordado pra viagem",
-  "status": "livre",
+  "status": "fazendo",
   "porque": "comissão ativa até R$ 2,87",
   "ideia": "enrola e desenrola com as joias no lugar",
-  "legenda": "curta"
+  "legenda": "curta",
+  "quem": "Fábrica 01/01 00h50",
+  "em": "2027-01-01T00:50-03:00"
  },
  {
   "slug": "tapete-patinho",
