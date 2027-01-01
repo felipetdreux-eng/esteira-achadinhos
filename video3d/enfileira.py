@@ -24,6 +24,13 @@ def gravar(n, o):
     (F / n).write_text(json.dumps(o, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
+def com_gancho(roteiro, gancho):
+    """Troca a linha do gancho; produto que veio sem roteiro ganha só ela."""
+    if "GANCHO:" in roteiro:
+        return re.sub(r"GANCHO:.*", lambda _: "GANCHO: " + gancho, roteiro, count=1)
+    return ("GANCHO: " + gancho + "\n" + roteiro).strip()
+
+
 def main():
     args = sys.argv[1:]
     ok = "--aprovado" in args
@@ -34,7 +41,7 @@ def main():
     ped, res, apr = ler("pedidos.json"), ler("resultados.json"), ler("aprovados.json")
     base = next(p for p in ped if p["id"] == origem)
     novo = str(uuid.uuid5(uuid.NAMESPACE_URL, RAW + nome))
-    p = dict(base, id=novo, roteiro=re.sub(r"GANCHO:.*", lambda _: "GANCHO: " + gancho, base["roteiro"], count=1))
+    p = dict(base, id=novo, roteiro=com_gancho(base.get("roteiro") or "", gancho))
     ped = [x for x in ped if x["id"] != novo] + [p]
     res[novo] = {"etapa": "Revisão Felipe" if ok else "Esperando o Felipe", "formato": "3D", "obs": "Vídeo 3D: sem nota da IA",
                  "audio": RAW + nome + ".m4a", "video": RAW + nome + ".mp4"}
