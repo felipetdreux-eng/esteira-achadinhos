@@ -1,5 +1,16 @@
 [
  {
+  "id": "c3afbc3d-f948-5402-ac0a-d3b1f5fd6842",
+  "titulo": "Mini presilhas coloridas de margarida",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/images3_spmp/2025/03/04/3c/174106005066b59c81704227c537de55eb7603e849.webp",
+  "link": "https://onelink.shein.com/65/6cog9hw807ww?ismg_ol=589z5YHueW1_01_KOC-C",
+  "data": "2027-01-01",
+  "em": "2027-01-01T20:04:02.926486-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "5344066b-fcbf-568f-9d24-ce1b5c1ea6c6",
   "titulo": "Tiara enroladora de cabelo sem calor com fita de seda",
   "categoria": "Beleza e moda",
@@ -129,7 +140,7 @@
   "data": "2026-12-30",
   "em": "2026-12-30T20:03:59.124785-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "42a6d45b-704f-5cb7-8ee7-10c443ef3144",
@@ -535,17 +546,6 @@
   "link": "https://onelink.shein.com/65/6cog9621g3tb?ismg_ol=JBY7UitsPPm_01_KOC-C",
   "data": "2026-12-26",
   "em": "2026-12-26T20:03:58.658701-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "73b2034b-15b1-4577-b671-ec8b30753e5f",
-  "titulo": "Mini presilhas coloridas de margarida",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/images3_spmp/2025/03/04/3c/174106005066b59c81704227c537de55eb7603e849.webp",
-  "link": "https://onelink.shein.com/65/6cog9hw807ww?ismg_ol=589z5YHueW1_01_KOC-C",
-  "data": "2026-12-26",
-  "em": "2026-12-26T19:04:20.060397-03:00",
   "ativa": true,
   "semana": false
  },
