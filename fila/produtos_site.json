@@ -1,5 +1,16 @@
 [
  {
+  "id": "7a07a588-7273-5a91-a089-8ff4cde7a6ba",
+  "titulo": "Garra de cabelo grande com strass 10 cm",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/19/a9/17924185957fea3914d32fd51cc4c59c7efd88ceec.webp",
+  "link": "https://onelink.shein.com/65/6cog40l55hc6?ismg_ol=EpAV83lfFB9_01_KOC-C",
+  "data": "2027-01-01",
+  "em": "2027-01-01T12:04:06.409537-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "bd0f368e-699f-5ad8-9207-726930494863",
   "titulo": "Kit 8 peças de enrolar franja e cabelo sem calor",
   "categoria": "Beleza e moda",
@@ -129,7 +140,7 @@
   "data": "2026-12-30",
   "em": "2026-12-30T12:03:56.178769-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "e0d04aa6-5009-5b3c-bd47-647c165f2ce2",
@@ -315,17 +326,6 @@
   "link": "https://onelink.shein.com/65/6cog3oqy2ej1?ismg_ol=Ek4oqOyrEyi_01_KOC-C",
   "data": "2026-12-28",
   "em": "2026-12-28T07:04:41.061484-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "988c8985-c434-4629-8a3d-f46616a925f6",
-  "titulo": "Garra de cabelo grande com strass 10 cm",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/10/19/a9/17924185957fea3914d32fd51cc4c59c7efd88ceec.webp",
-  "link": "https://onelink.shein.com/65/6cog40l55hc6?ismg_ol=EpAV83lfFB9_01_KOC-C",
-  "data": "2026-12-28",
-  "em": "2026-12-28T06:03:48.584281-03:00",
   "ativa": true,
   "semana": false
  },
