@@ -21,7 +21,7 @@ TOTAL = 396
 CORTES = [("A", 0.0), ("B", 2.6), ("C", 5.2), ("D", 7.6), ("E", 8.9), ("F", 10.1)]
 EXPLODE = 1.75                                  # em C
 ENGATA = [.34, .62, .90]                        # em D
-CASA = [(.36, "rose"), (.14, "ocean"), (-.07, "lemon")]     # no varão, da frente pra trás
+CASA = [(-.10, "lemon"), (.14, "ocean"), (.38, "rose")]     # no varão, de trás pra frente (quem chega depois não atravessa)
 FORA = [(-1.76, -2.62, "lavender"), (-1.20, -2.73, "jasmine"), (-.64, -2.84, "lily")]
 DIR = [(.64, -2.84), (1.20, -2.73), (1.76, -2.62)]
 YS = .47                                        # giro dos sachês no varão
@@ -138,7 +138,7 @@ class Filme:
     def no_varao(s, k, t, am=0.0):
         x, n = CASA[k]
         g = .55 * math.exp(-max(0, t) * 2.3) * math.cos(max(0, t) * 9) + .03 * math.sin(t * 2.4 + k)
-        s.sa[n].poe((x - .04 * math.exp(-max(0, t) * 7) * math.cos(t * 30), 0, VARAO + .012), qz(YS) @ qx(g), 1.12, -.25 * g, 0)
+        s.sa[n].poe((x - .04 * math.exp(-max(0, t) * 7) * math.cos(t * 30), 0, VARAO + .012), qz(YS) @ qy(g), 1.12)
 
     def estouro(s, t, c, n0, n, forca=1.0, dura=1.5, tam=1.0):
         if t <= 0:
@@ -260,7 +260,7 @@ class Filme:
         for i in range(3):
             bal = sum(.16 * math.exp(-(t - a) * 4) * math.sin((t - a) * 15 + i) for a in ENGATA if t > a)
             p, g, _ = S.cabide(i, 9.0)
-            s.cs.cab[i].poe((p, g, bal))
+            s.cs.cab[i].poe((p, g, bal), True)
         c = Vector(S.cabide(3, 5.5)[0]) + Vector((0, 0, -.9))
         s.fedor(t + 5, c, clamp(1 - (t - .34) / .7))
         for j, a in enumerate(ENGATA):
@@ -270,9 +270,9 @@ class Filme:
                 continue
             if d < 0:
                 w = clamp(1 + d / .30)
-                de, ate = Vector((x + .9, -5.2, 2.2)), Vector((x, 0, VARAO + .012))
+                de, ate = Vector((x - .2, -5.2, 2.2)), Vector((x, 0, VARAO + .012))
                 p = de.lerp(ate, w ** 1.25) + Vector((0, 0, .75)) * math.sin(math.pi * w)
-                s.sa[n].poe(p, qz(YS * w - 1.2 * (1 - w)) @ qx(.55 * w - 1.0 * (1 - w)), 1.12, -.5 * (1 - w) - .14 * w)
+                s.sa[n].poe(p, qz(YS * w - 1.2 * (1 - w)) @ qy(.55 * w ** 3) @ qx(-1.0 * (1 - w)), 1.12, -.5 * (1 - w))
             else:
                 s.no_varao(j, d)
                 s.estouro(d, (x, -.30, VARAO - 1.15), 60 * j, 30, 1.2, .95, .8)
@@ -297,7 +297,7 @@ class Filme:
                 V = V + np.outer(np.clip((VARAO - .3 - V[:, 2]) / 2, 0, 1), (.10 * math.exp(-z * 2.5) * math.sin(z * 11 + m), 0, 0))
             s.cs.v[m].poe(V)
             p, g, tb = S.cabide(m, 9.0)
-            s.cs.cab[m].poe((p, g, .10 * math.exp(-max(0, z) * 4) * math.sin(z * 18) if z > 0 else 0))
+            s.cs.cab[m].poe((p, g, .10 * math.exp(-max(0, z) * 4) * math.sin(z * 18) if z > 0 else 0), d < .25)
         for j in range(3):
             s.no_varao(j, t + .5 + .3 * (2 - j))
         s.estouro(t + .12, (.0, -.5, 2.7), 0, 120, 1.45, 1.3, 1.0)

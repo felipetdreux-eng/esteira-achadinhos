@@ -227,7 +227,7 @@ class Camisas:
     def poe(s, t, quais=(0, 1, 2, 3)):
         for m in quais:
             s.v[m].poe(s.em(m, t))
-            s.cab[m].poe(S.cabide(m, t))
+            s.cab[m].poe(S.cabide(m, t), m < 3 and t > S.FALHA[m] + .1)
 
     def recortes(s, M, cores, n):
         """Malhas paradas (amassadas, de verdade) pra voar; origem no meio."""
@@ -258,11 +258,13 @@ class Cabide:
         ba = [(x, 0, -c - .045 - .20 * (abs(x) / .62) ** 1.25) for x in np.linspace(-.62, .62, 25)]
         s.p = [K.tubo("gan", g, .014, M["latao"], s.r), K.tubo("bar", ba, .032, M["madeira"], s.r), K.tubo("bar2", [(-.57, 0, -c - .22), (.57, 0, -c - .22)], .017, M["madeira"], s.r)]
 
-    def poe(s, c, esc=1.0):
+    def poe(s, c, vazio_=False):
         (x, y, z), g, tb = c
         for o in s.p:
             o.hide_render = False
         s.r.location, s.r.rotation_quaternion = (x, y, z), qz(g) @ qy(tb)
+        for o in s.p[1:]:                               # dentro da camiseta fica fininho, senão fura o ombro
+            o.scale.y = 1 if vazio_ else .35
 
 
 # ---------------------------------------------------------------- sachê
@@ -279,7 +281,7 @@ class Sache:
                 for i in range(nx):
                     u, v = 2 * i / (nx - 1) - 1, 2 * j / (nz - 1) - 1
                     g = (1 - min(1, abs(u) / .96) ** 5) * (1 - min(1, abs(v) / .93) ** 7)
-                    V.append((u * SW / 2, l * (.004 + .052 * max(0, g) + .004 * max(0, g) * math.sin(u * 7 + v * 4)), ST - SH / 2 + v * SH / 2))
+                    V.append((u * SW / 2, l * (.003 + .034 * max(0, g) + .004 * max(0, g) * math.sin(u * 7 + v * 4)), ST - SH / 2 + v * SH / 2))
                     uv.append((.5 + u / 2, .5 + v / 2))
             for j in range(nz - 1):
                 for i in range(nx - 1):
