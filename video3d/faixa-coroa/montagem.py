@@ -78,8 +78,8 @@ def efeitos(dur):
     sopro(1.12, .40, .40, 300, 2600)
     poe(m.clique(1800), 1.50, .6)
     pente(1.50, .46, 20, .24)
-    sopro(1.62, .50, .55, 500, 4500)
-    poe(m.baque(115, .09, .4), 1.98, .9)
+    sopro(1.62, .50, .35, 500, 4500)
+    poe(m.baque(115, .09, .4), 1.98, .45)
     for i, f in enumerate((1047, 1319, 1568, 2093)):
         sino(2.14 + .07 * i, f, .11)
     # B
@@ -94,9 +94,9 @@ def efeitos(dur):
     boing(TC + 1.42, .22, 360)
     # D
     for i, t in enumerate((.02, .38, .72, 1.06)):
-        sopro(TD + t, .20, .35, 600, 4500)
-        poe(m.clique(2100), TD + t + .15, .8)
-        poe(m.baque(170 + 25 * i, .06, .4), TD + t + .15, .8)
+        sopro(TD + t, .20, .22, 600, 4500)
+        poe(m.clique(2100), TD + t + .15, .48)
+        poe(m.baque(170 + 25 * i, .06, .4), TD + t + .15, .48)
         sino(TD + t + .16, (1047, 1319, 1568, 2093)[i], .08)
     # E
     e = dur
