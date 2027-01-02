@@ -1,5 +1,16 @@
 [
  {
+  "id": "8cef4811-e740-5cbd-bea5-4deed3fb06c3",
+  "titulo": "Necessaire transparente de cosméticos com zíper",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/07/01/c9/1751338249a6848b5d7afe7ff598b619fb358988e6.jpg",
+  "link": "https://onelink.shein.com/64/6bpfp0utt7k1?ismg_ol=LvX88US5eyH_01_KOC-C",
+  "data": "2027-01-02",
+  "em": "2027-01-02T00:04:16.127046-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "c3afbc3d-f948-5402-ac0a-d3b1f5fd6842",
   "titulo": "Mini presilhas coloridas de margarida",
   "categoria": "Beleza e moda",
@@ -129,7 +140,7 @@
   "data": "2026-12-31",
   "em": "2026-12-31T00:04:19.556405-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "6c03eab3-52a3-54bb-a30a-480283e3de4b",
@@ -513,17 +524,6 @@
   "link": "https://onelink.shein.com/64/6bpm4wylbyfg?ismg_ol=FzKfNn1f4Sw_01_KOC-C",
   "data": "2026-12-27",
   "em": "2026-12-27T06:04:12.484925-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "437539a7-214d-81d7-864b-c856937e8472",
-  "titulo": "Necessaire transparente de cosméticos com zíper",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2025/07/01/c9/1751338249a6848b5d7afe7ff598b619fb358988e6.jpg",
-  "link": "https://onelink.shein.com/64/6bpfp0utt7k1?ismg_ol=LvX88US5eyH_01_KOC-C",
-  "data": "2026-12-27",
-  "em": "2026-12-27T01:03:52.046914-03:00",
   "ativa": true,
   "semana": false
  },
