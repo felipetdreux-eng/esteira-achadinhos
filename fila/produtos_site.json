@@ -1,5 +1,16 @@
 [
  {
+  "id": "2dc60ae1-bd97-570c-8a4a-3939d8b0467e",
+  "titulo": "Pente aplicador de óleo para cabelo",
+  "categoria": "Beleza e moda",
+  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/07/c0/17860706296770f4e16113afecc5250588cb8fd1a7_thumbnail_405x552.jpg",
+  "link": "https://onelink.shein.com/64/6bprzbm8pwe5?ismg_ol=KR2KuFiGCcl_01_KOC-C",
+  "data": "2027-01-02",
+  "em": "2027-01-02T09:04:06.848177-03:00",
+  "ativa": true,
+  "semana": true
+ },
+ {
   "id": "8cef4811-e740-5cbd-bea5-4deed3fb06c3",
   "titulo": "Necessaire transparente de cosméticos com zíper",
   "categoria": "Beleza e moda",
@@ -129,7 +140,7 @@
   "data": "2026-12-31",
   "em": "2026-12-31T09:04:14.273868-03:00",
   "ativa": true,
-  "semana": true
+  "semana": false
  },
  {
   "id": "e8be1550-bf1c-5fb7-a45e-8660ea8ccfa3",
@@ -1327,17 +1338,6 @@
   "link": "https://onelink.shein.com/64/6bprzzam4nwp?ismg_ol=31JFRbXxEML_01_KOC-C",
   "data": "2026-12-20",
   "em": "2026-12-22T18:05:01.801608-03:00",
-  "ativa": true,
-  "semana": false
- },
- {
-  "id": "437539a7-214d-8138-a3f7-e1a9c619f730",
-  "titulo": "Pente aplicador de óleo para cabelo",
-  "categoria": "Beleza e moda",
-  "imagem": "https://img.ltwebstatic.com/v4/j/spmp/2026/08/07/c0/17860706296770f4e16113afecc5250588cb8fd1a7_thumbnail_405x552.jpg",
-  "link": "https://onelink.shein.com/64/6bprzbm8pwe5?ismg_ol=KR2KuFiGCcl_01_KOC-C",
-  "data": "2026-12-20",
-  "em": "2026-12-22T17:03:49.980437-03:00",
   "ativa": true,
   "semana": false
  },
