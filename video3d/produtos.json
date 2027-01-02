@@ -428,13 +428,14 @@
   "slug": "sache-perfumado",
   "id": "70734ab3-1fca-511f-b92e-923ed6b1ffbe",
   "titulo": "Sachê perfumado de pendurar no guarda-roupa (6 un.)",
-  "status": "fazendo",
+  "status": "pronto",
   "porque": "entre os mais vendidos da Shein (casa e geral, 21 a 27/12), comissão ativa",
   "ideia": "o guarda-roupa abre e sai uma nuvem verde que faz a planta murchar, a mosca desmaiar e a câmera entortar; os sachês descem de paraquedas e viram um jardim lá dentro. Sem escrever marca na embalagem",
   "formato": "absurdo",
   "legenda": "normal",
   "quem": "Fábrica 02/01 00h50",
-  "em": "2027-01-02T00:51-03:00"
+  "em": "2027-01-02T00:51-03:00",
+  "postar_em": "2027-01-04T00:00:00-03:00"
  },
  {
   "slug": "faixa-coroa",
