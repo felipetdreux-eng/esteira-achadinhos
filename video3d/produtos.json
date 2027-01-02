@@ -467,11 +467,13 @@
   "slug": "escova-ovo",
   "id": "ebd05407-c9fe-4205-8e3b-1cdcc6a76151",
   "titulo": "Mini escova de cabelo em formato de ovo",
-  "status": "livre",
+  "status": "fazendo",
   "porque": "comissão ativa; antes só teve vídeo comum",
   "ideia": "nó no cabelo; a escova em formato de ovo passa e desfaz",
   "formato": "normal",
-  "legenda": "normal"
+  "legenda": "normal",
+  "quem": "Fábrica 02/01 09h50",
+  "em": "2027-01-02T09:51-03:00"
  },
  {
   "slug": "debulhador-milho",
