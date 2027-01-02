@@ -27,13 +27,13 @@ def quadro(im, f):
     t = f / m.FPS
     q = im.convert("RGBA")
     if t < 1.52:
-        cola(q, G1, W / 2, 176)
-        cola(q, G2, W / 2, 308, 1 + .05 * max(0, 1 - t / .2))
+        cola(q, G1, W / 2, 312)
+        cola(q, G2, W / 2, 440, 1 + .05 * max(0, 1 - t / .2))
     if 3.3 <= t < 4.9:
         cola(q, R1, W / 2, 330, pula(t - 3.3))
     for a, b, im_ in LUG:
         if a <= t < b:
-            cola(q, im_, W / 2, 330, pula(t - a + .06))
+            cola(q, im_, W / 2, 215, pula(t - a + .06))
     if t >= 9.9:
         cola(q, C1, W / 2, 330, pula(t - 9.9) * (1 + .025 * np.sin((t - 9.9) * 6)))
     if t >= 9.7:
@@ -76,10 +76,10 @@ def efeitos(dur):
         t = 1.4 * rng.random()
         bolha(t, .09, rng.uniform(90, 150), rng.uniform(190, 300), rng.uniform(.10, .2))
     sopro(.78, .36, .14, 300, 1800)
-    sopro(1.14, .38, .45, 500, 4500)
-    ploc(TI, 1.15, 480)
+    sopro(1.14, .38, .24, 500, 4500)
+    ploc(TI, .78, 480)
     n = int(.9 * SR)
-    poe(m.ruido(.9, 350, 5200) * np.minimum(np.arange(n) / (.03 * SR), 1) * np.exp(-np.arange(n) / SR / .28), TI + .03, .55)
+    poe(m.ruido(.9, 350, 5200) * np.minimum(np.arange(n) / (.03 * SR), 1) * np.exp(-np.arange(n) / SR / .28), TI + .03, .42)
     for k, f in enumerate((1047, 1319, 1568, 2093, 2637)):
         sino(TI + .22 + .075 * k, .12, f)
     # B: mais dois grudam, flores brotam
@@ -97,7 +97,7 @@ def efeitos(dur):
         sino(4.9 + a_ + .05, .05, rng.choice((1568, 1976, 2349)))
     # D, E, F
     for k, t in enumerate(DEP):
-        ploc(t, .62, (560, 660, 784)[k])
+        ploc(t, .38 if k == 0 else .5, (560, 660, 784)[k])
     n = int(.26 * SR)
     poe(m.ruido(.26, 180, 1500) * np.linspace(.4, 1, n), 7.9, .36)
     poe(m.baque(95, .08, .5), 8.16, .45)
