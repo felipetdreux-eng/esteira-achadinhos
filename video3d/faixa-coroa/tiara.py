@@ -25,8 +25,8 @@ def nrm(v):
 
 def malha():
     """Devolve (P, F, qual): P = (graus, t, n); qual 0 tecido, 1 dente."""
-    na = 40
-    u = np.linspace(0, 1, 46, endpoint=False)
+    na = 56
+    u = np.linspace(0, 1, 64, endpoint=False)
     th = np.r_[np.linspace(-PONTA, -BORDA, 60, endpoint=False), np.concatenate([-BORDA + LARG * (i + u) for i in range(NA)]), np.linspace(BORDA, PONTA, 61)]
     t = -ALT * onda(th)
     g = np.array((1, 2, 3, 2, 1)) / 9                # só tira a quina da junção
@@ -42,12 +42,12 @@ def malha():
     r = r * np.sqrt(np.clip(1 - (1 - p) ** 2, .02, 1))
     # tira de tecido enrolada: cada volta cobre um pouco da outra
     d = np.r_[0, np.cumsum(np.hypot(np.diff(s), np.diff(t)))]
-    x = d[:, None] / .118 + a[None] / math.tau
+    x = d[:, None] / .19 + a[None] / math.tau
     f = x % 1
     volta = np.floor(x)
     jg = np.sin(volta * 12.9898) * .5
-    dobra = np.minimum(f / .80, (1 - f) / .20)
-    rr = r[:, None] * (1 + .20 * (dobra - .5) + .035 * np.sin(f * 15 + 4 * jg) + .05 * jg * np.sin(f * math.pi))
+    dobra = np.minimum(f / .88, (1 - f) / .12)
+    rr = r[:, None] * (1 + .27 * (dobra - .5) + .045 * np.sin(f * 21 + 5 * jg) * np.sin(f * math.pi) + .08 * jg * np.sin(f * math.pi))
     V = np.stack([(s[:, None] + rr * np.cos(a) * m[:, :1]) / (GR(1) * R0), t[:, None] + rr * np.cos(a) * m[:, 1:], rr * np.sin(a) * .88], -1).reshape(-1, 3)
     n = len(th)
     F = [(i * na + j, (i + 1) * na + j, (i + 1) * na + (j + 1) % na, i * na + (j + 1) % na) for i in range(n - 1) for j in range(na)]
@@ -61,11 +61,11 @@ def malha():
         c = -BORDA + LARG * i
         L = []
         for k, y in enumerate(tt):
-            w = .030 + .088 * math.exp(-max(0, y + .01) / .085)
+            w = .030 + .078 * math.exp(-max(0, y + .01) / .10)
             e = .024 - .010 * max(0, y) / .45
             if k >= len(tt) - 2:
                 w, e = w * (.80, .42)[k - len(tt) + 2], e * (.8, .45)[k - len(tt) + 2]
-            z = .010
+            z = -.008
             for sx, sz in ((-1, -.35), (-1, .35), (-.72, 1), (.72, 1), (1, .35), (1, -.35), (.72, -1), (-.72, -1)):
                 L.append((c + sx * w / (GR(1) * R0), y, z + sz * e))
         V.append(np.array(L))
@@ -93,13 +93,13 @@ class Tiara:
         s.o.data.update()
         s.o.hide_render = False
 
-    def na_cabeca(s, cab, eix, phi, off=.10, sobe=(0, 0, 0), abre=0.0, afunda=.34):
+    def na_cabeca(s, cab, eix, phi, off=.135, sobe=(0, 0, 0), abre=0.0, afunda=.105):
         """Inclinada phi graus pra frente a partir do alto; `abre` afasta as pontas."""
         th, t, n = GR(1) * s.P[:, 0], s.P[:, 1], s.P[:, 2]
         f = GR(phi)
         d = np.stack([np.sin(th), -np.cos(th) * math.sin(f), np.cos(th) * math.cos(f)], -1)
         W = np.array((0, -math.cos(f), -math.sin(f)))
-        n = n - afunda * np.clip(t, 0, 1) ** 1.25
+        n = n - afunda * (1 - np.exp(-np.clip(t, 0, 1) / .07)) - .10 * np.clip(t, 0, 1) ** 2
         V = np.asarray(cab) + d * (np.asarray(eix) + off + n[:, None]) + W * t[:, None]
         V[:, 0] += np.sign(th) * abre * np.abs(th / 1.75) ** 2
         s._poe(V + np.asarray(sobe))
