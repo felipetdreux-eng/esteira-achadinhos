@@ -83,8 +83,8 @@ def efeitos(dur):
     # B: cada desmaio = tecido no ar e tombo fofo
     for f in (2.92, 3.52, 4.12):
         poe(m.gota(420), f - .22, .16)
-        sopro(f - .05, .55, .30, 350, 2800)
-        poe(m.baque(84, .12, .9), f + .58, .60)
+        sopro(f - .05, .55, .20, 350, 2800)
+        poe(m.baque(84, .12, .9), f + .58, .30)
         tim(f + .05, .07, 1500, .2)
     # C: portas, enjoo, ânsias, explosão
     poe(m.baque(92, .14, .7), 5.34, .95)
