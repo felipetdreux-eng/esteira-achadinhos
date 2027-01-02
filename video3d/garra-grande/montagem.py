@@ -38,7 +38,7 @@ def quadro(im, f):
         cola(q, AV, W / 2, 1770, 1, min(1, a / .3))
     for tx, a, b, k in LEG:
         if a + D <= t < b + D:
-            cola(q, sp[(tx, k)], W / 2, 1490 if CC <= t < CE else 1600, .82 + .18 * pula(t - a - D))
+            cola(q, sp[(tx, k)], W / 2, 1600, .82 + .18 * pula(t - a - D))
     return q.convert("RGB")
 
 
@@ -72,7 +72,7 @@ def efeitos(dur):
     madeira(1.12, .35, 1100)
     boing(TP, .35, 380)
     sopro(TP + .05, .55, .34, 600, 4000)
-    mordida(TB, 1.15)
+    mordida(TB, .85)
     # B: balança
     for t, v in ((.05, .30), (.38, .26), (.71, .20), (1.05, .15)):
         sopro(CB + t, .34, v, 400, 2600)
@@ -80,19 +80,19 @@ def efeitos(dur):
     poe(m.clique(1700), CC + .16, .5)
     boing(CC + .17, .20, 620, .22)
     sopro(CC + .70, .30, .35)
-    mordida(CC + 1.02, 1.1)
+    mordida(CC + 1.02, .75)
     boing(CC + 1.62, .40, 240, .5)
     # D: três quedas e um pulo juntas
     for k, c in enumerate(CAI):
-        poe(m.baque(130 + 25 * k, .08, .5), CD + c, .8)
-        poe(m.clique(1700 + 300 * k), CD + c + .004, .6)
+        poe(m.baque(130 + 25 * k, .08, .5), CD + c, .42)
+        poe(m.clique(1700 + 300 * k), CD + c + .004, .35)
     sopro(CD + 1.02, .28, .25, 700, 4000)
     mordida(CD + 1.32, .6)
     # E: lápis bate e quebra; a garra pousa na cabeça
     sopro(CE + .22, .38, .36, 700, 5000)
-    poe(m.baque(210, .05, .4), CE + .60, .6)
-    madeira(CE + .60, 1.0, 1300)
-    madeira(CE + .625, .7, 800)
+    poe(m.baque(210, .05, .4), CE + .60, .35)
+    madeira(CE + .60, .55, 1300)
+    madeira(CE + .625, .35, 800)
     sopro(CE + .92, .32, .25, 500, 3500)
     poe(m.baque(170, .06, .3), CE + 1.22, .6)
     poe(m.clique(1900), CE + 1.225, .5)
