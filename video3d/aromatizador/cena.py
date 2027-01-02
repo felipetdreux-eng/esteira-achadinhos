@@ -148,8 +148,12 @@ class Filme:
             c = abre * p["b"] ** .6
             x = Vector((math.cos(p["a"]) * math.sin(c), -math.cos(c), math.sin(p["a"]) * math.sin(c) * .9)) * (d + .05)
             l = Vector(ori) + Vector((math.cos(p["a"]), 0, math.sin(p["a"]))) * .32 + x + Vector((.10 * math.sin(tt * 5 + p["f"]), 0, .10 * math.cos(tt * 4 + p["f"]) - .55 * tt * tt))
-            if caixa and l.y > -SY - .1:
-                l.x, l.z = clamp(l.x, -SX + .12, SX - .12), clamp(l.z, ori[2] - 1.2, ZT - .12)
+            if caixa:                                  # dentro do nicho não fura teto nem lado; fora, abre aos poucos
+                fo = 2.6 * max(0, -SY - .1 - l.y)
+                for e, a, b in ((0, -SX + .12, SX - .12), (2, ori[2] - 1.2, ZT - .12)):
+                    d_ = l[e] - ori[e]
+                    lim = (abs((b if d_ > 0 else a) - ori[e])) * (.35 + .65 * ((p["f"] * 7.3) % 1)) + fo
+                    l[e] = ori[e] + lim * math.tanh(d_ / max(.05, lim))
             s.ch.poe(i, l, tt, tam * p["e"] * clamp(tt / .08) * clamp((dura - tt) / .35))
 
     # ------------------------------------------------ cenas
@@ -170,6 +174,8 @@ class Filme:
                 e = max(0, d - dist)
                 p += (b["v"] * 2.2 + b["p"] * 4.2 + Vector((0, -2.0, .8))) * (1 - math.exp(-2.6 * e)) / 2.6 * 1.5
                 r *= clamp(1 - e / .78) ** .7
+            if -.08 < d < .5 and p.y < C.y and abs(p.x - C.x) < .75 and abs(p.z - C.z) < .5:
+                p.y += .75 * clamp((d + .08) / .06)       # ninguém na frente dos olhos
             L.append((p, r, .5 * math.sin(t + b["f"]) + 2.5 * max(0, d)))
         for q in s.fio:
             u = (q["f"] + t * .62) % 1
@@ -207,7 +213,7 @@ class Filme:
             susto = clamp((t - TI + .12) / .1)
             if d > 0:
                 e += Vector((-.5, -3.4, 1.0)) * d * 1.5 + Vector((0, -.45 * clamp(d / .05), 0))
-                L.append((e + Vector((0, .30, -.04)), .50 * clamp((.5 - d) / .3), 0))
+                L.append((e + Vector((0, .50, -.04)), .50 * clamp((.5 - d) / .3), 0))
                 s.nuv.poe(L)
             s.nuv.olhos(e, .165 * (1 + .35 * susto) * clamp((.5 - d) / .2), (.9 * (1 - susto) if t > .25 else 0, .5), 1 - 1.9 * susto, 1, .06)
 
@@ -254,7 +260,7 @@ class Filme:
         am = 0
         for ti, c, (x, z) in SALVA:
             a = Vector((x, FUNDO_Y, z))
-            p, u, k = Q.chega(t, ti, (x * .4 + .8, -5.2, z + .5), a, .34, (0, 0, .25))
+            p, u, k = Q.chega(t, ti, (x * .4 + .8, -5.2, z - .35), a, .34)
             if t > ti - .33:
                 s.d[c].poe(p, qx(-.5 * (1 - u)) @ PAREDE @ qz(4 * (1 - u)), RD, k)
             if t > ti:
